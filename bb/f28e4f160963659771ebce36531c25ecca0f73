@@ -1,0 +1,1003 @@
+.gitattributes
+  s_9d4e23182119fc::t_7ee9d240dac5c6 1-2
+.gitignore
+  s_9d4e23182119fc::t_9866b377133121 1-18
+DEVELOPMENT_CONTRACT.md
+  s_9d4e23182119fc::t_c6b8c6f568862e 1-22
+README.md
+  s_9d4e23182119fc::t_01aac5c18b4d3e 1-132
+configs/e0.yaml
+  s_9d4e23182119fc::t_824e8a224e640b 1-2
+configs/e1_full.yaml
+  s_9d4e23182119fc::t_231d108b96b334 1-16
+configs/e1_smoke.yaml
+  s_9d4e23182119fc::t_0e27867cef3a3d 1-16
+configs/e2.yaml
+  s_9d4e23182119fc::t_b2e4e00935a842 1-23
+configs/e2_estimated_continuation.yaml
+  s_9d4e23182119fc::t_e60d455fef004f 1-75
+configs/e3_continuation.yaml
+  s_9d4e23182119fc::t_67c4259a17d274 1-71
+configs/e3_estimated_smoke.yaml
+  s_9d4e23182119fc::t_b7bb44f2404185 1-30
+configs/e3_oracle_smoke.yaml
+  s_9d4e23182119fc::t_009afbd5a08a97 1-22
+configs/e4.yaml
+  s_9d4e23182119fc::t_3a8dc37da4ad70 1-24
+configs/e4_ablation_continuation.yaml
+  s_9d4e23182119fc::t_fb08773e3fea75 1-104
+configs/e4_noise_continuation.yaml
+  s_9d4e23182119fc::t_dbe9deefdd229b 1-43
+configs/e5.yaml
+  s_9d4e23182119fc::t_0815c1c468ca8e 1-26
+configs/e5_real_continuation.yaml
+  s_9d4e23182119fc::t_ddff6e524e79f9 1-94
+configs/e6.yaml
+  s_9d4e23182119fc::t_67ddf8bc50cd14 1-24
+configs/e6_efficiency_continuation.yaml
+  s_9d4e23182119fc::t_25f875134e2219 1-61
+configs/reconstruct.yaml
+  s_9d4e23182119fc::t_36177dd8190bad 1-14
+data/example_graph.json
+  s_9d4e23182119fc::t_b4033bff83e55a 1-7
+docs/arxiv_2506.17527v3.html
+  s_9d4e23182119fc::t_ce3d69c18ec552 1-1935
+docs/arxiv_2603.01268v1.html
+  s_9d4e23182119fc::t_1139ce0dbe7482 1-1386
+docs/arxiv_2609.33635v2.html
+  s_9d4e23182119fc::t_cc5f97bc54f671 1-2593
+docs/continuation_analysis_plan.md
+  s_9d4e23182119fc::t_629ba9bf828bfd 1-115
+docs/e0_coverage.md
+  s_9d4e23182119fc::t_82a0a229b20520 1-67
+docs/evaluation_contract.md
+  s_9d4e23182119fc::t_700093ab5a1054 1-192
+docs/graph_tool_clique.html
+  s_9d4e23182119fc::t_83734712c872c5 1-1420
+docs/graph_tool_clique_source.html
+  s_9d4e23182119fc::t_bcfc2cb4442a59 1-1378
+docs/graph_tool_clique_source.txt
+  s_9d4e23182119fc::t_01239a13b2e928 1-1347
+docs/graph_tool_inference.html
+  s_9d4e23182119fc::t_eee13c9ae783fa 1-1804
+docs/klmdl_repository.json
+  s_9d4e23182119fc::t_487a8bbeabe093 1-108
+docs/klmdl_tree.json
+  s_9d4e23182119fc::t_b65322ad42a253 1-86
+docs/literature_crosscheck.md
+  s_9d4e23182119fc::t_e0e3f6bad851b8 1-129
+docs/real_data_provenance.md
+  s_9d4e23182119fc::t_8e3f563b7f6267 1-116
+docs/research_protocol.md
+  s_9d4e23182119fc::t_3a50c3e54d59a9 1-868
+docs/skills_citation.html
+  s_9d4e23182119fc::t_7f9bcb34d43f95 1-604
+docs/source_manifest.json
+  s_9d4e23182119fc::t_f692f39d156708 1-89
+docs/young_paper.html
+  s_9d4e23182119fc::t_045512f585e958 1-1647
+docs/young_pmc.html
+  s_9d4e23182119fc::t_1a986684a97886 1-2160
+literature_novelty.md
+  s_9d4e23182119fc::t_2afb59aab70683 1-49
+proof_log.md
+  s_9d4e23182119fc::t_89cc59f29888fe 1-61
+pyproject.toml
+  s_9d4e23182119fc::t_f4b5e5d7f99cfd 1-25
+reports/analysis_portability.md
+  s_9d4e23182119fc::t_da3e0af3d538bc 1-15
+reports/analysis_portability_audit.json
+  s_9d4e23182119fc::t_28c0fb41324ee6 1-1562
+reports/archive/continuation_analysis_original.py
+  s_9d4e23182119fc::t_fb0524f643b1a5 1-1004
+reports/archive/e0_a7ce9c84cdb5/appendix_reproduction.json
+  s_9d4e23182119fc::t_0d03e29ccde7b1 1-48
+reports/archive/e0_a7ce9c84cdb5/junit.xml
+  s_9d4e23182119fc::t_4ac8642242d52e 1
+reports/archive/e0_a7ce9c84cdb5/monte_carlo_formulas.csv
+  s_9d4e23182119fc::t_41647106223be6 1-55
+reports/archive/e0_a7ce9c84cdb5/pytest.log
+  s_9d4e23182119fc::t_b315347f2eaf84 1-10
+reports/archive/e0_a7ce9c84cdb5/run_manifest.json
+  s_9d4e23182119fc::t_030613ad79845e 1-14
+reports/archive/pre_continuation_installation/.gitignore
+  s_9d4e23182119fc::t_fd7804baff4791 1-17
+reports/archive/pre_continuation_installation/README.md
+  s_9d4e23182119fc::t_8bae71a877d19f 1-93
+reports/archive/pre_continuation_installation/docs/evaluation_contract.md
+  s_9d4e23182119fc::t_84929d7bf3b751 1-180
+reports/archive/pre_continuation_installation/literature_novelty.md
+  s_9d4e23182119fc::t_a655a8c9ff7f3c 1-32
+reports/archive/pre_continuation_installation/proof_log.md
+  s_9d4e23182119fc::t_69ddedcccf24ab 1-30
+reports/archive/pre_continuation_installation/pyproject.toml
+  s_9d4e23182119fc::t_fdfdad2c3cc2d6 1-24
+reports/archive/pre_continuation_installation/reports/development_report.md
+  s_9d4e23182119fc::t_a61f7093471fe6 1-54
+reports/archive/pre_continuation_installation/reports/e0/junit.xml
+  s_9d4e23182119fc::t_29090323499d66 1
+reports/archive/pre_continuation_installation/reports/e0/pytest.log
+  s_9d4e23182119fc::t_dcf2b2105fc591 1-10
+reports/archive/pre_continuation_installation/reports/e0/run_manifest.json
+  s_9d4e23182119fc::t_fbe4741ebcee49 1-14
+reports/archive/pre_continuation_installation/research_log.md
+  s_9d4e23182119fc::t_86f5ae8f9abd44 1-45
+reports/archive/pre_continuation_installation/results_manifest.json
+  s_9d4e23182119fc::t_cda70da6b28849 1-77
+reports/archive/pre_continuation_installation/src/ihr/__init__.py
+  s_9d4e23182119fc::t_c1cd9860d6770f 1-3
+reports/archive/pre_continuation_installation/src/ihr/api.py
+  s_9d4e23182119fc::t_e52ecac966aaf7 1-145
+reports/archive/pre_continuation_installation/src/ihr/background.py
+  s_9d4e23182119fc::t_188f3a34dcecb3 1-289
+reports/archive/pre_continuation_installation/src/ihr/evaluation.py
+  s_9d4e23182119fc::t_0a4df7d735dcee 1-535
+reports/archive/pre_continuation_installation/src/ihr/experiments.py
+  s_9d4e23182119fc::t_fcb6a27f4e964a 1-535
+reports/archive/pre_continuation_installation/src/ihr/external.py
+  s_9d4e23182119fc::t_24d5375e566d91 1-97
+reports/archive/pre_continuation_installation/src/ihr/inference.py
+  s_9d4e23182119fc::t_522bad3809ed9b 1-483
+reports/archive/pre_continuation_installation/src/ihr/provenance.py
+  s_9d4e23182119fc::t_322db3cde0284b 1-49
+reports/archive/pre_continuation_installation/tests/test_background.py
+  s_9d4e23182119fc::t_b8fb985238cad3 1-71
+reports/archive/pre_continuation_installation/tests/test_evaluation.py
+  s_9d4e23182119fc::t_ddb29d1e09b320 1-277
+reports/archive/pre_continuation_installation/tests/test_inference.py
+  s_9d4e23182119fc::t_467a321649d7b1 1-204
+reports/cli_continuation_smoke.log
+  s_9d4e23182119fc::t_7a505447138ffb 1
+reports/cli_continuation_smoke/diagnostics.json
+  s_9d4e23182119fc::t_d9df4d861456c4 1-1245
+reports/cli_continuation_smoke/posterior_scores.jsonl
+  s_9d4e23182119fc::t_9ffbfd68fc85f6 1-6
+reports/cli_continuation_smoke/predicted_feasible_map.json
+  s_9d4e23182119fc::t_70a7854e1bf386 1-13
+reports/cli_continuation_smoke/predicted_hyperedges.json
+  s_9d4e23182119fc::t_ae900b168ddad5 1-13
+reports/cli_continuation_smoke/predicted_joint_map.json
+  s_9d4e23182119fc::t_983660c4ed36e4 1-13
+reports/cli_continuation_smoke/predicted_marginal_0.5.json
+  s_9d4e23182119fc::t_d1cb7dc283f321 1-13
+reports/cli_install_smoke.log
+  s_9d4e23182119fc::t_287dd36701160f 1
+reports/cli_install_smoke/diagnostics.json
+  s_9d4e23182119fc::t_2eee2593c6ab26 1-1098
+reports/cli_install_smoke/posterior_scores.jsonl
+  s_9d4e23182119fc::t_bcc0f96abcfb9a 1-17
+reports/cli_install_smoke/predicted_feasible_map.json
+  s_9d4e23182119fc::t_42c4fb7bcb69b1 1-13
+reports/cli_install_smoke/predicted_hyperedges.json
+  s_9d4e23182119fc::t_4483d43221d787 1-13
+reports/cli_install_smoke/predicted_joint_map.json
+  s_9d4e23182119fc::t_5627e4f91e0355 1-13
+reports/cli_install_smoke/predicted_marginal_0.5.json
+  s_9d4e23182119fc::t_3b2b0d0177a6c2 1-13
+reports/continuation_analysis.py
+  s_9d4e23182119fc::t_b613caf164d8e0 1-1024
+reports/continuation_analysis/README.md
+  s_9d4e23182119fc::t_c8e187e0ec869f 1-35
+reports/continuation_analysis/REPORT.md
+  s_9d4e23182119fc::t_1efcdc51b3ba8d 1-414
+reports/continuation_analysis/all_decision_records.csv
+  s_9d4e23182119fc::t_1f5725cdaec2ed 1-4271
+reports/continuation_analysis/analysis.json
+  s_9d4e23182119fc::t_83bdfaa568f5ed 1-55
+reports/continuation_analysis/community_independent_crosscheck.json
+  s_9d4e23182119fc::t_c07f76891e8180 1-45
+reports/continuation_analysis/community_metric_summary.csv
+  s_9d4e23182119fc::t_3b38b22174c121 1-1537
+reports/continuation_analysis/community_network_strata.csv
+  s_9d4e23182119fc::t_aa00e1ba834302 1-961
+reports/continuation_analysis/community_paired_differences.csv
+  s_9d4e23182119fc::t_f836c9a1b57abd 1-601
+reports/continuation_analysis/execution_coverage.csv
+  s_9d4e23182119fc::t_fbb17b15649a44 1-46
+reports/continuation_analysis/execution_records.csv
+  s_9d4e23182119fc::t_932225435190e0 1-1971
+reports/continuation_analysis/figure_index.json
+  s_9d4e23182119fc::t_40357b584a5329 1-177
+reports/continuation_analysis/figures/e2__4913ce2fe0c33f76__592d2c2113d1__stress__f1_3.caption.txt
+  s_9d4e23182119fc::t_8a5a87bcd0ff48 1
+reports/continuation_analysis/figures/e2__4913ce2fe0c33f76__592d2c2113d1__stress__f1_3.csv
+  s_9d4e23182119fc::t_5d93213f344afb 1-41
+reports/continuation_analysis/figures/e2__4913ce2fe0c33f76__592d2c2113d1__stress__f1_3.manifest.json
+  s_9d4e23182119fc::t_de903d8fc5a731 1-42
+reports/continuation_analysis/figures/e2__4913ce2fe0c33f76__592d2c2113d1__stress__normalized_risk_3.caption.txt
+  s_9d4e23182119fc::t_c3b3ab03563cf1 1
+reports/continuation_analysis/figures/e2__4913ce2fe0c33f76__592d2c2113d1__stress__normalized_risk_3.csv
+  s_9d4e23182119fc::t_3e4951914da9c6 1-41
+reports/continuation_analysis/figures/e2__4913ce2fe0c33f76__592d2c2113d1__stress__normalized_risk_3.manifest.json
+  s_9d4e23182119fc::t_2d63a20e4d6526 1-42
+reports/continuation_analysis/figures/e2__4913ce2fe0c33f76__592d2c2113d1__stress__recall_3.caption.txt
+  s_9d4e23182119fc::t_cd19241b221a71 1
+reports/continuation_analysis/figures/e2__4913ce2fe0c33f76__592d2c2113d1__stress__recall_3.csv
+  s_9d4e23182119fc::t_ccc2d1dd0957a9 1-41
+reports/continuation_analysis/figures/e2__4913ce2fe0c33f76__592d2c2113d1__stress__recall_3.manifest.json
+  s_9d4e23182119fc::t_f59b6f95702864 1-42
+reports/continuation_analysis/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__ap_3.caption.txt
+  s_9d4e23182119fc::t_679350095dfed1 1
+reports/continuation_analysis/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__ap_3.csv
+  s_9d4e23182119fc::t_1a087703c2ddb3 1-49
+reports/continuation_analysis/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__ap_3.manifest.json
+  s_9d4e23182119fc::t_7faae1ba64b865 1-44
+reports/continuation_analysis/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__f1_3.caption.txt
+  s_9d4e23182119fc::t_22fa990669d97a 1
+reports/continuation_analysis/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__f1_3.csv
+  s_9d4e23182119fc::t_849c41e0fd53a1 1-49
+reports/continuation_analysis/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__f1_3.manifest.json
+  s_9d4e23182119fc::t_2ac1f612b9e5e7 1-44
+reports/continuation_analysis/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure1__fp_3.caption.txt
+  s_9d4e23182119fc::t_63b703669e4ee3 1
+reports/continuation_analysis/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure1__fp_3.csv
+  s_9d4e23182119fc::t_802b9b6790eab2 1-49
+reports/continuation_analysis/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure1__fp_3.manifest.json
+  s_9d4e23182119fc::t_85ce89bc906002 1-44
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n100__pure0__ap_3.caption.txt
+  s_9d4e23182119fc::t_1283612e25aa8d 1
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n100__pure0__ap_3.csv
+  s_9d4e23182119fc::t_0610efef39012c 1-33
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n100__pure0__ap_3.manifest.json
+  s_9d4e23182119fc::t_494963a48062ab 1-42
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n100__pure0__f1_3.caption.txt
+  s_9d4e23182119fc::t_6d82a0f4f5ee40 1
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n100__pure0__f1_3.csv
+  s_9d4e23182119fc::t_721b6479433b4b 1-33
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n100__pure0__f1_3.manifest.json
+  s_9d4e23182119fc::t_8111cddd102bac 1-42
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n100__pure0__recall_3.caption.txt
+  s_9d4e23182119fc::t_1ff4ca27da9b2a 1
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n100__pure0__recall_3.csv
+  s_9d4e23182119fc::t_f98b17ed1ccb27 1-33
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n100__pure0__recall_3.manifest.json
+  s_9d4e23182119fc::t_1160808a4739e3 1-42
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n100__pure1__fp_3.caption.txt
+  s_9d4e23182119fc::t_ac64e18a7af0a4 1
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n100__pure1__fp_3.csv
+  s_9d4e23182119fc::t_b2c2a410cf1582 1-33
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n100__pure1__fp_3.manifest.json
+  s_9d4e23182119fc::t_9223448e7c74b3 1-42
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure0__ap_3.caption.txt
+  s_9d4e23182119fc::t_f90e9f1d01332b 1
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure0__ap_3.csv
+  s_9d4e23182119fc::t_f1d6c422ffde8c 1-33
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure0__ap_3.manifest.json
+  s_9d4e23182119fc::t_755fce745aeae3 1-42
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure0__f1_3.caption.txt
+  s_9d4e23182119fc::t_a3db6bf6006957 1
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure0__f1_3.csv
+  s_9d4e23182119fc::t_fdc7b712cdf44e 1-33
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure0__f1_3.manifest.json
+  s_9d4e23182119fc::t_3ec6be0ad211ea 1-42
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure0__recall_3.caption.txt
+  s_9d4e23182119fc::t_8e9c23bf27502f 1
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure0__recall_3.csv
+  s_9d4e23182119fc::t_1339b9c4c84625 1-33
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure0__recall_3.manifest.json
+  s_9d4e23182119fc::t_901495ee8ae17b 1-42
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure1__fp_3.caption.txt
+  s_9d4e23182119fc::t_04b63b59af2075 1
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure1__fp_3.csv
+  s_9d4e23182119fc::t_4552c2533dc899 1-33
+reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure1__fp_3.manifest.json
+  s_9d4e23182119fc::t_b43d37d212410f 1-42
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__candidate_recall_3.caption.txt
+  s_9d4e23182119fc::t_25eef2a610cba6 1
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__candidate_recall_3.csv
+  s_9d4e23182119fc::t_a83ea759b7e80c 1-33
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__candidate_recall_3.manifest.json
+  s_9d4e23182119fc::t_d3d2437e53ec12 1-44
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__f1_3.caption.txt
+  s_9d4e23182119fc::t_5385436a430d48 1
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__f1_3.csv
+  s_9d4e23182119fc::t_b39f1a8101b393 1-33
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__f1_3.manifest.json
+  s_9d4e23182119fc::t_1e6021ce681d61 1-44
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__normalized_risk_3.caption.txt
+  s_9d4e23182119fc::t_097f9a4f172571 1
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__normalized_risk_3.csv
+  s_9d4e23182119fc::t_d14760dd19d61a 1-33
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__normalized_risk_3.manifest.json
+  s_9d4e23182119fc::t_f14d09fda71e68 1-44
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__candidate_recall_3.caption.txt
+  s_9d4e23182119fc::t_365f2156c852af 1
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__candidate_recall_3.csv
+  s_9d4e23182119fc::t_2f2794f2bbcfc2 1-33
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__candidate_recall_3.manifest.json
+  s_9d4e23182119fc::t_d6b9290bada8d8 1-44
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__f1_3.caption.txt
+  s_9d4e23182119fc::t_50ad86cd11a149 1
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__f1_3.csv
+  s_9d4e23182119fc::t_71593feda9ef24 1-33
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__f1_3.manifest.json
+  s_9d4e23182119fc::t_141efb388525c3 1-44
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__normalized_risk_3.caption.txt
+  s_9d4e23182119fc::t_d26fa0a008570c 1
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__normalized_risk_3.csv
+  s_9d4e23182119fc::t_352c662693c1d9 1-33
+reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__normalized_risk_3.manifest.json
+  s_9d4e23182119fc::t_ff70a83b93d449 1-44
+reports/continuation_analysis/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__ap_3.caption.txt
+  s_9d4e23182119fc::t_48fc11f82093c5 1
+reports/continuation_analysis/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__ap_3.csv
+  s_9d4e23182119fc::t_ebd26f23846867 1-15
+reports/continuation_analysis/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__ap_3.manifest.json
+  s_9d4e23182119fc::t_8783d5dee4d13b 1-42
+reports/continuation_analysis/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__f1_3.caption.txt
+  s_9d4e23182119fc::t_348a6002b10844 1
+reports/continuation_analysis/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__f1_3.csv
+  s_9d4e23182119fc::t_2603deb1c10291 1-15
+reports/continuation_analysis/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__f1_3.manifest.json
+  s_9d4e23182119fc::t_6c13abc300e39d 1-42
+reports/continuation_analysis/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__recall_3.caption.txt
+  s_9d4e23182119fc::t_9ae4b1cd48741e 1
+reports/continuation_analysis/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__recall_3.csv
+  s_9d4e23182119fc::t_d200ac28d46062 1-15
+reports/continuation_analysis/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__recall_3.manifest.json
+  s_9d4e23182119fc::t_a003fe64630f25 1-42
+reports/continuation_analysis/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure1__fp_3.caption.txt
+  s_9d4e23182119fc::t_7bf0d781d54966 1
+reports/continuation_analysis/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure1__fp_3.csv
+  s_9d4e23182119fc::t_93071a8ede6b00 1-15
+reports/continuation_analysis/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure1__fp_3.manifest.json
+  s_9d4e23182119fc::t_134e71ac28eccb 1-42
+reports/continuation_analysis/figures/e6__ab6a5e15269506d8__592d2c2113d1__efficiency.caption.txt
+  s_9d4e23182119fc::t_d95ee21e5c975b 1
+reports/continuation_analysis/figures/e6__ab6a5e15269506d8__592d2c2113d1__efficiency.csv
+  s_9d4e23182119fc::t_ffc6bef4a1b29b 1-21
+reports/continuation_analysis/figures/e6__ab6a5e15269506d8__592d2c2113d1__efficiency.manifest.json
+  s_9d4e23182119fc::t_09f87e2b0e8cd7 1-43
+reports/continuation_analysis/metric_summary.csv
+  s_9d4e23182119fc::t_c5c83d91181965 1-22357
+reports/continuation_analysis/network_means.csv
+  s_9d4e23182119fc::t_aab65042037c1b 1-6045
+reports/continuation_analysis/old_e3_graph_truth_pairing.csv
+  s_9d4e23182119fc::t_c478d2fc63f1a9 1-161
+reports/continuation_analysis/old_e3_paired_comparisons.csv
+  s_9d4e23182119fc::t_e425b50d56cc13 1-193
+reports/continuation_analysis/paired_differences.csv
+  s_9d4e23182119fc::t_50be2c38f8beca 1-1501
+reports/continuation_analysis/primary_metric_summary.csv
+  s_9d4e23182119fc::t_ced086229cf719 1-9845
+reports/continuation_analysis/shared_fit_audit.csv
+  s_9d4e23182119fc::t_c05505b703e590 1-141
+reports/continuation_analysis_checkpoint_available/README.md
+  s_9d4e23182119fc::t_911e95c2086b3b 1-32
+reports/continuation_analysis_checkpoint_available/REPORT.md
+  s_9d4e23182119fc::t_7ebd134806ca5b 1-171
+reports/continuation_analysis_checkpoint_available/all_decision_records.csv
+  s_9d4e23182119fc::t_3c7bb211561d33 1-2179
+reports/continuation_analysis_checkpoint_available/analysis.json
+  s_9d4e23182119fc::t_7651a82928aeda 1-53
+reports/continuation_analysis_checkpoint_available/community_independent_crosscheck.json
+  s_9d4e23182119fc::t_5c7b29fc1dbffc 1-43
+reports/continuation_analysis_checkpoint_available/community_metric_summary.csv
+  s_9d4e23182119fc::t_597c2f37bdc4dd 1-1537
+reports/continuation_analysis_checkpoint_available/community_network_strata.csv
+  s_9d4e23182119fc::t_123df63f48cc10 1-961
+reports/continuation_analysis_checkpoint_available/community_paired_differences.csv
+  s_9d4e23182119fc::t_7a8d95d43615c7 1-601
+reports/continuation_analysis_checkpoint_available/execution_coverage.csv
+  s_9d4e23182119fc::t_19f2ab99a185f9 1-28
+reports/continuation_analysis_checkpoint_available/execution_records.csv
+  s_9d4e23182119fc::t_daf1e2f4afed28 1-1071
+reports/continuation_analysis_checkpoint_available/figure_index.json
+  s_9d4e23182119fc::t_aaba7788e7e27f 1-93
+reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__ap_3.caption.txt
+  s_9d4e23182119fc::t_57ec5aab4423c1 1
+reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__ap_3.csv
+  s_9d4e23182119fc::t_63f279adc75948 1-49
+reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__ap_3.manifest.json
+  s_9d4e23182119fc::t_1c9594635b17a2 1-44
+reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__f1_3.caption.txt
+  s_9d4e23182119fc::t_be7b9fcba83454 1
+reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__f1_3.csv
+  s_9d4e23182119fc::t_ddc191c0d8fbd3 1-49
+reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__f1_3.manifest.json
+  s_9d4e23182119fc::t_496c9e44b79b51 1-44
+reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure1__fp_3.caption.txt
+  s_9d4e23182119fc::t_11a6af19e7805d 1
+reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure1__fp_3.csv
+  s_9d4e23182119fc::t_8e6e5cf5e6bef6 1-49
+reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure1__fp_3.manifest.json
+  s_9d4e23182119fc::t_4958cf131e4f95 1-44
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__candidate_recall_3.caption.txt
+  s_9d4e23182119fc::t_bf604578c53ec3 1
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__candidate_recall_3.csv
+  s_9d4e23182119fc::t_96209efe7fb938 1-33
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__candidate_recall_3.manifest.json
+  s_9d4e23182119fc::t_9638ae11a49e10 1-44
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__f1_3.caption.txt
+  s_9d4e23182119fc::t_faddae4d2ca438 1
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__f1_3.csv
+  s_9d4e23182119fc::t_aea590a0ab7c86 1-33
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__f1_3.manifest.json
+  s_9d4e23182119fc::t_85fb4d3e1e4dd0 1-44
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__normalized_risk_3.caption.txt
+  s_9d4e23182119fc::t_41c7291ed10af2 1
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__normalized_risk_3.csv
+  s_9d4e23182119fc::t_efd8dae743f235 1-33
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__normalized_risk_3.manifest.json
+  s_9d4e23182119fc::t_870853950fe0ac 1-44
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__candidate_recall_3.caption.txt
+  s_9d4e23182119fc::t_9af7bc371beafa 1
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__candidate_recall_3.csv
+  s_9d4e23182119fc::t_435a068f18c5eb 1-33
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__candidate_recall_3.manifest.json
+  s_9d4e23182119fc::t_c3a6536f4187cc 1-44
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__f1_3.caption.txt
+  s_9d4e23182119fc::t_1a61baeee0aaf4 1
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__f1_3.csv
+  s_9d4e23182119fc::t_84be27f9a71567 1-33
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__f1_3.manifest.json
+  s_9d4e23182119fc::t_1aa8e8cc8f7e77 1-44
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__normalized_risk_3.caption.txt
+  s_9d4e23182119fc::t_4d78502e2bebc6 1
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__normalized_risk_3.csv
+  s_9d4e23182119fc::t_fe15ebcd8a1a05 1-33
+reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__normalized_risk_3.manifest.json
+  s_9d4e23182119fc::t_3fc7aa96267715 1-44
+reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__ap_3.caption.txt
+  s_9d4e23182119fc::t_d495c2ec2c986b 1
+reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__ap_3.csv
+  s_9d4e23182119fc::t_5fb60abfc2cfbd 1-15
+reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__ap_3.manifest.json
+  s_9d4e23182119fc::t_cf717974141c74 1-42
+reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__f1_3.caption.txt
+  s_9d4e23182119fc::t_e6414838a59214 1
+reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__f1_3.csv
+  s_9d4e23182119fc::t_af00bc60e772f8 1-15
+reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__f1_3.manifest.json
+  s_9d4e23182119fc::t_aa56e4763e39d9 1-42
+reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__recall_3.caption.txt
+  s_9d4e23182119fc::t_4fcc0ea5308681 1
+reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__recall_3.csv
+  s_9d4e23182119fc::t_07fc2ca2dbfd49 1-15
+reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__recall_3.manifest.json
+  s_9d4e23182119fc::t_69250c29095e33 1-42
+reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure1__fp_3.caption.txt
+  s_9d4e23182119fc::t_2354616d9cf00b 1
+reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure1__fp_3.csv
+  s_9d4e23182119fc::t_380e74d6ec0701 1-15
+reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure1__fp_3.manifest.json
+  s_9d4e23182119fc::t_4096dd8607c43e 1-42
+reports/continuation_analysis_checkpoint_available/metric_summary.csv
+  s_9d4e23182119fc::t_c65a26bba6141f 1-11317
+reports/continuation_analysis_checkpoint_available/network_means.csv
+  s_9d4e23182119fc::t_9ac31cd28db4c0 1-2723
+reports/continuation_analysis_checkpoint_available/old_e3_graph_truth_pairing.csv
+  s_9d4e23182119fc::t_5178031f29ff16 1
+reports/continuation_analysis_checkpoint_available/old_e3_paired_comparisons.csv
+  s_9d4e23182119fc::t_8d2ffe8445c363 1
+reports/continuation_analysis_checkpoint_available/paired_differences.csv
+  s_9d4e23182119fc::t_532541660143ae 1-773
+reports/continuation_analysis_checkpoint_available/primary_metric_summary.csv
+  s_9d4e23182119fc::t_7bdcc9fc2e738a 1-5061
+reports/continuation_analysis_checkpoint_available/shared_fit_audit.csv
+  s_9d4e23182119fc::t_0fedabbdc10d67 1-21
+reports/continuation_analysis_checkpoint_e4e5/README.md
+  s_9d4e23182119fc::t_c3a3d476581c35 1-30
+reports/continuation_analysis_checkpoint_e4e5/all_decision_records.csv
+  s_9d4e23182119fc::t_8a7b8e8fc2ac0e 1-1359
+reports/continuation_analysis_checkpoint_e4e5/analysis.json
+  s_9d4e23182119fc::t_c5d31b055dd35f 1-25
+reports/continuation_analysis_checkpoint_e4e5/community_metric_summary.csv
+  s_9d4e23182119fc::t_41435b7f22769d 1
+reports/continuation_analysis_checkpoint_e4e5/community_network_strata.csv
+  s_9d4e23182119fc::t_01eb8342eab9b1 1
+reports/continuation_analysis_checkpoint_e4e5/community_paired_differences.csv
+  s_9d4e23182119fc::t_5e4cd1ad345d6a 1
+reports/continuation_analysis_checkpoint_e4e5/execution_coverage.csv
+  s_9d4e23182119fc::t_9e980afd818f41 1-13
+reports/continuation_analysis_checkpoint_e4e5/execution_records.csv
+  s_9d4e23182119fc::t_1730d405ee02dc 1-771
+reports/continuation_analysis_checkpoint_e4e5/figure_index.json
+  s_9d4e23182119fc::t_42a8c988dc5c98 1-44
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__candidate_recall_3.caption.txt
+  s_9d4e23182119fc::t_cdb0ca538356f2 1
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__candidate_recall_3.csv
+  s_9d4e23182119fc::t_67b5666dfa326d 1-33
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__candidate_recall_3.manifest.json
+  s_9d4e23182119fc::t_a0aa7bdf129040 1-44
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__f1_3.caption.txt
+  s_9d4e23182119fc::t_448111fc2430b9 1
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__f1_3.csv
+  s_9d4e23182119fc::t_e0a6359728b5a6 1-33
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__f1_3.manifest.json
+  s_9d4e23182119fc::t_8f8115855e3e58 1-44
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__normalized_risk_3.caption.txt
+  s_9d4e23182119fc::t_3f52b3e13673d8 1
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__normalized_risk_3.csv
+  s_9d4e23182119fc::t_bd4ef30a665f49 1-33
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__normalized_risk_3.manifest.json
+  s_9d4e23182119fc::t_f44a63b5a58231 1-44
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__candidate_recall_3.caption.txt
+  s_9d4e23182119fc::t_1070f4dccc1180 1
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__candidate_recall_3.csv
+  s_9d4e23182119fc::t_0ae881b52b3b2a 1-33
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__candidate_recall_3.manifest.json
+  s_9d4e23182119fc::t_1825dc286392d1 1-44
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__f1_3.caption.txt
+  s_9d4e23182119fc::t_5aad9f1d1d22ce 1
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__f1_3.csv
+  s_9d4e23182119fc::t_bf696548d671dc 1-33
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__f1_3.manifest.json
+  s_9d4e23182119fc::t_3cedaac0e8fe23 1-44
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__normalized_risk_3.caption.txt
+  s_9d4e23182119fc::t_c3c746eaaf8344 1
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__normalized_risk_3.csv
+  s_9d4e23182119fc::t_87d966a36d7526 1-33
+reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__normalized_risk_3.manifest.json
+  s_9d4e23182119fc::t_9824a721947328 1-44
+reports/continuation_analysis_checkpoint_e4e5/metric_summary.csv
+  s_9d4e23182119fc::t_e1dff6770476c5 1-7217
+reports/continuation_analysis_checkpoint_e4e5/network_means.csv
+  s_9d4e23182119fc::t_c48afc15ce35c4 1-1730
+reports/continuation_analysis_checkpoint_e4e5/old_e3_graph_truth_pairing.csv
+  s_9d4e23182119fc::t_b1e5c85fbe4ce4 1
+reports/continuation_analysis_checkpoint_e4e5/old_e3_paired_comparisons.csv
+  s_9d4e23182119fc::t_2dd3edaafdea84 1
+reports/continuation_analysis_checkpoint_e4e5/paired_differences.csv
+  s_9d4e23182119fc::t_a14c4978c9edff 1-465
+reports/continuation_analysis_checkpoint_e4e5/primary_metric_summary.csv
+  s_9d4e23182119fc::t_c271fcc29e7971 1-3521
+reports/continuation_analysis_checkpoint_e4e5/shared_fit_audit.csv
+  s_9d4e23182119fc::t_100f8463293ed4 1
+reports/continuation_analysis_checkpoint_e5/README.md
+  s_9d4e23182119fc::t_66d7a9f609a3be 1-29
+reports/continuation_analysis_checkpoint_e5/all_decision_records.csv
+  s_9d4e23182119fc::t_b3208e17231503 1-559
+reports/continuation_analysis_checkpoint_e5/analysis.json
+  s_9d4e23182119fc::t_58d59963c8b877 1-19
+reports/continuation_analysis_checkpoint_e5/execution_coverage.csv
+  s_9d4e23182119fc::t_bf083c0a208dfa 1-9
+reports/continuation_analysis_checkpoint_e5/execution_records.csv
+  s_9d4e23182119fc::t_141dc1c622487b 1-451
+reports/continuation_analysis_checkpoint_e5/figure_index.json
+  s_9d4e23182119fc::t_725b97a0dca73a 1
+reports/continuation_analysis_checkpoint_e5/metric_summary.csv
+  s_9d4e23182119fc::t_d02a5f19f4b089 1-3697
+reports/continuation_analysis_checkpoint_e5/network_means.csv
+  s_9d4e23182119fc::t_255c0472a0fa4f 1-139
+reports/continuation_analysis_checkpoint_e5/old_e3_graph_truth_pairing.csv
+  s_9d4e23182119fc::t_7e4f1314d685ba 1
+reports/continuation_analysis_checkpoint_e5/old_e3_paired_comparisons.csv
+  s_9d4e23182119fc::t_a000e8b2ec6f5b 1
+reports/continuation_analysis_checkpoint_e5/paired_differences.csv
+  s_9d4e23182119fc::t_571cdef8c98501 1
+reports/continuation_analysis_checkpoint_e5/primary_metric_summary.csv
+  s_9d4e23182119fc::t_1eafaa8d669ce4 1-2113
+reports/continuation_analysis_checkpoint_e5/shared_fit_audit.csv
+  s_9d4e23182119fc::t_7b8812c5c99ebb 1
+reports/continuation_authorization.json
+  s_9d4e23182119fc::t_d818952b213024 1-12
+reports/continuation_community_console.log
+  s_9d4e23182119fc::t_bbceffb7b6c026 1-17
+reports/continuation_delivery_audit.json
+  s_9d4e23182119fc::t_6e9ef93f49bfe7 1-403
+reports/continuation_delivery_audit.py
+  s_9d4e23182119fc::t_0581821144a904 1-100
+reports/continuation_development_performance.json
+  s_9d4e23182119fc::t_0a2a2a9898e361 1-3605
+reports/continuation_e3_background_diagnostics.csv
+  s_9d4e23182119fc::t_e8094521a06f98 1-501
+reports/continuation_e3_community_strata.csv
+  s_9d4e23182119fc::t_7dc6cfb33f90f1 1-481
+reports/continuation_e3_community_summary.csv
+  s_9d4e23182119fc::t_567d6ff0dabc5b 1-17
+reports/continuation_e3_e2_console.log
+  s_9d4e23182119fc::t_31a5ae73aa2426 1-30
+reports/continuation_e3_model_analysis.json
+  s_9d4e23182119fc::t_14acf4ee239723 1-75540
+reports/continuation_e3_model_report.md
+  s_9d4e23182119fc::t_d22e54e602bd9d 1-332
+reports/continuation_e3_model_summary.csv
+  s_9d4e23182119fc::t_6240455be48602 1-65
+reports/continuation_e3_old_new_oracle.csv
+  s_9d4e23182119fc::t_8d190871c5903b 1-17
+reports/continuation_e3_paired_comparisons.csv
+  s_9d4e23182119fc::t_b29cf2f8c9229c 1-97
+reports/continuation_e4_e6_console.log
+  s_9d4e23182119fc::t_85c03fb7d592c5 1-34
+reports/continuation_e5_analysis.py
+  s_9d4e23182119fc::t_181fbd752d35e7 1-226
+reports/continuation_e5_audit.json
+  s_9d4e23182119fc::t_5b255a86afcf74 1-662
+reports/continuation_e5_console.log
+  s_9d4e23182119fc::t_1de9e7053e8a52 1-22
+reports/continuation_e5_decisions.csv
+  s_9d4e23182119fc::t_96a3ae2d726f7f 1-85
+reports/continuation_e5_failure_analysis.py
+  s_9d4e23182119fc::t_51a8e42190fd5d 1-171
+reports/continuation_e5_failure_audit.json
+  s_9d4e23182119fc::t_93f0eb55a74838 1-232
+reports/continuation_e5_failure_diagnostics.csv
+  s_9d4e23182119fc::t_ab632b34496c7f 1-55
+reports/continuation_e5_failure_diagnostics.md
+  s_9d4e23182119fc::t_482144073caeee 1-79
+reports/continuation_e5_real_report.md
+  s_9d4e23182119fc::t_8bda8ade6caa9b 1-118
+reports/continuation_e5_seed_metrics.csv
+  s_9d4e23182119fc::t_f204d32c1b57a1 1-253
+reports/continuation_e5_structure_diagnostics.csv
+  s_9d4e23182119fc::t_259d325d181606 1-7
+reports/continuation_e5_window_method.csv
+  s_9d4e23182119fc::t_6c3efbab40e4c2 1-49
+reports/continuation_evidence_review.json
+  s_9d4e23182119fc::t_4225f7c4b873d6 1-311
+reports/continuation_evidence_review.md
+  s_9d4e23182119fc::t_081254a75cd2a2 1-63
+reports/continuation_install_verification.log
+  s_9d4e23182119fc::t_461b9e992f4ea0 1-10
+reports/continuation_installation_manifest.json
+  s_9d4e23182119fc::t_5a5fbf3ab96ce9 1-17
+reports/continuation_model_ablation_fit_audit.csv
+  s_9d4e23182119fc::t_32c31b0a1ed606 1-141
+reports/continuation_model_integrity_snapshot.json
+  s_9d4e23182119fc::t_54714d4b14a731 1-48790
+reports/continuation_report.md
+  s_9d4e23182119fc::t_61e08faaf561c4 1-77
+reports/development_report.md
+  s_9d4e23182119fc::t_9e7390a4a440f2 1-13
+reports/development_report_phase1.md
+  s_9d4e23182119fc::t_e8e270657b86c3 1-54
+reports/e0/appendix_reproduction.json
+  s_9d4e23182119fc::t_ffb208edd65a25 1-48
+reports/e0/junit.xml
+  s_9d4e23182119fc::t_2337746f828bd1 1
+reports/e0/monte_carlo_formulas.csv
+  s_9d4e23182119fc::t_30b6853cc69bc0 1-55
+reports/e0/pytest.log
+  s_9d4e23182119fc::t_f6aa159ccba95f 1-11
+reports/e0/run_manifest.json
+  s_9d4e23182119fc::t_1b745d4ca445c5 1-14
+reports/e0_continuation_console.log
+  s_9d4e23182119fc::t_21904259a3ad66 1-45
+reports/e1_actual_figures.py
+  s_9d4e23182119fc::t_ccd38e5a021297 1-17
+reports/e1_analysis_source.py
+  s_9d4e23182119fc::t_31a03526b9e718 1-209
+reports/e1_empirical_layout_review.py
+  s_9d4e23182119fc::t_15c515a984ba7f 1-26
+reports/e1_figures/README.md
+  s_9d4e23182119fc::t_eb44ccaa12667d 1-8
+reports/e1_figures/analytic/phase_exact.caption.txt
+  s_9d4e23182119fc::t_db0c46dde092a7 1
+reports/e1_figures/analytic/phase_exact.csv
+  s_9d4e23182119fc::t_bf7a38c5637a85 1-6562
+reports/e1_figures/analytic/phase_exact.manifest.json
+  s_9d4e23182119fc::t_87263c9848be6d 1-39
+reports/e1_figures/analytic/phase_near_exact.caption.txt
+  s_9d4e23182119fc::t_bce7f2d3db6a4b 1
+reports/e1_figures/analytic/phase_near_exact.csv
+  s_9d4e23182119fc::t_b84fdd37cfe174 1-6562
+reports/e1_figures/analytic/phase_near_exact.manifest.json
+  s_9d4e23182119fc::t_60e1aab3655ff0 1-39
+reports/e1_figures/empirical/empirical_phase__n-100__method-triangles_residual__decision-set__information_regime-graph_only__c2-1.0__c3-1.caption.txt
+  s_9d4e23182119fc::t_355e157b704f33 1
+reports/e1_figures/empirical/empirical_phase__n-100__method-triangles_residual__decision-set__information_regime-graph_only__c2-1.0__c3-1.csv
+  s_9d4e23182119fc::t_efc6e6403adab5 1-26
+reports/e1_figures/empirical/empirical_phase__n-100__method-triangles_residual__decision-set__information_regime-graph_only__c2-1.0__c3-1.manifest.json
+  s_9d4e23182119fc::t_1d6a4dd2910f50 1-49
+reports/e1_figures/empirical/empirical_phase__n-300__method-triangles_residual__decision-set__information_regime-graph_only__c2-1.0__c3-1.caption.txt
+  s_9d4e23182119fc::t_ab77fb3b1d785a 1
+reports/e1_figures/empirical/empirical_phase__n-300__method-triangles_residual__decision-set__information_regime-graph_only__c2-1.0__c3-1.csv
+  s_9d4e23182119fc::t_2a9ad1afc48783 1-26
+reports/e1_figures/empirical/empirical_phase__n-300__method-triangles_residual__decision-set__information_regime-graph_only__c2-1.0__c3-1.manifest.json
+  s_9d4e23182119fc::t_411a7e262a1c8d 1-49
+reports/e1_figures/empirical/empirical_phase__n-50__method-triangles_residual__decision-set__information_regime-graph_only__c2-1.0__c3-1.caption.txt
+  s_9d4e23182119fc::t_3d20d89c76996b 1
+reports/e1_figures/empirical/empirical_phase__n-50__method-triangles_residual__decision-set__information_regime-graph_only__c2-1.0__c3-1.csv
+  s_9d4e23182119fc::t_ff03c180021ed1 1-26
+reports/e1_figures/empirical/empirical_phase__n-50__method-triangles_residual__decision-set__information_regime-graph_only__c2-1.0__c3-1.manifest.json
+  s_9d4e23182119fc::t_f2750a7bed08fb 1-49
+reports/e1_figures/false3_theory_observed.caption.txt
+  s_9d4e23182119fc::t_39e9453e43bc33 1
+reports/e1_figures/false3_theory_observed.csv
+  s_9d4e23182119fc::t_77d3e3b348ad46 1-13
+reports/e1_figures/false3_theory_observed.manifest.json
+  s_9d4e23182119fc::t_d59a5c39696782 1-44
+reports/e1_figures/hidden2_theory_observed.caption.txt
+  s_9d4e23182119fc::t_32b604dca2f558 1
+reports/e1_figures/hidden2_theory_observed.csv
+  s_9d4e23182119fc::t_f9cf075ae44c79 1-13
+reports/e1_figures/hidden2_theory_observed.manifest.json
+  s_9d4e23182119fc::t_e2a321aa00f500 1-44
+reports/e1_figures/oracle_risk_bounds.caption.txt
+  s_9d4e23182119fc::t_f41c88c73f83f4 1
+reports/e1_figures/oracle_risk_bounds.csv
+  s_9d4e23182119fc::t_25fc33782a7b0d 1-7
+reports/e1_figures/oracle_risk_bounds.manifest.json
+  s_9d4e23182119fc::t_4bb8f1b5fc2026 1-39
+reports/e1_formula_checks.csv
+  s_9d4e23182119fc::t_bb6f5eedce703e 1-76
+reports/e1_risk_figure.py
+  s_9d4e23182119fc::t_0c9aaefad71c30 1-25
+reports/e1_smoke_console.log
+  s_9d4e23182119fc::t_6c25fa1df32ff7 1-90
+reports/e1_theory_audit.json
+  s_9d4e23182119fc::t_7c5479f76c8b29 1-25
+reports/e1_theory_report.md
+  s_9d4e23182119fc::t_2dc465f85a2b65 1-91
+reports/e1_theory_summary.csv
+  s_9d4e23182119fc::t_8b466b270d77c7 1-376
+reports/e2_mismatch_actual.yaml
+  s_9d4e23182119fc::t_991f1b56b263e2 1-23
+reports/e2_mismatch_analysis.py
+  s_9d4e23182119fc::t_d3cea14f63fef0 1-114
+reports/e2_mismatch_f1_recall.caption.txt
+  s_9d4e23182119fc::t_dda2ba1da8a9f3 1
+reports/e2_mismatch_f1_recall.csv
+  s_9d4e23182119fc::t_2fcc738427e676 1-21
+reports/e2_mismatch_f1_recall.manifest.json
+  s_9d4e23182119fc::t_1636b8e2273bca 1-48
+reports/e2_mismatch_report.md
+  s_9d4e23182119fc::t_9cb93d7908933a 1-93
+reports/e2_mismatch_structural.csv
+  s_9d4e23182119fc::t_50a5c2bc74b892 1-41
+reports/e2_mismatch_summary.csv
+  s_9d4e23182119fc::t_2b23f8ed8265e2 1-29
+reports/e3_actual_figures.py
+  s_9d4e23182119fc::t_c8c072ba6ea039 1-223
+reports/e3_community_actual.yaml
+  s_9d4e23182119fc::t_ca5d6474bb825f 1-84
+reports/e3_figures/README.md
+  s_9d4e23182119fc::t_5a023a016b8c95 1-39
+reports/e3_figures/all_run_records_flat.csv
+  s_9d4e23182119fc::t_4e8150cddccb7e 1-2241
+reports/e3_figures/calibration_population_summary.json
+  s_9d4e23182119fc::t_0d23fee6f3c517 1-50
+reports/e3_figures/figure_index.json
+  s_9d4e23182119fc::t_ae548bcd6bbb74 1-185
+reports/e3_figures/n100__positive__ap_3.caption.txt
+  s_9d4e23182119fc::t_8f5d01efcc5056 1
+reports/e3_figures/n100__positive__ap_3.csv
+  s_9d4e23182119fc::t_eb99ee6ddc4dde 1-7
+reports/e3_figures/n100__positive__ap_3.manifest.json
+  s_9d4e23182119fc::t_28a058f1a234d7 1-148
+reports/e3_figures/n100__positive__f1_3.caption.txt
+  s_9d4e23182119fc::t_c6388dd775f230 1
+reports/e3_figures/n100__positive__f1_3.csv
+  s_9d4e23182119fc::t_a619c929977d95 1-9
+reports/e3_figures/n100__positive__f1_3.manifest.json
+  s_9d4e23182119fc::t_1f2464b8701df5 1-148
+reports/e3_figures/n100__positive__recall_3.caption.txt
+  s_9d4e23182119fc::t_9e7251b77fdc3e 1
+reports/e3_figures/n100__positive__recall_3.csv
+  s_9d4e23182119fc::t_7caa3a3161e724 1-9
+reports/e3_figures/n100__positive__recall_3.manifest.json
+  s_9d4e23182119fc::t_1e3cecefdd3e84 1-148
+reports/e3_figures/n100__pure_dyad__fp_3.caption.txt
+  s_9d4e23182119fc::t_a74e82905ce7e7 1
+reports/e3_figures/n100__pure_dyad__fp_3.csv
+  s_9d4e23182119fc::t_6f0c689875dd9f 1-9
+reports/e3_figures/n100__pure_dyad__fp_3.manifest.json
+  s_9d4e23182119fc::t_8be144724c8786 1-148
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__calibration.json
+  s_9d4e23182119fc::t_62449f8c9c7f5b 1-88
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__explicit_scores.csv
+  s_9d4e23182119fc::t_b6a8340b7291a6 1-3481
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__network_counts.csv
+  s_9d4e23182119fc::t_f71b3f5acd349f 1-11
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__reliability.caption.txt
+  s_9d4e23182119fc::t_436c41274ea329 1
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__reliability.csv
+  s_9d4e23182119fc::t_7cc61250d90154 1-11
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__reliability.manifest.json
+  s_9d4e23182119fc::t_b58d35eb9b6970 1-176
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__risk_coverage.caption.txt
+  s_9d4e23182119fc::t_ff10f5b46aded5 1
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__risk_coverage.csv
+  s_9d4e23182119fc::t_ec70ae47fd8e0b 1-203
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__risk_coverage.json
+  s_9d4e23182119fc::t_dfef33502a7a68 1-1424
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__risk_coverage.manifest.json
+  s_9d4e23182119fc::t_46f46882289848 1-175
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__calibration.json
+  s_9d4e23182119fc::t_df61eed0a863f2 1-88
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__explicit_scores.csv
+  s_9d4e23182119fc::t_d0e3b6279f609b 1-3481
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__network_counts.csv
+  s_9d4e23182119fc::t_7d2704a8f8f09c 1-11
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__reliability.caption.txt
+  s_9d4e23182119fc::t_56a834aa3563f7 1
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__reliability.csv
+  s_9d4e23182119fc::t_69a0972c9d49a9 1-11
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__reliability.manifest.json
+  s_9d4e23182119fc::t_8b4be69e8a0317 1-176
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__risk_coverage.caption.txt
+  s_9d4e23182119fc::t_018de37403d13d 1
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__risk_coverage.csv
+  s_9d4e23182119fc::t_7fcbe17ddf1e3d 1-203
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__risk_coverage.json
+  s_9d4e23182119fc::t_410c65bde194cf 1-1424
+reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__risk_coverage.manifest.json
+  s_9d4e23182119fc::t_f3cdb35a9e402f 1-175
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__calibration.json
+  s_9d4e23182119fc::t_b781be21b8452d 1-88
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__explicit_scores.csv
+  s_9d4e23182119fc::t_96d97b68013e5e 1-3481
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__network_counts.csv
+  s_9d4e23182119fc::t_81050492696a34 1-11
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__reliability.caption.txt
+  s_9d4e23182119fc::t_facba1f50ef07c 1
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__reliability.csv
+  s_9d4e23182119fc::t_7e478d916d2356 1-11
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__reliability.manifest.json
+  s_9d4e23182119fc::t_d671046b4fca95 1-176
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__risk_coverage.caption.txt
+  s_9d4e23182119fc::t_d27fca38d9d224 1
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__risk_coverage.csv
+  s_9d4e23182119fc::t_9a2f8ffaef12d5 1-154
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__risk_coverage.json
+  s_9d4e23182119fc::t_586895ff98e12f 1-1081
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__risk_coverage.manifest.json
+  s_9d4e23182119fc::t_db8ee3afff3029 1-175
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__calibration.json
+  s_9d4e23182119fc::t_c7e4ab511023e2 1-88
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__explicit_scores.csv
+  s_9d4e23182119fc::t_d7968b15b050ee 1-3481
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__network_counts.csv
+  s_9d4e23182119fc::t_a35b4db95bf861 1-11
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__reliability.caption.txt
+  s_9d4e23182119fc::t_8fa0cfbe61802d 1
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__reliability.csv
+  s_9d4e23182119fc::t_d6e48ec8ae0733 1-11
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__reliability.manifest.json
+  s_9d4e23182119fc::t_62998141860e2d 1-176
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__risk_coverage.caption.txt
+  s_9d4e23182119fc::t_9e033e1b232498 1
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__risk_coverage.csv
+  s_9d4e23182119fc::t_ac2011d44acc5a 1-154
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__risk_coverage.json
+  s_9d4e23182119fc::t_b615e47b4bf950 1-1081
+reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__risk_coverage.manifest.json
+  s_9d4e23182119fc::t_34bab05ae0c19f 1-175
+reports/e3_figures/n50__positive__ap_3.caption.txt
+  s_9d4e23182119fc::t_1afd0211ad05e3 1
+reports/e3_figures/n50__positive__ap_3.csv
+  s_9d4e23182119fc::t_c42e8b1e2003aa 1-7
+reports/e3_figures/n50__positive__ap_3.manifest.json
+  s_9d4e23182119fc::t_0c1ec1032d1a01 1-148
+reports/e3_figures/n50__positive__f1_3.caption.txt
+  s_9d4e23182119fc::t_b84515528dc02d 1
+reports/e3_figures/n50__positive__f1_3.csv
+  s_9d4e23182119fc::t_590fa6c6b3bf1c 1-9
+reports/e3_figures/n50__positive__f1_3.manifest.json
+  s_9d4e23182119fc::t_3764b4b2fc0b76 1-148
+reports/e3_figures/n50__positive__recall_3.caption.txt
+  s_9d4e23182119fc::t_ee31ae08358b02 1
+reports/e3_figures/n50__positive__recall_3.csv
+  s_9d4e23182119fc::t_3bd015d48c9925 1-9
+reports/e3_figures/n50__positive__recall_3.manifest.json
+  s_9d4e23182119fc::t_0fb5cbe33c73b3 1-148
+reports/e3_figures/n50__pure_dyad__fp_3.caption.txt
+  s_9d4e23182119fc::t_0b3c1e53660f95 1
+reports/e3_figures/n50__pure_dyad__fp_3.csv
+  s_9d4e23182119fc::t_01c0367dfd6ec5 1-9
+reports/e3_figures/n50__pure_dyad__fp_3.manifest.json
+  s_9d4e23182119fc::t_73b65ae156095a 1-148
+reports/e3_figures/network_completion_and_quality.json
+  s_9d4e23182119fc::t_c92ceb72cf601e 1-386
+reports/e3_figures/primary_records_with_failures.csv
+  s_9d4e23182119fc::t_16fcc55d089f32 1-321
+reports/e3_oracle_analysis.json
+  s_9d4e23182119fc::t_0588079a7e2fc0 1-3613
+reports/e3_oracle_console.log
+  s_9d4e23182119fc::t_8f52b2f8840865 1-23
+reports/e3_oracle_decision_summary.csv
+  s_9d4e23182119fc::t_c1f5eaf2a35b2a 1-49
+reports/e3_oracle_network_summary.csv
+  s_9d4e23182119fc::t_bd2ad2ec944ec9 1-57
+reports/e3_oracle_paired_comparisons.csv
+  s_9d4e23182119fc::t_8741da38ff53f1 1-17
+reports/e3_oracle_report.md
+  s_9d4e23182119fc::t_b60c0d64dea699 1-146
+reports/initial_readme.md
+  s_9d4e23182119fc::t_ee82400034766d 1
+reports/install_verification.log
+  s_9d4e23182119fc::t_d7e53edbeaced4 1-9
+reports/installation_manifest.json
+  s_9d4e23182119fc::t_c365d89e0ce9ef 1-12
+reports/oracle_gate.json
+  s_9d4e23182119fc::t_c745bb36358d0d 1-228
+reports/oracle_gate_console.log
+  s_9d4e23182119fc::t_1b0f2d9bda2b66 1-242
+requirements-fast.lock
+  s_9d4e23182119fc::t_97216b216f870d 1-4
+requirements.lock
+  s_9d4e23182119fc::t_ec3d9bbef174be 1-12
+research_log.md
+  s_9d4e23182119fc::t_7aca11db138668 1-85
+results/README.md
+  s_9d4e23182119fc::t_4d55ac92605196 1-25
+results/archive_manifest.json
+  s_9d4e23182119fc::t_da315917831020 1-135
+results/input_provenance/cornell_download_manifest.json
+  s_9d4e23182119fc::t_7a018b0fe92e2a 1-329
+results/input_provenance/official_archive_attempts.json
+  s_9d4e23182119fc::t_1749f7e14aa4dd 1-30
+results/publication_verification.json
+  s_9d4e23182119fc::t_3a155f7fac20d1 1-17
+results/restore_results.py
+  s_9d4e23182119fc::t_1b765486813f38 1-79
+results_manifest.json
+  s_9d4e23182119fc::t_aebddd804ccce7 1-259
+scripts/download_real_data.py
+  s_9d4e23182119fc::t_2182920a7c4e69 1-159
+scripts/fetch_external.py
+  s_9d4e23182119fc::t_b1e4f04557371d 1-28
+scripts/prepare_real_continuation.py
+  s_9d4e23182119fc::t_bf7ed7b06e2ed2 1-234
+scripts/run_initial.py
+  s_9d4e23182119fc::t_b59cadc7f0cbc5 1-23
+src/ihr/__init__.py
+  s_9d4e23182119fc::t_7384ae65218b84 1-3
+src/ihr/__main__.py
+  s_9d4e23182119fc::t_1275c36961a4e8 1-4
+src/ihr/api.py
+  s_9d4e23182119fc::t_dc39abac8ba609 1-168
+src/ihr/background.py
+  s_9d4e23182119fc::t_bec2357d15d87f 1-334
+src/ihr/baselines.py
+  s_9d4e23182119fc::t_2443a4130a6f1a 1-40
+src/ihr/candidates.py
+  s_9d4e23182119fc::t_834c6439e9d1d6 1-70
+src/ihr/cli.py
+  s_9d4e23182119fc::t_24fc242f2fd1b5 1-86
+src/ihr/data.py
+  s_9d4e23182119fc::t_d0d93ad0222814 1-279
+src/ihr/evaluation.py
+  s_9d4e23182119fc::t_ced488204f7d83 1-557
+src/ihr/experiments.py
+  s_9d4e23182119fc::t_9d54de89c7f56a 1-677
+src/ihr/external.py
+  s_9d4e23182119fc::t_d29774d731a496 1-106
+src/ihr/inference.py
+  s_9d4e23182119fc::t_a43cfdeda6f14f 1-643
+src/ihr/io.py
+  s_9d4e23182119fc::t_683735246160bd 1-142
+src/ihr/plotting.py
+  s_9d4e23182119fc::t_62edd9e01c6c4f 1-452
+src/ihr/provenance.py
+  s_9d4e23182119fc::t_147b97923567f8 1-74
+src/ihr/theory.py
+  s_9d4e23182119fc::t_d9b42f5202b935 1-268
+tests/test_api_boundaries.py
+  s_9d4e23182119fc::t_acaba49f511b05 1-9
+tests/test_background.py
+  s_9d4e23182119fc::t_1459d1117c59c6 1-99
+tests/test_continuation.py
+  s_9d4e23182119fc::t_0014bb7f0498f6 1-148
+tests/test_core.py
+  s_9d4e23182119fc::t_cabcecd2a2685a 1-133
+tests/test_evaluation.py
+  s_9d4e23182119fc::t_c5101bae1145bc 1-329
+tests/test_inference.py
+  s_9d4e23182119fc::t_5febac009046df 1-287
+tests/test_integration_contract.py
+  s_9d4e23182119fc::t_3c3035980663fa 1-235
+tests/test_real_data_preparation.py
+  s_9d4e23182119fc::t_b8f44481692e61 1-157
+tests/test_runner.py
+  s_9d4e23182119fc::t_4851a53df07830 1-272
+tests/test_theory.py
+  s_9d4e23182119fc::t_5940327d00d302 1-170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "bbf28e4f160963659771ebce36531c25ecca0f73",
+  "prompts": {},
+  "sessions": {
+    "s_9d4e23182119fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a232e4-eb58-7793-a848-4b2f15df63ef",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "saxon.zhu <saxon.zhu@htx-inc.com>"
+    }
+  }
+}
