@@ -1,0 +1,176 @@
+{
+  "generated_at_utc": "2026-12-01T20:18:38.608193+00:00",
+  "matplotlib_version": "3.8.0",
+  "parameters": {
+    "label": "Heterogeneous Oracle; full; N=10; W=1",
+    "ece": 5.723025782607616e-07,
+    "tie_policy": "proportional_split"
+  },
+  "caption": "Descriptive reliability diagram and bin masses. Bins have equal mass; probability ties are split proportionally. Candidates within a network are dependent, so candidate-bin confidence intervals are not presented. Full versus feasible universe must be stated in the accompanying run metadata. Fixed actual n=100, sigma_u=1.5 positive condition; 10/10 networks included, 1 included networks have sampling warnings. Warnings are retained; skipped executions are listed in the network-count CSV. Candidate counts are pooled descriptively across networks; no candidate bootstrap or candidate-independence CI is used. Implicit full-universe negatives are counted combinatorially and unscored real positives retain probability zero. Full-universe ease must be interpreted alongside the feasible-candidate figure and positive precision/recall curve.",
+  "destination": "provisional_general_research_figure",
+  "publisher_requirements": "not_selected_or_verified",
+  "size_inches": [
+    6.4,
+    6.0
+  ],
+  "png_dpi": 300,
+  "missing_data": "NA retained as gaps; never replaced with zero",
+  "files": {
+    ".png": {
+      "path": "reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__reliability.png",
+      "sha256": "40741a8936f7cdad3697f57858317ab0a538ee8595a7e4587fffbe36c7418ff5"
+    },
+    ".pdf": {
+      "path": "reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__reliability.pdf",
+      "sha256": "c8f5c4523314da32b3df8779240dc51a806c7371e0bdf2987f850c8e82a1cbd9"
+    },
+    ".csv": {
+      "path": "reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__reliability.csv",
+      "sha256": "5224c17c7748688fe0c1434317a4d6b3a76ce021d8c2f774ed3d9dd523bfaeb3"
+    },
+    ".caption.txt": {
+      "path": "reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__reliability.caption.txt",
+      "sha256": "9a32c01481b301202dd35a8b2b0809f39e4c81070e6654295f224ee9c7b64c4b"
+    }
+  },
+  "source_run": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5",
+  "source_records_sha256": "2d780af254452e3ed2948a756dab1ab96435aeadabcf95f5491425c35cf4e792",
+  "analysis_notes": {
+    "condition": {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": false
+    },
+    "method": "oracle_heterogeneous",
+    "universe": "full",
+    "planned_networks": 10,
+    "included_networks": 10,
+    "sampling_warning_networks": 1,
+    "implicit_negatives": 1613520,
+    "sources": [
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-000/graph.json",
+        "sha256": "1515dd51e0d733294d3ed3a273157774672b8b17c473a8c1876e2a6c555b2b5d"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-000/truth.json",
+        "sha256": "aafe4c7effefd675247dda1b3734d9684e7ea8f76dc1701fd9d10da1b2193783"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-000/oracle_heterogeneous/2803325626/posterior_scores.jsonl",
+        "sha256": "d0d7e403daffb1af656d311e88d05f0923291401a41ed7d2d4aa745990d5f538"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-001/graph.json",
+        "sha256": "bf24fb7fe6ffaa0aa5487f849f5e1a23614b29fdd95a5853d40c716a5cfdf3ad"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-001/truth.json",
+        "sha256": "21128842c4d3efd2c4eb169cfa86c36870294205a27941b3e34ff02cef886ce8"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-001/oracle_heterogeneous/2220480057/posterior_scores.jsonl",
+        "sha256": "a936e5f4c4cc92afdd83157f252a19070008c25a5708b8ed908822d74226e40f"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-002/graph.json",
+        "sha256": "247fad4f16236ae30998dff1e1eff25d666d1593a7483b2231b8bbcc63997458"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-002/truth.json",
+        "sha256": "d49b1721453a176bad8ea1e39593b4a8c0a6157bb9af15b15d9db784c6d7e86a"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-002/oracle_heterogeneous/3761385640/posterior_scores.jsonl",
+        "sha256": "c8752367b820bada83aeadfc6ee4a1960b8401292e16cbeafc81e22782ccdd67"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-003/graph.json",
+        "sha256": "4037248c34705e0defd2aa8796af1a9af70caa910a832598f3f370e93320fa8c"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-003/truth.json",
+        "sha256": "0f346babf102215a0a5cd9209efab8c2c691f72c5a16b1bbd70d992977fb6bb7"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-003/oracle_heterogeneous/3939539820/posterior_scores.jsonl",
+        "sha256": "ff47a0ea0db59f51eade50cef90998ae5aa1cbd50078ac459975f56c187554c5"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-004/graph.json",
+        "sha256": "74b4329498a49b3168196cc4c6658efcc67026aa4778c851736ae6106cb8891d"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-004/truth.json",
+        "sha256": "e189b347087e2c0ee93f7c95076bf0ec0e9244a492965b360f186539b61ca17e"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-004/oracle_heterogeneous/4006466840/posterior_scores.jsonl",
+        "sha256": "afa9d49ffe4d9bc719714bbfe12288385897050763ec01540d88ae256c8925ff"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-005/graph.json",
+        "sha256": "cf1e65a00aee4795dfd1cb42e131dbe19833242c56a9b9286b667b0d36354965"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-005/truth.json",
+        "sha256": "070ab8f93924dc8a80b0aced1daad7e0e334daa852ca5fd0436a6981d5b63a38"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-005/oracle_heterogeneous/3641713543/posterior_scores.jsonl",
+        "sha256": "60385c2f7449ea0861110a004007af02c8a97d75df3ded9e01bb81c91e613fb0"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-006/graph.json",
+        "sha256": "94d074794113a1036116e6d964a1b52ab03f6c976233811cb4799cd1bebb0edb"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-006/truth.json",
+        "sha256": "a82578c96ecb1f06a1fec7a62feba8432ce9352150de6941a8e9569782380c65"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-006/oracle_heterogeneous/1601406480/posterior_scores.jsonl",
+        "sha256": "8bfb33a087f296b57966772ed5d9c26579867da9daeee1b4b47686af4b8931d7"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-007/graph.json",
+        "sha256": "ef1ff2fa2a773099673f41e12412d4f6db396f9a640b76b56789f7b030f70af7"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-007/truth.json",
+        "sha256": "701de05a7701a88ae9db460fbc3bb1e63262f411a5fee8030921f7e2b2a3d7cd"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-007/oracle_heterogeneous/2109829084/posterior_scores.jsonl",
+        "sha256": "1800b3df11b11295e0bbd6013e13e787bc7dd1070512498d544d7dbbc6e98ca4"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-008/graph.json",
+        "sha256": "71afd35bee3da09e802ad24083e8fa4dfdd4a8e04ee22ad1e9d5074d14f4478a"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-008/truth.json",
+        "sha256": "23d3681c29b2a210048fd205aa485cae75adff7f7a790142e87131f76807a164"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-008/oracle_heterogeneous/3175102415/posterior_scores.jsonl",
+        "sha256": "999a164959b0b3df0de38b60fc1ceae0f6af081ee7ffa8eb04613d6c91f92e07"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-009/graph.json",
+        "sha256": "c06e6d558a4e4aaf9a3fe05bec9bc6ecab3ac525e7bb4002bdf72c48a39787bc"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-009/truth.json",
+        "sha256": "0c8644cad59fb7ca012782d2e02681c71e49634b996b379943d8089e56b6ef28"
+      },
+      {
+        "path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5/instances/5a3f07e5ca1e-009/oracle_heterogeneous/1406673519/posterior_scores.jsonl",
+        "sha256": "8d621d8a5e189779a4ade7469e1a27d24695e4b215172a3aca477dc2aa9ceaa7"
+      }
+    ],
+    "caption_addendum": "Fixed actual n=100, sigma_u=1.5 positive condition; 10/10 networks included, 1 included networks have sampling warnings. Warnings are retained; skipped executions are listed in the network-count CSV. Candidate counts are pooled descriptively across networks; no candidate bootstrap or candidate-independence CI is used. Implicit full-universe negatives are counted combinatorially and unscored real positives retain probability zero. Full-universe ease must be interpreted alongside the feasible-candidate figure and positive precision/recall curve."
+  },
+  "path_base": "project_root",
+  "relocation_note": "Only output path metadata normalized; figure/data checksums unchanged."
+}

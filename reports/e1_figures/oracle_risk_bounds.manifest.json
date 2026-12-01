@@ -1,0 +1,39 @@
+{
+  "generated_at_utc": "2026-12-01T20:26:30.261723+00:00",
+  "matplotlib_version": "3.8.0",
+  "parameters": {
+    "source": "reports/e1_theory_summary.csv",
+    "source_sha256": "e5dbedb4ff7048d9c6251e681239995e5baa923a9b0e12f9563eb300dfbcde77",
+    "bootstrap": 2000,
+    "independent_networks_per_condition": 10
+  },
+  "caption": "Actual finite-n Triangles+Residual error means with 95% independent-network percentile bootstrap CI, 10 networks per condition and 2000 resamples. Dashed orange lines are analytic lower bounds on expected error, not equality predictions. Bound2 uses T2; bound3 uses T7. A finite sample mean may lie below an expectation bound. All conditions and untrimmed excess risks remain in e1_theory_summary.csv.",
+  "destination": "provisional_general_research_figure",
+  "publisher_requirements": "not_selected_or_verified",
+  "size_inches": [
+    10.0,
+    7.2
+  ],
+  "png_dpi": 300,
+  "missing_data": "NA retained as gaps; never replaced with zero",
+  "files": {
+    ".png": {
+      "path": "reports/e1_figures/oracle_risk_bounds.png",
+      "sha256": "0b41f3345467196c514e6c610fd5793425b80822d8a53cf4a868407820f0bea2"
+    },
+    ".pdf": {
+      "path": "reports/e1_figures/oracle_risk_bounds.pdf",
+      "sha256": "2acd88f144bd14daa600938ed7221a58fb5ba904ea409785b690402e5070a7be"
+    },
+    ".csv": {
+      "path": "reports/e1_figures/oracle_risk_bounds.csv",
+      "sha256": "0a5856f4ad87b14c309c246949f10f34a877962165e1f99e895d72bde0f49a7b"
+    },
+    ".caption.txt": {
+      "path": "reports/e1_figures/oracle_risk_bounds.caption.txt",
+      "sha256": "6fa2b06eca1fa1d04259a1f49601406794daff632b2f5487e748dac1c7c6bfb8"
+    }
+  },
+  "path_base": "project_root",
+  "relocation_note": "Only output path metadata normalized; data checksums unchanged."
+}

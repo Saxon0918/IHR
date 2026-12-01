@@ -1,0 +1,25 @@
+{
+  "created_at": "2026-12-02T05:20:48.751426+08:00",
+  "scope": "authorized exploratory continuation; original No-go is retained",
+  "sources": [
+    {
+      "run_id": "e4/0956369113ba3680/592d2c2113d1",
+      "records_sha256": "d15826ddfb0699bbfff72bd3d7740a892477b333947126115e5e18e03aad64ae",
+      "config_sha256": "df958040345c3c6432926595763aabd2210751c0cd60f56000f3b53748b2458b",
+      "manifest_sha256": "1b02c2e9da606d9da8af422bb76b87f37ad4b49fd50d9e80de9fbe2ef8025c67"
+    },
+    {
+      "run_id": "e5/31e441706bfd0867/592d2c2113d1",
+      "records_sha256": "b665bdef79027fca8ece54d94bc4afc69b3d65c2db18f56fd03c45a6a82b9fb0",
+      "config_sha256": "893b819b706f7aaee4c9fb1a54519b72910de85cb968c24d15544ac8d80771f5",
+      "manifest_sha256": "853886f8c3bb55c91fbca9b0d4206baaf32dc9be920d6b50e7bca45c6a8e7acf"
+    }
+  ],
+  "pending_runs": [],
+  "bootstrap_resamples": 2000,
+  "base_seed": 20261202,
+  "analysis_script_sha256": "ea27af681a82d1c846d7c4002bcaf47367405846a37fe0ff1f834ab49f2c8926",
+  "old_e3_matched_graph_truth_rows": 0,
+  "quality_rule": "status=ok and quality_status=no_warning; all-completed results remain alongside",
+  "real_and_efficiency_inference": "descriptive_only; no independent-window or n=3 precision claims"
+}

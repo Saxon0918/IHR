@@ -1,0 +1,88 @@
+{
+  "bins": [
+    {
+      "count": 161700,
+      "positive_count": 0.0,
+      "lower_probability": 0.0,
+      "upper_probability": 0.0,
+      "mean_probability": 0.0,
+      "observed_frequency": 0.0
+    },
+    {
+      "count": 161700,
+      "positive_count": 0.0,
+      "lower_probability": 0.0,
+      "upper_probability": 0.0,
+      "mean_probability": 0.0,
+      "observed_frequency": 0.0
+    },
+    {
+      "count": 161700,
+      "positive_count": 0.0,
+      "lower_probability": 0.0,
+      "upper_probability": 0.0,
+      "mean_probability": 0.0,
+      "observed_frequency": 0.0
+    },
+    {
+      "count": 161700,
+      "positive_count": 0.0,
+      "lower_probability": 0.0,
+      "upper_probability": 0.0,
+      "mean_probability": 0.0,
+      "observed_frequency": 0.0
+    },
+    {
+      "count": 161700,
+      "positive_count": 0.0,
+      "lower_probability": 0.0,
+      "upper_probability": 0.0,
+      "mean_probability": 0.0,
+      "observed_frequency": 0.0
+    },
+    {
+      "count": 161700,
+      "positive_count": 0.0,
+      "lower_probability": 0.0,
+      "upper_probability": 0.0,
+      "mean_probability": 0.0,
+      "observed_frequency": 0.0
+    },
+    {
+      "count": 161700,
+      "positive_count": 0.0,
+      "lower_probability": 0.0,
+      "upper_probability": 0.0,
+      "mean_probability": 0.0,
+      "observed_frequency": 0.0
+    },
+    {
+      "count": 161700,
+      "positive_count": 0.0,
+      "lower_probability": 0.0,
+      "upper_probability": 0.0,
+      "mean_probability": 0.0,
+      "observed_frequency": 0.0
+    },
+    {
+      "count": 161700,
+      "positive_count": 0.0,
+      "lower_probability": 0.0,
+      "upper_probability": 0.0,
+      "mean_probability": 0.0,
+      "observed_frequency": 0.0
+    },
+    {
+      "count": 161700,
+      "positive_count": 304.0,
+      "lower_probability": 0.0,
+      "upper_probability": 1.0,
+      "mean_probability": 0.0018743017113849866,
+      "observed_frequency": 0.0018800247371675942
+    }
+  ],
+  "ece": 5.723025782607616e-07,
+  "binning": "equal_mass",
+  "tie_policy": "proportional_split",
+  "mass": 1617000.0
+}

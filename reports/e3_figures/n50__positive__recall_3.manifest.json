@@ -1,0 +1,148 @@
+{
+  "generated_at_utc": "2026-12-01T20:18:27.952026+00:00",
+  "matplotlib_version": "3.8.0",
+  "parameters": {
+    "x": "sigma_u",
+    "metric": "recall_3",
+    "method": "method",
+    "bootstrap": 2000,
+    "seed": 20261202,
+    "n": 50,
+    "pure_dyad": false,
+    "warnings_are_shown_in_image": true
+  },
+  "caption": "Network means and 95% network percentile bootstrap CI (2000 resamples, seed 20261202). Oracle and estimated methods must be identified by their labels; the plot is a diagnostic comparison. Undefined metrics remain missing. Each row gives the number of independent networks. Only sigma_u=0 and 1.5 were run; connecting lines are visual guides, not an interpolated response model. Means include all completed runs, including flagged sampling; counts and warnings by method/sigma are in this figure manifest and primary_records_with_failures.csv. Failed/missing values remain NA. Primary decisions are marginal_0.5 for both global Oracle methods and local_threshold_residual for local_oracle. The deterministic baseline has no probability AP; its AP is NA in the source records.",
+  "destination": "provisional_general_research_figure",
+  "publisher_requirements": "not_selected_or_verified",
+  "size_inches": [
+    9.2,
+    5.2
+  ],
+  "png_dpi": 300,
+  "missing_data": "NA retained as gaps; never replaced with zero",
+  "files": {
+    ".png": {
+      "path": "reports/e3_figures/n50__positive__recall_3.png",
+      "sha256": "980c4e48d15bf6ca47186c462bef232114fc1ba1efa857a75219da038f8bb77e"
+    },
+    ".pdf": {
+      "path": "reports/e3_figures/n50__positive__recall_3.pdf",
+      "sha256": "495a522122a21464bf971a78d7a33a05d8dc1d8179a587725949ff2a5e075116"
+    },
+    ".csv": {
+      "path": "reports/e3_figures/n50__positive__recall_3.csv",
+      "sha256": "9cea1e942697ce05b3d47f2781a8ce97aa8b67d344b59378e56d0ee32e4a9c5a"
+    },
+    ".caption.txt": {
+      "path": "reports/e3_figures/n50__positive__recall_3.caption.txt",
+      "sha256": "fd2028b3f5d627e6b9909ea641456d0e290a6d5d069ca53c0c617f002288cc0b"
+    }
+  },
+  "source_run": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5",
+  "source_records_sha256": "2d780af254452e3ed2948a756dab1ab96435aeadabcf95f5491425c35cf4e792",
+  "analysis_notes": {
+    "n": 50,
+    "pure_dyad": false,
+    "quality_by_method_sigma": [
+      {
+        "n": 50,
+        "pure_dyad": false,
+        "method": "local_oracle",
+        "sigma_u": 0.0,
+        "recorded_networks": 10,
+        "completed_networks": 10,
+        "sampling_warning_networks": 0,
+        "status_counts": {
+          "ok": 10
+        }
+      },
+      {
+        "n": 50,
+        "pure_dyad": false,
+        "method": "local_oracle",
+        "sigma_u": 1.5,
+        "recorded_networks": 10,
+        "completed_networks": 10,
+        "sampling_warning_networks": 0,
+        "status_counts": {
+          "ok": 10
+        }
+      },
+      {
+        "n": 50,
+        "pure_dyad": false,
+        "method": "oracle_heterogeneous",
+        "sigma_u": 0.0,
+        "recorded_networks": 10,
+        "completed_networks": 10,
+        "sampling_warning_networks": 1,
+        "status_counts": {
+          "ok": 10
+        }
+      },
+      {
+        "n": 50,
+        "pure_dyad": false,
+        "method": "oracle_heterogeneous",
+        "sigma_u": 1.5,
+        "recorded_networks": 10,
+        "completed_networks": 10,
+        "sampling_warning_networks": 0,
+        "status_counts": {
+          "ok": 10
+        }
+      },
+      {
+        "n": 50,
+        "pure_dyad": false,
+        "method": "oracle_uniform",
+        "sigma_u": 0.0,
+        "recorded_networks": 10,
+        "completed_networks": 10,
+        "sampling_warning_networks": 1,
+        "status_counts": {
+          "ok": 10
+        }
+      },
+      {
+        "n": 50,
+        "pure_dyad": false,
+        "method": "oracle_uniform",
+        "sigma_u": 1.5,
+        "recorded_networks": 10,
+        "completed_networks": 10,
+        "sampling_warning_networks": 0,
+        "status_counts": {
+          "ok": 10
+        }
+      },
+      {
+        "n": 50,
+        "pure_dyad": false,
+        "method": "triangles_residual",
+        "sigma_u": 0.0,
+        "recorded_networks": 10,
+        "completed_networks": 10,
+        "sampling_warning_networks": 0,
+        "status_counts": {
+          "ok": 10
+        }
+      },
+      {
+        "n": 50,
+        "pure_dyad": false,
+        "method": "triangles_residual",
+        "sigma_u": 1.5,
+        "recorded_networks": 10,
+        "completed_networks": 10,
+        "sampling_warning_networks": 0,
+        "status_counts": {
+          "ok": 10
+        }
+      }
+    ],
+    "caption_addendum": "Only sigma_u=0 and 1.5 were run; connecting lines are visual guides, not an interpolated response model. Means include all completed runs, including flagged sampling; counts and warnings by method/sigma are in this figure manifest and primary_records_with_failures.csv. Failed/missing values remain NA. Primary decisions are marginal_0.5 for both global Oracle methods and local_threshold_residual for local_oracle. The deterministic baseline has no probability AP; its AP is NA in the source records."
+  },
+  "path_base": "project_root",
+  "relocation_note": "Only output path metadata normalized; figure/data checksums unchanged."
+}

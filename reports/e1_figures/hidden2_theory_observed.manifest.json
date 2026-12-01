@@ -1,0 +1,44 @@
+{
+  "generated_at_utc": "2026-12-01T20:24:40.630126+00:00",
+  "matplotlib_version": "3.8.0",
+  "parameters": {
+    "x": "n",
+    "observed": "hidden2",
+    "theory": "theory_hidden2",
+    "group_by": [
+      "delta2",
+      "delta3"
+    ],
+    "bootstrap": 2000,
+    "seed": 0
+  },
+  "caption": "Dashed lines: finite-size theoretical expectation. Points: network means with 95% percentile bootstrap CI (2000 resamples, seed 0); n_networks is in the source table. Multiple algorithm seeds within a graph are averaged first. Missing values remain gaps.",
+  "destination": "provisional_general_research_figure",
+  "publisher_requirements": "not_selected_or_verified",
+  "size_inches": [
+    7.2,
+    4.8
+  ],
+  "png_dpi": 300,
+  "missing_data": "NA retained as gaps; never replaced with zero",
+  "files": {
+    ".png": {
+      "path": "reports/e1_figures/hidden2_theory_observed.png",
+      "sha256": "a30ff43324ca1676b7a88beebb0f0140b50c6d54f243bb4b79749efbd833ef2d"
+    },
+    ".pdf": {
+      "path": "reports/e1_figures/hidden2_theory_observed.pdf",
+      "sha256": "3b49ff11224a74ab5a11bfcf48222da12c1cb5d6b33bb053945ab4308e3f5e78"
+    },
+    ".csv": {
+      "path": "reports/e1_figures/hidden2_theory_observed.csv",
+      "sha256": "9fae8a6d66f3825be916a2a2ff3990f6b7429c7ef7ee22b9f4be159febc86710"
+    },
+    ".caption.txt": {
+      "path": "reports/e1_figures/hidden2_theory_observed.caption.txt",
+      "sha256": "3f39f8e45ffb6bdc5db9eb1e6b332d2645b6870130739d31d985521d86010f57"
+    }
+  },
+  "path_base": "project_root",
+  "relocation_note": "Only output path metadata normalized; figure/data checksums unchanged."
+}

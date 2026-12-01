@@ -1,0 +1,12 @@
+{
+  "source_snapshot_commit": "072dfaa3e73e11240369d701f1c73530f6779eb0",
+  "source_sha256": "a7ce9c84cdb5b00a1f7a47b495b2812c95bc73bdf37fe55b6884431a6b40b746",
+  "files_verified": 34372,
+  "bytes_copied": 1240865570,
+  "git_directory_preserved": true,
+  "idea_directory_preserved": true,
+  "source_manifest_sha256": "81f9543742d6bdf865c956611c3b323dbc4afb4eca380d65ec5900a9d2238f49",
+  "verification_exit_code": 0,
+  "verification_seconds": 31.144471756000712,
+  "cli_smoke_exit_code": 0
+}

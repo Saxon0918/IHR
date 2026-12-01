@@ -1,0 +1,50 @@
+[
+  {
+    "method": "oracle_uniform",
+    "universe": "full",
+    "included_networks": 10,
+    "sampling_warning_networks": 8,
+    "explicit_candidates": 3480,
+    "implicit_negatives": 1613520,
+    "total_candidates": 1617000,
+    "positives": 304,
+    "ece": 0.00015177690676840768,
+    "no_candidate_bootstrap": true
+  },
+  {
+    "method": "oracle_uniform",
+    "universe": "feasible",
+    "included_networks": 10,
+    "sampling_warning_networks": 8,
+    "explicit_candidates": 3480,
+    "implicit_negatives": 0,
+    "total_candidates": 3480,
+    "positives": 304,
+    "ece": 0.10803993716968455,
+    "no_candidate_bootstrap": true
+  },
+  {
+    "method": "oracle_heterogeneous",
+    "universe": "full",
+    "included_networks": 10,
+    "sampling_warning_networks": 1,
+    "explicit_candidates": 3480,
+    "implicit_negatives": 1613520,
+    "total_candidates": 1617000,
+    "positives": 304,
+    "ece": 5.723025782607616e-07,
+    "no_candidate_bootstrap": true
+  },
+  {
+    "method": "oracle_heterogeneous",
+    "universe": "feasible",
+    "included_networks": 10,
+    "sampling_warning_networks": 1,
+    "explicit_candidates": 3480,
+    "implicit_negatives": 0,
+    "total_candidates": 3480,
+    "positives": 304,
+    "ece": 0.0019896111434521547,
+    "no_candidate_bootstrap": true
+  }
+]

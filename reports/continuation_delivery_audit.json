@@ -1,0 +1,403 @@
+{
+  "status": "passed",
+  "source_sha256": "592d2c2113d19e59dc484bb7694dd4014aa274ac0c539a556bd388c392eb7615",
+  "manifest_entries": 12,
+  "completed_continuation_runs": 7,
+  "planned_method_calls": 1664,
+  "recorded_method_calls": 1664,
+  "decision_records": 3964,
+  "status_counts": {
+    "ok": 1637,
+    "unavailable": 18,
+    "skipped": 9
+  },
+  "quality_counts": {
+    "no_warning": 1067,
+    "nonconverged": 505,
+    "None": 18,
+    "sampling_warning": 65,
+    "resource_preflight_skip": 9
+  },
+  "original_gate_status": "inconclusive_or_no_go",
+  "runs": [
+    {
+      "run_id": "e5/31e441706bfd0867/592d2c2113d1",
+      "planned_method_calls": 144,
+      "recorded_method_calls": 144,
+      "decision_records": 252,
+      "status_counts": {
+        "ok": 126,
+        "unavailable": 18
+      },
+      "quality_counts": {
+        "no_warning": 106,
+        "nonconverged": 18,
+        "None": 18,
+        "sampling_warning": 2
+      }
+    },
+    {
+      "run_id": "e4/0956369113ba3680/592d2c2113d1",
+      "planned_method_calls": 320,
+      "recorded_method_calls": 320,
+      "decision_records": 800,
+      "status_counts": {
+        "ok": 320
+      },
+      "quality_counts": {
+        "no_warning": 317,
+        "sampling_warning": 3
+      }
+    },
+    {
+      "run_id": "e4/86c9429ab0599d89/592d2c2113d1",
+      "planned_method_calls": 140,
+      "recorded_method_calls": 140,
+      "decision_records": 420,
+      "status_counts": {
+        "ok": 140
+      },
+      "quality_counts": {
+        "nonconverged": 106,
+        "no_warning": 6,
+        "sampling_warning": 28
+      }
+    },
+    {
+      "run_id": "e3/855d3170a08f8a12/592d2c2113d1",
+      "planned_method_calls": 160,
+      "recorded_method_calls": 160,
+      "decision_records": 400,
+      "status_counts": {
+        "ok": 160
+      },
+      "quality_counts": {
+        "no_warning": 65,
+        "sampling_warning": 15,
+        "nonconverged": 80
+      }
+    },
+    {
+      "run_id": "e3/864f806cf9cffdd0/592d2c2113d1",
+      "planned_method_calls": 640,
+      "recorded_method_calls": 640,
+      "decision_records": 1600,
+      "status_counts": {
+        "ok": 640
+      },
+      "quality_counts": {
+        "no_warning": 355,
+        "nonconverged": 272,
+        "sampling_warning": 13
+      }
+    },
+    {
+      "run_id": "e2/4913ce2fe0c33f76/592d2c2113d1",
+      "planned_method_calls": 200,
+      "recorded_method_calls": 200,
+      "decision_records": 360,
+      "status_counts": {
+        "ok": 200
+      },
+      "quality_counts": {
+        "no_warning": 174,
+        "sampling_warning": 4,
+        "nonconverged": 22
+      }
+    },
+    {
+      "run_id": "e6/ab6a5e15269506d8/592d2c2113d1",
+      "planned_method_calls": 60,
+      "recorded_method_calls": 60,
+      "decision_records": 132,
+      "status_counts": {
+        "ok": 51,
+        "skipped": 9
+      },
+      "quality_counts": {
+        "no_warning": 44,
+        "nonconverged": 7,
+        "resource_preflight_skip": 9
+      }
+    }
+  ],
+  "figure_manifests_checked": 69,
+  "figure_checks": [
+    {
+      "manifest": "reports/continuation_analysis/figures/e2__4913ce2fe0c33f76__592d2c2113d1__stress__f1_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e2__4913ce2fe0c33f76__592d2c2113d1__stress__normalized_risk_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e2__4913ce2fe0c33f76__592d2c2113d1__stress__recall_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__ap_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__f1_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure1__fp_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n100__pure0__ap_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n100__pure0__f1_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n100__pure0__recall_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n100__pure1__fp_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure0__ap_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure0__f1_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure0__recall_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure1__fp_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__candidate_recall_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__f1_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__normalized_risk_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__candidate_recall_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__f1_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__normalized_risk_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__ap_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__f1_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__recall_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure1__fp_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis/figures/e6__ab6a5e15269506d8__592d2c2113d1__efficiency.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__ap_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__f1_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure1__fp_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__candidate_recall_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__f1_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__normalized_risk_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__candidate_recall_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__f1_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__normalized_risk_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__ap_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__f1_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__recall_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure1__fp_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__candidate_recall_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__f1_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__normalized_risk_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__candidate_recall_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__f1_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/continuation_analysis_checkpoint_e4e5/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__normalized_risk_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e1_figures/analytic/phase_exact.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e1_figures/analytic/phase_near_exact.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e1_figures/empirical/empirical_phase__n-100__method-triangles_residual__decision-set__information_regime-graph_only__c2-1.0__c3-1.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e1_figures/empirical/empirical_phase__n-300__method-triangles_residual__decision-set__information_regime-graph_only__c2-1.0__c3-1.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e1_figures/empirical/empirical_phase__n-50__method-triangles_residual__decision-set__information_regime-graph_only__c2-1.0__c3-1.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e1_figures/false3_theory_observed.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e1_figures/hidden2_theory_observed.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e1_figures/oracle_risk_bounds.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e2_mismatch_f1_recall.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e3_figures/n100__positive__ap_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e3_figures/n100__positive__f1_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e3_figures/n100__positive__recall_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e3_figures/n100__pure_dyad__fp_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__reliability.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__risk_coverage.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__reliability.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__risk_coverage.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__reliability.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__risk_coverage.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__reliability.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__risk_coverage.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e3_figures/n50__positive__ap_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e3_figures/n50__positive__f1_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e3_figures/n50__positive__recall_3.manifest.json",
+      "verified_files": 4
+    },
+    {
+      "manifest": "reports/e3_figures/n50__pure_dyad__fp_3.manifest.json",
+      "verified_files": 4
+    }
+  ]
+}

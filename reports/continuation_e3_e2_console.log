@@ -1,0 +1,30 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261202 05:06:54.522982 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.523427 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.523741 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.523975 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.sse4_2'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.524187 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx1_0'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.524410 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx2_0'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.524612 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi1'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.524947 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi2'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.525184 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512f'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.525482 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512cd'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.525847 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512dq'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.526063 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512bw'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.526259 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512vl'. Detail: [errno 1] Operation not permitted
+START e3_continuation.yaml
+[e3] condition 1/8 {'n': 50, 'sigma_u': 0.0, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': False, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0}
+[e3] condition 2/8 {'n': 50, 'sigma_u': 0.0, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': True, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0}
+[e3] condition 3/8 {'n': 50, 'sigma_u': 1.5, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': False, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0}
+[e3] condition 4/8 {'n': 50, 'sigma_u': 1.5, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': True, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0}
+[e3] condition 5/8 {'n': 100, 'sigma_u': 0.0, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': False, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0}
+[e3] condition 6/8 {'n': 100, 'sigma_u': 0.0, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': True, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0}
+[e3] condition 7/8 {'n': 100, 'sigma_u': 1.5, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': False, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0}
+[e3] condition 8/8 {'n': 100, 'sigma_u': 1.5, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': True, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0}
+FINISHED /private/tmp/ihr-development.riUloO/runs/e3/864f806cf9cffdd0/592d2c2113d1
+START e2_estimated_continuation.yaml
+[e2] condition 1/4 {'n': 100, 'stress_kind': 'S1', 'strength': 0.5, 'm2': 100, 'm3': 30}
+[e2] condition 2/4 {'n': 100, 'stress_kind': 'S2', 'strength': 0.5, 'm2': 100, 'm3': 30}
+[e2] condition 3/4 {'n': 100, 'stress_kind': 'S3', 'strength': 0.5, 'm2': 100, 'm3': 30}
+[e2] condition 4/4 {'n': 100, 'stress_kind': 'S4', 'strength': 0.5, 'm2': 100, 'm3': 30}
+FINISHED /private/tmp/ihr-development.riUloO/runs/e2/4913ce2fe0c33f76/592d2c2113d1

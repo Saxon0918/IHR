@@ -1,0 +1,14 @@
+method: estimated_degree
+max_order: 3
+prior_degree: 1.0
+fit:
+  outer_iterations: 20
+  initializations: [no_high, greedy, prior]
+  learn_pi: false
+inference:
+  exact_limit: 18
+  chains: 4
+  burn_in: 500
+  samples: 1000
+  max_candidates: 100000
+  time_limit: 120

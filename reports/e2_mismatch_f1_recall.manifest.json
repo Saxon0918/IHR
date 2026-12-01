@@ -1,0 +1,48 @@
+{
+  "generated_at_utc": "2026-12-01T20:06:28.128289+00:00",
+  "matplotlib_version": "3.8.0",
+  "parameters": {
+    "source_run": "runs/e2/4a142d19c522cf62/a7ce9c84cdb5",
+    "source_records_sha256": "c64ce20bbb2ad0eb925e0d1a5ef3e885599ad6d6856f28efd50074243134845f",
+    "source_summary_sha256": "2be25153fc12a9bb1745d108bede686ff86231cb3690eaa20301321ff85044aa",
+    "source_code_sha256": "a7ce9c84cdb5b00a1f7a47b495b2812c95bc73bdf37fe55b6884431a6b40b746",
+    "bootstrap": 2000,
+    "independent_networks_per_condition": 10,
+    "sampling_warning_networks": {
+      "S1": 0,
+      "S2": 2,
+      "S3": 0,
+      "S4": 3
+    },
+    "warnings_retained": true
+  },
+  "caption": "Actual E2 smoke, not S0-generated data: 10 independent fixed-count networks per S1\u2013S4, each with 100 dyads and 30 triples. Points are mean F1/recall with 95% independent-network percentile bootstrap CIs (2000 resamples, run seed 20261202). Public rho=0.02 and expected higher degree=1 were fixed before evaluation. Uniform-posterior points use marginal_0.5 and retain all runs: S2 has 2/10 and S4 has 3/10 sampling-quality warnings; completion does not establish reliable mixing. These warnings are also present in the plotted source table. KL-MDL is the author default objective with outputs above L=3 removed without splitting; its known triple suppression at sparse backgrounds is discussed in docs/literature_crosscheck.md, so zero triple recall is not evidence of general inferiority. Set/local and posterior decisions are distinct targets; no S0 risk formula is applied.",
+  "destination": "provisional_general_research_figure",
+  "publisher_requirements": "not_selected_or_verified",
+  "size_inches": [
+    11.0,
+    5.3
+  ],
+  "png_dpi": 300,
+  "missing_data": "NA retained as gaps; never replaced with zero",
+  "files": {
+    ".png": {
+      "path": "reports/e2_mismatch_f1_recall.png",
+      "sha256": "ae9fe80bef8ab3a1b3e644277c4621623e3fb67b480753abc877539e69651205"
+    },
+    ".pdf": {
+      "path": "reports/e2_mismatch_f1_recall.pdf",
+      "sha256": "6ccbe40e7136277a6458670ff33c897321c6d6a2460086c73194316f8f7fb01a"
+    },
+    ".csv": {
+      "path": "reports/e2_mismatch_f1_recall.csv",
+      "sha256": "05346e8896934021601a8a89548457547583638097e331d0cdce343827318896"
+    },
+    ".caption.txt": {
+      "path": "reports/e2_mismatch_f1_recall.caption.txt",
+      "sha256": "c5cb37312d6efd6a195c1ec95b04eec7ba0ed0e23e7c8f890b6c148be52831a9"
+    }
+  },
+  "path_base": "project_root",
+  "relocation_note": "Only output path metadata normalized; figure/data checksums unchanged."
+}

@@ -1,0 +1,9 @@
+method,sigma_u,mean,ci95_low,ci95_high,n_networks,n,pure_dyad,sampling_warning_networks
+Local conditional score (Oracle rho),0.0,0.0,0.0,0.0,10,50,False,0
+Local conditional score (Oracle rho),1.5,0.6348007260231368,0.5927868798339936,0.6807812294467642,10,50,False,0
+Oracle heterogeneous background,0.0,0.0,0.0,0.0,10,50,False,1
+Oracle heterogeneous background,1.5,0.7387261742376343,0.6997151861335861,0.7764680490860455,10,50,False,0
+Oracle mean background,0.0,0.0,0.0,0.0,10,50,False,1
+Oracle mean background,1.5,0.0,0.0,0.0,10,50,False,0
+Triangles+Residual,0.0,0.3692696009205888,0.3383073105969229,0.4042437167853656,10,50,False,0
+Triangles+Residual,1.5,0.1676859022432421,0.1367618692364763,0.2005766386186544,10,50,False,0

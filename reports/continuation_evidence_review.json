@@ -1,0 +1,311 @@
+{
+  "kind": "read_only_pre_delivery_evidence_audit",
+  "source_sha256": "592d2c2113d19e59dc484bb7694dd4014aa274ac0c539a556bd388c392eb7615",
+  "scope": [
+    {
+      "label": "e3_degree",
+      "config": "configs/e3_continuation.yaml",
+      "run": "runs/e3/864f806cf9cffdd0/592d2c2113d1",
+      "instances_or_observations": 80,
+      "method_calls": 640,
+      "decision_records": 1600,
+      "status_calls": {
+        "ok": 640
+      },
+      "returned_quality_calls": {
+        "no_warning": 355,
+        "nonconverged": 272,
+        "sampling_warning": 13
+      },
+      "manifest_status": "completed",
+      "config_sha256": "77fa7ef64c613f13e0445331f4007a8f5ce4c9bd8b10bb7b4e337691de709741",
+      "manifest_sha256": "39eb8f819e37f344e12eb321eaae8bdf755ab8a4b3a24d25449b8b0c5b75814c"
+    },
+    {
+      "label": "e2_stress",
+      "config": "configs/e2_estimated_continuation.yaml",
+      "run": "runs/e2/4913ce2fe0c33f76/592d2c2113d1",
+      "instances_or_observations": 40,
+      "method_calls": 200,
+      "decision_records": 360,
+      "status_calls": {
+        "ok": 200
+      },
+      "returned_quality_calls": {
+        "no_warning": 174,
+        "sampling_warning": 4,
+        "nonconverged": 22
+      },
+      "manifest_status": "completed",
+      "config_sha256": "60deb0ba06785016612d78a44e276d74795eb3b15723efd7dfa80d8d7dcf7480",
+      "manifest_sha256": "2d8adcad2e4edcd1fc37b62886c29f65a21e58698e2925966b72b7f81bbfaef5"
+    },
+    {
+      "label": "e4_noise",
+      "config": "configs/e4_noise_continuation.yaml",
+      "run": "runs/e4/0956369113ba3680/592d2c2113d1",
+      "instances_or_observations": 80,
+      "method_calls": 320,
+      "decision_records": 800,
+      "status_calls": {
+        "ok": 320
+      },
+      "returned_quality_calls": {
+        "no_warning": 317,
+        "sampling_warning": 3
+      },
+      "manifest_status": "completed",
+      "config_sha256": "936f7c7a8ea3876804a25b35cfbe9f7366e9969680bd3d8130022596807a92f0",
+      "manifest_sha256": "1b02c2e9da606d9da8af422bb76b87f37ad4b49fd50d9e80de9fbe2ef8025c67"
+    },
+    {
+      "label": "e4_ablation",
+      "config": "configs/e4_ablation_continuation.yaml",
+      "run": "runs/e4/86c9429ab0599d89/592d2c2113d1",
+      "instances_or_observations": 20,
+      "method_calls": 140,
+      "decision_records": 420,
+      "status_calls": {
+        "ok": 140
+      },
+      "returned_quality_calls": {
+        "nonconverged": 106,
+        "no_warning": 6,
+        "sampling_warning": 28
+      },
+      "manifest_status": "completed",
+      "config_sha256": "35531915dca7f901a18e2416474102134d46631e5227b8c08a156a107ee5eae1",
+      "manifest_sha256": "52685f55342b80a3bd66529f626ee193a324fc3753e4ed40c2f7a7685936c4bc"
+    },
+    {
+      "label": "e5_real",
+      "config": "configs/e5_real_continuation.yaml",
+      "run": "runs/e5/31e441706bfd0867/592d2c2113d1",
+      "instances_or_observations": 6,
+      "method_calls": 144,
+      "decision_records": 252,
+      "status_calls": {
+        "ok": 126,
+        "unavailable": 18
+      },
+      "returned_quality_calls": {
+        "no_warning": 106,
+        "nonconverged": 18,
+        "sampling_warning": 2
+      },
+      "manifest_status": "completed_with_failures",
+      "config_sha256": "ad61fc443af805eae46db4a5f3d2afce88ce4db61f28379a520e18e922a94070",
+      "manifest_sha256": "853886f8c3bb55c91fbca9b0d4206baaf32dc9be920d6b50e7bca45c6a8e7acf"
+    },
+    {
+      "label": "e6_efficiency",
+      "config": "configs/e6_efficiency_continuation.yaml",
+      "run": "runs/e6/ab6a5e15269506d8/592d2c2113d1",
+      "instances_or_observations": 12,
+      "method_calls": 60,
+      "decision_records": 132,
+      "status_calls": {
+        "ok": 51,
+        "skipped": 9
+      },
+      "returned_quality_calls": {
+        "no_warning": 44,
+        "nonconverged": 7
+      },
+      "manifest_status": "completed_with_failures",
+      "config_sha256": "9e356b78a405d0ceaf0f92a12f78c3cfa0dafd453c8a6cb33f6461f2b33f24f9",
+      "manifest_sha256": "9481955ff8f8177585431d8f87d4ffbad47b4cb029a0e6fed833001d348bd7cb"
+    },
+    {
+      "label": "e3_community",
+      "config": "reports/e3_community_actual.yaml",
+      "run": "runs/e3/855d3170a08f8a12/592d2c2113d1",
+      "instances_or_observations": 20,
+      "method_calls": 160,
+      "decision_records": 400,
+      "status_calls": {
+        "ok": 160
+      },
+      "returned_quality_calls": {
+        "no_warning": 65,
+        "sampling_warning": 15,
+        "nonconverged": 80
+      },
+      "manifest_status": "completed",
+      "config_sha256": "9158aba957255194e60e518b94ef6d80178e8c4970c5a0c9e8707173ac87f2a9",
+      "manifest_sha256": "82d1a34821d2b4d3350b8d93cdf92ab04b2461604a9bbacb772fbe2ad331c642"
+    }
+  ],
+  "method_calls": 1664,
+  "decision_records": 3964,
+  "status_calls": {
+    "ok": 1637,
+    "unavailable": 18,
+    "skipped": 9
+  },
+  "returned_quality_calls": {
+    "no_warning": 1067,
+    "nonconverged": 505,
+    "sampling_warning": 65
+  },
+  "cross_run_reuse": {
+    "new_e3_cases_matching_old_truth": 80,
+    "new_e3_cases_matching_old_graph": 80,
+    "noise_observations": 80,
+    "noise_distinct_underlying_truth_hashes": 20,
+    "noise_underlying_truth_multiplicities": {
+      "4": 20
+    },
+    "noise_cases_matching_main_e3_truth": 80,
+    "ablation_cases_matching_main_e3_truth": 20,
+    "community_cases_matching_main_e3_truth": 0
+  },
+  "paired_background_units": {
+    "e3_degree": {
+      "background_seed_groups": 40,
+      "group_size_counts": {
+        "2": 40
+      },
+      "shared_D_in_every_seed_group": true
+    },
+    "e3_community": {
+      "background_seed_groups": 10,
+      "group_size_counts": {
+        "2": 10
+      },
+      "shared_D_in_every_seed_group": true
+    },
+    "e4_ablation": {
+      "background_seed_groups": 10,
+      "group_size_counts": {
+        "2": 10
+      },
+      "shared_D_in_every_seed_group": true
+    }
+  },
+  "raw_author_commit": "c830836d89870e41c665bfbac60adac42c766970",
+  "raw_data_file_checks": [
+    {
+      "dataset": "contact-primary-school",
+      "kind": "nverts",
+      "compressed_sha256": true,
+      "uncompressed_sha256": true,
+      "git_blob_matches_manifest": true,
+      "git_blob_matches_author_tree": true,
+      "gzip_payload_matches_saved_text": true
+    },
+    {
+      "dataset": "contact-primary-school",
+      "kind": "simplices",
+      "compressed_sha256": true,
+      "uncompressed_sha256": true,
+      "git_blob_matches_manifest": true,
+      "git_blob_matches_author_tree": true,
+      "gzip_payload_matches_saved_text": true
+    },
+    {
+      "dataset": "contact-primary-school",
+      "kind": "times",
+      "compressed_sha256": true,
+      "uncompressed_sha256": true,
+      "git_blob_matches_manifest": true,
+      "git_blob_matches_author_tree": true,
+      "gzip_payload_matches_saved_text": true
+    },
+    {
+      "dataset": "contact-high-school",
+      "kind": "nverts",
+      "compressed_sha256": true,
+      "uncompressed_sha256": true,
+      "git_blob_matches_manifest": true,
+      "git_blob_matches_author_tree": true,
+      "gzip_payload_matches_saved_text": true
+    },
+    {
+      "dataset": "contact-high-school",
+      "kind": "simplices",
+      "compressed_sha256": true,
+      "uncompressed_sha256": true,
+      "git_blob_matches_manifest": true,
+      "git_blob_matches_author_tree": true,
+      "gzip_payload_matches_saved_text": true
+    },
+    {
+      "dataset": "contact-high-school",
+      "kind": "times",
+      "compressed_sha256": true,
+      "uncompressed_sha256": true,
+      "git_blob_matches_manifest": true,
+      "git_blob_matches_author_tree": true,
+      "gzip_payload_matches_saved_text": true
+    },
+    {
+      "dataset": "email-Eu",
+      "kind": "nverts",
+      "compressed_sha256": true,
+      "uncompressed_sha256": true,
+      "git_blob_matches_manifest": true,
+      "git_blob_matches_author_tree": true,
+      "gzip_payload_matches_saved_text": true
+    },
+    {
+      "dataset": "email-Eu",
+      "kind": "simplices",
+      "compressed_sha256": true,
+      "uncompressed_sha256": true,
+      "git_blob_matches_manifest": true,
+      "git_blob_matches_author_tree": true,
+      "gzip_payload_matches_saved_text": true
+    },
+    {
+      "dataset": "email-Eu",
+      "kind": "times",
+      "compressed_sha256": true,
+      "uncompressed_sha256": true,
+      "git_blob_matches_manifest": true,
+      "git_blob_matches_author_tree": true,
+      "gzip_payload_matches_saved_text": true
+    }
+  ],
+  "raw_manifest_sha256": "de5caff12a04be27e26cad4bfd8d0216639ac953c07c5b1405588121f035dc1b",
+  "license_field": null,
+  "target_baseline_audit": {
+    "target": "/Users/saxon.zhu/PycharmProjects/IHR",
+    "baseline_path": "/private/tmp/ihr-phase2-target-baseline.json",
+    "baseline_sha256": "26f9980b501f489bd615fff00c85a2502fe09cec806f01dc19d0814df0fc4515",
+    "baseline_files": 251,
+    "matches": 251,
+    "changed": [],
+    "missing": [],
+    "symlinks": [],
+    "readme_matches_baseline": true,
+    "target_was_only_read": true
+  },
+  "original_oracle_gate": {
+    "status": "inconclusive_or_no_go",
+    "source_run": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5",
+    "sha256": "9f502faac86b59cf5d8735d5cb6280efe435f3e5f24bd6ff62fe9a0d9540526d",
+    "unchanged_from_precontinuation_baseline": true
+  },
+  "e0_tests": {
+    "tests": 153,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "e0_mc_unique_parameter_groups": 18,
+  "e0_code_dirty": true,
+  "root_report_sha256": "50f3cd13690b0ea8055edfd05c6fc9df6a2b9f74a2b0fa4c786b50fd97005c5c",
+  "readme_sha256": "fdfde96dc6b07a33774f9a8d02b85f82588adb45901f76a53c26750f77ed78e4",
+  "root_report_required_phrase_checks": {
+    "原Oracle筛查结论仍是": true,
+    "不能相加解释成独立新超图数量": true,
+    "不表示原方案的所有大规模网格已经完成": true,
+    "三个算法seed": true,
+    "未知真实分布不能直接代入合成T2/T7界": true
+  },
+  "frozen_source_changes": [],
+  "issues": [],
+  "audit_date_local": "2026-12-02",
+  "audit_timezone": "Asia/Shanghai"
+}

@@ -1,0 +1,90 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261202 03:59:35.144268 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261202 03:59:35.144743 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 03:59:35.144979 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 03:59:35.145193 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.sse4_2'. Detail: [errno 1] Operation not permitted
+W20261202 03:59:35.145434 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx1_0'. Detail: [errno 1] Operation not permitted
+W20261202 03:59:35.145653 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx2_0'. Detail: [errno 1] Operation not permitted
+W20261202 03:59:35.145844 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi1'. Detail: [errno 1] Operation not permitted
+W20261202 03:59:35.146037 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi2'. Detail: [errno 1] Operation not permitted
+W20261202 03:59:35.146239 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512f'. Detail: [errno 1] Operation not permitted
+W20261202 03:59:35.146445 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512cd'. Detail: [errno 1] Operation not permitted
+W20261202 03:59:35.146636 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512dq'. Detail: [errno 1] Operation not permitted
+W20261202 03:59:35.146839 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512bw'. Detail: [errno 1] Operation not permitted
+W20261202 03:59:35.147064 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512vl'. Detail: [errno 1] Operation not permitted
+[e1] condition 1/75 {'n': 50, 'delta2': -0.4, 'delta3': -0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 2/75 {'n': 50, 'delta2': -0.4, 'delta3': 0.0, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 3/75 {'n': 50, 'delta2': -0.4, 'delta3': 0.2, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 4/75 {'n': 50, 'delta2': -0.4, 'delta3': 0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 5/75 {'n': 50, 'delta2': -0.4, 'delta3': 0.6, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 6/75 {'n': 50, 'delta2': 0.0, 'delta3': -0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 7/75 {'n': 50, 'delta2': 0.0, 'delta3': 0.0, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 8/75 {'n': 50, 'delta2': 0.0, 'delta3': 0.2, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 9/75 {'n': 50, 'delta2': 0.0, 'delta3': 0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 10/75 {'n': 50, 'delta2': 0.0, 'delta3': 0.6, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 11/75 {'n': 50, 'delta2': 0.2, 'delta3': -0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 12/75 {'n': 50, 'delta2': 0.2, 'delta3': 0.0, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 13/75 {'n': 50, 'delta2': 0.2, 'delta3': 0.2, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 14/75 {'n': 50, 'delta2': 0.2, 'delta3': 0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 15/75 {'n': 50, 'delta2': 0.2, 'delta3': 0.6, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 16/75 {'n': 50, 'delta2': 0.4, 'delta3': -0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 17/75 {'n': 50, 'delta2': 0.4, 'delta3': 0.0, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 18/75 {'n': 50, 'delta2': 0.4, 'delta3': 0.2, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 19/75 {'n': 50, 'delta2': 0.4, 'delta3': 0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 20/75 {'n': 50, 'delta2': 0.4, 'delta3': 0.6, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 21/75 {'n': 50, 'delta2': 0.6, 'delta3': -0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 22/75 {'n': 50, 'delta2': 0.6, 'delta3': 0.0, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 23/75 {'n': 50, 'delta2': 0.6, 'delta3': 0.2, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 24/75 {'n': 50, 'delta2': 0.6, 'delta3': 0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 25/75 {'n': 50, 'delta2': 0.6, 'delta3': 0.6, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 26/75 {'n': 100, 'delta2': -0.4, 'delta3': -0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 27/75 {'n': 100, 'delta2': -0.4, 'delta3': 0.0, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 28/75 {'n': 100, 'delta2': -0.4, 'delta3': 0.2, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 29/75 {'n': 100, 'delta2': -0.4, 'delta3': 0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 30/75 {'n': 100, 'delta2': -0.4, 'delta3': 0.6, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 31/75 {'n': 100, 'delta2': 0.0, 'delta3': -0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 32/75 {'n': 100, 'delta2': 0.0, 'delta3': 0.0, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 33/75 {'n': 100, 'delta2': 0.0, 'delta3': 0.2, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 34/75 {'n': 100, 'delta2': 0.0, 'delta3': 0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 35/75 {'n': 100, 'delta2': 0.0, 'delta3': 0.6, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 36/75 {'n': 100, 'delta2': 0.2, 'delta3': -0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 37/75 {'n': 100, 'delta2': 0.2, 'delta3': 0.0, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 38/75 {'n': 100, 'delta2': 0.2, 'delta3': 0.2, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 39/75 {'n': 100, 'delta2': 0.2, 'delta3': 0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 40/75 {'n': 100, 'delta2': 0.2, 'delta3': 0.6, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 41/75 {'n': 100, 'delta2': 0.4, 'delta3': -0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 42/75 {'n': 100, 'delta2': 0.4, 'delta3': 0.0, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 43/75 {'n': 100, 'delta2': 0.4, 'delta3': 0.2, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 44/75 {'n': 100, 'delta2': 0.4, 'delta3': 0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 45/75 {'n': 100, 'delta2': 0.4, 'delta3': 0.6, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 46/75 {'n': 100, 'delta2': 0.6, 'delta3': -0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 47/75 {'n': 100, 'delta2': 0.6, 'delta3': 0.0, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 48/75 {'n': 100, 'delta2': 0.6, 'delta3': 0.2, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 49/75 {'n': 100, 'delta2': 0.6, 'delta3': 0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 50/75 {'n': 100, 'delta2': 0.6, 'delta3': 0.6, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 51/75 {'n': 300, 'delta2': -0.4, 'delta3': -0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 52/75 {'n': 300, 'delta2': -0.4, 'delta3': 0.0, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 53/75 {'n': 300, 'delta2': -0.4, 'delta3': 0.2, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 54/75 {'n': 300, 'delta2': -0.4, 'delta3': 0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 55/75 {'n': 300, 'delta2': -0.4, 'delta3': 0.6, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 56/75 {'n': 300, 'delta2': 0.0, 'delta3': -0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 57/75 {'n': 300, 'delta2': 0.0, 'delta3': 0.0, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 58/75 {'n': 300, 'delta2': 0.0, 'delta3': 0.2, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 59/75 {'n': 300, 'delta2': 0.0, 'delta3': 0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 60/75 {'n': 300, 'delta2': 0.0, 'delta3': 0.6, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 61/75 {'n': 300, 'delta2': 0.2, 'delta3': -0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 62/75 {'n': 300, 'delta2': 0.2, 'delta3': 0.0, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 63/75 {'n': 300, 'delta2': 0.2, 'delta3': 0.2, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 64/75 {'n': 300, 'delta2': 0.2, 'delta3': 0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 65/75 {'n': 300, 'delta2': 0.2, 'delta3': 0.6, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 66/75 {'n': 300, 'delta2': 0.4, 'delta3': -0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 67/75 {'n': 300, 'delta2': 0.4, 'delta3': 0.0, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 68/75 {'n': 300, 'delta2': 0.4, 'delta3': 0.2, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 69/75 {'n': 300, 'delta2': 0.4, 'delta3': 0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 70/75 {'n': 300, 'delta2': 0.4, 'delta3': 0.6, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 71/75 {'n': 300, 'delta2': 0.6, 'delta3': -0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 72/75 {'n': 300, 'delta2': 0.6, 'delta3': 0.0, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 73/75 {'n': 300, 'delta2': 0.6, 'delta3': 0.2, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 74/75 {'n': 300, 'delta2': 0.6, 'delta3': 0.4, 'c2': 1.0, 'c3': 1.0}
+[e1] condition 75/75 {'n': 300, 'delta2': 0.6, 'delta3': 0.6, 'c2': 1.0, 'c3': 1.0}
+/private/tmp/ihr-development.riUloO/runs/e1/6b54cb9cc96fe9d7/a7ce9c84cdb5

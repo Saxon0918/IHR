@@ -1,0 +1,148 @@
+{
+  "generated_at_utc": "2026-12-01T20:18:29.131627+00:00",
+  "matplotlib_version": "3.8.0",
+  "parameters": {
+    "x": "sigma_u",
+    "metric": "fp_3",
+    "method": "method",
+    "bootstrap": 2000,
+    "seed": 20261202,
+    "n": 50,
+    "pure_dyad": true,
+    "warnings_are_shown_in_image": true
+  },
+  "caption": "Network means and 95% network percentile bootstrap CI (2000 resamples, seed 20261202). Oracle and estimated methods must be identified by their labels; the plot is a diagnostic comparison. Undefined metrics remain missing. Each row gives the number of independent networks. Only sigma_u=0 and 1.5 were run; connecting lines are visual guides, not an interpolated response model. Means include all completed runs, including flagged sampling; counts and warnings by method/sigma are in this figure manifest and primary_records_with_failures.csv. Failed/missing values remain NA. This is the pure-dyad negative control; FP3 is an actual count. Positive-control recall is shown separately.",
+  "destination": "provisional_general_research_figure",
+  "publisher_requirements": "not_selected_or_verified",
+  "size_inches": [
+    9.2,
+    5.2
+  ],
+  "png_dpi": 300,
+  "missing_data": "NA retained as gaps; never replaced with zero",
+  "files": {
+    ".png": {
+      "path": "reports/e3_figures/n50__pure_dyad__fp_3.png",
+      "sha256": "e31130295479e0745a4f376d31ba9b9c5c2447e2fc0afe460ab03d328a47328f"
+    },
+    ".pdf": {
+      "path": "reports/e3_figures/n50__pure_dyad__fp_3.pdf",
+      "sha256": "84984e11b0acb229d74cc3ea317c6c267b092941de6074c611b5bc0fc89ffc68"
+    },
+    ".csv": {
+      "path": "reports/e3_figures/n50__pure_dyad__fp_3.csv",
+      "sha256": "d449ae31fcf8f833dedfadb0fe04ee7b6f5190b1e0907bea2bbe38d63192eebf"
+    },
+    ".caption.txt": {
+      "path": "reports/e3_figures/n50__pure_dyad__fp_3.caption.txt",
+      "sha256": "00ec651885403cc176672c854f5c3e24ef9dab0e7d3bd87d4b537d5578f8597c"
+    }
+  },
+  "source_run": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5",
+  "source_records_sha256": "2d780af254452e3ed2948a756dab1ab96435aeadabcf95f5491425c35cf4e792",
+  "analysis_notes": {
+    "n": 50,
+    "pure_dyad": true,
+    "quality_by_method_sigma": [
+      {
+        "n": 50,
+        "pure_dyad": true,
+        "method": "local_oracle",
+        "sigma_u": 0.0,
+        "recorded_networks": 10,
+        "completed_networks": 10,
+        "sampling_warning_networks": 0,
+        "status_counts": {
+          "ok": 10
+        }
+      },
+      {
+        "n": 50,
+        "pure_dyad": true,
+        "method": "local_oracle",
+        "sigma_u": 1.5,
+        "recorded_networks": 10,
+        "completed_networks": 10,
+        "sampling_warning_networks": 0,
+        "status_counts": {
+          "ok": 10
+        }
+      },
+      {
+        "n": 50,
+        "pure_dyad": true,
+        "method": "oracle_heterogeneous",
+        "sigma_u": 0.0,
+        "recorded_networks": 10,
+        "completed_networks": 10,
+        "sampling_warning_networks": 1,
+        "status_counts": {
+          "ok": 10
+        }
+      },
+      {
+        "n": 50,
+        "pure_dyad": true,
+        "method": "oracle_heterogeneous",
+        "sigma_u": 1.5,
+        "recorded_networks": 10,
+        "completed_networks": 10,
+        "sampling_warning_networks": 0,
+        "status_counts": {
+          "ok": 10
+        }
+      },
+      {
+        "n": 50,
+        "pure_dyad": true,
+        "method": "oracle_uniform",
+        "sigma_u": 0.0,
+        "recorded_networks": 10,
+        "completed_networks": 10,
+        "sampling_warning_networks": 0,
+        "status_counts": {
+          "ok": 10
+        }
+      },
+      {
+        "n": 50,
+        "pure_dyad": true,
+        "method": "oracle_uniform",
+        "sigma_u": 1.5,
+        "recorded_networks": 10,
+        "completed_networks": 10,
+        "sampling_warning_networks": 0,
+        "status_counts": {
+          "ok": 10
+        }
+      },
+      {
+        "n": 50,
+        "pure_dyad": true,
+        "method": "triangles_residual",
+        "sigma_u": 0.0,
+        "recorded_networks": 10,
+        "completed_networks": 10,
+        "sampling_warning_networks": 0,
+        "status_counts": {
+          "ok": 10
+        }
+      },
+      {
+        "n": 50,
+        "pure_dyad": true,
+        "method": "triangles_residual",
+        "sigma_u": 1.5,
+        "recorded_networks": 10,
+        "completed_networks": 10,
+        "sampling_warning_networks": 0,
+        "status_counts": {
+          "ok": 10
+        }
+      }
+    ],
+    "caption_addendum": "Only sigma_u=0 and 1.5 were run; connecting lines are visual guides, not an interpolated response model. Means include all completed runs, including flagged sampling; counts and warnings by method/sigma are in this figure manifest and primary_records_with_failures.csv. Failed/missing values remain NA. This is the pure-dyad negative control; FP3 is an actual count. Positive-control recall is shown separately."
+  },
+  "path_base": "project_root",
+  "relocation_note": "Only output path metadata normalized; figure/data checksums unchanged."
+}

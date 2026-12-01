@@ -1,0 +1,45 @@
+{
+  "scope": "independent evaluation computation of the same saved original results; not a second experiment",
+  "owner_rows": 480,
+  "independent_rows": 480,
+  "merge_counts": {
+    "both": 480,
+    "left_only": 0,
+    "right_only": 0
+  },
+  "comparisons": {
+    "tp": {
+      "mismatches": 0,
+      "maximum_absolute_difference": 0.0
+    },
+    "fp": {
+      "mismatches": 0,
+      "maximum_absolute_difference": 0.0
+    },
+    "fn": {
+      "mismatches": 0,
+      "maximum_absolute_difference": 0.0
+    },
+    "true_count": {
+      "mismatches": 0,
+      "maximum_absolute_difference": 0.0
+    },
+    "universe_size": {
+      "mismatches": 0,
+      "maximum_absolute_difference": 0.0
+    },
+    "f1": {
+      "mismatches": 0,
+      "maximum_absolute_difference": 0.0
+    },
+    "ap": {
+      "mismatches": 0,
+      "maximum_absolute_difference": 0.0
+    },
+    "recall": {
+      "mismatches": 0,
+      "maximum_absolute_difference": 0.0
+    }
+  },
+  "passed": true
+}

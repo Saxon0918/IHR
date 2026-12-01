@@ -1,0 +1,185 @@
+{
+  "source_run_manifest": {
+    "run_id": "e3/bf3220a90ca518b6/a7ce9c84cdb5",
+    "experiment": "e3",
+    "status": "completed_with_failures",
+    "config_hash": "bf3220a90ca518b6",
+    "code_commit": "072dfaa3e73e11240369d701f1c73530f6779eb0",
+    "source_sha256": "a7ce9c84cdb5b00a1f7a47b495b2812c95bc73bdf37fe55b6884431a6b40b746",
+    "code_dirty": false,
+    "relative_path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5",
+    "created_at": "2026-12-01T20:14:50.661412+00:00",
+    "wall_seconds": 914.778664599995,
+    "planned_networks": 80,
+    "generated_networks": 80,
+    "generation_failures": 0,
+    "method_decision_records": 880,
+    "failures": 80,
+    "coverage": "smoke",
+    "no_unrun_results": true
+  },
+  "figures": [
+    {
+      "png": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__positive__f1_3.png",
+      "pdf": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__positive__f1_3.pdf",
+      "csv": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__positive__f1_3.csv",
+      "manifest.json": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__positive__f1_3.manifest.json",
+      "caption.txt": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__positive__f1_3.caption.txt"
+    },
+    {
+      "png": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__positive__ap_3.png",
+      "pdf": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__positive__ap_3.pdf",
+      "csv": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__positive__ap_3.csv",
+      "manifest.json": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__positive__ap_3.manifest.json",
+      "caption.txt": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__positive__ap_3.caption.txt"
+    },
+    {
+      "png": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__positive__recall_3.png",
+      "pdf": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__positive__recall_3.pdf",
+      "csv": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__positive__recall_3.csv",
+      "manifest.json": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__positive__recall_3.manifest.json",
+      "caption.txt": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__positive__recall_3.caption.txt"
+    },
+    {
+      "png": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__pure_dyad__fp_3.png",
+      "pdf": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__pure_dyad__fp_3.pdf",
+      "csv": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__pure_dyad__fp_3.csv",
+      "manifest.json": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__pure_dyad__fp_3.manifest.json",
+      "caption.txt": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n50__pure_dyad__fp_3.caption.txt"
+    },
+    {
+      "png": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__positive__f1_3.png",
+      "pdf": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__positive__f1_3.pdf",
+      "csv": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__positive__f1_3.csv",
+      "manifest.json": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__positive__f1_3.manifest.json",
+      "caption.txt": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__positive__f1_3.caption.txt"
+    },
+    {
+      "png": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__positive__ap_3.png",
+      "pdf": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__positive__ap_3.pdf",
+      "csv": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__positive__ap_3.csv",
+      "manifest.json": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__positive__ap_3.manifest.json",
+      "caption.txt": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__positive__ap_3.caption.txt"
+    },
+    {
+      "png": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__positive__recall_3.png",
+      "pdf": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__positive__recall_3.pdf",
+      "csv": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__positive__recall_3.csv",
+      "manifest.json": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__positive__recall_3.manifest.json",
+      "caption.txt": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__positive__recall_3.caption.txt"
+    },
+    {
+      "png": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__pure_dyad__fp_3.png",
+      "pdf": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__pure_dyad__fp_3.pdf",
+      "csv": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__pure_dyad__fp_3.csv",
+      "manifest.json": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__pure_dyad__fp_3.manifest.json",
+      "caption.txt": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100__pure_dyad__fp_3.caption.txt"
+    },
+    {
+      "png": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__reliability.png",
+      "pdf": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__reliability.pdf",
+      "csv": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__reliability.csv",
+      "manifest.json": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__reliability.manifest.json",
+      "caption.txt": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__reliability.caption.txt"
+    },
+    {
+      "png": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__risk_coverage.png",
+      "pdf": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__risk_coverage.pdf",
+      "csv": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__risk_coverage.csv",
+      "manifest.json": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__risk_coverage.manifest.json",
+      "caption.txt": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__full__risk_coverage.caption.txt"
+    },
+    {
+      "png": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__reliability.png",
+      "pdf": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__reliability.pdf",
+      "csv": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__reliability.csv",
+      "manifest.json": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__reliability.manifest.json",
+      "caption.txt": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__reliability.caption.txt"
+    },
+    {
+      "png": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__risk_coverage.png",
+      "pdf": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__risk_coverage.pdf",
+      "csv": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__risk_coverage.csv",
+      "manifest.json": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__risk_coverage.manifest.json",
+      "caption.txt": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_uniform__feasible__risk_coverage.caption.txt"
+    },
+    {
+      "png": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__reliability.png",
+      "pdf": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__reliability.pdf",
+      "csv": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__reliability.csv",
+      "manifest.json": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__reliability.manifest.json",
+      "caption.txt": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__reliability.caption.txt"
+    },
+    {
+      "png": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__risk_coverage.png",
+      "pdf": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__risk_coverage.pdf",
+      "csv": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__risk_coverage.csv",
+      "manifest.json": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__risk_coverage.manifest.json",
+      "caption.txt": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__full__risk_coverage.caption.txt"
+    },
+    {
+      "png": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__reliability.png",
+      "pdf": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__reliability.pdf",
+      "csv": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__reliability.csv",
+      "manifest.json": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__reliability.manifest.json",
+      "caption.txt": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__reliability.caption.txt"
+    },
+    {
+      "png": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__risk_coverage.png",
+      "pdf": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__risk_coverage.pdf",
+      "csv": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__risk_coverage.csv",
+      "manifest.json": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__risk_coverage.manifest.json",
+      "caption.txt": "/private/tmp/ihr-development.riUloO/reports/e3_figures/n100_sigma1p5_positive__oracle_heterogeneous__feasible__risk_coverage.caption.txt"
+    }
+  ],
+  "calibration_populations": [
+    {
+      "method": "oracle_uniform",
+      "universe": "full",
+      "included_networks": 10,
+      "sampling_warning_networks": 8,
+      "explicit_candidates": 3480,
+      "implicit_negatives": 1613520,
+      "total_candidates": 1617000,
+      "positives": 304,
+      "ece": 0.00015177690676840768,
+      "no_candidate_bootstrap": true
+    },
+    {
+      "method": "oracle_uniform",
+      "universe": "feasible",
+      "included_networks": 10,
+      "sampling_warning_networks": 8,
+      "explicit_candidates": 3480,
+      "implicit_negatives": 0,
+      "total_candidates": 3480,
+      "positives": 304,
+      "ece": 0.10803993716968455,
+      "no_candidate_bootstrap": true
+    },
+    {
+      "method": "oracle_heterogeneous",
+      "universe": "full",
+      "included_networks": 10,
+      "sampling_warning_networks": 1,
+      "explicit_candidates": 3480,
+      "implicit_negatives": 1613520,
+      "total_candidates": 1617000,
+      "positives": 304,
+      "ece": 5.723025782607616e-07,
+      "no_candidate_bootstrap": true
+    },
+    {
+      "method": "oracle_heterogeneous",
+      "universe": "feasible",
+      "included_networks": 10,
+      "sampling_warning_networks": 1,
+      "explicit_candidates": 3480,
+      "implicit_negatives": 0,
+      "total_candidates": 3480,
+      "positives": 304,
+      "ece": 0.0019896111434521547,
+      "no_candidate_bootstrap": true
+    }
+  ]
+}

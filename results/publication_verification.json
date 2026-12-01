@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "archive_count": 11,
+  "archived_files_content_verified": 54803,
+  "total_archive_bytes": 325029310,
+  "max_archive_bytes": 77418318,
+  "all_archives_below_github_100MiB": true,
+  "full_archive_content_verification": "restore_results.py --verify-only: passed",
+  "restore_fixture": {
+    "prepared_input_files_restored": 26,
+    "restore_passed": true,
+    "second_restore_preserves_existing": true,
+    "different_existing_file_refused": true,
+    "conflicting_file_unchanged": true
+  },
+  "external_caches_and_original_raw_downloads_included": false
+}

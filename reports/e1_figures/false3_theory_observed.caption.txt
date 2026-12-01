@@ -1,0 +1,1 @@
+Dashed lines: finite-size theoretical expectation. Points: network means with 95% percentile bootstrap CI (2000 resamples, seed 0); n_networks is in the source table. Multiple algorithm seeds within a graph are averaged first. Missing values remain gaps.

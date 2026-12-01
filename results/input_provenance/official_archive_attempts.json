@@ -1,0 +1,30 @@
+{
+  "recorded_at_utc": "2026-12-01T20:57:47.344148+00:00",
+  "provenance": "actual initial curl attempts recorded in this task before using the author mirror",
+  "attempts": [
+    {
+      "dataset": "contact-primary-school",
+      "url": "https://drive.google.com/uc?export=download&id=1sBHSEIyvVKavAho524Ro4cKL66W6rn-t",
+      "curl_exit_code": 28,
+      "status": "connection_failed",
+      "stderr": "Failed to connect to drive.google.com port 443 after 75321 ms: Couldn't connect to server",
+      "fallback": "original_author_pinned_git_repository_mirror"
+    },
+    {
+      "dataset": "contact-high-school",
+      "url": "https://drive.google.com/uc?export=download&id=1VA2P62awVYgluOIh1W4NZQQgkQCBk-Eu",
+      "curl_exit_code": 28,
+      "status": "connection_failed",
+      "stderr": "Failed to connect to drive.google.com port 443 after 75298 ms: Couldn't connect to server",
+      "fallback": "original_author_pinned_git_repository_mirror"
+    },
+    {
+      "dataset": "email-Eu",
+      "url": "https://drive.google.com/uc?export=download&id=1amLeVudLBDRglCXKlieg6HHE-vu81EVF",
+      "curl_exit_code": 28,
+      "status": "connection_failed",
+      "stderr": "Failed to connect to drive.google.com port 443 after 75371 ms: Couldn't connect to server",
+      "fallback": "original_author_pinned_git_repository_mirror"
+    }
+  ]
+}

@@ -1,0 +1,3605 @@
+{
+  "kind": "development_performance_fixture_not_research_result",
+  "seed": 20261203,
+  "n": 100,
+  "observed_pairs": 350,
+  "configuration": {
+    "exact_limit": 14,
+    "chains": 4,
+    "burn_in": 500,
+    "samples": 1000,
+    "max_candidates": 100000,
+    "time_limit": 120
+  },
+  "runs": [
+    {
+      "name": "python",
+      "wall_seconds": 6.587232717007282,
+      "diagnostics": {
+        "status": "complete",
+        "inference_kind": "component_exact_gibbs",
+        "candidate_count": 231,
+        "candidate_truncated": false,
+        "candidate_universe": "all_observed_cliques",
+        "components": [
+          {
+            "kind": "exact",
+            "candidates": 3,
+            "states": 8,
+            "status": "complete"
+          },
+          {
+            "kind": "gibbs",
+            "candidates": 212,
+            "status": "complete",
+            "retained_draws": 4000,
+            "requested_retained_draws": 4000,
+            "declared_draws_completed": true,
+            "chain_draws": [
+              1000,
+              1000,
+              1000,
+              1000
+            ],
+            "chain_seeds": [
+              3291965540381122938,
+              7950526782799303413,
+              1837539475953763580,
+              1951939881147093564
+            ],
+            "chain_rng": "independent_seeded_numpy_Generator_streams",
+            "burn_in": 500,
+            "thin": 1,
+            "completed_sweeps": 6000,
+            "map_status": "best_visited_plus_empty_and_initial_states_approximation",
+            "map_initial_states_evaluated": true,
+            "map_empty_state_evaluated": true,
+            "sampling_diagnostics": {
+              "status": "computed",
+              "rhat": 1.0016000948966683,
+              "ess": 2917.140234840723,
+              "quantities": [
+                {
+                  "rhat": 0.9994695159615096,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9998864183963233,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9994030068283773,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9998601496693373,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0016000948966683,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9998571326516033,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9997873748284682,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9998571326516033,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9999494089063273,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0013959897719042,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9994695159615096,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0001439930718856,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9997355909839095,
+                  "ess": 3370.5000795171054,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0005350839987464,
+                  "ess": 3600.0527888804572,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9999883081350746,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.000559665769524,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0008929824448018,
+                  "ess": 2917.140234840723,
+                  "status": "defined"
+                }
+              ],
+              "warnings": [],
+              "convergence_assessment": "no_engineering_warning",
+              "definition": "rank-normalized folded split R-hat; initial-positive monotone paired autocorrelation ESS",
+              "mixing_guaranteed": false
+            },
+            "mixing_guaranteed": false,
+            "backend": "python",
+            "numba_version": null,
+            "backend_fallback_reason": null,
+            "rng_generation_seconds": 0.08556126248731744,
+            "kernel_seconds_including_initial_JIT": 6.430241163281607,
+            "wall_seconds": 6.564538004997303,
+            "ess_per_second": 444.37860404190343,
+            "small_component_state_probabilities": null
+          },
+          {
+            "kind": "exact",
+            "candidates": 4,
+            "states": 16,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 2,
+            "states": 4,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          }
+        ],
+        "max_component": 212,
+        "exact_candidate_fraction": 0.08225108225108226,
+        "wall_seconds": 6.58130191800592,
+        "fixed_parameters": true,
+        "noise": {
+          "sensitivity": 1.0,
+          "false_positive": 0.0
+        },
+        "noise_support": "hard_noiseless_projection",
+        "evidence_scope": "complete_model",
+        "decision_objectives": {
+          "marginal_edges": "unconstrained_Hamming_Bayes_at_0.5",
+          "feasible_edges": "marginalized_higher_MAP_then_conditional_dyad_modes",
+          "joint_map_edges": "joint_D_Z_MAP"
+        },
+        "map_status": "best_visited_approximation",
+        "mixing_guaranteed": false,
+        "posterior_exact_for_complete_model": false,
+        "posterior_condition": "complete candidate support",
+        "restricted_log_joint_mass_G_and_omitted_zero": null,
+        "sampling_quality": "no_engineering_warning",
+        "quality_warnings": [],
+        "finite_time_mixing_guaranteed": false,
+        "candidate_space_restricted": false,
+        "candidate_recall": null,
+        "candidate_recall_status": "requires_truth_in_evaluation_only",
+        "candidate_count_by_size": {
+          "3": 231
+        },
+        "candidate_cache_hit": false,
+        "coverage_objective_submodularity_claimed": true,
+        "candidate_enumeration_seconds": 0.001681597001152113,
+        "terms_setup_seconds": 0.007823371008271351,
+        "inference_seconds": 6.568021529004909,
+        "decisions_seconds": 0.003411584999412298,
+        "minimum_tracked_ess": 2917.140234840723,
+        "ess_per_second": 444.1429160910022,
+        "ess_per_second_definition": "minimum defined tracked ESS across Gibbs components divided by total component-inference wall seconds",
+        "declared_draws_completed": true,
+        "gibbs_backends": [
+          "python"
+        ]
+      }
+    },
+    {
+      "name": "numba_cold",
+      "wall_seconds": 1.8529235720052384,
+      "diagnostics": {
+        "status": "complete",
+        "inference_kind": "component_exact_gibbs",
+        "candidate_count": 231,
+        "candidate_truncated": false,
+        "candidate_universe": "all_observed_cliques",
+        "components": [
+          {
+            "kind": "exact",
+            "candidates": 3,
+            "states": 8,
+            "status": "complete"
+          },
+          {
+            "kind": "gibbs",
+            "candidates": 212,
+            "status": "complete",
+            "retained_draws": 4000,
+            "requested_retained_draws": 4000,
+            "declared_draws_completed": true,
+            "chain_draws": [
+              1000,
+              1000,
+              1000,
+              1000
+            ],
+            "chain_seeds": [
+              3291965540381122938,
+              7950526782799303413,
+              1837539475953763580,
+              1951939881147093564
+            ],
+            "chain_rng": "independent_seeded_numpy_Generator_streams",
+            "burn_in": 500,
+            "thin": 1,
+            "completed_sweeps": 6000,
+            "map_status": "best_visited_plus_empty_and_initial_states_approximation",
+            "map_initial_states_evaluated": true,
+            "map_empty_state_evaluated": true,
+            "sampling_diagnostics": {
+              "status": "computed",
+              "rhat": 1.0016000948966683,
+              "ess": 2917.140234840723,
+              "quantities": [
+                {
+                  "rhat": 0.9994695159615096,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9998864183963233,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9994030068283773,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9998601496693373,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0016000948966683,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9998571326516033,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9997873748284682,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9998571326516033,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9999494089063273,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0013959897719042,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9994695159615096,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0001439930718856,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9997355909839095,
+                  "ess": 3370.5000795171054,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0005350839987464,
+                  "ess": 3600.0527888804572,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9999883081350746,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.000559665769524,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0008929824448018,
+                  "ess": 2917.140234840723,
+                  "status": "defined"
+                }
+              ],
+              "warnings": [],
+              "convergence_assessment": "no_engineering_warning",
+              "definition": "rank-normalized folded split R-hat; initial-positive monotone paired autocorrelation ESS",
+              "mixing_guaranteed": false
+            },
+            "mixing_guaranteed": false,
+            "backend": "numba",
+            "numba_version": "0.59.0",
+            "backend_fallback_reason": null,
+            "rng_generation_seconds": 0.04229936889896635,
+            "kernel_seconds_including_initial_JIT": 1.4814078969502589,
+            "wall_seconds": 1.8335488790035015,
+            "ess_per_second": 1590.9803486810413,
+            "small_component_state_probabilities": null
+          },
+          {
+            "kind": "exact",
+            "candidates": 4,
+            "states": 16,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 2,
+            "states": 4,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          }
+        ],
+        "max_component": 212,
+        "exact_candidate_fraction": 0.08225108225108226,
+        "wall_seconds": 1.8478923160000704,
+        "fixed_parameters": true,
+        "noise": {
+          "sensitivity": 1.0,
+          "false_positive": 0.0
+        },
+        "noise_support": "hard_noiseless_projection",
+        "evidence_scope": "complete_model",
+        "decision_objectives": {
+          "marginal_edges": "unconstrained_Hamming_Bayes_at_0.5",
+          "feasible_edges": "marginalized_higher_MAP_then_conditional_dyad_modes",
+          "joint_map_edges": "joint_D_Z_MAP"
+        },
+        "map_status": "best_visited_approximation",
+        "mixing_guaranteed": false,
+        "posterior_exact_for_complete_model": false,
+        "posterior_condition": "complete candidate support",
+        "restricted_log_joint_mass_G_and_omitted_zero": null,
+        "sampling_quality": "no_engineering_warning",
+        "quality_warnings": [],
+        "finite_time_mixing_guaranteed": false,
+        "candidate_space_restricted": false,
+        "candidate_recall": null,
+        "candidate_recall_status": "requires_truth_in_evaluation_only",
+        "candidate_count_by_size": {
+          "3": 231
+        },
+        "candidate_cache_hit": false,
+        "coverage_objective_submodularity_claimed": true,
+        "candidate_enumeration_seconds": 0.0014775430026929826,
+        "terms_setup_seconds": 0.006251126003917307,
+        "inference_seconds": 1.8367541650077328,
+        "decisions_seconds": 0.0031221789977280423,
+        "minimum_tracked_ess": 2917.140234840723,
+        "ess_per_second": 1588.2039580557814,
+        "ess_per_second_definition": "minimum defined tracked ESS across Gibbs components divided by total component-inference wall seconds",
+        "declared_draws_completed": true,
+        "gibbs_backends": [
+          "numba"
+        ]
+      }
+    },
+    {
+      "name": "numba_warm",
+      "wall_seconds": 0.11868954398960341,
+      "diagnostics": {
+        "status": "complete",
+        "inference_kind": "component_exact_gibbs",
+        "candidate_count": 231,
+        "candidate_truncated": false,
+        "candidate_universe": "all_observed_cliques",
+        "components": [
+          {
+            "kind": "exact",
+            "candidates": 3,
+            "states": 8,
+            "status": "complete"
+          },
+          {
+            "kind": "gibbs",
+            "candidates": 212,
+            "status": "complete",
+            "retained_draws": 4000,
+            "requested_retained_draws": 4000,
+            "declared_draws_completed": true,
+            "chain_draws": [
+              1000,
+              1000,
+              1000,
+              1000
+            ],
+            "chain_seeds": [
+              3291965540381122938,
+              7950526782799303413,
+              1837539475953763580,
+              1951939881147093564
+            ],
+            "chain_rng": "independent_seeded_numpy_Generator_streams",
+            "burn_in": 500,
+            "thin": 1,
+            "completed_sweeps": 6000,
+            "map_status": "best_visited_plus_empty_and_initial_states_approximation",
+            "map_initial_states_evaluated": true,
+            "map_empty_state_evaluated": true,
+            "sampling_diagnostics": {
+              "status": "computed",
+              "rhat": 1.0016000948966683,
+              "ess": 2917.140234840723,
+              "quantities": [
+                {
+                  "rhat": 0.9994695159615096,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9998864183963233,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9994030068283773,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9998601496693373,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0016000948966683,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9998571326516033,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9997873748284682,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9998571326516033,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9999494089063273,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0013959897719042,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9994695159615096,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0001439930718856,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9997355909839095,
+                  "ess": 3370.5000795171054,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0005350839987464,
+                  "ess": 3600.0527888804572,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 0.9999883081350746,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.000559665769524,
+                  "ess": 4000.0,
+                  "status": "defined"
+                },
+                {
+                  "rhat": 1.0008929824448018,
+                  "ess": 2917.140234840723,
+                  "status": "defined"
+                }
+              ],
+              "warnings": [],
+              "convergence_assessment": "no_engineering_warning",
+              "definition": "rank-normalized folded split R-hat; initial-positive monotone paired autocorrelation ESS",
+              "mixing_guaranteed": false
+            },
+            "mixing_guaranteed": false,
+            "backend": "numba",
+            "numba_version": "0.59.0",
+            "backend_fallback_reason": null,
+            "rng_generation_seconds": 0.0422917730465997,
+            "kernel_seconds_including_initial_JIT": 0.03614656001445837,
+            "wall_seconds": 0.09893866800121032,
+            "ess_per_second": 29484.32896635558,
+            "small_component_state_probabilities": null
+          },
+          {
+            "kind": "exact",
+            "candidates": 4,
+            "states": 16,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 2,
+            "states": 4,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          },
+          {
+            "kind": "exact",
+            "candidates": 1,
+            "states": 2,
+            "status": "complete"
+          }
+        ],
+        "max_component": 212,
+        "exact_candidate_fraction": 0.08225108225108226,
+        "wall_seconds": 0.11336612299783155,
+        "fixed_parameters": true,
+        "noise": {
+          "sensitivity": 1.0,
+          "false_positive": 0.0
+        },
+        "noise_support": "hard_noiseless_projection",
+        "evidence_scope": "complete_model",
+        "decision_objectives": {
+          "marginal_edges": "unconstrained_Hamming_Bayes_at_0.5",
+          "feasible_edges": "marginalized_higher_MAP_then_conditional_dyad_modes",
+          "joint_map_edges": "joint_D_Z_MAP"
+        },
+        "map_status": "best_visited_approximation",
+        "mixing_guaranteed": false,
+        "posterior_exact_for_complete_model": false,
+        "posterior_condition": "complete candidate support",
+        "restricted_log_joint_mass_G_and_omitted_zero": null,
+        "sampling_quality": "no_engineering_warning",
+        "quality_warnings": [],
+        "finite_time_mixing_guaranteed": false,
+        "candidate_space_restricted": false,
+        "candidate_recall": null,
+        "candidate_recall_status": "requires_truth_in_evaluation_only",
+        "candidate_count_by_size": {
+          "3": 231
+        },
+        "candidate_cache_hit": false,
+        "coverage_objective_submodularity_claimed": true,
+        "candidate_enumeration_seconds": 0.0014294129941845313,
+        "terms_setup_seconds": 0.006281709007453173,
+        "inference_seconds": 0.10195594599645119,
+        "decisions_seconds": 0.003417995001655072,
+        "minimum_tracked_ess": 2917.140234840723,
+        "ess_per_second": 28611.771548294604,
+        "ess_per_second_definition": "minimum defined tracked ESS across Gibbs components divided by total component-inference wall seconds",
+        "declared_draws_completed": true,
+        "gibbs_backends": [
+          "numba"
+        ]
+      }
+    }
+  ],
+  "backend_probabilities_identical": true,
+  "backend_coverage_identical": true,
+  "fit": {
+    "wall_seconds": 4.012492421999923,
+    "configuration": {
+      "time_limit": 180,
+      "outer_iterations": 20,
+      "initializations": [
+        "no_high",
+        "greedy",
+        "prior"
+      ],
+      "inference": {
+        "exact_limit": 14,
+        "chains": 4,
+        "burn_in": 500,
+        "samples": 1000,
+        "max_candidates": 100000,
+        "time_limit": 120,
+        "gibbs_backend": "numba"
+      },
+      "inner_inference": {
+        "chains": 4,
+        "burn_in": 100,
+        "samples": 200
+      },
+      "final_inference": {
+        "chains": 4,
+        "burn_in": 500,
+        "samples": 1000
+      }
+    },
+    "diagnostics": {
+      "status": "max_iterations",
+      "converged": false,
+      "model": "degree",
+      "inference": "regularized_empirical_Bayes_MCEM",
+      "parameter_uncertainty_integrated": false,
+      "learn_pi": false,
+      "pi_initial": {
+        "3": 0.00020614306328592042
+      },
+      "pi_prior_shapes": {
+        "3": [
+          0.9999999999999999,
+          4850.0
+        ]
+      },
+      "pi_denominator": "full binomial(n,k) universe",
+      "initialization_selection": "best_state_joint_density_proxy_not_evidence",
+      "selected_initialization": "no_high",
+      "initializations_requested": [
+        "no_high",
+        "greedy",
+        "prior"
+      ],
+      "initializations_completed": 3,
+      "runs": [
+        {
+          "initialization": "no_high",
+          "status": "max_iterations",
+          "iterations": 20,
+          "trace": [
+            {
+              "iteration": 0,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1088.3181357522578,
+              "background_penalty": 29.939479498399262,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 21,
+                "q": -1064.6117993476305,
+                "gradient_norm": 0.00020161705943119455,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                }
+              }
+            },
+            {
+              "iteration": 1,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1067.4957781267613,
+              "background_penalty": 33.80115258172523,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 21,
+                "q": -931.2715767105748,
+                "gradient_norm": 0.00015990439384431186,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 11.000341092778854
+              },
+              "relative_parameter_change": 0.21130906938569285
+            },
+            {
+              "iteration": 2,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1060.7778789113686,
+              "background_penalty": 37.51473292522437,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 19,
+                "q": -864.0759876320086,
+                "gradient_norm": 0.00022734969954270483,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 3.910463860989921
+              },
+              "relative_parameter_change": 0.13492072967986526
+            },
+            {
+              "iteration": 3,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1058.1954907699135,
+              "background_penalty": 39.335524061462195,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 17,
+                "q": -831.9978909411493,
+                "gradient_norm": 0.0002533901208739496,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 1.1129309159143759
+              },
+              "relative_parameter_change": 0.07142584673504629
+            },
+            {
+              "iteration": 4,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1057.1015468475573,
+              "background_penalty": 40.28876035735698,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 31,
+                "q": -814.9275592571639,
+                "gradient_norm": 0.00027223562383583207,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.43917446741556887
+              },
+              "relative_parameter_change": 0.04724845893082684
+            },
+            {
+              "iteration": 5,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1056.4929205957012,
+              "background_penalty": 40.85698298171212,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 22,
+                "q": -806.3201769829358,
+                "gradient_norm": 0.0003080753928048237,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.16959235168030773
+              },
+              "relative_parameter_change": 0.031362856892587096
+            },
+            {
+              "iteration": 6,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.6585371515605,
+              "background_penalty": 41.13544229398606,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 22,
+                "q": -801.2624482078392,
+                "gradient_norm": 0.0004262571337191787,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.052911666431555204
+              },
+              "relative_parameter_change": 0.017012020731539623
+            },
+            {
+              "iteration": 7,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.516880698273,
+              "background_penalty": 41.35976486632052,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 13,
+                "q": -797.737291768371,
+                "gradient_norm": 0.0009232352703166312,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.032634789333656045
+              },
+              "relative_parameter_change": 0.01334690635337368
+            },
+            {
+              "iteration": 8,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.5339974741717,
+              "background_penalty": 41.498170405221565,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 13,
+                "q": -796.0307436182316,
+                "gradient_norm": 0.00016597144822390886,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.015011058218306061
+              },
+              "relative_parameter_change": 0.008751406535313474
+            },
+            {
+              "iteration": 9,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.464675806781,
+              "background_penalty": 41.54364489660217,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -795.2465209539913,
+                "gradient_norm": 0.00019965865788959682,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.006307627755973044
+              },
+              "relative_parameter_change": 0.005385526324286527
+            },
+            {
+              "iteration": 10,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.82054663426,
+              "background_penalty": 41.56703449266655,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -795.8748742484859,
+                "gradient_norm": 0.0010233358371765464,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.00807907258956675
+              },
+              "relative_parameter_change": 0.00538968912421286
+            },
+            {
+              "iteration": 11,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.5321398082303,
+              "background_penalty": 41.5724313540918,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -795.1943045225983,
+                "gradient_norm": 7.369047089340144e-05,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.005601010679356477
+              },
+              "relative_parameter_change": 0.004821594043450309
+            },
+            {
+              "iteration": 12,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.9183683390042,
+              "background_penalty": 41.58169649031592,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -794.8616740170611,
+                "gradient_norm": 0.00013829658146167234,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.005895084146345653
+              },
+              "relative_parameter_change": 0.005057207078203192
+            },
+            {
+              "iteration": 13,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.8707219458606,
+              "background_penalty": 41.55649158177029,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 11,
+                "q": -794.9743679206596,
+                "gradient_norm": 0.00046640379303293375,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.007757559695960481
+              },
+              "relative_parameter_change": 0.005442912383982776
+            },
+            {
+              "iteration": 14,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1056.1881985610912,
+              "background_penalty": 41.4912962404373,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -795.7945136031732,
+                "gradient_norm": 0.0008330201310769299,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.01085986052203225
+              },
+              "relative_parameter_change": 0.00738408488090958
+            },
+            {
+              "iteration": 15,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.5763781397527,
+              "background_penalty": 41.55808857370859,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 13,
+                "q": -795.3559388456595,
+                "gradient_norm": 0.0006883490040405727,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.006759003077831949
+              },
+              "relative_parameter_change": 0.005956844463343148
+            },
+            {
+              "iteration": 16,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.6714875395076,
+              "background_penalty": 41.53622491252109,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -794.500612606308,
+                "gradient_norm": 0.00017667024440288367,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.008619379506512814
+              },
+              "relative_parameter_change": 0.006152873100570829
+            },
+            {
+              "iteration": 17,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.996550377952,
+              "background_penalty": 41.50005534606708,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -794.7175002999741,
+                "gradient_norm": 0.00014705635157022807,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.008426444817928314
+              },
+              "relative_parameter_change": 0.005936441985645036
+            },
+            {
+              "iteration": 18,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.8231862651105,
+              "background_penalty": 41.541015575983636,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 17,
+                "q": -796.0323253843442,
+                "gradient_norm": 0.00025615944787436606,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.011921944221739977
+              },
+              "relative_parameter_change": 0.006840606206338962
+            },
+            {
+              "iteration": 19,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.7156503942476,
+              "background_penalty": 41.486510140500485,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -795.0435588813175,
+                "gradient_norm": 0.00010155594637772808,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.009738458214542334
+              },
+              "relative_parameter_change": 0.006276967965671997
+            },
+            {
+              "iteration": 20,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.5389314089643,
+              "background_penalty": 41.57237818895685,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 21,
+                "q": -794.8294428120334,
+                "gradient_norm": 0.00017968390945322142,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.0070585223629677785
+              },
+              "relative_parameter_change": 0.005777756981855343
+            }
+          ],
+          "converged": false
+        },
+        {
+          "initialization": "greedy",
+          "status": "max_iterations",
+          "iterations": 20,
+          "trace": [
+            {
+              "iteration": 0,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1224.3662628753714,
+              "background_penalty": 11.232850150221706,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 11,
+                "q": -312.128771581127,
+                "gradient_norm": 3.2868877719878316e-05,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                }
+              }
+            },
+            {
+              "iteration": 1,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1170.1166380028615,
+              "background_penalty": 17.219421729963525,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 21,
+                "q": -502.264187099426,
+                "gradient_norm": 9.282333452200053e-05,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 37.08478649192085
+              },
+              "relative_parameter_change": 0.47088755129678106
+            },
+            {
+              "iteration": 2,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1096.8303730309792,
+              "background_penalty": 28.494395185650667,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 27,
+                "q": -635.1007816118946,
+                "gradient_norm": 0.0001555158314337154,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 28.91903948042227
+              },
+              "relative_parameter_change": 0.3363555704732171
+            },
+            {
+              "iteration": 3,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1063.8348796072924,
+              "background_penalty": 37.88981172399012,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 20,
+                "q": -723.7885437585524,
+                "gradient_norm": 9.532766098352451e-05,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 15.62167616590682
+              },
+              "relative_parameter_change": 0.1944718011287273
+            },
+            {
+              "iteration": 4,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1057.5795547291334,
+              "background_penalty": 41.10807034640353,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 19,
+                "q": -764.0467173378006,
+                "gradient_norm": 0.0001676537129510629,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 2.953562174784338
+              },
+              "relative_parameter_change": 0.08153323186124771
+            },
+            {
+              "iteration": 5,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1056.8395196648196,
+              "background_penalty": 41.59100044979651,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 27,
+                "q": -779.0830053909784,
+                "gradient_norm": 0.0003071209504771965,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.3764480962184962
+              },
+              "relative_parameter_change": 0.03337944989287469
+            },
+            {
+              "iteration": 6,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1056.0488543444774,
+              "background_penalty": 41.70941740575027,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 26,
+                "q": -785.0627578364257,
+                "gradient_norm": 0.00016709346791916855,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.0929476000219438
+              },
+              "relative_parameter_change": 0.018749201050740825
+            },
+            {
+              "iteration": 7,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.9487028205726,
+              "background_penalty": 41.64275623267521,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 23,
+                "q": -789.5008574125175,
+                "gradient_norm": 0.0005191245336237084,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.03708424681451561
+              },
+              "relative_parameter_change": 0.01166775006739071
+            },
+            {
+              "iteration": 8,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.8048524344758,
+              "background_penalty": 41.64202782292068,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -790.5571893057268,
+                "gradient_norm": 0.0015747320015097597,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.015111581458199908
+              },
+              "relative_parameter_change": 0.007979312267023392
+            },
+            {
+              "iteration": 9,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.7715025210873,
+              "background_penalty": 41.624292031522565,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 19,
+                "q": -790.7550018130264,
+                "gradient_norm": 0.00019915079508968698,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.012568939391940148
+              },
+              "relative_parameter_change": 0.00769399693466825
+            },
+            {
+              "iteration": 10,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.574168715735,
+              "background_penalty": 41.58297636024833,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 21,
+                "q": -793.1357747447196,
+                "gradient_norm": 0.0003188423618765945,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.013625858877048813
+              },
+              "relative_parameter_change": 0.007388396834668273
+            },
+            {
+              "iteration": 11,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.566127542014,
+              "background_penalty": 41.577733308460644,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -794.1383954872477,
+                "gradient_norm": 0.00036108696409670226,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.009467687479514098
+              },
+              "relative_parameter_change": 0.006076937142677558
+            },
+            {
+              "iteration": 12,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.6061919693998,
+              "background_penalty": 41.62715715366455,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 15,
+                "q": -793.7830612740895,
+                "gradient_norm": 0.00022050229352445382,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.008564543344391495
+              },
+              "relative_parameter_change": 0.006397516376720656
+            },
+            {
+              "iteration": 13,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.647729459563,
+              "background_penalty": 41.544092344966174,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -794.2779266114259,
+                "gradient_norm": 0.00020002836778036773,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.008968211091996636
+              },
+              "relative_parameter_change": 0.006443881382959901
+            },
+            {
+              "iteration": 14,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.6276383552251,
+              "background_penalty": 41.58775842056233,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -794.8353311427942,
+                "gradient_norm": 0.0006201213266957492,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.007599743792184199
+              },
+              "relative_parameter_change": 0.005938381896259964
+            },
+            {
+              "iteration": 15,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.5278731762867,
+              "background_penalty": 41.57888906979726,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -794.832062253965,
+                "gradient_norm": 9.078101759682344e-05,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.00948324829255398
+              },
+              "relative_parameter_change": 0.00673518559153655
+            },
+            {
+              "iteration": 16,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.7094342430153,
+              "background_penalty": 41.4805172198381,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -794.8474501278434,
+                "gradient_norm": 0.00013758102163852147,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.0057234482898138594
+              },
+              "relative_parameter_change": 0.004819173278612354
+            },
+            {
+              "iteration": 17,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.9639045997362,
+              "background_penalty": 41.48512670428856,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 13,
+                "q": -794.3808692244324,
+                "gradient_norm": 0.0002266063278709431,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.005963592824514308
+              },
+              "relative_parameter_change": 0.00519862494184053
+            },
+            {
+              "iteration": 18,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.5432872737301,
+              "background_penalty": 41.573078344619006,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 11,
+                "q": -794.1758062432505,
+                "gradient_norm": 0.00019191485503709983,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.006726536044993736
+              },
+              "relative_parameter_change": 0.005629653130819158
+            },
+            {
+              "iteration": 19,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.6528278072306,
+              "background_penalty": 41.59480811800729,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -794.4887969722519,
+                "gradient_norm": 0.0003244837105587384,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.008819775719985046
+              },
+              "relative_parameter_change": 0.006573921976309823
+            },
+            {
+              "iteration": 20,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.5859525446963,
+              "background_penalty": 41.56866965621913,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 11,
+                "q": -795.2694427060674,
+                "gradient_norm": 0.00031786578400866443,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.00614100565701392
+              },
+              "relative_parameter_change": 0.005267379817890911
+            }
+          ],
+          "converged": false
+        },
+        {
+          "initialization": "prior",
+          "status": "max_iterations",
+          "iterations": 20,
+          "trace": [
+            {
+              "iteration": 0,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1087.4717294526222,
+              "background_penalty": 29.881345204612888,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 21,
+                "q": -1059.0537761328872,
+                "gradient_norm": 7.00084847737713e-05,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                }
+              }
+            },
+            {
+              "iteration": 1,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1068.1923366935675,
+              "background_penalty": 34.002688299167964,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 21,
+                "q": -928.6767698264013,
+                "gradient_norm": 0.00020881679753482728,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 10.836157804682557
+              },
+              "relative_parameter_change": 0.21327640058984101
+            },
+            {
+              "iteration": 2,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1062.1517982144671,
+              "background_penalty": 37.50025881270334,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 19,
+                "q": -862.806629060141,
+                "gradient_norm": 0.00014555776232498638,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 3.860130885458034
+              },
+              "relative_parameter_change": 0.1332878851704521
+            },
+            {
+              "iteration": 3,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1058.3049244640197,
+              "background_penalty": 39.342677116558704,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 15,
+                "q": -830.3846588180809,
+                "gradient_norm": 0.0007088403264147771,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 1.1646628973028328
+              },
+              "relative_parameter_change": 0.07372234267667964
+            },
+            {
+              "iteration": 4,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1056.6253216168939,
+              "background_penalty": 40.26961090239529,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 29,
+                "q": -815.7505895238726,
+                "gradient_norm": 0.0001753324352131252,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.3778401738964021
+              },
+              "relative_parameter_change": 0.044567056467657906
+            },
+            {
+              "iteration": 5,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1056.028091976658,
+              "background_penalty": 40.807518663497795,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 24,
+                "q": -806.638574730081,
+                "gradient_norm": 0.000432825317408409,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.15363348583741754
+              },
+              "relative_parameter_change": 0.02898964769572041
+            },
+            {
+              "iteration": 6,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1056.0374151279448,
+              "background_penalty": 41.10465224416883,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 20,
+                "q": -801.6720181253606,
+                "gradient_norm": 0.00013076456844769355,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.04981950830836013
+              },
+              "relative_parameter_change": 0.01630318834566234
+            },
+            {
+              "iteration": 7,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.7064630876023,
+              "background_penalty": 41.333228732008756,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 13,
+                "q": -797.9874853752519,
+                "gradient_norm": 0.0009334389110971222,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.039128777463020015
+              },
+              "relative_parameter_change": 0.0146121828921146
+            },
+            {
+              "iteration": 8,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.540117321087,
+              "background_penalty": 41.51794420915785,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 13,
+                "q": -797.1646792481736,
+                "gradient_norm": 0.0003940049163239811,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.021504355334741376
+              },
+              "relative_parameter_change": 0.011760778210278395
+            },
+            {
+              "iteration": 9,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.5325269333766,
+              "background_penalty": 41.53514829744576,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 11,
+                "q": -796.0829135979512,
+                "gradient_norm": 0.00033258122405428796,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.007847374325024248
+              },
+              "relative_parameter_change": 0.00565541154705332
+            },
+            {
+              "iteration": 10,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.705142164766,
+              "background_penalty": 41.46854507749653,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 13,
+                "q": -795.6869022279583,
+                "gradient_norm": 0.0004908293828590234,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.012886772048659623
+              },
+              "relative_parameter_change": 0.00760893296010699
+            },
+            {
+              "iteration": 11,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.8111059722164,
+              "background_penalty": 41.51589120851835,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 13,
+                "q": -795.617078626732,
+                "gradient_norm": 0.0006882388481019334,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.010919642409703556
+              },
+              "relative_parameter_change": 0.006700737431747045
+            },
+            {
+              "iteration": 12,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.7804006853528,
+              "background_penalty": 41.531997486786764,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 13,
+                "q": -795.9035217651534,
+                "gradient_norm": 0.000522975664507329,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.006276221893131151
+              },
+              "relative_parameter_change": 0.00520500780632274
+            },
+            {
+              "iteration": 13,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.519281118662,
+              "background_penalty": 41.57841837689738,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -794.8504879351763,
+                "gradient_norm": 0.00012275961021033973,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.00836199340812982
+              },
+              "relative_parameter_change": 0.006318790567218727
+            },
+            {
+              "iteration": 14,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.5888307659886,
+              "background_penalty": 41.52681395661258,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 13,
+                "q": -794.8639217602667,
+                "gradient_norm": 0.00020898554749230843,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.006759949246088581
+              },
+              "relative_parameter_change": 0.00552920684324195
+            },
+            {
+              "iteration": 15,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.9569134804824,
+              "background_penalty": 41.54598966676986,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -795.0078452643888,
+                "gradient_norm": 0.00015953282413804315,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.0049917181431737845
+              },
+              "relative_parameter_change": 0.00451536172439666
+            },
+            {
+              "iteration": 16,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.666866618737,
+              "background_penalty": 41.5460699803656,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -795.3988101201784,
+                "gradient_norm": 0.00046310698815891355,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.006887465743830035
+              },
+              "relative_parameter_change": 0.005949960403579866
+            },
+            {
+              "iteration": 17,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.5614457724237,
+              "background_penalty": 41.480368420863215,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 13,
+                "q": -795.1558551454419,
+                "gradient_norm": 0.00021278273662848576,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.00620639997168837
+              },
+              "relative_parameter_change": 0.005224293882567003
+            },
+            {
+              "iteration": 18,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.6575193696074,
+              "background_penalty": 41.55372627897317,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 13,
+                "q": -794.3634093599286,
+                "gradient_norm": 0.00048781858185710487,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.00772432021858549
+              },
+              "relative_parameter_change": 0.005830159528278021
+            },
+            {
+              "iteration": 19,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.6813099766334,
+              "background_penalty": 41.49114705447775,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 12,
+                "q": -795.520677157678,
+                "gradient_norm": 0.0006789479537845662,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.008700492225671042
+              },
+              "relative_parameter_change": 0.006572491666797886
+            },
+            {
+              "iteration": 20,
+              "log_evidence_plus_prior": null,
+              "best_state_joint_proxy": -1055.7224780852607,
+              "background_penalty": 41.54404142493415,
+              "pi": {
+                "3": 0.00020614306328592042
+              },
+              "inference_status": "complete",
+              "inference_kind": "component_exact_gibbs",
+              "sampling_quality": "no_engineering_warning",
+              "declared_draws_completed": true,
+              "preceding_mstep": {
+                "success": true,
+                "status": 0,
+                "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+                "iterations": 20,
+                "q": -795.1182095397777,
+                "gradient_norm": 9.650575856842145e-05,
+                "all_pairs": 4950,
+                "bounds": {
+                  "intercept": [
+                    -30,
+                    30
+                  ],
+                  "raw_effects": [
+                    -20.0,
+                    20.0
+                  ]
+                },
+                "q_change_same_estep": 0.00494939007182893
+              },
+              "relative_parameter_change": 0.004445292801188566
+            }
+          ],
+          "converged": false
+        }
+      ],
+      "partition": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "partition_kind": "not_applicable",
+      "partition_updated": false,
+      "alpha": -3.5967391122554044,
+      "u": [
+        -0.8500744259059885,
+        -1.0401210629313749,
+        -1.2278612660399177,
+        1.286942551481097,
+        -0.05241680613481115,
+        -0.6022391452919249,
+        -1.1301520338747075,
+        -0.45894799108587814,
+        -0.18171957179152193,
+        -1.2278612660399177,
+        0.18935164623095904,
+        0.030314491223638204,
+        0.8255261216838738,
+        0.9349390527223084,
+        1.9467435894818312,
+        -1.227861266039917,
+        -1.199663844611944,
+        0.8407841215693185,
+        1.3372442397799573,
+        0.008040157824096207,
+        -0.7928410636061255,
+        0.9927910579429133,
+        -1.1863880954074788,
+        -0.8953861772584749,
+        0.5687092530154852,
+        0.20213176171673997,
+        1.3678339165418827,
+        -1.2208070280170824,
+        1.1284842069664567,
+        -1.2039216471891006,
+        -0.21540810644921626,
+        0.038034462831991175,
+        -0.4990725096723367,
+        0.9408791207245395,
+        -1.2222456621175406,
+        -0.8113959323320779,
+        1.7853474894629568,
+        0.2657637134166175,
+        -0.2640230109571278,
+        -1.2278612660399173,
+        0.22033047479929743,
+        -0.1922146070923587,
+        0.6692958464391014,
+        0.936004646213278,
+        -0.4894862391263148,
+        -1.219482415091029,
+        0.20974785732495788,
+        1.5750542899533178,
+        -0.819674241896235,
+        1.7108498847073976,
+        0.24411754607016764,
+        0.6002176783984438,
+        -0.5967448958078156,
+        -1.2278612660399175,
+        -0.6937283154532489,
+        -0.8169149326700703,
+        -1.2278612660399175,
+        -1.2278612660399175,
+        -0.3032540332663677,
+        -1.2278612660399173,
+        -0.5347873467854168,
+        0.4522834583100385,
+        -0.7321453075840857,
+        -0.2154081064492163,
+        -0.03334164890581492,
+        0.8396583874723339,
+        0.8243130465954734,
+        0.19204371595455078,
+        -0.058004969496584936,
+        -0.819674241896235,
+        0.5493876126132388,
+        0.2801747064965528,
+        -0.4591682929974962,
+        1.98407530887036,
+        0.5393674421008559,
+        0.22292136304871263,
+        0.2113922248655672,
+        1.0538058144119586,
+        -0.4762569165292864,
+        -0.8196742418962351,
+        -0.20841992201921816,
+        0.5630637447582328,
+        -0.6662475210942469,
+        0.42125324712771695,
+        0.3536879923428037,
+        -0.8196742418962352,
+        0.9601535139046894,
+        -0.20887594188070358,
+        1.2974854496570782,
+        -0.6984937566110601,
+        0.9907900274815696,
+        2.069176821513195,
+        -0.8196742418962352,
+        -0.37338496018912043,
+        -0.19696137971844432,
+        -0.18896439395457376,
+        -0.0056938118378395365,
+        -0.7584236497190766,
+        2.416825402125105,
+        0.7971503585419618
+      ],
+      "block_coefficients": {},
+      "all_pair_count": 4950,
+      "negative_pairs_included": true,
+      "wall_seconds": 3.994053688002168,
+      "log_evidence_plus_prior": null,
+      "best_state_joint_proxy": -1055.5389314089643,
+      "stopping_rule": {
+        "relative_parameter_tolerance": 0.001,
+        "consecutive_iterations": 3,
+        "is_convergence_proof": false
+      },
+      "mstep_constraints": "center u within each fixed community; K_(0,0)=0; bounded effects; ridge regularization",
+      "mstep_failure_count": 0,
+      "small_n_prior_boundary_policy": "Public expected-degree prior means at 0/1 are regularized to [pi_epsilon,1-pi_epsilon]; actual pi_initial and Beta shapes are recorded",
+      "inner_inference_config": {
+        "exact_limit": 14,
+        "chains": 4,
+        "burn_in": 100,
+        "samples": 200,
+        "max_candidates": 100000,
+        "time_limit": 120,
+        "gibbs_backend": "numba"
+      },
+      "final_inference": {
+        "new_call": true,
+        "reused_inner_draws": false,
+        "parameter_posterior_match": true,
+        "parameter_digest": "92a5680e21a8f07b7d1eaa8e828bbbaab5ce195009378ee5336467c83330a52a",
+        "requested_config": {
+          "exact_limit": 14,
+          "chains": 4,
+          "burn_in": 500,
+          "samples": 1000,
+          "max_candidates": 100000,
+          "time_limit": 120,
+          "gibbs_backend": "numba"
+        },
+        "available_wall_seconds": 176.12706506399263,
+        "reserved_budget_fraction": 0.25,
+        "wall_seconds": 0.12104530700889882,
+        "status": "complete",
+        "sampling_quality": "no_engineering_warning",
+        "inference_kind": "component_exact_gibbs",
+        "declared_draws_completed": true,
+        "candidate_space_restricted": false
+      },
+      "rho_pi_digest": "92a5680e21a8f07b7d1eaa8e828bbbaab5ce195009378ee5336467c83330a52a",
+      "rho_summary": {
+        "count": 4950,
+        "min": 0.002346545699101752,
+        "mean": 0.05342161876586999,
+        "max": 0.7087380812190761,
+        "std": 0.07785941430964996
+      },
+      "initialization_differences": [
+        {
+          "first": "no_high",
+          "second": "greedy",
+          "rho_rmse": 0.0007155469175112235,
+          "pi_max_absolute_difference": 0.0,
+          "inner_higher_probability_mae": 0.0055905554909473874,
+          "first_parameter_digest": "92a5680e21a8f07b7d1eaa8e828bbbaab5ce195009378ee5336467c83330a52a",
+          "second_parameter_digest": "deba7c237cc9bac4ffb306df48f05b79e297e00f5ab9bceea8053e6f9bffc1e8"
+        },
+        {
+          "first": "no_high",
+          "second": "prior",
+          "rho_rmse": 0.0006813400274139128,
+          "pi_max_absolute_difference": 0.0,
+          "inner_higher_probability_mae": 0.0049391138694845045,
+          "first_parameter_digest": "92a5680e21a8f07b7d1eaa8e828bbbaab5ce195009378ee5336467c83330a52a",
+          "second_parameter_digest": "692c46bc2c6f00760b180e8a26649a091924b4d2317b2c5fe02b10168a6b828e"
+        },
+        {
+          "first": "greedy",
+          "second": "prior",
+          "rho_rmse": 0.0003809578686545732,
+          "pi_max_absolute_difference": 0.0,
+          "inner_higher_probability_mae": 0.0046596092120137905,
+          "first_parameter_digest": "deba7c237cc9bac4ffb306df48f05b79e297e00f5ab9bceea8053e6f9bffc1e8",
+          "second_parameter_digest": "692c46bc2c6f00760b180e8a26649a091924b4d2317b2c5fe02b10168a6b828e"
+        }
+      ]
+    },
+    "final_posterior_diagnostics": {
+      "status": "complete",
+      "inference_kind": "component_exact_gibbs",
+      "candidate_count": 231,
+      "candidate_truncated": false,
+      "candidate_universe": "all_observed_cliques",
+      "components": [
+        {
+          "kind": "exact",
+          "candidates": 3,
+          "states": 8,
+          "status": "complete"
+        },
+        {
+          "kind": "gibbs",
+          "candidates": 212,
+          "status": "complete",
+          "retained_draws": 4000,
+          "requested_retained_draws": 4000,
+          "declared_draws_completed": true,
+          "chain_draws": [
+            1000,
+            1000,
+            1000,
+            1000
+          ],
+          "chain_seeds": [
+            3701253423799161226,
+            6708814096246947365,
+            4126089101302982482,
+            7908842733572543839
+          ],
+          "chain_rng": "independent_seeded_numpy_Generator_streams",
+          "burn_in": 500,
+          "thin": 1,
+          "completed_sweeps": 6000,
+          "map_status": "best_visited_plus_empty_and_initial_states_approximation",
+          "map_initial_states_evaluated": true,
+          "map_empty_state_evaluated": true,
+          "sampling_diagnostics": {
+            "status": "computed",
+            "rhat": 1.0013744810714023,
+            "ess": 3352.905541947717,
+            "quantities": [
+              {
+                "rhat": 1.0000866310746794,
+                "ess": 3989.230833866905,
+                "status": "defined"
+              },
+              {
+                "rhat": 0.9995713366953142,
+                "ess": 4000.0,
+                "status": "defined"
+              },
+              {
+                "rhat": 1.0002403111967328,
+                "ess": 3618.47525249185,
+                "status": "defined"
+              },
+              {
+                "rhat": 0.9999690325857931,
+                "ess": 4000.0,
+                "status": "defined"
+              },
+              {
+                "rhat": 1.0008103637774108,
+                "ess": 4000.0,
+                "status": "defined"
+              },
+              {
+                "rhat": 0.9997141451853158,
+                "ess": 3352.905541947717,
+                "status": "defined"
+              },
+              {
+                "rhat": 0.9998745659198319,
+                "ess": 4000.0,
+                "status": "defined"
+              },
+              {
+                "rhat": 1.000590379188971,
+                "ess": 4000.0,
+                "status": "defined"
+              },
+              {
+                "rhat": 0.9994284080699042,
+                "ess": 4000.0,
+                "status": "defined"
+              },
+              {
+                "rhat": 1.0001183989384759,
+                "ess": 4000.0,
+                "status": "defined"
+              },
+              {
+                "rhat": 0.9991220635934248,
+                "ess": 4000.0,
+                "status": "defined"
+              },
+              {
+                "rhat": 0.9997045927523107,
+                "ess": 4000.0,
+                "status": "defined"
+              },
+              {
+                "rhat": 0.9996198035017089,
+                "ess": 4000.0,
+                "status": "defined"
+              },
+              {
+                "rhat": 1.0004893897347942,
+                "ess": 3538.613007222946,
+                "status": "defined"
+              },
+              {
+                "rhat": 0.9997859653153686,
+                "ess": 3832.252444943847,
+                "status": "defined"
+              },
+              {
+                "rhat": 0.9995559655421008,
+                "ess": 4000.0,
+                "status": "defined"
+              },
+              {
+                "rhat": 1.0013744810714023,
+                "ess": 4000.0,
+                "status": "defined"
+              },
+              {
+                "rhat": 1.0008478386521542,
+                "ess": 3506.5371684367383,
+                "status": "defined"
+              }
+            ],
+            "warnings": [],
+            "convergence_assessment": "no_engineering_warning",
+            "definition": "rank-normalized folded split R-hat; initial-positive monotone paired autocorrelation ESS",
+            "mixing_guaranteed": false
+          },
+          "mixing_guaranteed": false,
+          "backend": "numba",
+          "numba_version": "0.59.0",
+          "backend_fallback_reason": null,
+          "rng_generation_seconds": 0.04307665897067636,
+          "kernel_seconds_including_initial_JIT": 0.03510350195574574,
+          "wall_seconds": 0.09970428800443187,
+          "ess_per_second": 33628.498924727086,
+          "small_component_state_probabilities": null
+        },
+        {
+          "kind": "exact",
+          "candidates": 4,
+          "states": 16,
+          "status": "complete"
+        },
+        {
+          "kind": "exact",
+          "candidates": 1,
+          "states": 2,
+          "status": "complete"
+        },
+        {
+          "kind": "exact",
+          "candidates": 1,
+          "states": 2,
+          "status": "complete"
+        },
+        {
+          "kind": "exact",
+          "candidates": 1,
+          "states": 2,
+          "status": "complete"
+        },
+        {
+          "kind": "exact",
+          "candidates": 2,
+          "states": 4,
+          "status": "complete"
+        },
+        {
+          "kind": "exact",
+          "candidates": 1,
+          "states": 2,
+          "status": "complete"
+        },
+        {
+          "kind": "exact",
+          "candidates": 1,
+          "states": 2,
+          "status": "complete"
+        },
+        {
+          "kind": "exact",
+          "candidates": 1,
+          "states": 2,
+          "status": "complete"
+        },
+        {
+          "kind": "exact",
+          "candidates": 1,
+          "states": 2,
+          "status": "complete"
+        },
+        {
+          "kind": "exact",
+          "candidates": 1,
+          "states": 2,
+          "status": "complete"
+        },
+        {
+          "kind": "exact",
+          "candidates": 1,
+          "states": 2,
+          "status": "complete"
+        },
+        {
+          "kind": "exact",
+          "candidates": 1,
+          "states": 2,
+          "status": "complete"
+        }
+      ],
+      "max_component": 212,
+      "exact_candidate_fraction": 0.08225108225108226,
+      "wall_seconds": 0.11353373200108763,
+      "fixed_parameters": true,
+      "noise": {
+        "sensitivity": 1.0,
+        "false_positive": 0.0
+      },
+      "noise_support": "hard_noiseless_projection",
+      "evidence_scope": "complete_model",
+      "decision_objectives": {
+        "marginal_edges": "unconstrained_Hamming_Bayes_at_0.5",
+        "feasible_edges": "marginalized_higher_MAP_then_conditional_dyad_modes",
+        "joint_map_edges": "joint_D_Z_MAP"
+      },
+      "map_status": "best_visited_approximation",
+      "mixing_guaranteed": false,
+      "posterior_exact_for_complete_model": false,
+      "posterior_condition": "complete candidate support",
+      "restricted_log_joint_mass_G_and_omitted_zero": null,
+      "sampling_quality": "no_engineering_warning",
+      "quality_warnings": [],
+      "finite_time_mixing_guaranteed": false,
+      "candidate_space_restricted": false,
+      "candidate_recall": null,
+      "candidate_recall_status": "requires_truth_in_evaluation_only",
+      "candidate_count_by_size": {
+        "3": 231
+      },
+      "candidate_cache_hit": true,
+      "coverage_objective_submodularity_claimed": true,
+      "candidate_enumeration_seconds": 8.657007128931582e-06,
+      "terms_setup_seconds": 0.006103905005147681,
+      "inference_seconds": 0.10298513899033424,
+      "decisions_seconds": 0.004161516000749543,
+      "minimum_tracked_ess": 3352.905541947717,
+      "ess_per_second": 32557.17839311172,
+      "ess_per_second_definition": "minimum defined tracked ESS across Gibbs components divided by total component-inference wall seconds",
+      "declared_draws_completed": true,
+      "gibbs_backends": [
+        "numba"
+      ],
+      "fit_parameter_digest": "92a5680e21a8f07b7d1eaa8e828bbbaab5ce195009378ee5336467c83330a52a",
+      "final_inference_new_call": true
+    }
+  }
+}

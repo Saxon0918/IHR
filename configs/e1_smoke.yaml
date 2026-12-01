@@ -1,0 +1,16 @@
+experiment: e1
+smoke: true
+seed: 20261202
+max_order: 3
+n: [50, 100, 300]
+delta2: [-0.4, 0.0, 0.2, 0.4, 0.6]
+delta3: [-0.4, 0.0, 0.2, 0.4, 0.6]
+c2: 1.0
+c3: 1.0
+repetitions: 10
+bootstrap: 2000
+time_limit: 120
+methods: [pairwise, all_cliques, triangles_residual, maximal_cliques, oracle_z]
+algorithm:
+  inference:
+    max_candidates: 100000

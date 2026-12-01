@@ -1,0 +1,23 @@
+experiment: e2
+smoke: true
+seed: 20261202
+max_order: 3
+n: [100]
+stress_kind: [S1, S2, S3, S4]
+strength: [0.5]
+m2: 100
+m3: 30
+repetitions: 10
+bootstrap: 2000
+time_limit: 120
+methods: [pairwise, triangles_residual, public_uniform, local_public, klmdl]
+algorithm:
+  rho_fixed: 0.02
+  prior_degree: 1.0
+  inference:
+    exact_limit: 14
+    chains: 4
+    burn_in: 200
+    samples: 400
+    time_limit: 100
+    max_candidates: 100000

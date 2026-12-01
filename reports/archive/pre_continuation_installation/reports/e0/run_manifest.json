@@ -1,0 +1,14 @@
+{
+  "run_id": "e0/a7ce9c84cdb5",
+  "experiment": "e0",
+  "status": "passed",
+  "relative_path": "reports/e0",
+  "created_at": "2026-12-01T19:59:00.842867+00:00",
+  "wall_seconds": 41.736512696996215,
+  "pytest_exit_code": 0,
+  "mc_groups": 54,
+  "mc_max_abs_standardized_error": 3.854913984899423,
+  "code_commit": "072dfaa3e73e11240369d701f1c73530f6779eb0",
+  "source_sha256": "a7ce9c84cdb5b00a1f7a47b495b2812c95bc73bdf37fe55b6884431a6b40b746",
+  "code_dirty": false
+}

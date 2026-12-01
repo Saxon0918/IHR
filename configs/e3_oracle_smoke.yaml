@@ -1,0 +1,22 @@
+experiment: e3
+smoke: true
+seed: 20261202
+max_order: 3
+n: [50, 100]
+sigma_u: [0.0, 1.5]
+background_degree: [5.0]
+higher_degree: [1.0]
+pure_dyad: [false, true]
+repetitions: 10
+bootstrap: 2000
+time_limit: 120
+methods: [pairwise, triangles_residual, oracle_uniform, oracle_heterogeneous, local_oracle, klmdl, young_2021]
+algorithm:
+  prior_degree: 1.0
+  inference:
+    exact_limit: 14
+    chains: 4
+    burn_in: 200
+    samples: 400
+    max_candidates: 100000
+    time_limit: 100

@@ -1,0 +1,49 @@
+{
+  "generated_at_utc": "2026-12-01T20:28:47.430410+00:00",
+  "matplotlib_version": "3.8.0",
+  "parameters": {
+    "group": {
+      "n": 100,
+      "method": "triangles_residual",
+      "decision": "set",
+      "information_regime": "graph_only",
+      "c2": 1.0,
+      "c3": 1.0
+    },
+    "analytic_design_only": false,
+    "interpolation": "none",
+    "bootstrap": 2000,
+    "seed": 0,
+    "statistical_unit": "independent_network",
+    "layout_review": "Short title and compact cell labels; data/estimators unchanged"
+  },
+  "caption": "Finite-n empirical parameter-grid measurements, distinct from analytic phase-region diagrams. Each colored cell is an actually evaluated grid point; there is no smoothing or interpolation. Hatched grey cells are NA (missing/failed runs or undefined denominators), never zero-imputed. Joint exact success is averaged across independent networks after within-network algorithm-seed averaging. Normalized risks use sum(FP+FN)/sum(true edges), not mean per-network ratios. Source CSV retains recorded/usable run and network counts, Wilson exact CIs where binomial, and network-bootstrap risk CIs (2000 resamples, seed 0). A single-network risk interval is only the observed point and carries no population-uncertainty claim. Failed executions must additionally be reported in method execution-rate tables.",
+  "destination": "provisional_general_research_figure",
+  "publisher_requirements": "not_selected_or_verified",
+  "size_inches": [
+    13.5,
+    4.4
+  ],
+  "png_dpi": 300,
+  "missing_data": "NA retained as gaps; never replaced with zero",
+  "files": {
+    ".png": {
+      "path": "reports/e1_figures/empirical/empirical_phase__n-100__method-triangles_residual__decision-set__information_regime-graph_only__c2-1.0__c3-1.png",
+      "sha256": "7566a4a623b943c983ecc9e0ca7eeb546749f0077bee6c63d7c81619c8079d77"
+    },
+    ".pdf": {
+      "path": "reports/e1_figures/empirical/empirical_phase__n-100__method-triangles_residual__decision-set__information_regime-graph_only__c2-1.0__c3-1.pdf",
+      "sha256": "c89956a00134aba4a5f6bad72ec24d9c3b60dee577950efc9a411042b5fdfe73"
+    },
+    ".csv": {
+      "path": "reports/e1_figures/empirical/empirical_phase__n-100__method-triangles_residual__decision-set__information_regime-graph_only__c2-1.0__c3-1.csv",
+      "sha256": "275bdb27bd00f5b2d6315380152fd210bc8b922de42c14fb703114f2b775e5a9"
+    },
+    ".caption.txt": {
+      "path": "reports/e1_figures/empirical/empirical_phase__n-100__method-triangles_residual__decision-set__information_regime-graph_only__c2-1.0__c3-1.caption.txt",
+      "sha256": "69c58ef18ed094dbe30171ccc07dccc944e5db67500e9071542da369fc4b81fa"
+    }
+  },
+  "path_base": "project_root",
+  "relocation_note": "Output path metadata normalized; data checksums unchanged."
+}

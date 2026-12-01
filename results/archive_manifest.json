@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "created_date_local": "2026-12-02",
+  "purpose": "Lossless Git archives of all completed raw runs and prepared real inputs.",
+  "archive_format": "tar.gz; project-relative regular files; normalized owner and timestamp",
+  "file_index": {
+    "path": "results/file_index.jsonl.gz",
+    "sha256": "173d4ff5fcb6ca85a5fbc7ff760be8aed7defe8634c3544946dc2f661aa8972d",
+    "file_count": 54803
+  },
+  "archives": [
+    {
+      "path": "results/archives/runs__e1__6b54cb9cc96fe9d7__a7ce9c84cdb5.tar.gz",
+      "root": "runs/e1/6b54cb9cc96fe9d7/a7ce9c84cdb5",
+      "file_count": 27009,
+      "uncompressed_bytes": 976854908,
+      "compressed_bytes": 77418318,
+      "sha256": "376778b09fb679a7d5905a022625803817d1a449e478c45556884f4655443704",
+      "run_id": "e1/6b54cb9cc96fe9d7/a7ce9c84cdb5",
+      "status": "completed",
+      "source_sha256": "a7ce9c84cdb5b00a1f7a47b495b2812c95bc73bdf37fe55b6884431a6b40b746"
+    },
+    {
+      "path": "results/archives/runs__e2__4913ce2fe0c33f76__592d2c2113d1.tar.gz",
+      "root": "runs/e2/4913ce2fe0c33f76/592d2c2113d1",
+      "file_count": 2210,
+      "uncompressed_bytes": 118792072,
+      "compressed_bytes": 14084186,
+      "sha256": "e99ba8fc9c8e07b5bcac4aeab0d8b7ea4ae776cb89b705ff2179c49663237472",
+      "run_id": "e2/4913ce2fe0c33f76/592d2c2113d1",
+      "status": "completed",
+      "source_sha256": "592d2c2113d19e59dc484bb7694dd4014aa274ac0c539a556bd388c392eb7615"
+    },
+    {
+      "path": "results/archives/runs__e2__4a142d19c522cf62__a7ce9c84cdb5.tar.gz",
+      "root": "runs/e2/4a142d19c522cf62/a7ce9c84cdb5",
+      "file_count": 1689,
+      "uncompressed_bytes": 26998469,
+      "compressed_bytes": 2375631,
+      "sha256": "d08e557c01addb58119da545dc48247783c84b0f039feb1c44d5011513f66351",
+      "run_id": "e2/4a142d19c522cf62/a7ce9c84cdb5",
+      "status": "completed",
+      "source_sha256": "a7ce9c84cdb5b00a1f7a47b495b2812c95bc73bdf37fe55b6884431a6b40b746"
+    },
+    {
+      "path": "results/archives/runs__e3__855d3170a08f8a12__592d2c2113d1.tar.gz",
+      "root": "runs/e3/855d3170a08f8a12/592d2c2113d1",
+      "file_count": 2170,
+      "uncompressed_bytes": 203151846,
+      "compressed_bytes": 24595725,
+      "sha256": "a9c7cc4defd2cbb77113e1ff7daa9575006ac8b8739b633b0ed1490d2947def0",
+      "run_id": "e3/855d3170a08f8a12/592d2c2113d1",
+      "status": "completed",
+      "source_sha256": "592d2c2113d19e59dc484bb7694dd4014aa274ac0c539a556bd388c392eb7615"
+    },
+    {
+      "path": "results/archives/runs__e3__864f806cf9cffdd0__592d2c2113d1.tar.gz",
+      "root": "runs/e3/864f806cf9cffdd0/592d2c2113d1",
+      "file_count": 8650,
+      "uncompressed_bytes": 629377696,
+      "compressed_bytes": 71270670,
+      "sha256": "6038e9c766a91f9fd1000f46e852b686c6e015ae08bfbeddab5f7a80a36e415e",
+      "run_id": "e3/864f806cf9cffdd0/592d2c2113d1",
+      "status": "completed",
+      "source_sha256": "592d2c2113d19e59dc484bb7694dd4014aa274ac0c539a556bd388c392eb7615"
+    },
+    {
+      "path": "results/archives/runs__e3__bf3220a90ca518b6__a7ce9c84cdb5.tar.gz",
+      "root": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5",
+      "file_count": 4649,
+      "uncompressed_bytes": 192068021,
+      "compressed_bytes": 20468496,
+      "sha256": "c7720420697fa203aa641c44c44477182224b73c2071acdb66e411d6120f8d35",
+      "run_id": "e3/bf3220a90ca518b6/a7ce9c84cdb5",
+      "status": "completed_with_failures",
+      "source_sha256": "a7ce9c84cdb5b00a1f7a47b495b2812c95bc73bdf37fe55b6884431a6b40b746"
+    },
+    {
+      "path": "results/archives/runs__e4__0956369113ba3680__592d2c2113d1.tar.gz",
+      "root": "runs/e4/0956369113ba3680/592d2c2113d1",
+      "file_count": 4250,
+      "uncompressed_bytes": 351669698,
+      "compressed_bytes": 44650639,
+      "sha256": "0311d462d6897c9e8596018b0e19840c7d67bb03f4aefb791169114ea5f1a845",
+      "run_id": "e4/0956369113ba3680/592d2c2113d1",
+      "status": "completed",
+      "source_sha256": "592d2c2113d19e59dc484bb7694dd4014aa274ac0c539a556bd388c392eb7615"
+    },
+    {
+      "path": "results/archives/runs__e4__86c9429ab0599d89__592d2c2113d1.tar.gz",
+      "root": "runs/e4/86c9429ab0599d89/592d2c2113d1",
+      "file_count": 2210,
+      "uncompressed_bytes": 149668070,
+      "compressed_bytes": 16953697,
+      "sha256": "47b4dc2e492379e219016a05582f7dc04a910df6526b3b84f6b3c7d7576986af",
+      "run_id": "e4/86c9429ab0599d89/592d2c2113d1",
+      "status": "completed",
+      "source_sha256": "592d2c2113d19e59dc484bb7694dd4014aa274ac0c539a556bd388c392eb7615"
+    },
+    {
+      "path": "results/archives/runs__e5__31e441706bfd0867__592d2c2113d1.tar.gz",
+      "root": "runs/e5/31e441706bfd0867/592d2c2113d1",
+      "file_count": 1312,
+      "uncompressed_bytes": 73705139,
+      "compressed_bytes": 7838489,
+      "sha256": "0e9114b544df2b08b41f2e34005dbac9d0d8da9433a224979b9885fb30326328",
+      "run_id": "e5/31e441706bfd0867/592d2c2113d1",
+      "status": "completed_with_failures",
+      "source_sha256": "592d2c2113d19e59dc484bb7694dd4014aa274ac0c539a556bd388c392eb7615"
+    },
+    {
+      "path": "results/archives/runs__e6__ab6a5e15269506d8__592d2c2113d1.tar.gz",
+      "root": "runs/e6/ab6a5e15269506d8/592d2c2113d1",
+      "file_count": 628,
+      "uncompressed_bytes": 443402767,
+      "compressed_bytes": 45350704,
+      "sha256": "be6456612b2be0352d48640dcd2da211e472645514489265bdb169c64cca37ba",
+      "run_id": "e6/ab6a5e15269506d8/592d2c2113d1",
+      "status": "completed_with_failures",
+      "source_sha256": "592d2c2113d19e59dc484bb7694dd4014aa274ac0c539a556bd388c392eb7615"
+    },
+    {
+      "path": "results/archives/data__processed.tar.gz",
+      "root": "data/processed",
+      "file_count": 26,
+      "uncompressed_bytes": 173698,
+      "compressed_bytes": 22755,
+      "sha256": "59e2e61a7d9d07901d64ad986ec0c9db6261172ef4d2e2932595d27968770c73"
+    }
+  ],
+  "total_files": 54803,
+  "total_uncompressed_bytes": 3165862384,
+  "total_archive_bytes": 325029310,
+  "source_data_note": "Original third-party raw downloads and external dependency caches remain excluded; use the pinned download scripts and provenance."
+}

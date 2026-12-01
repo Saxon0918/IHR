@@ -1,0 +1,86 @@
+{
+  "sha": "aac49822bfbec010b793133d271633065606625e",
+  "url": "https://api.github.com/repos/zangyingbang/KLMDL-Hypergraph-Inference/git/trees/aac49822bfbec010b793133d271633065606625e",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5ae6c2539c93cbc7db3f5b8b08784e6cfcf0ea5",
+      "size": 74,
+      "url": "https://api.github.com/repos/zangyingbang/KLMDL-Hypergraph-Inference/git/blobs/f5ae6c2539c93cbc7db3f5b8b08784e6cfcf0ea5"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "244afa574c59976ed4a78448d77daabf15a957ee",
+      "size": 2137,
+      "url": "https://api.github.com/repos/zangyingbang/KLMDL-Hypergraph-Inference/git/blobs/244afa574c59976ed4a78448d77daabf15a957ee"
+    },
+    {
+      "path": "klmdl.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a005e4b020258b748c11b92a3b440e639a2cbf93",
+      "size": 97948,
+      "url": "https://api.github.com/repos/zangyingbang/KLMDL-Hypergraph-Inference/git/blobs/a005e4b020258b748c11b92a3b440e639a2cbf93"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65a859290fa3ae6640361315e39499b11ae29be3",
+      "size": 77,
+      "url": "https://api.github.com/repos/zangyingbang/KLMDL-Hypergraph-Inference/git/blobs/65a859290fa3ae6640361315e39499b11ae29be3"
+    },
+    {
+      "path": "run_demo.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "764ab51d5a87469d72dd4895d1f72265d818cb76",
+      "size": 2252,
+      "url": "https://api.github.com/repos/zangyingbang/KLMDL-Hypergraph-Inference/git/blobs/764ab51d5a87469d72dd4895d1f72265d818cb76"
+    },
+    {
+      "path": "utils",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7b92afc7c26b111252136e5db4197bb6b704b0c4",
+      "url": "https://api.github.com/repos/zangyingbang/KLMDL-Hypergraph-Inference/git/trees/7b92afc7c26b111252136e5db4197bb6b704b0c4"
+    },
+    {
+      "path": "utils/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73a42178d3c3e583446680f49c91ccb30cffbedf",
+      "size": 58,
+      "url": "https://api.github.com/repos/zangyingbang/KLMDL-Hypergraph-Inference/git/blobs/73a42178d3c3e583446680f49c91ccb30cffbedf"
+    },
+    {
+      "path": "utils/bitsets.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ace5f5e7a388e10651984b256c936d08573b4621",
+      "size": 826,
+      "url": "https://api.github.com/repos/zangyingbang/KLMDL-Hypergraph-Inference/git/blobs/ace5f5e7a388e10651984b256c936d08573b4621"
+    },
+    {
+      "path": "utils/metric.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69ddf48172427fb3b10f620ee3f0fac1cc39c2c3",
+      "size": 6836,
+      "url": "https://api.github.com/repos/zangyingbang/KLMDL-Hypergraph-Inference/git/blobs/69ddf48172427fb3b10f620ee3f0fac1cc39c2c3"
+    },
+    {
+      "path": "utils/synthetic_blocks_Bernoulli.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00d08eec478a929ffb8c9191634eec5b2508ddbf",
+      "size": 7107,
+      "url": "https://api.github.com/repos/zangyingbang/KLMDL-Hypergraph-Inference/git/blobs/00d08eec478a929ffb8c9191634eec5b2508ddbf"
+    }
+  ],
+  "truncated": false
+}

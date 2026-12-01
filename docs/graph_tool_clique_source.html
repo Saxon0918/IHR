@@ -1,0 +1,1378 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>graph_tool.inference.clique_decomposition &#8212; graph-tool 4.1 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=4418a689" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/custom.css?v=a4cda614" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/fonts.css?v=ff6ea74a" />
+  
+  <!-- So that users can add custom icons -->
+  <script src="../../../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+
+    <script src="../../../_static/documentation_options.js?v=a42d814b"></script>
+    <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/graph_tool/inference/clique_decomposition';</script>
+    <script>
+        DOCUMENTATION_OPTIONS.theme_version = '0.16.1';
+        DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://graph-tool.skewed.de/static/docs/versions.json';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '4.1';
+        DOCUMENTATION_OPTIONS.show_version_warning_banner =
+            true;
+        </script>
+    <link rel="search" type="application/opensearchdescription+xml"
+          title="Search within graph-tool 4.1 documentation"
+          href="../../../_static/opensearch.xml"/>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="4.1" />
+    <meta name="docbuild:last-update" content="Nov 30, 2026"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../_static/graph-tool-logo-circle.svg" class="logo__image only-light" alt=""/>
+    <img src="../../../_static/graph-tool-logo-circle.svg" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">graph-tool documentation<br/>(4.1)</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-2"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-2"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-2"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-2">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+        <div class="sidebar-primary-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://git.skewed.de/count0/graph-tool" title="GitLab" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-gitlab fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">GitLab</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://social.skewed.de/@graph_tool" title="Mastodon" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-mastodon fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Mastodon</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://bsky.app/profile/graph-tool.skewed.de" title="Bluesky" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-bluesky fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Bluesky</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://forum.skewed.de/c/graph-tool/5" title="Discourse" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-discourse fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Discourse</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://graph-tool.skewed.de" title="graph-tool" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="../../../_static/graph-tool-logo-circle.svg" class="icon-link-image" alt="graph-tool"/></a>
+        </li>
+</ul></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../../../index.html">
+                    The graph-tool documentation
+                </a>
+            </li>
+        </ul>
+        <ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../quickstart.html">Quick start guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../parallel.html">Parallel algorithms</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../demos/index.html">Cookbook guides</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../demos/inference/inference.html">Inferring modular network structure</a></li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="toctree-l2"><a class="reference internal" href="../../../demos/reconstruction_direct/reconstruction.html">Uncertain network reconstruction</a></li>
+
+
+<li class="toctree-l2"><a class="reference internal" href="../../../demos/reconstruction_indirect/reconstruction.html">Network reconstruction from dynamics and behavior</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../demos/drawing/drawing.html">Drawing graphs with <code class="docutils literal notranslate"><span class="pre">graph_draw()</span></code></a></li>
+
+<li class="toctree-l2"><a class="reference internal" href="../../../demos/animation/animation.html">Animations with <code class="docutils literal notranslate"><span class="pre">graph-tool</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../demos/matplotlib/matplotlib.html">Integration with matplotlib</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../demos/cppextensions/cppextensions.html">Writing extensions in C++</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../modules.html">Submodules</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../graph_tool.html"><code class="docutils literal notranslate"><span class="pre">graph_tool</span></code></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.Graph.html">Graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.GraphView.html">GraphView</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.Vertex.html">Vertex</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.Edge.html">Edge</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.PropertyMap.html">PropertyMap</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.VertexPropertyMap.html">VertexPropertyMap</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.EdgePropertyMap.html">EdgePropertyMap</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.GraphPropertyMap.html">GraphPropertyMap</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.PropertyArray.html">PropertyArray</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.VectorPropertyValue.html">VectorPropertyValue</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.group_vector_property.html">group_vector_property</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.ungroup_vector_property.html">ungroup_vector_property</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.map_property_values.html">map_property_values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.infect_vertex_property.html">infect_vertex_property</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.edge_endpoint_property.html">edge_endpoint_property</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.incident_edges_op.html">incident_edges_op</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.perfect_prop_hash.html">perfect_prop_hash</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.value_types.html">value_types</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.load_graph.html">load_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.load_graph_from_csv.html">load_graph_from_csv</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.openmp_enabled.html">openmp_enabled</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.openmp_get_num_threads.html">openmp_get_num_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.openmp_set_num_threads.html">openmp_set_num_threads</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.openmp_get_schedule.html">openmp_get_schedule</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.openmp_set_schedule.html">openmp_set_schedule</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.openmp_get_thresh.html">openmp_get_thresh</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.openmp_set_thresh.html">openmp_set_thresh</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.openmp_context.html">openmp_context</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.seed_rng.html">seed_rng</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.show_config.html">show_config</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../centrality.html"><code class="docutils literal notranslate"><span class="pre">graph_tool.centrality</span></code></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.pagerank.html">pagerank</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.betweenness.html">betweenness</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.load_centrality.html">load_centrality</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.percolation_centrality.html">percolation_centrality</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.central_point_dominance.html">central_point_dominance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.closeness.html">closeness</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.closeness_vitality.html">closeness_vitality</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.eigenvector.html">eigenvector</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.katz.html">katz</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.hits.html">hits</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.eigentrust.html">eigentrust</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.trust_transitivity.html">trust_transitivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.current_flow_betweenness.html">current_flow_betweenness</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.current_flow_closeness.html">current_flow_closeness</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.effective_resistance.html">effective_resistance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.communicability_betweenness.html">communicability_betweenness</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.laplacian_centrality.html">laplacian_centrality</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.second_order_centrality.html">second_order_centrality</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.local_reaching_centrality.html">local_reaching_centrality</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.global_reaching_centrality.html">global_reaching_centrality</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.group_betweenness.html">group_betweenness</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.group_closeness.html">group_closeness</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.group_degree.html">group_degree</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.prominent_group.html">prominent_group</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.voterank.html">voterank</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.birank.html">birank</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.burt_constraint.html">burt_constraint</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.burt_effective_size.html">burt_effective_size</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.diversity.html">diversity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.distinctiveness.html">distinctiveness</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.dispersion.html">dispersion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.convergence_degree.html">convergence_degree</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.trophic_levels.html">trophic_levels</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.trophic_incoherence.html">trophic_incoherence</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.kirchhoff_index.html">kirchhoff_index</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.kemeny_constant.html">kemeny_constant</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.subgraph_centrality.html">subgraph_centrality</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.estrada_index.html">estrada_index</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.communicability.html">communicability</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.centrality.centralization.html">centralization</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../clustering.html"><code class="docutils literal notranslate"><span class="pre">graph_tool.clustering</span></code></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.clustering.local_clustering.html">local_clustering</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.clustering.global_clustering.html">global_clustering</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.clustering.square_clustering.html">square_clustering</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.clustering.edge_clustering.html">edge_clustering</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.clustering.extended_clustering.html">extended_clustering</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.clustering.motifs.html">motifs</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.clustering.motif_significance.html">motif_significance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.clustering.triad_census.html">triad_census</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.clustering.dyad_census.html">dyad_census</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.clustering.generalized_degree.html">generalized_degree</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.clustering.local_scan.html">local_scan</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.clustering.butterflies.html">butterflies</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.clustering.latapy_clustering.html">latapy_clustering</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.clustering.robins_alexander_clustering.html">robins_alexander_clustering</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.clustering.node_redundancy.html">node_redundancy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.clustering.spectral_bipartivity.html">spectral_bipartivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.clustering.bipartite_modularity.html">bipartite_modularity</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../collection.html"><code class="docutils literal notranslate"><span class="pre">graph_tool.collection</span></code></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.LCF_graph.html">LCF_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.bull_graph.html">bull_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.chvatal_graph.html">chvatal_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.cubical_graph.html">cubical_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.desargues_graph.html">desargues_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.diamond_graph.html">diamond_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.dodecahedral_graph.html">dodecahedral_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.frucht_graph.html">frucht_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.heawood_graph.html">heawood_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.hoffman_singleton_graph.html">hoffman_singleton_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.house_graph.html">house_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.icosahedral_graph.html">icosahedral_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.krackhardt_kite_graph.html">krackhardt_kite_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.moebius_kantor_graph.html">moebius_kantor_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.octahedral_graph.html">octahedral_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.pappus_graph.html">pappus_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.petersen_graph.html">petersen_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.sedgewick_maze_graph.html">sedgewick_maze_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.tetrahedral_graph.html">tetrahedral_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.truncated_cube_graph.html">truncated_cube_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.truncated_tetrahedron_graph.html">truncated_tetrahedron_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.collection.tutte_graph.html">tutte_graph</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../correlations.html"><code class="docutils literal notranslate"><span class="pre">graph_tool.correlations</span></code></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.correlations.assortativity.html">assortativity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.correlations.scalar_assortativity.html">scalar_assortativity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.correlations.corr_hist.html">corr_hist</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.correlations.combined_corr_hist.html">combined_corr_hist</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.correlations.avg_neighbor_corr.html">avg_neighbor_corr</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.correlations.avg_combined_corr.html">avg_combined_corr</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.correlations.rich_club_coefficient.html">rich_club_coefficient</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.correlations.average_neighbor_degree.html">average_neighbor_degree</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../dynamics.html"><code class="docutils literal notranslate"><span class="pre">graph_tool.dynamics</span></code></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.DiscreteStateBase.html">DiscreteStateBase</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.EpidemicStateBase.html">EpidemicStateBase</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.SIState.html">SIState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.SISState.html">SISState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.SIRState.html">SIRState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.SIRSState.html">SIRSState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.VoterState.html">VoterState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.MajorityVoterState.html">MajorityVoterState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.BinaryThresholdState.html">BinaryThresholdState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.GeneralizedBinaryState.html">GeneralizedBinaryState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.IsingGlauberState.html">IsingGlauberState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.CIsingGlauberState.html">CIsingGlauberState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.IsingMetropolisState.html">IsingMetropolisState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.PottsGlauberState.html">PottsGlauberState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.PottsMetropolisState.html">PottsMetropolisState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.AxelrodState.html">AxelrodState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.BooleanState.html">BooleanState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.KirmanState.html">KirmanState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.NormalState.html">NormalState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.LinearNormalState.html">LinearNormalState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.ContinuousStateBase.html">ContinuousStateBase</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.LinearState.html">LinearState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.LVState.html">LVState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.KuramotoState.html">KuramotoState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.BPBaseState.html">BPBaseState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.GenPottsBPState.html">GenPottsBPState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.IsingBPState.html">IsingBPState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.dynamics.NormalBPState.html">NormalBPState</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../draw.html"><code class="docutils literal notranslate"><span class="pre">graph_tool.draw</span></code></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.sfdp_layout.html">sfdp_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.hfd_layout.html">hfd_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.fruchterman_reingold_layout.html">fruchterman_reingold_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.arf_layout.html">arf_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.radial_tree_layout.html">radial_tree_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.tree_layout.html">tree_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.layered_layout.html">layered_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.kamada_kawai_layout.html">kamada_kawai_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.mds_layout.html">mds_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.stress_layout.html">stress_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.drl_layout.html">drl_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.umap_layout.html">umap_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.gursoy_atun_layout.html">gursoy_atun_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.forceatlas2_layout.html">forceatlas2_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.graphopt_layout.html">graphopt_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.davidson_harel_layout.html">davidson_harel_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.lgl_layout.html">lgl_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.gem_layout.html">gem_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.spectral_layout.html">spectral_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.circle_layout.html">circle_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.star_layout.html">star_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.shell_layout.html">shell_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.spiral_layout.html">spiral_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.grid_layout.html">grid_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.sphere_layout.html">sphere_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.planar_layout.html">planar_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.random_layout.html">random_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.HFDState.html">HFDState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.align_layout.html">align_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.pack_layout.html">pack_layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.graph_draw.html">graph_draw</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.draw_hierarchy.html">draw_hierarchy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.prop_to_size.html">prop_to_size</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.get_hierarchy_control_points.html">get_hierarchy_control_points</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.cairo_draw.html">cairo_draw</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.interactive_window.html">interactive_window</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.GraphWidget.html">GraphWidget</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.GraphWindow.html">GraphWindow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.draw.GraphArtist.html">GraphArtist</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../flow.html"><code class="docutils literal notranslate"><span class="pre">graph_tool.flow</span></code></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.edmonds_karp_max_flow.html">edmonds_karp_max_flow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.push_relabel_max_flow.html">push_relabel_max_flow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.boykov_kolmogorov_max_flow.html">boykov_kolmogorov_max_flow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.minimum_st_cut.html">minimum_st_cut</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.minimum_cut.html">minimum_cut</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.min_cost_max_flow.html">min_cost_max_flow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.min_cost_flow.html">min_cost_flow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.vertex_connectivity.html">vertex_connectivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.edge_connectivity.html">edge_connectivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.disjoint_paths.html">disjoint_paths</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.gomory_hu_tree.html">gomory_hu_tree</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.k_components.html">k_components</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.all_minimum_st_cuts.html">all_minimum_st_cuts</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.all_minimum_vertex_separators.html">all_minimum_vertex_separators</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.all_minimal_separators.html">all_minimal_separators</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.is_separator.html">is_separator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.is_minimal_separator.html">is_minimal_separator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.all_pairs_vertex_connectivity.html">all_pairs_vertex_connectivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.average_vertex_connectivity.html">average_vertex_connectivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.is_k_edge_connected.html">is_k_edge_connected</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.label_bridge_components.html">label_bridge_components</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.label_k_edge_components.html">label_k_edge_components</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.label_k_edge_subgraphs.html">label_k_edge_subgraphs</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.flow.k_edge_augmentation.html">k_edge_augmentation</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../generation.html"><code class="docutils literal notranslate"><span class="pre">graph_tool.generation</span></code></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.random_graph.html">random_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.random_rewire.html">random_rewire</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.random_rewire_connected.html">random_rewire_connected</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.random_rewire_lattice.html">random_rewire_lattice</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.is_graphical.html">is_graphical</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.add_random_edges.html">add_random_edges</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.remove_random_edges.html">remove_random_edges</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_triadic_closure.html">generate_triadic_closure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.corrupt_graph.html">corrupt_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.price_network.html">price_network</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_chung_lu.html">generate_chung_lu</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_static_fitness.html">generate_static_fitness</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_static_power_law.html">generate_static_power_law</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_kernel_graph.html">generate_kernel_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_random_intersection.html">generate_random_intersection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_joint_degree.html">generate_joint_degree</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.is_joint_degree_graphical.html">is_joint_degree_graphical</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.spectral_graph_forge.html">spectral_graph_forge</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_shell.html">generate_shell</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_cograph.html">generate_cograph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_tournament.html">generate_tournament</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_k_lift.html">generate_k_lift</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_regular_expander.html">generate_regular_expander</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_internet_as.html">generate_internet_as</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.random_connected_graph.html">random_connected_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_clustered_configuration.html">generate_clustered_configuration</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_random_dot_product.html">generate_random_dot_product</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_sbm.html">generate_sbm</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_maxent_sbm.html">generate_maxent_sbm</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_lfr.html">generate_lfr</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_watts_strogatz.html">generate_watts_strogatz</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_forest_fire.html">generate_forest_fire</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_s1.html">generate_s1</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_rmat.html">generate_rmat</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.realize_degree_sequence.html">realize_degree_sequence</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_erdos_renyi.html">generate_erdos_renyi</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_plod.html">generate_plod</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_ssca.html">generate_ssca</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.solve_sbm_fugacities.html">solve_sbm_fugacities</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_planted_partition.html">generate_planted_partition</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_relaxed_caveman.html">generate_relaxed_caveman</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_holme_kim.html">generate_holme_kim</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_dual_ba.html">generate_dual_ba</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_extended_ba.html">generate_extended_ba</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_k_out.html">generate_k_out</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_gn.html">generate_gn</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_gnr.html">generate_gnr</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_gnc.html">generate_gnc</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_directed_scale_free.html">generate_directed_scale_free</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_establishment.html">generate_establishment</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_growing_random.html">generate_growing_random</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_recent_degree.html">generate_recent_degree</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_duplication_divergence.html">generate_duplication_divergence</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_partial_duplication.html">generate_partial_duplication</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_preferential_aging.html">generate_preferential_aging</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_typed_citation.html">generate_typed_citation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_knn.html">generate_knn</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.geometric_graph.html">geometric_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.triangulation.html">triangulation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_geographical_threshold.html">generate_geographical_threshold</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_waxman.html">generate_waxman</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_soft_geometric.html">generate_soft_geometric</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_thresholded_geometric.html">generate_thresholded_geometric</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_navigable_small_world.html">generate_navigable_small_world</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.gabriel_graph.html">gabriel_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.relative_neighborhood_graph.html">relative_neighborhood_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.beta_skeleton.html">beta_skeleton</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_random_tree.html">generate_random_tree</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_random_forest.html">generate_random_forest</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_power_law_tree.html">generate_power_law_tree</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_lobster.html">generate_lobster</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.nonisomorphic_trees.html">nonisomorphic_trees</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.count_nonisomorphic_trees.html">count_nonisomorphic_trees</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_bipartite_erdos_renyi.html">generate_bipartite_erdos_renyi</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_bipartite_configuration.html">generate_bipartite_configuration</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.generate_bipartite_preferential.html">generate_bipartite_preferential</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.realize_bipartite_degree_sequence.html">realize_bipartite_degree_sequence</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.predecessor_tree.html">predecessor_tree</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.line_graph.html">line_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.condensation_graph.html">condensation_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.contract_parallel_edges.html">contract_parallel_edges</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.remove_parallel_edges.html">remove_parallel_edges</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.expand_parallel_edges.html">expand_parallel_edges</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.label_parallel_edges.html">label_parallel_edges</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.remove_self_loops.html">remove_self_loops</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.label_self_loops.html">label_self_loops</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.remove_labeled_edges.html">remove_labeled_edges</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.graph_projection.html">graph_projection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.inverse_line_graph.html">inverse_line_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.graph_power.html">graph_power</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.dedensify.html">dedensify</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.snap_aggregation.html">snap_aggregation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.mycielskian.html">mycielskian</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.duplicate_vertices.html">duplicate_vertices</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.make_maximal_planar.html">make_maximal_planar</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.moral_graph.html">moral_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.graph_merge.html">graph_merge</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.graph_union.html">graph_union</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.graph_difference.html">graph_difference</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.graph_sym_difference.html">graph_sym_difference</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.graph_intersection.html">graph_intersection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.graph_product.html">graph_product</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.graph_join.html">graph_join</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.graph_composition.html">graph_composition</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.complement_graph.html">complement_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.named_graph.html">named_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.lattice.html">lattice</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.complete_graph.html">complete_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.circular_graph.html">circular_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.interval_graph.html">interval_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.visibility_graph.html">visibility_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.degree_sequence_tree.html">degree_sequence_tree</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.generation.prufer_tree.html">prufer_tree</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../inference.html"><code class="docutils literal notranslate"><span class="pre">graph_tool.inference</span></code></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.BlockState.html">BlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.WeightedBlockState.html">WeightedBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.OverlapBlockState.html">OverlapBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.WeightedOverlapBlockState.html">WeightedOverlapBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.LayeredBlockState.html">LayeredBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.LayeredWeightedBlockState.html">LayeredWeightedBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.LayeredOverlapBlockState.html">LayeredOverlapBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.LayeredWeightedOverlapBlockState.html">LayeredWeightedOverlapBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.NestedBlockState.html">NestedBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.PPBlockState.html">PPBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.RankedBlockState.html">RankedBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.CliqueState.html">CliqueState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.PickleState.html">PickleState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.EntropyState.html">EntropyState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.CLabelState.html">CLabelState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.MCMCState.html">MCMCState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.MultiflipMCMCState.html">MultiflipMCMCState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.MultilevelMCMCState.html">MultilevelMCMCState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.GibbsMCMCState.html">GibbsMCMCState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.ExhaustiveSweepState.html">ExhaustiveSweepState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.DrawBlockState.html">DrawBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.minimize_blockmodel_dl.html">minimize_blockmodel_dl</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.minimize_nested_blockmodel_dl.html">minimize_nested_blockmodel_dl</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.mcmc_equilibrate.html">mcmc_equilibrate</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.mcmc_anneal.html">mcmc_anneal</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.ModularityState.html">ModularityState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.NormCutState.html">NormCutState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.MapEquationState.html">MapEquationState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.label_propagation.html">label_propagation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.lukes_partition.html">lukes_partition</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.hrg_fit.html">hrg_fit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.hrg_predict.html">hrg_predict</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.hrg_consensus.html">hrg_consensus</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.hrg_generate.html">hrg_generate</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.harmonic_function.html">harmonic_function</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.local_and_global_consistency.html">local_and_global_consistency</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.PartitionModeState.html">PartitionModeState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.ModeClusterState.html">ModeClusterState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.PartitionCentroidState.html">PartitionCentroidState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.partition_overlap.html">partition_overlap</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.nested_partition_overlap.html">nested_partition_overlap</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.variation_information.html">variation_information</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.mutual_information.html">mutual_information</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.reduced_mutual_information.html">reduced_mutual_information</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.rand_index.html">rand_index</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.split_join_distance.html">split_join_distance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.contingency_graph.html">contingency_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.shuffle_partition_labels.html">shuffle_partition_labels</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.shuffle_nested_partition_labels.html">shuffle_nested_partition_labels</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.order_partition_labels.html">order_partition_labels</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.order_nested_partition_labels.html">order_nested_partition_labels</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.align_partition_labels.html">align_partition_labels</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.align_nested_partition_labels.html">align_nested_partition_labels</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.partition_overlap_center.html">partition_overlap_center</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.nested_partition_overlap_center.html">nested_partition_overlap_center</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.nested_partition_clear_null.html">nested_partition_clear_null</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.contiguous_map.html">contiguous_map</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.nested_contiguous_map.html">nested_contiguous_map</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.mf_entropy.html">mf_entropy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.bethe_entropy.html">bethe_entropy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.microstate_entropy.html">microstate_entropy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.marginal_multigraph_entropy.html">marginal_multigraph_entropy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.marginal_multigraph_sample.html">marginal_multigraph_sample</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.marginal_multigraph_lprob.html">marginal_multigraph_lprob</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.marginal_graph_sample.html">marginal_graph_sample</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.marginal_graph_lprob.html">marginal_graph_lprob</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.get_block_edge_gradient.html">get_block_edge_gradient</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.get_hierarchy_tree.html">get_hierarchy_tree</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.PartitionHist.html">PartitionHist</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.BlockPairHist.html">BlockPairHist</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.HistState.html">HistState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.LatentLayerBaseState.html">LatentLayerBaseState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.LatentMultigraphBlockState.html">LatentMultigraphBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.LatentClosureBlockState.html">LatentClosureBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.MeasuredBlockState.html">MeasuredBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.MeasuredClosureBlockState.html">MeasuredClosureBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.MixedMeasuredBlockState.html">MixedMeasuredBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.LatentMaskBlockState.html">LatentMaskBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.UncertainBlockState.html">UncertainBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.UncertainBaseState.html">UncertainBaseState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.latent_multigraph.html">latent_multigraph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.DynamicsBlockStateBase.html">DynamicsBlockStateBase</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.BPBlockStateBase.html">BPBlockStateBase</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.PseudoNormalBlockState.html">PseudoNormalBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.NormalGlauberBlockState.html">NormalGlauberBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.LinearNormalBlockState.html">LinearNormalBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.LVBlockState.html">LVBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.EpidemicsBlockState.html">EpidemicsBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.IsingBlockStateBase.html">IsingBlockStateBase</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.IsingGlauberBlockState.html">IsingGlauberBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.CIsingGlauberBlockState.html">CIsingGlauberBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.PseudoIsingBlockState.html">PseudoIsingBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.PseudoCIsingBlockState.html">PseudoCIsingBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.PottsBlockStateBase.html">PottsBlockStateBase</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.PottsGlauberBlockState.html">PottsGlauberBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.PseudoPottsBlockState.html">PseudoPottsBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.PottsState.html">PottsState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.EMBlockState.html">EMBlockState</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.em_infer.html">em_infer</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.modularity.html">modularity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.partition_quality.html">partition_quality</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.inference.cpm_quality.html">cpm_quality</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../search_module.html"><code class="docutils literal notranslate"><span class="pre">graph_tool.search</span></code></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.search.bfs_search.html">bfs_search</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.search.bfs_iterator.html">bfs_iterator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.search.dfs_search.html">dfs_search</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.search.dfs_iterator.html">dfs_iterator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.search.dijkstra_search.html">dijkstra_search</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.search.dijkstra_iterator.html">dijkstra_iterator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.search.astar_search.html">astar_search</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.search.astar_iterator.html">astar_iterator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.search.bellman_ford_search.html">bellman_ford_search</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.search.bfs_beam_edges.html">bfs_beam_edges</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.search.BFSVisitor.html">BFSVisitor</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.search.DFSVisitor.html">DFSVisitor</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.search.DijkstraVisitor.html">DijkstraVisitor</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.search.BellmanFordVisitor.html">BellmanFordVisitor</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.search.AStarVisitor.html">AStarVisitor</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.search.StopSearch.html">StopSearch</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../spectral.html"><code class="docutils literal notranslate"><span class="pre">graph_tool.spectral</span></code></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.adjacency.html">adjacency</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.laplacian.html">laplacian</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.incidence.html">incidence</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.transition.html">transition</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.modularity_matrix.html">modularity_matrix</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.hashimoto.html">hashimoto</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.magnetic_laplacian.html">magnetic_laplacian</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.directed_laplacian.html">directed_laplacian</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.AdjacencyOperator.html">AdjacencyOperator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.LaplacianOperator.html">LaplacianOperator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.IncidenceOperator.html">IncidenceOperator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.TransitionOperator.html">TransitionOperator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.HashimotoOperator.html">HashimotoOperator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.CompactHashimotoOperator.html">CompactHashimotoOperator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.MagneticLaplacianOperator.html">MagneticLaplacianOperator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.DirectedLaplacianOperator.html">DirectedLaplacianOperator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.algebraic_connectivity.html">algebraic_connectivity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.spectral_embedding.html">spectral_embedding</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.spectral_clustering.html">spectral_clustering</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.num_spanning_trees.html">num_spanning_trees</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.spectral.dim_select.html">dim_select</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../stats.html"><code class="docutils literal notranslate"><span class="pre">graph_tool.stats</span></code></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.stats.vertex_hist.html">vertex_hist</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.stats.edge_hist.html">edge_hist</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.stats.vertex_average.html">vertex_average</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.stats.edge_average.html">edge_average</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.stats.distance_histogram.html">distance_histogram</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.stats.density.html">density</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../structure.html"><code class="docutils literal notranslate"><span class="pre">graph_tool.structure</span></code></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.shortest_distance.html">shortest_distance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.shortest_path.html">shortest_path</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.ContractionHierarchy.html">ContractionHierarchy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.count_shortest_paths.html">count_shortest_paths</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.all_shortest_paths.html">all_shortest_paths</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.all_predecessors.html">all_predecessors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.random_shortest_path.html">random_shortest_path</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.k_shortest_paths.html">k_shortest_paths</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.widest_distance.html">widest_distance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.widest_path.html">widest_path</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.resource_constrained_path.html">resource_constrained_path</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.find_negative_cycle.html">find_negative_cycle</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.voronoi_cells.html">voronoi_cells</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.ego_graph.html">ego_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.spanner.html">spanner</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.pseudo_diameter.html">pseudo_diameter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.eccentricity.html">eccentricity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.diameter.html">diameter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.radius.html">radius</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.harmonic_diameter.html">harmonic_diameter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.center.html">center</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.periphery.html">periphery</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.barycenter.html">barycenter</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.average_shortest_path_length.html">average_shortest_path_length</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.global_efficiency.html">global_efficiency</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.local_efficiency.html">local_efficiency</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.wiener_index.html">wiener_index</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.hyper_wiener_index.html">hyper_wiener_index</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.schultz_index.html">schultz_index</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.gutman_index.html">gutman_index</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.s_metric.html">s_metric</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.small_world_sigma.html">small_world_sigma</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.small_world_omega.html">small_world_omega</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.all_paths.html">all_paths</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.all_circuits.html">all_circuits</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.random_walk.html">random_walk</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.loop_erased_random_walk.html">loop_erased_random_walk</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.eulerian_path.html">eulerian_path</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.eulerize.html">eulerize</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.find_cycle.html">find_cycle</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.cycle_basis.html">cycle_basis</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.girth.html">girth</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.chordless_cycles.html">chordless_cycles</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.cycle_ratio.html">cycle_ratio</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.label_components.html">label_components</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.label_largest_component.html">label_largest_component</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.extract_largest_component.html">extract_largest_component</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.label_out_component.html">label_out_component</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.count_reachable.html">count_reachable</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.make_connected.html">make_connected</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.label_biconnected_components.html">label_biconnected_components</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.find_bridges.html">find_bridges</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.local_bridges.html">local_bridges</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.chain_decomposition.html">chain_decomposition</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.is_semiconnected.html">is_semiconnected</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.is_kl_connected.html">is_kl_connected</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.kl_connected_subgraph.html">kl_connected_subgraph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.vertex_percolation.html">vertex_percolation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.edge_percolation.html">edge_percolation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.kcore_decomposition.html">kcore_decomposition</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.kcore_subgraph.html">kcore_subgraph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.truss_decomposition.html">truss_decomposition</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.onion_decomposition.html">onion_decomposition</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.cut_size.html">cut_size</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.volume.html">volume</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.conductance.html">conductance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.normalized_cut_size.html">normalized_cut_size</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.edge_expansion.html">edge_expansion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.mixing_expansion.html">mixing_expansion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.vertex_expansion.html">vertex_expansion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.boundary_expansion.html">boundary_expansion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.vertex_boundary.html">vertex_boundary</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.edge_boundary.html">edge_boundary</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.minimum_spanning_tree.html">minimum_spanning_tree</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.random_spanning_tree.html">random_spanning_tree</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.minimum_spanning_arborescence.html">minimum_spanning_arborescence</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.all_spanning_arborescences.html">all_spanning_arborescences</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.common_spanning_trees.html">common_spanning_trees</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.prufer_sequence.html">prufer_sequence</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.unfold_tree.html">unfold_tree</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.tree_broadcast_center.html">tree_broadcast_center</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.tree_broadcast_time.html">tree_broadcast_time</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.is_DAG.html">is_DAG</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.edge_reciprocity.html">edge_reciprocity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.topological_sort.html">topological_sort</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.all_topological_sorts.html">all_topological_sorts</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.topological_generations.html">topological_generations</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.transitive_closure.html">transitive_closure</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.transitive_reduction.html">transitive_reduction</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.feedback_arc_set.html">feedback_arc_set</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.feedback_vertex_set.html">feedback_vertex_set</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.dag_longest_path.html">dag_longest_path</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.dag_to_branching.html">dag_to_branching</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.antichains.html">antichains</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.lowest_common_ancestors.html">lowest_common_ancestors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.dominator_tree.html">dominator_tree</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.dominance_frontiers.html">dominance_frontiers</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.is_aperiodic.html">is_aperiodic</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.flow_hierarchy.html">flow_hierarchy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.cd_index.html">cd_index</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.is_tournament.html">is_tournament</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.tournament_hamiltonian_path.html">tournament_hamiltonian_path</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.is_d_separator.html">is_d_separator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.find_minimal_d_separator.html">find_minimal_d_separator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.is_minimal_d_separator.html">is_minimal_d_separator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.junction_tree.html">junction_tree</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.is_chordal.html">is_chordal</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.chordal_completion.html">chordal_completion</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.chordal_cliques.html">chordal_cliques</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.find_induced_nodes.html">find_induced_nodes</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.treewidth.html">treewidth</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.maximal_cliques.html">maximal_cliques</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.all_cliques.html">all_cliques</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.largest_cliques.html">largest_cliques</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.maximum_weight_clique.html">maximum_weight_clique</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.clique_number.html">clique_number</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.approx_maximum_clique.html">approx_maximum_clique</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.large_clique_size.html">large_clique_size</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.clique_removal.html">clique_removal</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.ramsey_r2.html">ramsey_r2</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.graphlet_decomposition.html">graphlet_decomposition</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.maximum_cardinality_matching.html">maximum_cardinality_matching</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.maximum_weight_matching.html">maximum_weight_matching</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.approx_minimum_maximal_matching.html">approx_minimum_maximal_matching</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.k_factor.html">k_factor</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.maximal_extendability.html">maximal_extendability</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.maximal_independent_vertex_set.html">maximal_independent_vertex_set</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.independence_number.html">independence_number</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.largest_independent_vertex_sets.html">largest_independent_vertex_sets</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.maximal_independent_vertex_sets.html">maximal_independent_vertex_sets</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.approx_minimum_vertex_cover.html">approx_minimum_vertex_cover</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.bipartite_vertex_cover.html">bipartite_vertex_cover</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.minimum_edge_cover.html">minimum_edge_cover</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.approx_minimum_edge_dominating_set.html">approx_minimum_edge_dominating_set</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.approx_minimum_dominating_set.html">approx_minimum_dominating_set</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.connected_dominating_set.html">connected_dominating_set</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.sequential_vertex_coloring.html">sequential_vertex_coloring</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.dsatur_vertex_coloring.html">dsatur_vertex_coloring</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.equitable_vertex_coloring.html">equitable_vertex_coloring</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.edge_coloring.html">edge_coloring</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.tsp_tour.html">tsp_tour</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.steiner_tree.html">steiner_tree</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.approx_maximum_cut.html">approx_maximum_cut</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.densest_subgraph.html">densest_subgraph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.vertex_ordering.html">vertex_ordering</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.bandwidth.html">bandwidth</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.similarity.html">similarity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.isomorphism.html">isomorphism</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.subgraph_isomorphism.html">subgraph_isomorphism</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.mark_subgraph.html">mark_subgraph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.maximum_common_subgraphs.html">maximum_common_subgraphs</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.graph_edit_distance.html">graph_edit_distance</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.bliss_automorphism_group.html">bliss_automorphism_group</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.nauty_automorphism_group.html">nauty_automorphism_group</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.weisfeiler_lehman_hash.html">weisfeiler_lehman_hash</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.vertex_similarity.html">vertex_similarity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.simrank.html">simrank</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.panther_similarity.html">panther_similarity</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.community_link_prediction.html">community_link_prediction</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.common_neighbor_centrality.html">common_neighbor_centrality</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.is_planar.html">is_planar</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.planar_faces.html">planar_faces</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.is_straight_line_drawing.html">is_straight_line_drawing</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.is_bipartite.html">is_bipartite</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.is_perfect.html">is_perfect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.find_asteroidal_triple.html">find_asteroidal_triple</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.is_threshold_graph.html">is_threshold_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.find_threshold_graph.html">find_threshold_graph</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.is_distance_regular.html">is_distance_regular</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.is_strongly_regular.html">is_strongly_regular</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.is_regular_expander.html">is_regular_expander</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.intersection_array.html">intersection_array</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.global_parameters.html">global_parameters</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.tutte_polynomial.html">tutte_polynomial</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.structure.chromatic_polynomial.html">chromatic_polynomial</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../util.html"><code class="docutils literal notranslate"><span class="pre">graph_tool.util</span></code></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.util.find_vertex.html">find_vertex</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.util.find_vertex_range.html">find_vertex_range</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.util.find_edge.html">find_edge</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../autosummary/graph_tool.util.find_edge_range.html">find_edge_range</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../gt_format.html">The <code class="docutils literal notranslate"><span class="pre">gt</span></code> file format</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../faq.html">FAQ</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item"><nav class="sidebar-indices-items" aria-labelledby="pst-indices-navigation-heading-2">
+  <p id="pst-indices-navigation-heading-2" class="sidebar-indices-items__title" role="heading" aria-level="1">Indices</p>
+  <ul class="indices-link">
+        <li class="toctree-l1">
+          <a class="reference internal"
+             href="../../../genindex.html"
+             accesskey="I">General Index</a>
+        </li>
+        <li class="toctree-l1">
+          <a class="reference internal" href="../../../py-modindex.html">Python Module Index</a>
+        </li>
+  </ul>
+</nav></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1></h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for graph_tool.inference.clique_decomposition</h1><div class="highlight"><pre>
+<span></span><span class="ch">#! /usr/bin/env python</span>
+<span class="c1"># -*- coding: utf-8 -*-</span>
+<span class="c1">#</span>
+<span class="c1"># graph_tool -- a general graph manipulation python module</span>
+<span class="c1">#</span>
+<span class="c1"># Copyright (C) 2006-2026 Tiago de Paula Peixoto &lt;tiago@skewed.de&gt;</span>
+<span class="c1">#</span>
+<span class="c1"># This program is free software; you can redistribute it and/or modify it under</span>
+<span class="c1"># the terms of the GNU Lesser General Public License as published by the Free</span>
+<span class="c1"># Software Foundation; either version 3 of the License, or (at your option) any</span>
+<span class="c1"># later version.</span>
+<span class="c1">#</span>
+<span class="c1"># This program is distributed in the hope that it will be useful, but WITHOUT</span>
+<span class="c1"># ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS</span>
+<span class="c1"># FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more</span>
+<span class="c1"># details.</span>
+<span class="c1">#</span>
+<span class="c1"># You should have received a copy of the GNU Lesser General Public License</span>
+<span class="c1"># along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">..</span><span class="w"> </span><span class="kn">import</span> <span class="n">Graph</span><span class="p">,</span> <span class="n">GraphView</span><span class="p">,</span> <span class="n">_get_rng</span><span class="p">,</span> <span class="n">Vector_double</span><span class="p">,</span> <span class="n">Vector_int64_t</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">..</span> <span class="n">dl_import</span> <span class="kn">import</span><span class="w"> </span><span class="nn">dl_import</span>
+<span class="n">dl_import</span><span class="p">(</span><span class="s2">"from . import libgraph_tool_inference as libinference"</span><span class="p">)</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">.</span> <span class="n">util</span> <span class="kn">import</span><span class="w"> </span><span class="o">*</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">.</span> <span class="n">base_states</span> <span class="kn">import</span><span class="w"> </span><span class="o">*</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">.</span> <span class="n">blockmodel</span> <span class="kn">import</span><span class="w"> </span><span class="nn">lbinom</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">..</span> <span class="n">structure</span> <span class="kn">import</span><span class="w"> </span><span class="nn">maximal_cliques</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy.special</span><span class="w"> </span><span class="kn">import</span> <span class="n">gammaln</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+<div class="viewcode-block" id="CliqueState">
+<a class="viewcode-back" href="../../../autosummary/graph_tool.inference.CliqueState.html#graph_tool.inference.CliqueState">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">CliqueState</span><span class="p">(</span><span class="nb">object</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""The state of a clique decomposition of a given graph.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    g : :class:`~graph_tool.Graph`</span>
+<span class="sd">        Graph to be modelled.</span>
+<span class="sd">    init_edges : ``bool`` (optional, default: ``False``)</span>
+<span class="sd">        If ``True``, the state will be initialized with edges being</span>
+<span class="sd">        occupied.</span>
+<span class="sd">    init_max_cliques : ``bool`` (optional, default: ``True``)</span>
+<span class="sd">        If ``True``, the state will be initialized with the maximal cliques.</span>
+<span class="sd">    init_list : ``dict`` (optional, default: ``None``)</span>
+<span class="sd">        If given, this will give the initialization state. Keys are the clique</span>
+<span class="sd">        nodes and values are the counts.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. testsetup:: clique_decomposition</span>
+
+<span class="sd">       gt.seed_rng(42)</span>
+<span class="sd">       np.random.seed(42)</span>
+
+<span class="sd">    .. doctest:: clique_decomposition</span>
+
+<span class="sd">       &gt;&gt;&gt; g = gt.collection.data["polbooks"]</span>
+<span class="sd">       &gt;&gt;&gt; state = gt.CliqueState(g)</span>
+<span class="sd">       &gt;&gt;&gt; state.mcmc_sweep(niter=10000)</span>
+<span class="sd">       (...)</span>
+<span class="sd">       &gt;&gt;&gt; cliques = []</span>
+<span class="sd">       &gt;&gt;&gt; for v in state.f.vertices():      # iterate through factor graph</span>
+<span class="sd">       ...     if state.is_fac[v]:</span>
+<span class="sd">       ...         continue                  # skip over factors</span>
+<span class="sd">       ...     print(state.c[v], state.x[v]) # clique occupation</span>
+<span class="sd">       ...     if state.x[v] &gt; 0:</span>
+<span class="sd">       ...         cliques.append(state.c[v])</span>
+<span class="sd">       ...     if len(cliques) &gt; 10:</span>
+<span class="sd">       ...         break</span>
+<span class="sd">       array([0, 2, 4, 5], dtype=int32) 1</span>
+<span class="sd">       array([0, 1, 3, 5], dtype=int32) 1</span>
+<span class="sd">       array([0, 4, 5, 6], dtype=int32) 0</span>
+<span class="sd">       array([0, 1, 5, 6], dtype=int32) 1</span>
+<span class="sd">       array([34, 35, 36], dtype=int32) 1</span>
+<span class="sd">       array([34, 35, 38, 39], dtype=int32) 1</span>
+<span class="sd">       array([34, 35, 37, 38], dtype=int32) 1</span>
+<span class="sd">       array([12, 23, 33, 47], dtype=int32) 0</span>
+<span class="sd">       array([12, 23, 47, 54], dtype=int32) 1</span>
+<span class="sd">       array([12, 36, 41, 47], dtype=int32) 1</span>
+<span class="sd">       array([12, 46, 47], dtype=int32) 0</span>
+<span class="sd">       array([ 9, 12, 41, 47], dtype=int32) 0</span>
+<span class="sd">       array([ 9, 11, 12, 47], dtype=int32) 0</span>
+<span class="sd">       array([ 9, 12, 24, 47], dtype=int32) 0</span>
+<span class="sd">       array([11, 12, 13, 17, 47], dtype=int32) 0</span>
+<span class="sd">       array([12, 13, 40, 47], dtype=int32) 0</span>
+<span class="sd">       array([12, 40, 41, 47, 54], dtype=int32) 0</span>
+<span class="sd">       array([12, 24, 40, 47], dtype=int32) 0</span>
+<span class="sd">       array([24, 26, 40, 47], dtype=int32) 0</span>
+<span class="sd">       array([26, 40, 45, 47], dtype=int32) 1</span>
+<span class="sd">       array([11, 26, 45, 47], dtype=int32) 0</span>
+<span class="sd">       array([13, 40, 42, 47], dtype=int32) 1</span>
+<span class="sd">       array([33, 37, 47], dtype=int32) 1</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    .. [young-hypergraph-2021] Young, JG., Petri, G., Peixoto, T.P. "Hypergraph</span>
+<span class="sd">       reconstruction from network data", Commun Phys 4, 135</span>
+<span class="sd">       (2021), :doi:`10.1038/s42005-021-00637-w`, :arxiv:`2008.04948`</span>
+
+<span class="sd">    """</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">init_edges</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">init_max_cliques</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+                 <span class="n">init_list</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">g</span> <span class="o">=</span> <span class="n">GraphView</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="n">directed</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">f</span> <span class="o">=</span> <span class="n">Graph</span><span class="p">(</span><span class="n">directed</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>             <span class="c1"># factor graph</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">set_fast_edge_removal</span><span class="p">(</span><span class="kc">True</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">is_fac</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">new_vp</span><span class="p">(</span><span class="s2">"bool"</span><span class="p">)</span>        <span class="c1"># is a factor</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">c</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">new_vp</span><span class="p">(</span><span class="s2">"vector&lt;int32_t&gt;"</span><span class="p">)</span>  <span class="c1"># coordinates</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">is_max</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">new_vp</span><span class="p">(</span><span class="s2">"bool"</span><span class="p">)</span>        <span class="c1"># is a max clique</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">x</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">new_vp</span><span class="p">(</span><span class="s2">"int"</span><span class="p">)</span>              <span class="c1"># activation status</span>
+        <span class="k">if</span> <span class="n">init_list</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="n">init_cliques</span> <span class="o">=</span> <span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">c</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="s2">"int32"</span><span class="p">)</span>
+                            <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">init_list</span><span class="o">.</span><span class="n">keys</span><span class="p">()]</span>
+            <span class="n">init_counts</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="n">init_list</span><span class="o">.</span><span class="n">values</span><span class="p">()),</span> <span class="n">dtype</span><span class="o">=</span><span class="s2">"int32"</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">init_cliques</span> <span class="o">=</span> <span class="p">[]</span>
+            <span class="n">init_counts</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="s2">"int32"</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">D</span> <span class="o">=</span> <span class="n">libinference</span><span class="o">.</span><span class="n">init_clique_state</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">g</span><span class="o">.</span><span class="n">_Graph__graph</span><span class="p">,</span>
+                                                <span class="bp">self</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">_Graph__graph</span><span class="p">,</span>
+                                                <span class="bp">self</span><span class="o">.</span><span class="n">c</span><span class="o">.</span><span class="n">_get_any</span><span class="p">(),</span>
+                                                <span class="bp">self</span><span class="o">.</span><span class="n">x</span><span class="o">.</span><span class="n">_get_any</span><span class="p">(),</span>
+                                                <span class="bp">self</span><span class="o">.</span><span class="n">is_fac</span><span class="o">.</span><span class="n">_get_any</span><span class="p">(),</span>
+                                                <span class="bp">self</span><span class="o">.</span><span class="n">is_max</span><span class="o">.</span><span class="n">_get_any</span><span class="p">(),</span>
+                                                <span class="n">init_edges</span><span class="p">,</span> <span class="n">init_max_cliques</span><span class="p">,</span>
+                                                <span class="n">init_cliques</span><span class="p">,</span> <span class="n">init_counts</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">reset_factors</span><span class="p">()</span>
+
+        <span class="bp">self</span><span class="o">.</span><span class="n">lpd</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">N</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">g</span><span class="o">.</span><span class="n">num_vertices</span><span class="p">()</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">E</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">g</span><span class="o">.</span><span class="n">num_edges</span><span class="p">()</span>
+
+        <span class="bp">self</span><span class="o">.</span><span class="n">reset_Ed</span><span class="p">()</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">__copy__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+
+<div class="viewcode-block" id="CliqueState.copy">
+<a class="viewcode-back" href="../../../autosummary/graph_tool.inference.CliqueState.html#graph_tool.inference.CliqueState.copy">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">copy</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">"""Copies the state. The parameters override the state properties, and</span>
+<span class="sd">         have the same meaning as in the constructor."""</span>
+
+        <span class="k">return</span> <span class="n">CliqueState</span><span class="p">(</span><span class="o">**</span><span class="nb">dict</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">__getstate__</span><span class="p">(),</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">))</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">__getstate__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="n">init_list</span> <span class="o">=</span> <span class="p">{}</span>
+        <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">vertices</span><span class="p">():</span>
+            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">is_fac</span><span class="p">[</span><span class="n">v</span><span class="p">]:</span>
+                <span class="k">continue</span>
+            <span class="n">init_list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">c</span><span class="p">[</span><span class="n">v</span><span class="p">])]</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">x</span><span class="p">[</span><span class="n">v</span><span class="p">]</span>
+        <span class="k">return</span> <span class="nb">dict</span><span class="p">(</span><span class="n">g</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">g</span><span class="p">,</span> <span class="n">init_list</span><span class="o">=</span><span class="n">init_list</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">__setstate__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">state</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="o">**</span><span class="n">state</span><span class="p">)</span>
+
+<div class="viewcode-block" id="CliqueState.reset_factors">
+<a class="viewcode-back" href="../../../autosummary/graph_tool.inference.CliqueState.html#graph_tool.inference.CliqueState.reset_factors">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">reset_factors</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Reset factor constraints"""</span>
+        <span class="c1"># the factor graph is bipartite, hence the sums at the factors depend</span>
+        <span class="c1"># only on the cliques</span>
+        <span class="n">x</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">x</span><span class="o">.</span><span class="n">a</span>
+        <span class="n">es</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">get_edges</span><span class="p">()</span>
+        <span class="n">nx</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="n">x</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
+        <span class="n">np</span><span class="o">.</span><span class="n">add</span><span class="o">.</span><span class="n">at</span><span class="p">(</span><span class="n">nx</span><span class="p">,</span> <span class="n">es</span><span class="p">[:,</span> <span class="mi">0</span><span class="p">],</span> <span class="n">x</span><span class="p">[</span><span class="n">es</span><span class="p">[:,</span> <span class="mi">1</span><span class="p">]])</span>
+        <span class="n">np</span><span class="o">.</span><span class="n">add</span><span class="o">.</span><span class="n">at</span><span class="p">(</span><span class="n">nx</span><span class="p">,</span> <span class="n">es</span><span class="p">[:,</span> <span class="mi">1</span><span class="p">],</span> <span class="n">x</span><span class="p">[</span><span class="n">es</span><span class="p">[:,</span> <span class="mi">0</span><span class="p">]])</span>
+        <span class="n">fac</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">is_fac</span><span class="o">.</span><span class="n">a</span> <span class="o">==</span> <span class="mi">1</span>
+        <span class="n">x</span><span class="p">[</span><span class="n">fac</span><span class="p">]</span> <span class="o">=</span> <span class="n">nx</span><span class="p">[</span><span class="n">fac</span><span class="p">]</span></div>
+
+
+<div class="viewcode-block" id="CliqueState.reset_Ed">
+<a class="viewcode-back" href="../../../autosummary/graph_tool.inference.CliqueState.html#graph_tool.inference.CliqueState.reset_Ed">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">reset_Ed</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Reset edge counts"""</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">Ed</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">D</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="s2">"int32"</span><span class="p">)</span>
+        <span class="n">vs</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">is_fac</span><span class="o">.</span><span class="n">a</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
+        <span class="n">d</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">c</span><span class="p">[</span><span class="n">v</span><span class="p">])</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">vs</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="s2">"int"</span><span class="p">)</span>
+        <span class="n">np</span><span class="o">.</span><span class="n">add</span><span class="o">.</span><span class="n">at</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">Ed</span><span class="p">,</span> <span class="n">d</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">x</span><span class="o">.</span><span class="n">a</span><span class="p">[</span><span class="n">vs</span><span class="p">])</span></div>
+
+
+<div class="viewcode-block" id="CliqueState.get_nEd">
+<a class="viewcode-back" href="../../../autosummary/graph_tool.inference.CliqueState.html#graph_tool.inference.CliqueState.get_nEd">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">get_nEd</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Get fraction of edge counts per clique size"""</span>
+        <span class="n">Ed</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">Ed</span><span class="o">.</span><span class="n">copy</span><span class="p">(),</span> <span class="n">dtype</span><span class="o">=</span><span class="s2">"float"</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">Ed</span><span class="p">)):</span>
+            <span class="n">Ed</span><span class="p">[</span><span class="n">d</span><span class="p">]</span> <span class="o">*=</span> <span class="p">(</span><span class="n">d</span> <span class="o">*</span> <span class="p">(</span><span class="n">d</span><span class="o">-</span><span class="mi">1</span><span class="p">))</span> <span class="o">//</span> <span class="mi">2</span>
+        <span class="n">Ed</span> <span class="o">/=</span> <span class="bp">self</span><span class="o">.</span><span class="n">g</span><span class="o">.</span><span class="n">num_edges</span><span class="p">()</span>
+        <span class="k">return</span> <span class="n">Ed</span></div>
+
+
+<div class="viewcode-block" id="CliqueState.entropy">
+<a class="viewcode-back" href="../../../autosummary/graph_tool.inference.CliqueState.html#graph_tool.inference.CliqueState.entropy">[docs]</a>
+    <span class="nd">@copy_state_wrap</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">entropy</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Get the description length, a.k.a. the negative log-likelihood."""</span>
+        <span class="n">L</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">Ed</span><span class="p">)):</span>
+            <span class="n">L</span> <span class="o">+=</span> <span class="n">libinference</span><span class="o">.</span><span class="n">clique_L_over</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">N</span><span class="p">,</span> <span class="n">d</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">Ed</span><span class="p">[</span><span class="n">d</span><span class="p">],</span> <span class="bp">self</span><span class="o">.</span><span class="n">D</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">E</span><span class="p">)</span>
+        <span class="n">L</span> <span class="o">-=</span> <span class="n">gammaln</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">x</span><span class="o">.</span><span class="n">fa</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">logical_not</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">is_fac</span><span class="o">.</span><span class="n">fa</span><span class="p">)]</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+        <span class="k">return</span> <span class="o">-</span><span class="n">L</span></div>
+
+
+<div class="viewcode-block" id="CliqueState.mcmc_sweep">
+<a class="viewcode-back" href="../../../autosummary/graph_tool.inference.CliqueState.html#graph_tool.inference.CliqueState.mcmc_sweep">[docs]</a>
+    <span class="nd">@mcmc_sweep_wrap</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">mcmc_sweep</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">niter</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">beta</span><span class="o">=</span><span class="mi">1</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Runs ``niter`` iterations of a Metropolis-Hastings MCMC, with inverse</span>
+<span class="sd">        temperature ``beta``, to sample clique decompositions. This returns the change</span>
+<span class="sd">        in description length and the number of moves."""</span>
+        <span class="k">return</span> <span class="n">libinference</span><span class="o">.</span><span class="n">clique_iter_mh</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">f</span><span class="p">,</span>
+                                           <span class="bp">self</span><span class="o">.</span><span class="n">c</span><span class="o">.</span><span class="n">_get_any</span><span class="p">(),</span> <span class="bp">self</span><span class="o">.</span><span class="n">x</span><span class="o">.</span><span class="n">_get_any</span><span class="p">(),</span>
+                                           <span class="bp">self</span><span class="o">.</span><span class="n">is_fac</span><span class="o">.</span><span class="n">_get_any</span><span class="p">(),</span>
+                                           <span class="bp">self</span><span class="o">.</span><span class="n">is_max</span><span class="o">.</span><span class="n">_get_any</span><span class="p">(),</span> <span class="bp">self</span><span class="o">.</span><span class="n">Ed</span><span class="p">,</span>
+                                           <span class="bp">self</span><span class="o">.</span><span class="n">N</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">E</span><span class="p">,</span> <span class="n">beta</span><span class="p">,</span> <span class="n">niter</span><span class="p">,</span>
+                                           <span class="n">_get_rng</span><span class="p">())</span></div>
+</div>
+
+</pre></div>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Tiago de Paula Peixoto
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2006-2026, Tiago de Paula Peixoto &lt;tiago@skewed.de&gt;.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    <p class="last-updated">
+  Last updated on Nov 30, 2026.
+  <br/>
+</p>
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

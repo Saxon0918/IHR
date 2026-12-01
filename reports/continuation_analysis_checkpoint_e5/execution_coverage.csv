@@ -1,0 +1,9 @@
+run_id,method,planned_executions,recorded_attempts,not_attempted_count,completed_executions,quality_accepted_executions,completion_rate_planned_denominator,quality_rate_planned_denominator,status_counts,quality_counts
+e5/31e441706bfd0867/592d2c2113d1,pairwise,18,18,0,18,18,1.0,1.0,{'ok': 18},{'no_warning': 18}
+e5/31e441706bfd0867/592d2c2113d1,triangles_residual,18,18,0,18,18,1.0,1.0,{'ok': 18},{'no_warning': 18}
+e5/31e441706bfd0867/592d2c2113d1,maximal_cliques,18,18,0,18,18,1.0,1.0,{'ok': 18},{'no_warning': 18}
+e5/31e441706bfd0867/592d2c2113d1,estimated_uniform,18,18,0,18,16,1.0,0.8888888888888888,{'ok': 18},"{'no_warning': 16, 'sampling_warning': 2}"
+e5/31e441706bfd0867/592d2c2113d1,estimated_degree,18,18,0,18,9,1.0,0.5,{'ok': 18},"{'nonconverged': 9, 'no_warning': 9}"
+e5/31e441706bfd0867/592d2c2113d1,estimated_degree_block,18,18,0,18,9,1.0,0.5,{'ok': 18},"{'nonconverged': 9, 'no_warning': 9}"
+e5/31e441706bfd0867/592d2c2113d1,klmdl,18,18,0,18,18,1.0,1.0,{'ok': 18},{'no_warning': 18}
+e5/31e441706bfd0867/592d2c2113d1,young_2021,18,18,0,0,0,0.0,0.0,{'unavailable': 18},{None: 18}

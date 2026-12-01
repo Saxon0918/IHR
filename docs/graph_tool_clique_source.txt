@@ -1,0 +1,1347 @@
+
+
+
+
+
+
+  
+    
+    
+    graph_tool.inference.clique_decomposition — graph-tool 4.1 documentation
+  
+  
+  
+  
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  
+  
+  
+    
+      .pst-js-only { display: none !important; }
+
+    
+  
+  
+  
+  
+
+
+    
+    
+    
+    
+    
+  
+  
+  
+  
+  
+
+
+    
+    
+    
+    
+    
+    
+    DOCUMENTATION_OPTIONS.pagename = '_modules/graph_tool/inference/clique_decomposition';
+    
+        DOCUMENTATION_OPTIONS.theme_version = '0.16.1';
+        DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://graph-tool.skewed.de/static/docs/versions.json';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '4.1';
+        DOCUMENTATION_OPTIONS.show_version_warning_banner =
+            true;
+        
+    
+    
+    
+  
+  
+  
+    
+  
+  
+  
+  
+
+  
+  
+  Skip to main content
+  
+  
+  
+  
+    Back to top
+
+  
+  
+    
+
+  
+  
+  Ctrl+K
+
+  
+
+  
+  
+
+
+  
+    
+    
+  
+
+  
+    
+      
+      
+      
+        
+      
+      
+      
+        
+
+  
+  
+    
+    
+    
+    
+  
+  
+    
+        
+
+  
+    
+  
+
+
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    
+    
+  
+  
+    graph-tool documentation(4.1)
+  
+
+        
+
+  
+    Choose version  
+    
+  
+  
+    
+  
+
+        
+        
+          
+          
+          
+          
+          
+          
+          
+          
+          
+            GitLab
+        
+        
+          
+          
+          
+          
+          
+          
+          
+          
+          
+            Mastodon
+        
+        
+          
+          
+          
+          
+          
+          
+          
+          
+          
+            Bluesky
+        
+        
+          
+          
+          
+          
+          
+          
+          
+          
+          
+            Discourse
+        
+        
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        
+
+        
+
+
+ 
+ Search
+ Ctrl+K
+
+        
+    
+        
+        
+            
+                
+                    The graph-tool documentation
+                
+            
+        
+        
+Quick start guide
+Parallel algorithms
+Cookbook guides
+Inferring modular network structure
+
+
+
+
+
+
+
+
+
+
+
+
+
+Uncertain network reconstruction
+
+
+Network reconstruction from dynamics and behavior
+Drawing graphs with graph_draw()
+
+Animations with graph-tool
+Integration with matplotlib
+Writing extensions in C++
+
+
+Submodules
+graph_tool
+Graph
+GraphView
+Vertex
+Edge
+PropertyMap
+VertexPropertyMap
+EdgePropertyMap
+GraphPropertyMap
+PropertyArray
+VectorPropertyValue
+group_vector_property
+ungroup_vector_property
+map_property_values
+infect_vertex_property
+edge_endpoint_property
+incident_edges_op
+perfect_prop_hash
+value_types
+load_graph
+load_graph_from_csv
+openmp_enabled
+openmp_get_num_threads
+openmp_set_num_threads
+openmp_get_schedule
+openmp_set_schedule
+openmp_get_thresh
+openmp_set_thresh
+openmp_context
+seed_rng
+show_config
+
+
+graph_tool.centrality
+pagerank
+betweenness
+load_centrality
+percolation_centrality
+central_point_dominance
+closeness
+closeness_vitality
+eigenvector
+katz
+hits
+eigentrust
+trust_transitivity
+current_flow_betweenness
+current_flow_closeness
+effective_resistance
+communicability_betweenness
+laplacian_centrality
+second_order_centrality
+local_reaching_centrality
+global_reaching_centrality
+group_betweenness
+group_closeness
+group_degree
+prominent_group
+voterank
+birank
+burt_constraint
+burt_effective_size
+diversity
+distinctiveness
+dispersion
+convergence_degree
+trophic_levels
+trophic_incoherence
+kirchhoff_index
+kemeny_constant
+subgraph_centrality
+estrada_index
+communicability
+centralization
+
+
+graph_tool.clustering
+local_clustering
+global_clustering
+square_clustering
+edge_clustering
+extended_clustering
+motifs
+motif_significance
+triad_census
+dyad_census
+generalized_degree
+local_scan
+butterflies
+latapy_clustering
+robins_alexander_clustering
+node_redundancy
+spectral_bipartivity
+bipartite_modularity
+
+
+graph_tool.collection
+LCF_graph
+bull_graph
+chvatal_graph
+cubical_graph
+desargues_graph
+diamond_graph
+dodecahedral_graph
+frucht_graph
+heawood_graph
+hoffman_singleton_graph
+house_graph
+icosahedral_graph
+krackhardt_kite_graph
+moebius_kantor_graph
+octahedral_graph
+pappus_graph
+petersen_graph
+sedgewick_maze_graph
+tetrahedral_graph
+truncated_cube_graph
+truncated_tetrahedron_graph
+tutte_graph
+
+
+graph_tool.correlations
+assortativity
+scalar_assortativity
+corr_hist
+combined_corr_hist
+avg_neighbor_corr
+avg_combined_corr
+rich_club_coefficient
+average_neighbor_degree
+
+
+graph_tool.dynamics
+DiscreteStateBase
+EpidemicStateBase
+SIState
+SISState
+SIRState
+SIRSState
+VoterState
+MajorityVoterState
+BinaryThresholdState
+GeneralizedBinaryState
+IsingGlauberState
+CIsingGlauberState
+IsingMetropolisState
+PottsGlauberState
+PottsMetropolisState
+AxelrodState
+BooleanState
+KirmanState
+NormalState
+LinearNormalState
+ContinuousStateBase
+LinearState
+LVState
+KuramotoState
+BPBaseState
+GenPottsBPState
+IsingBPState
+NormalBPState
+
+
+graph_tool.draw
+sfdp_layout
+hfd_layout
+fruchterman_reingold_layout
+arf_layout
+radial_tree_layout
+tree_layout
+layered_layout
+kamada_kawai_layout
+mds_layout
+stress_layout
+drl_layout
+umap_layout
+gursoy_atun_layout
+forceatlas2_layout
+graphopt_layout
+davidson_harel_layout
+lgl_layout
+gem_layout
+spectral_layout
+circle_layout
+star_layout
+shell_layout
+spiral_layout
+grid_layout
+sphere_layout
+planar_layout
+random_layout
+HFDState
+align_layout
+pack_layout
+graph_draw
+draw_hierarchy
+prop_to_size
+get_hierarchy_control_points
+cairo_draw
+interactive_window
+GraphWidget
+GraphWindow
+GraphArtist
+
+
+graph_tool.flow
+edmonds_karp_max_flow
+push_relabel_max_flow
+boykov_kolmogorov_max_flow
+minimum_st_cut
+minimum_cut
+min_cost_max_flow
+min_cost_flow
+vertex_connectivity
+edge_connectivity
+disjoint_paths
+gomory_hu_tree
+k_components
+all_minimum_st_cuts
+all_minimum_vertex_separators
+all_minimal_separators
+is_separator
+is_minimal_separator
+all_pairs_vertex_connectivity
+average_vertex_connectivity
+is_k_edge_connected
+label_bridge_components
+label_k_edge_components
+label_k_edge_subgraphs
+k_edge_augmentation
+
+
+graph_tool.generation
+random_graph
+random_rewire
+random_rewire_connected
+random_rewire_lattice
+is_graphical
+add_random_edges
+remove_random_edges
+generate_triadic_closure
+corrupt_graph
+price_network
+generate_chung_lu
+generate_static_fitness
+generate_static_power_law
+generate_kernel_graph
+generate_random_intersection
+generate_joint_degree
+is_joint_degree_graphical
+spectral_graph_forge
+generate_shell
+generate_cograph
+generate_tournament
+generate_k_lift
+generate_regular_expander
+generate_internet_as
+random_connected_graph
+generate_clustered_configuration
+generate_random_dot_product
+generate_sbm
+generate_maxent_sbm
+generate_lfr
+generate_watts_strogatz
+generate_forest_fire
+generate_s1
+generate_rmat
+realize_degree_sequence
+generate_erdos_renyi
+generate_plod
+generate_ssca
+solve_sbm_fugacities
+generate_planted_partition
+generate_relaxed_caveman
+generate_holme_kim
+generate_dual_ba
+generate_extended_ba
+generate_k_out
+generate_gn
+generate_gnr
+generate_gnc
+generate_directed_scale_free
+generate_establishment
+generate_growing_random
+generate_recent_degree
+generate_duplication_divergence
+generate_partial_duplication
+generate_preferential_aging
+generate_typed_citation
+generate_knn
+geometric_graph
+triangulation
+generate_geographical_threshold
+generate_waxman
+generate_soft_geometric
+generate_thresholded_geometric
+generate_navigable_small_world
+gabriel_graph
+relative_neighborhood_graph
+beta_skeleton
+generate_random_tree
+generate_random_forest
+generate_power_law_tree
+generate_lobster
+nonisomorphic_trees
+count_nonisomorphic_trees
+generate_bipartite_erdos_renyi
+generate_bipartite_configuration
+generate_bipartite_preferential
+realize_bipartite_degree_sequence
+predecessor_tree
+line_graph
+condensation_graph
+contract_parallel_edges
+remove_parallel_edges
+expand_parallel_edges
+label_parallel_edges
+remove_self_loops
+label_self_loops
+remove_labeled_edges
+graph_projection
+inverse_line_graph
+graph_power
+dedensify
+snap_aggregation
+mycielskian
+duplicate_vertices
+make_maximal_planar
+moral_graph
+graph_merge
+graph_union
+graph_difference
+graph_sym_difference
+graph_intersection
+graph_product
+graph_join
+graph_composition
+complement_graph
+named_graph
+lattice
+complete_graph
+circular_graph
+interval_graph
+visibility_graph
+degree_sequence_tree
+prufer_tree
+
+
+graph_tool.inference
+BlockState
+WeightedBlockState
+OverlapBlockState
+WeightedOverlapBlockState
+LayeredBlockState
+LayeredWeightedBlockState
+LayeredOverlapBlockState
+LayeredWeightedOverlapBlockState
+NestedBlockState
+PPBlockState
+RankedBlockState
+CliqueState
+PickleState
+EntropyState
+CLabelState
+MCMCState
+MultiflipMCMCState
+MultilevelMCMCState
+GibbsMCMCState
+ExhaustiveSweepState
+DrawBlockState
+minimize_blockmodel_dl
+minimize_nested_blockmodel_dl
+mcmc_equilibrate
+mcmc_anneal
+ModularityState
+NormCutState
+MapEquationState
+label_propagation
+lukes_partition
+hrg_fit
+hrg_predict
+hrg_consensus
+hrg_generate
+harmonic_function
+local_and_global_consistency
+PartitionModeState
+ModeClusterState
+PartitionCentroidState
+partition_overlap
+nested_partition_overlap
+variation_information
+mutual_information
+reduced_mutual_information
+rand_index
+split_join_distance
+contingency_graph
+shuffle_partition_labels
+shuffle_nested_partition_labels
+order_partition_labels
+order_nested_partition_labels
+align_partition_labels
+align_nested_partition_labels
+partition_overlap_center
+nested_partition_overlap_center
+nested_partition_clear_null
+contiguous_map
+nested_contiguous_map
+mf_entropy
+bethe_entropy
+microstate_entropy
+marginal_multigraph_entropy
+marginal_multigraph_sample
+marginal_multigraph_lprob
+marginal_graph_sample
+marginal_graph_lprob
+get_block_edge_gradient
+get_hierarchy_tree
+PartitionHist
+BlockPairHist
+HistState
+LatentLayerBaseState
+LatentMultigraphBlockState
+LatentClosureBlockState
+MeasuredBlockState
+MeasuredClosureBlockState
+MixedMeasuredBlockState
+LatentMaskBlockState
+UncertainBlockState
+UncertainBaseState
+latent_multigraph
+DynamicsBlockStateBase
+BPBlockStateBase
+PseudoNormalBlockState
+NormalGlauberBlockState
+LinearNormalBlockState
+LVBlockState
+EpidemicsBlockState
+IsingBlockStateBase
+IsingGlauberBlockState
+CIsingGlauberBlockState
+PseudoIsingBlockState
+PseudoCIsingBlockState
+PottsBlockStateBase
+PottsGlauberBlockState
+PseudoPottsBlockState
+PottsState
+EMBlockState
+em_infer
+modularity
+partition_quality
+cpm_quality
+
+
+graph_tool.search
+bfs_search
+bfs_iterator
+dfs_search
+dfs_iterator
+dijkstra_search
+dijkstra_iterator
+astar_search
+astar_iterator
+bellman_ford_search
+bfs_beam_edges
+BFSVisitor
+DFSVisitor
+DijkstraVisitor
+BellmanFordVisitor
+AStarVisitor
+StopSearch
+
+
+graph_tool.spectral
+adjacency
+laplacian
+incidence
+transition
+modularity_matrix
+hashimoto
+magnetic_laplacian
+directed_laplacian
+AdjacencyOperator
+LaplacianOperator
+IncidenceOperator
+TransitionOperator
+HashimotoOperator
+CompactHashimotoOperator
+MagneticLaplacianOperator
+DirectedLaplacianOperator
+algebraic_connectivity
+spectral_embedding
+spectral_clustering
+num_spanning_trees
+dim_select
+
+
+graph_tool.stats
+vertex_hist
+edge_hist
+vertex_average
+edge_average
+distance_histogram
+density
+
+
+graph_tool.structure
+shortest_distance
+shortest_path
+ContractionHierarchy
+count_shortest_paths
+all_shortest_paths
+all_predecessors
+random_shortest_path
+k_shortest_paths
+widest_distance
+widest_path
+resource_constrained_path
+find_negative_cycle
+voronoi_cells
+ego_graph
+spanner
+pseudo_diameter
+eccentricity
+diameter
+radius
+harmonic_diameter
+center
+periphery
+barycenter
+average_shortest_path_length
+global_efficiency
+local_efficiency
+wiener_index
+hyper_wiener_index
+schultz_index
+gutman_index
+s_metric
+small_world_sigma
+small_world_omega
+all_paths
+all_circuits
+random_walk
+loop_erased_random_walk
+eulerian_path
+eulerize
+find_cycle
+cycle_basis
+girth
+chordless_cycles
+cycle_ratio
+label_components
+label_largest_component
+extract_largest_component
+label_out_component
+count_reachable
+make_connected
+label_biconnected_components
+find_bridges
+local_bridges
+chain_decomposition
+is_semiconnected
+is_kl_connected
+kl_connected_subgraph
+vertex_percolation
+edge_percolation
+kcore_decomposition
+kcore_subgraph
+truss_decomposition
+onion_decomposition
+cut_size
+volume
+conductance
+normalized_cut_size
+edge_expansion
+mixing_expansion
+vertex_expansion
+boundary_expansion
+vertex_boundary
+edge_boundary
+minimum_spanning_tree
+random_spanning_tree
+minimum_spanning_arborescence
+all_spanning_arborescences
+common_spanning_trees
+prufer_sequence
+unfold_tree
+tree_broadcast_center
+tree_broadcast_time
+is_DAG
+edge_reciprocity
+topological_sort
+all_topological_sorts
+topological_generations
+transitive_closure
+transitive_reduction
+feedback_arc_set
+feedback_vertex_set
+dag_longest_path
+dag_to_branching
+antichains
+lowest_common_ancestors
+dominator_tree
+dominance_frontiers
+is_aperiodic
+flow_hierarchy
+cd_index
+is_tournament
+tournament_hamiltonian_path
+is_d_separator
+find_minimal_d_separator
+is_minimal_d_separator
+junction_tree
+is_chordal
+chordal_completion
+chordal_cliques
+find_induced_nodes
+treewidth
+maximal_cliques
+all_cliques
+largest_cliques
+maximum_weight_clique
+clique_number
+approx_maximum_clique
+large_clique_size
+clique_removal
+ramsey_r2
+graphlet_decomposition
+maximum_cardinality_matching
+maximum_weight_matching
+approx_minimum_maximal_matching
+k_factor
+maximal_extendability
+maximal_independent_vertex_set
+independence_number
+largest_independent_vertex_sets
+maximal_independent_vertex_sets
+approx_minimum_vertex_cover
+bipartite_vertex_cover
+minimum_edge_cover
+approx_minimum_edge_dominating_set
+approx_minimum_dominating_set
+connected_dominating_set
+sequential_vertex_coloring
+dsatur_vertex_coloring
+equitable_vertex_coloring
+edge_coloring
+tsp_tour
+steiner_tree
+approx_maximum_cut
+densest_subgraph
+vertex_ordering
+bandwidth
+similarity
+isomorphism
+subgraph_isomorphism
+mark_subgraph
+maximum_common_subgraphs
+graph_edit_distance
+bliss_automorphism_group
+nauty_automorphism_group
+weisfeiler_lehman_hash
+vertex_similarity
+simrank
+panther_similarity
+community_link_prediction
+common_neighbor_centrality
+is_planar
+planar_faces
+is_straight_line_drawing
+is_bipartite
+is_perfect
+find_asteroidal_triple
+is_threshold_graph
+find_threshold_graph
+is_distance_regular
+is_strongly_regular
+is_regular_expander
+intersection_array
+global_parameters
+tutte_polynomial
+chromatic_polynomial
+
+
+graph_tool.util
+find_vertex
+find_vertex_range
+find_edge
+find_edge_range
+
+
+
+
+The gt file format
+FAQ
+
+
+    
+
+    
+  
+  
+  
+      
+  Indices
+  
+        
+          General Index
+        
+        
+          Python Module Index
+        
+  
+
+  
+
+
+      
+      
+      
+        
+        
+
+
+
+          
+            
+              
+              
+
+  
+    
+      
+        
+  
+
+      
+    
+  
+  
+    
+      
+        
+
+
+
+
+
+
+  
+
+
+  
+  
+
+
+
+
+
+
+  
+  
+  
+
+
+
+
+    
+
+
+
+      
+    
+  
+
+
+              
+              
+
+
+    
+    
+    
+        
+            
+        
+    
+
+
+              
+                
+
+                
+                  
+  Source code for graph_tool.inference.clique_decomposition
+#! /usr/bin/env python
+# -*- coding: utf-8 -*-
+#
+# graph_tool -- a general graph manipulation python module
+#
+# Copyright (C) 2006-2026 Tiago de Paula Peixoto <tiago@skewed.de>
+#
+# This program is free software; you can redistribute it and/or modify it under
+# the terms of the GNU Lesser General Public License as published by the Free
+# Software Foundation; either version 3 of the License, or (at your option) any
+# later version.
+#
+# This program is distributed in the hope that it will be useful, but WITHOUT
+# ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+# FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more
+# details.
+#
+# You should have received a copy of the GNU Lesser General Public License
+# along with this program. If not, see <http://www.gnu.org/licenses/>.
+
+from .. import Graph, GraphView, _get_rng, Vector_double, Vector_int64_t
+
+from .. dl_import import dl_import
+dl_import("from . import libgraph_tool_inference as libinference")
+
+from . util import *
+from . base_states import *
+from . blockmodel import lbinom
+
+from .. structure import maximal_cliques
+
+from scipy.special import gammaln
+
+import numpy as np
+
+
+[docs]
+class CliqueState(object):
+    r"""The state of a clique decomposition of a given graph.
+
+    Parameters
+    ----------
+    g : :class:`~graph_tool.Graph`
+        Graph to be modelled.
+    init_edges : ``bool`` (optional, default: ``False``)
+        If ``True``, the state will be initialized with edges being
+        occupied.
+    init_max_cliques : ``bool`` (optional, default: ``True``)
+        If ``True``, the state will be initialized with the maximal cliques.
+    init_list : ``dict`` (optional, default: ``None``)
+        If given, this will give the initialization state. Keys are the clique
+        nodes and values are the counts.
+
+    Examples
+    --------
+    .. testsetup:: clique_decomposition
+
+       gt.seed_rng(42)
+       np.random.seed(42)
+
+    .. doctest:: clique_decomposition
+
+       >>> g = gt.collection.data["polbooks"]
+       >>> state = gt.CliqueState(g)
+       >>> state.mcmc_sweep(niter=10000)
+       (...)
+       >>> cliques = []
+       >>> for v in state.f.vertices():      # iterate through factor graph
+       ...     if state.is_fac[v]:
+       ...         continue                  # skip over factors
+       ...     print(state.c[v], state.x[v]) # clique occupation
+       ...     if state.x[v] > 0:
+       ...         cliques.append(state.c[v])
+       ...     if len(cliques) > 10:
+       ...         break
+       array([0, 2, 4, 5], dtype=int32) 1
+       array([0, 1, 3, 5], dtype=int32) 1
+       array([0, 4, 5, 6], dtype=int32) 0
+       array([0, 1, 5, 6], dtype=int32) 1
+       array([34, 35, 36], dtype=int32) 1
+       array([34, 35, 38, 39], dtype=int32) 1
+       array([34, 35, 37, 38], dtype=int32) 1
+       array([12, 23, 33, 47], dtype=int32) 0
+       array([12, 23, 47, 54], dtype=int32) 1
+       array([12, 36, 41, 47], dtype=int32) 1
+       array([12, 46, 47], dtype=int32) 0
+       array([ 9, 12, 41, 47], dtype=int32) 0
+       array([ 9, 11, 12, 47], dtype=int32) 0
+       array([ 9, 12, 24, 47], dtype=int32) 0
+       array([11, 12, 13, 17, 47], dtype=int32) 0
+       array([12, 13, 40, 47], dtype=int32) 0
+       array([12, 40, 41, 47, 54], dtype=int32) 0
+       array([12, 24, 40, 47], dtype=int32) 0
+       array([24, 26, 40, 47], dtype=int32) 0
+       array([26, 40, 45, 47], dtype=int32) 1
+       array([11, 26, 45, 47], dtype=int32) 0
+       array([13, 40, 42, 47], dtype=int32) 1
+       array([33, 37, 47], dtype=int32) 1
+
+    References
+    ----------
+    .. [young-hypergraph-2021] Young, JG., Petri, G., Peixoto, T.P. "Hypergraph
+       reconstruction from network data", Commun Phys 4, 135
+       (2021), :doi:`10.1038/s42005-021-00637-w`, :arxiv:`2008.04948`
+
+    """
+
+    def __init__(self, g, init_edges=False, init_max_cliques=True,
+                 init_list=None):
+        self.g = GraphView(g, directed=False)
+        self.f = Graph(directed=False)             # factor graph
+        self.f.set_fast_edge_removal(True)
+        self.is_fac = self.f.new_vp("bool")        # is a factor
+        self.c = self.f.new_vp("vector<int32_t>")  # coordinates
+        self.is_max = self.f.new_vp("bool")        # is a max clique
+        self.x = self.f.new_vp("int")              # activation status
+        if init_list is not None:
+            init_cliques = [np.asarray(c, dtype="int32")
+                            for c in init_list.keys()]
+            init_counts = np.asarray(list(init_list.values()), dtype="int32")
+        else:
+            init_cliques = []
+            init_counts = np.zeros(0, dtype="int32")
+        self.D = libinference.init_clique_state(self.g._Graph__graph,
+                                                self.f._Graph__graph,
+                                                self.c._get_any(),
+                                                self.x._get_any(),
+                                                self.is_fac._get_any(),
+                                                self.is_max._get_any(),
+                                                init_edges, init_max_cliques,
+                                                init_cliques, init_counts)
+        self.reset_factors()
+
+        self.lpd = []
+        self.N = self.g.num_vertices()
+        self.E = self.g.num_edges()
+
+        self.reset_Ed()
+
+    def __copy__(self):
+        return self.copy()
+
+
+[docs]
+    def copy(self, **kwargs):
+        r"""Copies the state. The parameters override the state properties, and
+         have the same meaning as in the constructor."""
+
+        return CliqueState(**dict(self.__getstate__(), **kwargs))
+
+
+    def __getstate__(self):
+        init_list = {}
+        for v in self.f.vertices():
+            if self.is_fac[v]:
+                continue
+            init_list[tuple(self.c[v])] = self.x[v]
+        return dict(g=self.g, init_list=init_list)
+
+    def __setstate__(self, state):
+        self.__init__(**state)
+
+
+[docs]
+    def reset_factors(self):
+        """Reset factor constraints"""
+        # the factor graph is bipartite, hence the sums at the factors depend
+        # only on the cliques
+        x = self.x.a
+        es = self.f.get_edges()
+        nx = np.zeros(len(x), dtype=x.dtype)
+        np.add.at(nx, es[:, 0], x[es[:, 1]])
+        np.add.at(nx, es[:, 1], x[es[:, 0]])
+        fac = self.is_fac.a == 1
+        x[fac] = nx[fac]
+
+
+
+[docs]
+    def reset_Ed(self):
+        """Reset edge counts"""
+        self.Ed = np.zeros(self.D + 1, dtype="int32")
+        vs = np.where(self.is_fac.a == 0)[0]
+        d = np.array([len(self.c[v]) for v in vs], dtype="int")
+        np.add.at(self.Ed, d, self.x.a[vs])
+
+
+
+[docs]
+    def get_nEd(self):
+        """Get fraction of edge counts per clique size"""
+        Ed = np.asarray(self.Ed.copy(), dtype="float")
+        for d in range(2, len(Ed)):
+            Ed[d] *= (d * (d-1)) // 2
+        Ed /= self.g.num_edges()
+        return Ed
+
+
+
+[docs]
+    @copy_state_wrap
+    def entropy(self, **kwargs):
+        """Get the description length, a.k.a. the negative log-likelihood."""
+        L = 0
+        for d in range(2, len(self.Ed)):
+            L += libinference.clique_L_over(self.N, d, self.Ed[d], self.D, self.E)
+        L -= gammaln(self.x.fa[np.logical_not(self.is_fac.fa)] + 1).sum()
+        return -L
+
+
+
+[docs]
+    @mcmc_sweep_wrap
+    def mcmc_sweep(self, niter=1, beta=1):
+        """Runs ``niter`` iterations of a Metropolis-Hastings MCMC, with inverse
+        temperature ``beta``, to sample clique decompositions. This returns the change
+        in description length and the number of moves."""
+        return libinference.clique_iter_mh(self.f,
+                                           self.c._get_any(), self.x._get_any(),
+                                           self.is_fac._get_any(),
+                                           self.is_max._get_any(), self.Ed,
+                                           self.N, self.E, beta, niter,
+                                           _get_rng())
+
+
+
+
+                
+              
+
+              
+              
+              
+              
+                
+                  
+
+
+                
+              
+            
+            
+            
+              
+            
+          
+          
+            
+
+  
+  
+    
+
+By Tiago de Paula Peixoto
+
+
+  
+  
+  
+    
+
+  
+    
+      © Copyright 2006-2026, Tiago de Paula Peixoto <tiago@skewed.de>.
+      
+    
+  
+
+  
+  
+  
+    
+  Last updated on Nov 30, 2026.
+  
+
+  
+  
+  
+    
+  
+  
+
+          
+        
+
+      
+    
+  
+  
+   so the DOM is not blocked -->
+  
+
+
+  
+  
+  

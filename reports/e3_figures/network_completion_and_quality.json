@@ -1,0 +1,386 @@
+[
+  {
+    "n": 50,
+    "pure_dyad": false,
+    "method": "local_oracle",
+    "sigma_u": 0.0,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 50,
+    "pure_dyad": false,
+    "method": "local_oracle",
+    "sigma_u": 1.5,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 50,
+    "pure_dyad": false,
+    "method": "oracle_heterogeneous",
+    "sigma_u": 0.0,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 1,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 50,
+    "pure_dyad": false,
+    "method": "oracle_heterogeneous",
+    "sigma_u": 1.5,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 50,
+    "pure_dyad": false,
+    "method": "oracle_uniform",
+    "sigma_u": 0.0,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 1,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 50,
+    "pure_dyad": false,
+    "method": "oracle_uniform",
+    "sigma_u": 1.5,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 50,
+    "pure_dyad": false,
+    "method": "triangles_residual",
+    "sigma_u": 0.0,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 50,
+    "pure_dyad": false,
+    "method": "triangles_residual",
+    "sigma_u": 1.5,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 50,
+    "pure_dyad": true,
+    "method": "local_oracle",
+    "sigma_u": 0.0,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 50,
+    "pure_dyad": true,
+    "method": "local_oracle",
+    "sigma_u": 1.5,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 50,
+    "pure_dyad": true,
+    "method": "oracle_heterogeneous",
+    "sigma_u": 0.0,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 1,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 50,
+    "pure_dyad": true,
+    "method": "oracle_heterogeneous",
+    "sigma_u": 1.5,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 50,
+    "pure_dyad": true,
+    "method": "oracle_uniform",
+    "sigma_u": 0.0,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 50,
+    "pure_dyad": true,
+    "method": "oracle_uniform",
+    "sigma_u": 1.5,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 50,
+    "pure_dyad": true,
+    "method": "triangles_residual",
+    "sigma_u": 0.0,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 50,
+    "pure_dyad": true,
+    "method": "triangles_residual",
+    "sigma_u": 1.5,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 100,
+    "pure_dyad": false,
+    "method": "local_oracle",
+    "sigma_u": 0.0,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 100,
+    "pure_dyad": false,
+    "method": "local_oracle",
+    "sigma_u": 1.5,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 100,
+    "pure_dyad": false,
+    "method": "oracle_heterogeneous",
+    "sigma_u": 0.0,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 7,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 100,
+    "pure_dyad": false,
+    "method": "oracle_heterogeneous",
+    "sigma_u": 1.5,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 1,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 100,
+    "pure_dyad": false,
+    "method": "oracle_uniform",
+    "sigma_u": 0.0,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 7,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 100,
+    "pure_dyad": false,
+    "method": "oracle_uniform",
+    "sigma_u": 1.5,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 8,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 100,
+    "pure_dyad": false,
+    "method": "triangles_residual",
+    "sigma_u": 0.0,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 100,
+    "pure_dyad": false,
+    "method": "triangles_residual",
+    "sigma_u": 1.5,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 100,
+    "pure_dyad": true,
+    "method": "local_oracle",
+    "sigma_u": 0.0,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 100,
+    "pure_dyad": true,
+    "method": "local_oracle",
+    "sigma_u": 1.5,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 100,
+    "pure_dyad": true,
+    "method": "oracle_heterogeneous",
+    "sigma_u": 0.0,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 100,
+    "pure_dyad": true,
+    "method": "oracle_heterogeneous",
+    "sigma_u": 1.5,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 100,
+    "pure_dyad": true,
+    "method": "oracle_uniform",
+    "sigma_u": 0.0,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 100,
+    "pure_dyad": true,
+    "method": "oracle_uniform",
+    "sigma_u": 1.5,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 8,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 100,
+    "pure_dyad": true,
+    "method": "triangles_residual",
+    "sigma_u": 0.0,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  },
+  {
+    "n": 100,
+    "pure_dyad": true,
+    "method": "triangles_residual",
+    "sigma_u": 1.5,
+    "recorded_networks": 10,
+    "completed_networks": 10,
+    "sampling_warning_networks": 0,
+    "status_counts": {
+      "ok": 10
+    }
+  }
+]

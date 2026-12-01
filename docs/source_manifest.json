@@ -1,0 +1,89 @@
+{
+  "recorded_at": "2026-12-01T19:58:13.859420+00:00",
+  "sources": [
+    {
+      "file": "docs/research_protocol.md",
+      "url": "local original /Users/saxon.zhu/Downloads/hypergraph_reconstruction_research_protocol.md",
+      "bytes": 78948,
+      "sha256": "b77dbbba1182526c440d5d4c1ddd30d46b6d61e92caf434138cb5526a77c6407",
+      "status": "local"
+    },
+    {
+      "file": "docs/arxiv_2506.17527v3.html",
+      "url": "https://arxiv.org/html/2506.17527v3",
+      "bytes": 593628,
+      "sha256": "5c396f429ae4262b901d68ae29f50b5c8a97b358e54cd8872631ca943865c1bd",
+      "status": "HTTP 200"
+    },
+    {
+      "file": "docs/arxiv_2603.01268v1.html",
+      "url": "https://arxiv.org/html/2603.01268v1",
+      "bytes": 306267,
+      "sha256": "5acea6f1a911a99ee0bbba59f055e50557da165048ec6b6db674244effdd5211",
+      "status": "HTTP 200"
+    },
+    {
+      "file": "docs/arxiv_2609.33635v2.html",
+      "url": "https://arxiv.org/html/2609.33635v2",
+      "bytes": 625917,
+      "sha256": "34c0dee369ef2a947c995dea390c7f4237560ae4957a7acf3effcdafa02de1f0",
+      "status": "HTTP 200"
+    },
+    {
+      "file": "docs/graph_tool_inference.html",
+      "url": "https://graph-tool.skewed.de/static/doc/inference.html",
+      "bytes": 176499,
+      "sha256": "070341a73df73237a7b830fe173c315362a6cc5269340e60cecd2731ee5f33a6",
+      "status": "HTTP 200"
+    },
+    {
+      "file": "docs/graph_tool_clique.html",
+      "url": "https://graph-tool.skewed.de/static/doc/autosummary/graph_tool.inference.CliqueState.html",
+      "bytes": 128987,
+      "sha256": "6f515ed2356fd8171072aad6936cea4e345f52dc35813830e570548e55d6aa66",
+      "status": "HTTP 200"
+    },
+    {
+      "file": "docs/graph_tool_clique_source.html",
+      "url": "https://graph-tool.skewed.de/static/doc/_modules/graph_tool/inference/clique_decomposition.html",
+      "bytes": 149104,
+      "sha256": "f25439823c227fd6e23d466a0d4f4888202565b033e53249003408792dce6e61",
+      "status": "HTTP 200"
+    },
+    {
+      "file": "docs/klmdl_repository.json",
+      "url": "https://api.github.com/repos/zangyingbang/KLMDL-Hypergraph-Inference",
+      "bytes": 6434,
+      "sha256": "7d971ccde973b888301f301adc10c209ceb4eb4ae3dce59a298904843f39f08c",
+      "status": "HTTP 200"
+    },
+    {
+      "file": "docs/klmdl_tree.json",
+      "url": "https://api.github.com/repos/zangyingbang/KLMDL-Hypergraph-Inference/git/trees/main?recursive=1",
+      "bytes": 3232,
+      "sha256": "5463adb839efa9e95b3c296b57f44eaef12485182732eb3655660755199a7d8b",
+      "status": "HTTP 200"
+    },
+    {
+      "file": "docs/skills_citation.html",
+      "url": "https://arxiv.org/abs/2609.00065",
+      "bytes": 41709,
+      "sha256": "67cc1bf1d1a285943f563765900dcd3bd12c7ecf884903c05468e261b94068ce",
+      "status": "HTTP 200"
+    },
+    {
+      "file": "docs/young_paper.html",
+      "url": "https://arxiv.org/html/2008.04948",
+      "bytes": 259823,
+      "sha256": "78a0af5be4a2139b39ae3e5c1dacc0732aae48124faee8bb0b5ecb33b0a34067",
+      "status": "HTTP 200"
+    },
+    {
+      "file": "docs/young_pmc.html",
+      "url": "https://www.nature.com/articles/s42005-021-00637-w",
+      "bytes": 460032,
+      "sha256": "83d49a95c36886605554b99052337977ce536fa31003037c974921cb51d5f9a4",
+      "status": "HTTP 200"
+    }
+  ]
+}

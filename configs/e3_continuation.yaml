@@ -1,0 +1,71 @@
+# Exploratory continuation authorized after the original Oracle gate failed.
+# This intentionally reuses the old 80-network matrix; it is not a fresh holdout.
+experiment: e3
+smoke: false
+exploratory_continuation: true
+continuation_authorization: reports/continuation_authorization.json
+prior_evidence_status: inconclusive_or_no_go
+seed: 20261202
+max_order: 3
+n: [50, 100]
+sigma_u: [0.0, 1.5]
+background_degree: [5.0]
+higher_degree: [1.0]
+pure_dyad: [false, true]
+repetitions: 10
+bootstrap: 2000
+time_limit: 180
+compute_theory: true
+methods:
+  - oracle_uniform
+  - oracle_heterogeneous
+  - estimated_uniform
+  - estimated_degree
+  - estimated_block
+  - estimated_degree_block
+  - local_estimated_degree_block
+  - klmdl
+shared_fit_groups:
+  - [estimated_degree_block, local_estimated_degree_block]
+resource_limits:
+  max_method_rss_bytes: 1610612736
+  preflight_estimated_models: true
+algorithm:
+  prior_degree: 1.0
+  fit:
+    outer_iterations: 20
+    stable_iterations: 3
+    tolerance: 0.001
+    initializations: [no_high, greedy, prior]
+    learn_pi: false
+    prior_strength_scale: 1.0
+    lambda_u: 1.0
+    lambda_k: 1.0
+    resolution: 1.0
+    max_blocks: 8
+    time_limit: 170
+    final_budget_fraction: 0.25
+    inner_inference:
+      exact_limit: 14
+      chains: 4
+      burn_in: 100
+      samples: 200
+      max_candidates: 100000
+      time_limit: 120
+      gibbs_backend: auto
+    final_inference:
+      exact_limit: 14
+      chains: 4
+      burn_in: 500
+      samples: 1000
+      max_candidates: 100000
+      time_limit: 150
+      gibbs_backend: auto
+  inference:
+    exact_limit: 14
+    chains: 4
+    burn_in: 500
+    samples: 1000
+    max_candidates: 100000
+    time_limit: 150
+    gibbs_backend: auto

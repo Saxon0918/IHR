@@ -1,0 +1,43 @@
+{
+  "generated_at_utc": "2026-12-01T21:48:53.140922+00:00",
+  "matplotlib_version": "3.8.0",
+  "parameters": {
+    "run_id": "e6/ab6a5e15269506d8/592d2c2113d1",
+    "source": {
+      "run_id": "e6/ab6a5e15269506d8/592d2c2113d1",
+      "records_sha256": "6af8a448c3ba718693351afb58c2d84a9035294a87a6e0771e06c918cc15750e",
+      "config_sha256": "1e36b304dd57cc45ef549044cce1f38207f1cd10639f67cb0d816ea40ae9510b",
+      "manifest_sha256": "9481955ff8f8177585431d8f87d4ffbad47b4cb029a0e6fed833001d348bd7cb"
+    },
+    "analysis_script_sha256": "b493b97fb499b3304ee63b13c4ac84f01e8114c678dc9cca5b9a9a4cff2696fb",
+    "statistical_unit": "independent_network_with_within_network_seed_average",
+    "statistics": "median_and_range_descriptive"
+  },
+  "caption": "Actual three-replicate efficiency run. Timing/memory points are completed-run medians; vertical ranges show min/max, not inferential CIs. Open triangles indicate censored timeouts, not successful completion times. Resource skips remain in planned execution-rate denominators and have no zero-imputed runtime/memory. Solid versus dashed rates distinguish completion from engineering quality. In-process RSS includes existing allocator/cache; external KL-MDL reports its child peak, so scopes differ and this is not an allocation-only cross-method space ranking. No asymptotic complexity is inferred.",
+  "destination": "provisional_general_research_figure",
+  "publisher_requirements": "not_selected_or_verified",
+  "size_inches": [
+    13.7,
+    4.6
+  ],
+  "png_dpi": 300,
+  "missing_data": "NA retained as gaps; never replaced with zero",
+  "files": {
+    ".png": {
+      "path": "reports/continuation_analysis/figures/e6__ab6a5e15269506d8__592d2c2113d1__efficiency.png",
+      "sha256": "0a45362a15c9049cff875eb04a45c39b2efcc952536d349f190f47ef9e8c0f10"
+    },
+    ".pdf": {
+      "path": "reports/continuation_analysis/figures/e6__ab6a5e15269506d8__592d2c2113d1__efficiency.pdf",
+      "sha256": "492132427146b25b6f2b379807b5332b25d720b8efecacfd0e3ae821576aeff4"
+    },
+    ".csv": {
+      "path": "reports/continuation_analysis/figures/e6__ab6a5e15269506d8__592d2c2113d1__efficiency.csv",
+      "sha256": "e1ec2939701e469e2c88c36df6988193af36c28687b8fad34eb8f4a4dd384bb4"
+    },
+    ".caption.txt": {
+      "path": "reports/continuation_analysis/figures/e6__ab6a5e15269506d8__592d2c2113d1__efficiency.caption.txt",
+      "sha256": "8e67a3975017b56f0097c20267b58b9a93d31cc8ad41d9c9fd4b6b07112eaabf"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "png": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__candidate_recall_3.png",
+    "pdf": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__candidate_recall_3.pdf",
+    "csv": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__candidate_recall_3.csv",
+    "manifest.json": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__candidate_recall_3.manifest.json",
+    "caption.txt": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__candidate_recall_3.caption.txt"
+  },
+  {
+    "png": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__normalized_risk_3.png",
+    "pdf": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__normalized_risk_3.pdf",
+    "csv": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__normalized_risk_3.csv",
+    "manifest.json": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__normalized_risk_3.manifest.json",
+    "caption.txt": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__normalized_risk_3.caption.txt"
+  },
+  {
+    "png": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__f1_3.png",
+    "pdf": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__f1_3.pdf",
+    "csv": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__f1_3.csv",
+    "manifest.json": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__f1_3.manifest.json",
+    "caption.txt": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n50__noise__f1_3.caption.txt"
+  },
+  {
+    "png": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__candidate_recall_3.png",
+    "pdf": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__candidate_recall_3.pdf",
+    "csv": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__candidate_recall_3.csv",
+    "manifest.json": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__candidate_recall_3.manifest.json",
+    "caption.txt": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__candidate_recall_3.caption.txt"
+  },
+  {
+    "png": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__normalized_risk_3.png",
+    "pdf": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__normalized_risk_3.pdf",
+    "csv": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__normalized_risk_3.csv",
+    "manifest.json": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__normalized_risk_3.manifest.json",
+    "caption.txt": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__normalized_risk_3.caption.txt"
+  },
+  {
+    "png": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__f1_3.png",
+    "pdf": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__f1_3.pdf",
+    "csv": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__f1_3.csv",
+    "manifest.json": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__f1_3.manifest.json",
+    "caption.txt": "reports/continuation_analysis_checkpoint_available/figures/e4__0956369113ba3680__592d2c2113d1__n100__noise__f1_3.caption.txt"
+  },
+  {
+    "png": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__f1_3.png",
+    "pdf": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__f1_3.pdf",
+    "csv": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__f1_3.csv",
+    "manifest.json": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__f1_3.manifest.json",
+    "caption.txt": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__f1_3.caption.txt"
+  },
+  {
+    "png": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__ap_3.png",
+    "pdf": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__ap_3.pdf",
+    "csv": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__ap_3.csv",
+    "manifest.json": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__ap_3.manifest.json",
+    "caption.txt": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__ap_3.caption.txt"
+  },
+  {
+    "png": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__recall_3.png",
+    "pdf": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__recall_3.pdf",
+    "csv": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__recall_3.csv",
+    "manifest.json": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__recall_3.manifest.json",
+    "caption.txt": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure0__recall_3.caption.txt"
+  },
+  {
+    "png": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure1__fp_3.png",
+    "pdf": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure1__fp_3.pdf",
+    "csv": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure1__fp_3.csv",
+    "manifest.json": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure1__fp_3.manifest.json",
+    "caption.txt": "reports/continuation_analysis_checkpoint_available/figures/e4__86c9429ab0599d89__592d2c2113d1__ablation__pure1__fp_3.caption.txt"
+  },
+  {
+    "png": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__f1_3.png",
+    "pdf": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__f1_3.pdf",
+    "csv": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__f1_3.csv",
+    "manifest.json": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__f1_3.manifest.json",
+    "caption.txt": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__f1_3.caption.txt"
+  },
+  {
+    "png": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__ap_3.png",
+    "pdf": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__ap_3.pdf",
+    "csv": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__ap_3.csv",
+    "manifest.json": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__ap_3.manifest.json",
+    "caption.txt": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure0__ap_3.caption.txt"
+  },
+  {
+    "png": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure1__fp_3.png",
+    "pdf": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure1__fp_3.pdf",
+    "csv": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure1__fp_3.csv",
+    "manifest.json": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure1__fp_3.manifest.json",
+    "caption.txt": "reports/continuation_analysis_checkpoint_available/figures/e3__855d3170a08f8a12__592d2c2113d1__community__pure1__fp_3.caption.txt"
+  }
+]

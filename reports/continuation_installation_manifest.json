@@ -1,0 +1,17 @@
+{
+  "phase": "authorized_continuation",
+  "source_commit": "8ae9879cf3163971f28db1fd40fd4a5c33e3db88",
+  "source_sha256": "592d2c2113d19e59dc484bb7694dd4014aa274ac0c539a556bd388c392eb7615",
+  "new_or_updated_files_verified": 21870,
+  "overwritten_unchanged_user_files_backed_up": 23,
+  "copied_bytes": 2053777699,
+  "completed_continuation_runs": 7,
+  "git_directory_preserved": true,
+  "idea_directory_preserved": true,
+  "original_oracle_gate_status": "inconclusive_or_no_go",
+  "installed_source_sha256": "592d2c2113d19e59dc484bb7694dd4014aa274ac0c539a556bd388c392eb7615",
+  "installed_source_hash_matches": true,
+  "verification_exit_code": 0,
+  "verification_seconds": 35.40203068299161,
+  "cli_smoke_exit_code": 0
+}

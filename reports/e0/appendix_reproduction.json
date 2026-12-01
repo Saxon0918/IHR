@@ -1,0 +1,48 @@
+{
+  "uniform": {
+    "n": 4,
+    "max_order": 3,
+    "num_variables": 10,
+    "num_states": 1024,
+    "num_graphs_positive": 64,
+    "probability_sum": 0.9999999999999999,
+    "bayes_risk2": 0.41459097600000006,
+    "bayes_risk3": 0.10485759999999993,
+    "bayes_risk_by_order": {
+      "2": 0.41459097600000006,
+      "3": 0.10485759999999993
+    },
+    "bayes_joint_exact": 0.7008511544999999,
+    "oracle_risk2": 0.3240000000000011,
+    "oracle_risk3_coord": 0.08565760000000182,
+    "oracle_risk_by_order": {
+      "3": 0.08565760000000182
+    },
+    "oracle_exact2": 0.7395572028249912,
+    "hidden2": 0.32399999999999846,
+    "false3": 0.10485760000000002
+  },
+  "heterogeneous": {
+    "n": 4,
+    "max_order": 3,
+    "num_variables": 10,
+    "num_states": 1024,
+    "num_graphs_positive": 64,
+    "probability_sum": 1.0,
+    "bayes_risk2": 0.8593011066509999,
+    "bayes_risk3": 0.2348762479999995,
+    "bayes_risk_by_order": {
+      "2": 0.8593011066509999,
+      "3": 0.2348762479999995
+    },
+    "bayes_joint_exact": 0.46109248310475004,
+    "oracle_risk2": 0.6696999999999992,
+    "oracle_risk3_coord": 0.18906424799999977,
+    "oracle_risk_by_order": {
+      "3": 0.18906424799999977
+    },
+    "oracle_exact2": 0.5342451279637515,
+    "hidden2": 0.9829,
+    "false3": 0.23487624800000037
+  }
+}

@@ -1,0 +1,13 @@
+# IHR 开发与验证报告
+
+更新日期：2026-12-02。当前版本：0.2.0。
+
+最新实际结果请阅读[后续实验总报告](continuation_report.md)。首轮开发、120项测试与原始Oracle筛查结果保存在[首轮报告](development_report_phase1.md)，未被后续结果覆盖。
+
+当前源码SHA256为`592d2c2113d19e59dc484bb7694dd4014aa274ac0c539a556bd388c392eb7615`，E0通过153项测试，并重复核查9,000个MC公式验证网络。代码开发快照见[续跑Git bundle](build_source_continuation.bundle)。
+
+用户授权的探索性续跑完成七个实际配置，1,664次计划方法调用均有记录：1,637次返回结果、18次外部依赖不可用、9次资源预检跳过。原`inconclusive_or_no_go`保持原状。方法返回、拟合收敛和采样质量分开报告；调用质量有505次nonconverged、65次sampling_warning，不能把配置结束当成全部可靠。
+
+已补齐同批异质背景的Oracle/均匀/节点/社区/联合估计比较、S1–S4估计压力测试、固定噪声通道、先验/初始化消融、三来源六真实窗口以及到n3000的资源覆盖检查。估计模型实际运行到n1000；n3000三种估计模型按预算跳过，两个集合基线实际运行。完整原方案网格与大规模L4/5研究仍未完成。
+
+当前证据没有呈现联合背景模型的稳健优势，真实数据中的改善不一致。完整正负结果、相关样本单位、质量分层、配对CI及资源限制见总报告与[统计明细](continuation_analysis/REPORT.md)，运行索引见[results_manifest.json](../results_manifest.json)。[交付审计](continuation_delivery_audit.json)核查完整性与图表hash；目标目录测试/CLI复验结果保存在`continuation_installation_manifest.json`及对应日志。

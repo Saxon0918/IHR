@@ -1,0 +1,25 @@
+{
+  "run_directory": "runs/e1/6b54cb9cc96fe9d7/a7ce9c84cdb5",
+  "source_sha256": "a7ce9c84cdb5b00a1f7a47b495b2812c95bc73bdf37fe55b6884431a6b40b746",
+  "code_commit": "072dfaa3e73e11240369d701f1c73530f6779eb0",
+  "networks_audited": 750,
+  "method_records_audited": 3750,
+  "conditions": 75,
+  "status_counts": {
+    "ok": 3750
+  },
+  "audit_errors": [],
+  "changed_source_files": [],
+  "bootstrap_resamples": 2000,
+  "bootstrap_seed_base": 20261202,
+  "risk_rows": 375,
+  "formula_rows": 75,
+  "run_manifest_sha256": "311b7c40efb799955cc3eb77bef46b77a5f55ff850f6fe858211e565782aaaa2",
+  "records_sha256": "e8721e73de77f74c9036c6a9ea859bc45b8d2092b9d48f79522d73138e7fb934",
+  "analysis_source_sha256": "a9f7a0db055f4c46535c90f2caa5a30f5e71fb7e505383df20f1fb1be78f08ea",
+  "report_sha256": "fe1b21923a2635cc43eed3740f97aa295b30e034f244ae018156edcc3501cae2",
+  "csv_sha256": {
+    "reports/e1_theory_summary.csv": "e5dbedb4ff7048d9c6251e681239995e5baa923a9b0e12f9563eb300dfbcde77",
+    "reports/e1_formula_checks.csv": "2f3a14835b25ba220f7eac9d31c4dc8d36cb74079e61ca9cdee5393d7c1a507f"
+  }
+}

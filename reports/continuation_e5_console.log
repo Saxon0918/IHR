@@ -1,0 +1,22 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261202 05:06:54.420164 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.420686 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.420923 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.421140 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.sse4_2'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.421473 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx1_0'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.421711 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx2_0'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.421924 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi1'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.422127 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi2'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.422389 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512f'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.422611 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512cd'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.422807 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512dq'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.422997 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512bw'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.423198 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512vl'. Detail: [errno 1] Operation not permitted
+START e5_real_continuation.yaml
+[e5] condition 1/6 {'dataset': {'id': 'contact-primary-school-w00-n100', 'graph': 'data/processed/contact-primary-school-w00-n100/graph.json', 'truth': 'data/processed/contact-primary-school-w00-n100/truth.json', 'source_dataset': 'contact-primary-school', 'window_index': 0, 'statistical_group': 'contact-primary-school', 'correlation_group': 'contact-primary-school'}}
+[e5] condition 2/6 {'dataset': {'id': 'contact-primary-school-w01-n100', 'graph': 'data/processed/contact-primary-school-w01-n100/graph.json', 'truth': 'data/processed/contact-primary-school-w01-n100/truth.json', 'source_dataset': 'contact-primary-school', 'window_index': 1, 'statistical_group': 'contact-primary-school', 'correlation_group': 'contact-primary-school'}}
+[e5] condition 3/6 {'dataset': {'id': 'contact-high-school-w00-n100', 'graph': 'data/processed/contact-high-school-w00-n100/graph.json', 'truth': 'data/processed/contact-high-school-w00-n100/truth.json', 'source_dataset': 'contact-high-school', 'window_index': 0, 'statistical_group': 'contact-high-school', 'correlation_group': 'contact-high-school'}}
+[e5] condition 4/6 {'dataset': {'id': 'contact-high-school-w01-n100', 'graph': 'data/processed/contact-high-school-w01-n100/graph.json', 'truth': 'data/processed/contact-high-school-w01-n100/truth.json', 'source_dataset': 'contact-high-school', 'window_index': 1, 'statistical_group': 'contact-high-school', 'correlation_group': 'contact-high-school'}}
+[e5] condition 5/6 {'dataset': {'id': 'email-Eu-w00-n100', 'graph': 'data/processed/email-Eu-w00-n100/graph.json', 'truth': 'data/processed/email-Eu-w00-n100/truth.json', 'source_dataset': 'email-Eu', 'window_index': 0, 'statistical_group': 'email-Eu', 'correlation_group': 'email-Eu'}}
+[e5] condition 6/6 {'dataset': {'id': 'email-Eu-w01-n100', 'graph': 'data/processed/email-Eu-w01-n100/graph.json', 'truth': 'data/processed/email-Eu-w01-n100/truth.json', 'source_dataset': 'email-Eu', 'window_index': 1, 'statistical_group': 'email-Eu', 'correlation_group': 'email-Eu'}}
+FINISHED /private/tmp/ihr-development.riUloO/runs/e5/31e441706bfd0867/592d2c2113d1

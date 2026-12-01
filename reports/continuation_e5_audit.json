@@ -1,0 +1,662 @@
+{
+  "run_directory": "runs/e5/31e441706bfd0867/592d2c2113d1",
+  "source_sha256": "592d2c2113d19e59dc484bb7694dd4014aa274ac0c539a556bd388c392eb7615",
+  "code_commit": "8ae9879cf3163971f28db1fd40fd4a5c33e3db88",
+  "calls": 144,
+  "decision_records": 252,
+  "windows": 6,
+  "sources": 3,
+  "status_calls": {
+    "ok": 126,
+    "unavailable": 18
+  },
+  "quality_calls": {
+    "no_warning": 106,
+    "nonconverged": 18,
+    "None": 18,
+    "sampling_warning": 2
+  },
+  "audit_errors": [],
+  "changed_source_files": [],
+  "input_artifacts": [
+    {
+      "real_dataset_id": "email-Eu-w00-n100",
+      "source_dataset": "email-Eu",
+      "window_index": 0,
+      "prepared_graph_path": "data/processed/email-Eu-w00-n100/graph.json",
+      "prepared_truth_path": "data/processed/email-Eu-w00-n100/truth.json",
+      "prepared_graph_sha256": "eb2cab7d40d6deec2be2e1d60b37651599ef9e14487d99c902871e06405ad01f",
+      "prepared_truth_sha256": "ee793b788a3d575e20c9d0eb115ecd7b79481cd99046801413014d7eef0e4730",
+      "run_graph_sha256": "eb2cab7d40d6deec2be2e1d60b37651599ef9e14487d99c902871e06405ad01f",
+      "run_truth_sha256": "29a2e141a4c992ae4a4a08721a289424068b2f2346166985860e9510cbcc8908",
+      "canonical_truth_sha256": "0e46d772d40e63c9a42bc922dfcf06673b839d51cb6170fd2c6c912029102082",
+      "truth_sets_match": true,
+      "truth_serialized_hash_differs_due_to_run_metadata": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w01-n100",
+      "source_dataset": "email-Eu",
+      "window_index": 1,
+      "prepared_graph_path": "data/processed/email-Eu-w01-n100/graph.json",
+      "prepared_truth_path": "data/processed/email-Eu-w01-n100/truth.json",
+      "prepared_graph_sha256": "e837b3a36e6a137999ebf9e70cd229d7322f5e84b8fcfe1f4310998ead31bea3",
+      "prepared_truth_sha256": "8b54bf07fcd03dabdc5181fede00f67973ce183f6ab7f4f773dad10b38cd244e",
+      "run_graph_sha256": "e837b3a36e6a137999ebf9e70cd229d7322f5e84b8fcfe1f4310998ead31bea3",
+      "run_truth_sha256": "2f212642fb31586d72bb673edf34c3aa391d1bc11a4459ac5be87dfa55d44f1f",
+      "canonical_truth_sha256": "2637a5ae9897078178648d2b6ebaa5e28a97973b224b983c88aa164ddc72cd15",
+      "truth_sets_match": true,
+      "truth_serialized_hash_differs_due_to_run_metadata": true
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w00-n100",
+      "source_dataset": "contact-primary-school",
+      "window_index": 0,
+      "prepared_graph_path": "data/processed/contact-primary-school-w00-n100/graph.json",
+      "prepared_truth_path": "data/processed/contact-primary-school-w00-n100/truth.json",
+      "prepared_graph_sha256": "d6cba07f70b7fd30f5dfc48270564e5518af68b9e4e8f40d21d4f560c16e7179",
+      "prepared_truth_sha256": "62694a0a27883558fc800f44a6c739cf05b69b836dfd08e263daf6c7dd4d3420",
+      "run_graph_sha256": "d6cba07f70b7fd30f5dfc48270564e5518af68b9e4e8f40d21d4f560c16e7179",
+      "run_truth_sha256": "631baadc967f7b9fe1998d2e87de8bdb16b86a7e487994bc46b60e6d77cb7b9c",
+      "canonical_truth_sha256": "09a1aba6c13236628bb3f15cfa57407902d850d8a3c3818cd08c493fcb18148d",
+      "truth_sets_match": true,
+      "truth_serialized_hash_differs_due_to_run_metadata": true
+    },
+    {
+      "real_dataset_id": "contact-high-school-w01-n100",
+      "source_dataset": "contact-high-school",
+      "window_index": 1,
+      "prepared_graph_path": "data/processed/contact-high-school-w01-n100/graph.json",
+      "prepared_truth_path": "data/processed/contact-high-school-w01-n100/truth.json",
+      "prepared_graph_sha256": "ba6e39cb02786c8178cee29a21951dd3b1758a0fd9fc8d0b694e7353987181f7",
+      "prepared_truth_sha256": "dd09912d84a818760e8eaa381fa44d9e17852bedc9ed072d1963a3bac75e6869",
+      "run_graph_sha256": "ba6e39cb02786c8178cee29a21951dd3b1758a0fd9fc8d0b694e7353987181f7",
+      "run_truth_sha256": "3dd7e5210378932ca838442bed8f39d1bee0fc1b64a31ee55974502ad24819e3",
+      "canonical_truth_sha256": "a8100dd3b44ca6f03f1dd0eaa91c3f3ed0a705191a9bc5a7f192f869e6e9f83d",
+      "truth_sets_match": true,
+      "truth_serialized_hash_differs_due_to_run_metadata": true
+    },
+    {
+      "real_dataset_id": "contact-high-school-w00-n100",
+      "source_dataset": "contact-high-school",
+      "window_index": 0,
+      "prepared_graph_path": "data/processed/contact-high-school-w00-n100/graph.json",
+      "prepared_truth_path": "data/processed/contact-high-school-w00-n100/truth.json",
+      "prepared_graph_sha256": "561d6eb5041636fd7515da2a867a87ceb4263396a2a76dcf373febfd6cec09f3",
+      "prepared_truth_sha256": "10724f3a17e7ed0c708d5240dcd5403be85f029d800f57e9e8113ac9ef30dab3",
+      "run_graph_sha256": "561d6eb5041636fd7515da2a867a87ceb4263396a2a76dcf373febfd6cec09f3",
+      "run_truth_sha256": "7341967466547348c9db51d6b8eee69ae7554079d9cb3c2c92d855860fa9a35d",
+      "canonical_truth_sha256": "9c8f0e57b1671f51eb29f733092a5f6bf3967e756fa8e7a01f223506d1031f7f",
+      "truth_sets_match": true,
+      "truth_serialized_hash_differs_due_to_run_metadata": true
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w01-n100",
+      "source_dataset": "contact-primary-school",
+      "window_index": 1,
+      "prepared_graph_path": "data/processed/contact-primary-school-w01-n100/graph.json",
+      "prepared_truth_path": "data/processed/contact-primary-school-w01-n100/truth.json",
+      "prepared_graph_sha256": "68001fbb90cf475c399c0d08acf59c6b0e140c2631a4fca02e5b767c95fc5b4a",
+      "prepared_truth_sha256": "8ecc260e500cb6e6ac3d73b02f8558d6d94646594ae1c51813b966606d471b34",
+      "run_graph_sha256": "68001fbb90cf475c399c0d08acf59c6b0e140c2631a4fca02e5b767c95fc5b4a",
+      "run_truth_sha256": "a58e8dc28a3e761ea8d7c20c668671ced32c4e274b9da6ed0fdb68eb1a6cbde7",
+      "canonical_truth_sha256": "884274080a117459b614a794e67547e04d02683851dd8d676118264f59072387",
+      "truth_sets_match": true,
+      "truth_serialized_hash_differs_due_to_run_metadata": true
+    }
+  ],
+  "final_inference_checks": [
+    {
+      "real_dataset_id": "contact-primary-school-w00-n100",
+      "method": "estimated_uniform",
+      "method_seed": 4107257169,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w00-n100",
+      "method": "estimated_uniform",
+      "method_seed": 2443447399,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w00-n100",
+      "method": "estimated_uniform",
+      "method_seed": 3047958536,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w00-n100",
+      "method": "estimated_degree",
+      "method_seed": 736370828,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w00-n100",
+      "method": "estimated_degree",
+      "method_seed": 2841896147,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w00-n100",
+      "method": "estimated_degree",
+      "method_seed": 3765713545,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w00-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 392290422,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w00-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 2274822485,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w00-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 3553090575,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w01-n100",
+      "method": "estimated_uniform",
+      "method_seed": 3619044603,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w01-n100",
+      "method": "estimated_uniform",
+      "method_seed": 1372839608,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w01-n100",
+      "method": "estimated_uniform",
+      "method_seed": 652013583,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w01-n100",
+      "method": "estimated_degree",
+      "method_seed": 115871398,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w01-n100",
+      "method": "estimated_degree",
+      "method_seed": 2382068491,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w01-n100",
+      "method": "estimated_degree",
+      "method_seed": 4189182311,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w01-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 3165049626,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w01-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 3124962919,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-primary-school-w01-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 2568121910,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-high-school-w00-n100",
+      "method": "estimated_uniform",
+      "method_seed": 1185157532,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "engineering_warning",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "contact-high-school-w00-n100",
+      "method": "estimated_uniform",
+      "method_seed": 1738387151,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "engineering_warning",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "contact-high-school-w00-n100",
+      "method": "estimated_uniform",
+      "method_seed": 290666292,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "contact-high-school-w00-n100",
+      "method": "estimated_degree",
+      "method_seed": 1492231138,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-high-school-w00-n100",
+      "method": "estimated_degree",
+      "method_seed": 1242380604,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-high-school-w00-n100",
+      "method": "estimated_degree",
+      "method_seed": 4237666292,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "no_engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-high-school-w00-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 1535936435,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-high-school-w00-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 2920870148,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-high-school-w00-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 783018471,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "engineering_warning",
+      "fit_converged": false
+    },
+    {
+      "real_dataset_id": "contact-high-school-w01-n100",
+      "method": "estimated_uniform",
+      "method_seed": 473335739,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "contact-high-school-w01-n100",
+      "method": "estimated_uniform",
+      "method_seed": 2745894934,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "contact-high-school-w01-n100",
+      "method": "estimated_uniform",
+      "method_seed": 3373302563,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "contact-high-school-w01-n100",
+      "method": "estimated_degree",
+      "method_seed": 428930524,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "contact-high-school-w01-n100",
+      "method": "estimated_degree",
+      "method_seed": 4025870476,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "contact-high-school-w01-n100",
+      "method": "estimated_degree",
+      "method_seed": 429195378,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "contact-high-school-w01-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 3024943677,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "contact-high-school-w01-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 1167003601,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "contact-high-school-w01-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 1377052396,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w00-n100",
+      "method": "estimated_uniform",
+      "method_seed": 2717666552,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w00-n100",
+      "method": "estimated_uniform",
+      "method_seed": 1449642680,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w00-n100",
+      "method": "estimated_uniform",
+      "method_seed": 760692721,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w00-n100",
+      "method": "estimated_degree",
+      "method_seed": 1141131179,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w00-n100",
+      "method": "estimated_degree",
+      "method_seed": 2931854760,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w00-n100",
+      "method": "estimated_degree",
+      "method_seed": 1069191396,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w00-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 2575226119,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w00-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 1562876807,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w00-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 605623017,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w01-n100",
+      "method": "estimated_uniform",
+      "method_seed": 3370229108,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w01-n100",
+      "method": "estimated_uniform",
+      "method_seed": 3240676261,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w01-n100",
+      "method": "estimated_uniform",
+      "method_seed": 1591115069,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w01-n100",
+      "method": "estimated_degree",
+      "method_seed": 2187895884,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w01-n100",
+      "method": "estimated_degree",
+      "method_seed": 858667996,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w01-n100",
+      "method": "estimated_degree",
+      "method_seed": 4283450275,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w01-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 2642383878,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w01-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 1556625823,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    },
+    {
+      "real_dataset_id": "email-Eu-w01-n100",
+      "method": "estimated_degree_block",
+      "method_seed": 1041770439,
+      "new_call": true,
+      "declared_draws_completed": true,
+      "final_status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "fit_converged": true
+    }
+  ],
+  "primary_rows": 48,
+  "all_decision_rows": 84,
+  "records_sha256": "b665bdef79027fca8ece54d94bc4afc69b3d65c2db18f56fd03c45a6a82b9fb0",
+  "manifest_sha256": "853886f8c3bb55c91fbca9b0d4206baaf32dc9be920d6b50e7bca45c6a8e7acf",
+  "prepared_manifest_sha256": "8a61664aa857828cad984b6f19db2f761aa0f40061861ceb6e2d0fd8e09d6065",
+  "frozen_provenance_document_sha256": "ecdbce2c953123124fa9f2a933ba1bd86ef660eab2d95732aef32b3d5b967d7c",
+  "report_sha256": "4f4de42ae0e91bd6d450d49b8b84fd54b824bdf3494e5380a0a9a612158cb5bd",
+  "csv_sha256": {
+    "reports/continuation_e5_seed_metrics.csv": "5d17b005aa47d7769bdf441e0f71684380dcd95bf04a4f2a776a389acc9359d5",
+    "reports/continuation_e5_decisions.csv": "481ebf2f12c6801d75ea249afe57657529c7c0b3e33f95aa7695bf669177bc27",
+    "reports/continuation_e5_window_method.csv": "41c5dad3b860dbce85b39e87e40f2583c22c4b937cd3d239361e350646c37fbd"
+  },
+  "analysis_source_sha256": "2ed9245bf17372c710a108dac1a0c47011a4efff08da9998b3c274b0a87dd0b4"
+}

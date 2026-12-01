@@ -1,0 +1,42 @@
+{
+  "generated_at_utc": "2026-12-01T21:48:39.683145+00:00",
+  "matplotlib_version": "3.8.0",
+  "parameters": {
+    "run_id": "e3/864f806cf9cffdd0/592d2c2113d1",
+    "source": {
+      "run_id": "e3/864f806cf9cffdd0/592d2c2113d1",
+      "records_sha256": "ebc070dbb0c4bed9c9f7578167bae8dacafbba69d2df1b079487c324b3799bf8",
+      "config_sha256": "16eddc57e02b51a2b094ab0988c22607d671ca9999356009b4d88cb03722f6e1",
+      "manifest_sha256": "39eb8f819e37f344e12eb321eaae8bdf755ab8a4b3a24d25449b8b0c5b75814c"
+    },
+    "analysis_script_sha256": "b493b97fb499b3304ee63b13c4ac84f01e8114c678dc9cca5b9a9a4cff2696fb",
+    "statistical_unit": "independent_network_with_within_network_seed_average"
+  },
+  "caption": "Actual authorized continuation data. Left retains every completed result, including declared sampling/fit warnings; right uses status=ok and quality_status=no_warning on its own stated subset. Source rows retain contributing/defined network counts. 95% intervals, where defined, resample independent networks (2000 percentile resamples); normalized risk uses ratio-of-sums. NA is left blank, not replaced by zero. Quality selection can alter difficulty. Connecting lines on the two-point heterogeneity grid are visual guides only; categorical settings use unconnected points. This is exploratory continuation, not a new independent confirmation set or a claim that the original gate passed.",
+  "destination": "provisional_general_research_figure",
+  "publisher_requirements": "not_selected_or_verified",
+  "size_inches": [
+    12.8,
+    5.1
+  ],
+  "png_dpi": 300,
+  "missing_data": "NA retained as gaps; never replaced with zero",
+  "files": {
+    ".png": {
+      "path": "reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure0__ap_3.png",
+      "sha256": "a328bc867c75049d2c0cfc41890dc2045b39bbae69fa455e052adc6dcd1c23bc"
+    },
+    ".pdf": {
+      "path": "reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure0__ap_3.pdf",
+      "sha256": "d3b17282a2ae846160267c5f2b396419eebfdac71153d2fa84158cf9bece8301"
+    },
+    ".csv": {
+      "path": "reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure0__ap_3.csv",
+      "sha256": "53bf49bc552bbbfb2c5f832c7f00a9c6661f638eb5326958ac999277dfcf6acb"
+    },
+    ".caption.txt": {
+      "path": "reports/continuation_analysis/figures/e3__864f806cf9cffdd0__592d2c2113d1__n50__pure0__ap_3.caption.txt",
+      "sha256": "ba8169e489ce7935bc1eaf8c4edf5a3d87de681efc26657a8649c91db0742d28"
+    }
+  }
+}

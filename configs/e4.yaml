@@ -1,0 +1,24 @@
+experiment: e4
+smoke: true
+seed: 20261202
+max_order: 3
+# Noise module currently validates complete universes only on tiny graphs.
+n: [6, 8]
+sigma_u: [0.0, 1.0]
+background_degree: [2.0]
+higher_degree: [1.0]
+pure_dyad: [false]
+sensitivity: [1.0, 0.9]
+noise_ratio: [0.0, 0.1]
+noise_parameters_known: true
+repetitions: 20
+time_limit: 120
+methods: [oracle_uniform, oracle_heterogeneous, klmdl]
+algorithm:
+  inference:
+    exact_limit: 16
+    chains: 4
+    burn_in: 500
+    samples: 1000
+    max_candidates: 100000
+    time_limit: 100

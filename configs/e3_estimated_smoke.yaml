@@ -1,0 +1,30 @@
+experiment: e3
+smoke: true
+seed: 20261202
+max_order: 3
+n: [50, 100]
+sigma_u: [0.0, 1.5]
+background_degree: [5.0]
+higher_degree: [1.0]
+pure_dyad: [false, true]
+repetitions: 10
+bootstrap: 2000
+time_limit: 120
+methods: [estimated_uniform, estimated_degree, estimated_block, estimated_degree_block]
+algorithm:
+  prior_degree: 1.0
+  fit:
+    outer_iterations: 20
+    initializations: [no_high, greedy, prior]
+    lambda_u: 1.0
+    lambda_k: 1.0
+    resolution: 1.0
+    learn_pi: false
+    time_limit: 110
+  inference:
+    exact_limit: 14
+    chains: 4
+    burn_in: 200
+    samples: 400
+    max_candidates: 100000
+    time_limit: 25

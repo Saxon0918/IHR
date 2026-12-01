@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "n": 6,
+  "edges": [[0, 1], [0, 2], [1, 2], [3, 4]],
+  "public_config": {"max_order": 3},
+  "description": "Toy input-format example; node 5 is isolated. No latent truth is asserted."
+}

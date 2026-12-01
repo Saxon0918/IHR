@@ -1,0 +1,11 @@
+instance_id,method,method_seed,status,sampling_quality,quality_status,universe,included,exclusion,universe_size,positive_count,explicit_count,implicit_negative_count,unscored_positive_count,truth_positive_count_full,candidate_recall_numerator,candidate_recall_denominator
+5a3f07e5ca1e-000,oracle_uniform,2702417239,ok,no_engineering_warning,no_warning,feasible,True,,397,32,397,0,0,32,32,32
+5a3f07e5ca1e-001,oracle_uniform,1429582755,ok,engineering_warning,sampling_warning,feasible,True,,324,29,324,0,0,29,29,29
+5a3f07e5ca1e-002,oracle_uniform,3634280197,ok,engineering_warning,sampling_warning,feasible,True,,336,25,336,0,0,25,25,25
+5a3f07e5ca1e-003,oracle_uniform,615273408,ok,engineering_warning,sampling_warning,feasible,True,,284,28,284,0,0,28,28,28
+5a3f07e5ca1e-004,oracle_uniform,3845169091,ok,engineering_warning,sampling_warning,feasible,True,,371,31,371,0,0,31,31,31
+5a3f07e5ca1e-005,oracle_uniform,717103588,ok,engineering_warning,sampling_warning,feasible,True,,187,31,187,0,0,31,31,31
+5a3f07e5ca1e-006,oracle_uniform,2269060015,ok,engineering_warning,sampling_warning,feasible,True,,391,30,391,0,0,30,30,30
+5a3f07e5ca1e-007,oracle_uniform,3038553774,ok,engineering_warning,sampling_warning,feasible,True,,463,35,463,0,0,35,35,35
+5a3f07e5ca1e-008,oracle_uniform,2627036760,ok,engineering_warning,sampling_warning,feasible,True,,432,30,432,0,0,30,30,30
+5a3f07e5ca1e-009,oracle_uniform,2654424618,ok,no_engineering_warning,no_warning,feasible,True,,295,33,295,0,0,33,33,33

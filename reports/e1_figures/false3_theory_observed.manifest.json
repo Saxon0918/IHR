@@ -1,0 +1,44 @@
+{
+  "generated_at_utc": "2026-12-01T20:24:41.368931+00:00",
+  "matplotlib_version": "3.8.0",
+  "parameters": {
+    "x": "n",
+    "observed": "false3",
+    "theory": "theory_false3",
+    "group_by": [
+      "delta2",
+      "delta3"
+    ],
+    "bootstrap": 2000,
+    "seed": 0
+  },
+  "caption": "Dashed lines: finite-size theoretical expectation. Points: network means with 95% percentile bootstrap CI (2000 resamples, seed 0); n_networks is in the source table. Multiple algorithm seeds within a graph are averaged first. Missing values remain gaps.",
+  "destination": "provisional_general_research_figure",
+  "publisher_requirements": "not_selected_or_verified",
+  "size_inches": [
+    7.2,
+    4.8
+  ],
+  "png_dpi": 300,
+  "missing_data": "NA retained as gaps; never replaced with zero",
+  "files": {
+    ".png": {
+      "path": "reports/e1_figures/false3_theory_observed.png",
+      "sha256": "5be8191d4379866e47cd7fa1b070477f9250f8433d5f68f4a343c323e5119912"
+    },
+    ".pdf": {
+      "path": "reports/e1_figures/false3_theory_observed.pdf",
+      "sha256": "b9b8a97bd160f79fa28eb3905e3217ca77d553e8b4dcb33aaecfd82eb487df13"
+    },
+    ".csv": {
+      "path": "reports/e1_figures/false3_theory_observed.csv",
+      "sha256": "1c3388ee2507adb51ad840217483661db09dfd9feaa285ab2430350526eccc03"
+    },
+    ".caption.txt": {
+      "path": "reports/e1_figures/false3_theory_observed.caption.txt",
+      "sha256": "3f39f8e45ffb6bdc5db9eb1e6b332d2645b6870130739d31d985521d86010f57"
+    }
+  },
+  "path_base": "project_root",
+  "relocation_note": "Only output path metadata normalized; figure/data checksums unchanged."
+}

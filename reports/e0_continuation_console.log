@@ -1,0 +1,45 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261202 05:05:23.246899 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261202 05:05:23.247273 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 05:05:23.247470 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 05:05:23.247733 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.sse4_2'. Detail: [errno 1] Operation not permitted
+W20261202 05:05:23.247954 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx1_0'. Detail: [errno 1] Operation not permitted
+W20261202 05:05:23.248265 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx2_0'. Detail: [errno 1] Operation not permitted
+W20261202 05:05:23.248438 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi1'. Detail: [errno 1] Operation not permitted
+W20261202 05:05:23.248605 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi2'. Detail: [errno 1] Operation not permitted
+W20261202 05:05:23.248772 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512f'. Detail: [errno 1] Operation not permitted
+W20261202 05:05:23.248948 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512cd'. Detail: [errno 1] Operation not permitted
+W20261202 05:05:23.249126 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512dq'. Detail: [errno 1] Operation not permitted
+W20261202 05:05:23.249322 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512bw'. Detail: [errno 1] Operation not permitted
+W20261202 05:05:23.249495 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512vl'. Detail: [errno 1] Operation not permitted
+[e0 MC] n=20 expected dyad degree~2.0, higher degree=0.5, 500 networks
+[e0 MC] n=20 expected dyad degree~2.0, higher degree=1.0, 500 networks
+[e0 MC] n=20 expected dyad degree~2.0, higher degree=3.0, 500 networks
+[e0 MC] n=20 expected dyad degree~5.0, higher degree=0.5, 500 networks
+[e0 MC] n=20 expected dyad degree~5.0, higher degree=1.0, 500 networks
+[e0 MC] n=20 expected dyad degree~5.0, higher degree=3.0, 500 networks
+[e0 MC] n=50 expected dyad degree~2.0, higher degree=0.5, 500 networks
+[e0 MC] n=50 expected dyad degree~2.0, higher degree=1.0, 500 networks
+[e0 MC] n=50 expected dyad degree~2.0, higher degree=3.0, 500 networks
+[e0 MC] n=50 expected dyad degree~5.0, higher degree=0.5, 500 networks
+[e0 MC] n=50 expected dyad degree~5.0, higher degree=1.0, 500 networks
+[e0 MC] n=50 expected dyad degree~5.0, higher degree=3.0, 500 networks
+[e0 MC] n=100 expected dyad degree~2.0, higher degree=0.5, 500 networks
+[e0 MC] n=100 expected dyad degree~2.0, higher degree=1.0, 500 networks
+[e0 MC] n=100 expected dyad degree~2.0, higher degree=3.0, 500 networks
+[e0 MC] n=100 expected dyad degree~5.0, higher degree=0.5, 500 networks
+[e0 MC] n=100 expected dyad degree~5.0, higher degree=1.0, 500 networks
+[e0 MC] n=100 expected dyad degree~5.0, higher degree=3.0, 500 networks
+........................................................................ [ 47%]
+........................................................................ [ 94%]
+.........                                                                [100%]
+=============================== warnings summary ===============================
+tests/test_evaluation.py::test_plot_exports_real_test_metrics_and_analytic_regions
+  /opt/anaconda3/lib/python3.11/site-packages/fontTools/misc/py23.py:11: DeprecationWarning: The py23 module has been deprecated and will be removed in a future release. Please update your code.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /private/tmp/ihr-development.riUloO/reports/e0/junit.xml -
+153 passed, 1 warning in 17.78s
+
+/private/tmp/ihr-development.riUloO/reports/e0

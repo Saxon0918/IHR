@@ -1,0 +1,34 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261202 05:06:54.552850 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.553300 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.553530 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.553731 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.sse4_2'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.553925 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx1_0'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.554131 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx2_0'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.554327 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi1'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.554530 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi2'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.554733 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512f'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.554957 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512cd'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.555447 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512dq'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.555668 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512bw'. Detail: [errno 1] Operation not permitted
+W20261202 05:06:54.555881 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512vl'. Detail: [errno 1] Operation not permitted
+START e4_noise_continuation.yaml
+[e4] condition 1/8 {'n': 50, 'sigma_u': 1.5, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': False, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0, 'sensitivity': 1.0, 'noise_ratio': 0.0}
+[e4] condition 2/8 {'n': 50, 'sigma_u': 1.5, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': False, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0, 'sensitivity': 0.9, 'noise_ratio': 0.0}
+[e4] condition 3/8 {'n': 50, 'sigma_u': 1.5, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': False, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0, 'sensitivity': 0.8, 'noise_ratio': 0.0}
+[e4] condition 4/8 {'n': 50, 'sigma_u': 1.5, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': False, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0, 'sensitivity': 0.9, 'noise_ratio': 0.1}
+[e4] condition 5/8 {'n': 100, 'sigma_u': 1.5, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': False, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0, 'sensitivity': 1.0, 'noise_ratio': 0.0}
+[e4] condition 6/8 {'n': 100, 'sigma_u': 1.5, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': False, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0, 'sensitivity': 0.9, 'noise_ratio': 0.0}
+[e4] condition 7/8 {'n': 100, 'sigma_u': 1.5, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': False, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0, 'sensitivity': 0.8, 'noise_ratio': 0.0}
+[e4] condition 8/8 {'n': 100, 'sigma_u': 1.5, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': False, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0, 'sensitivity': 0.9, 'noise_ratio': 0.1}
+FINISHED /private/tmp/ihr-development.riUloO/runs/e4/0956369113ba3680/592d2c2113d1
+START e4_ablation_continuation.yaml
+[e4] condition 1/2 {'n': 50, 'sigma_u': 1.5, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': False, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0}
+[e4] condition 2/2 {'n': 50, 'sigma_u': 1.5, 'background_degree': 5.0, 'higher_degree': 1.0, 'pure_dyad': True, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0}
+FINISHED /private/tmp/ihr-development.riUloO/runs/e4/86c9429ab0599d89/592d2c2113d1
+START e6_efficiency_continuation.yaml
+[e6] condition 1/4 {'n': 100, 'sigma_u': 0.0, 'background_degree': 2.0, 'higher_degree': 1.0, 'pure_dyad': False, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0}
+[e6] condition 2/4 {'n': 300, 'sigma_u': 0.0, 'background_degree': 2.0, 'higher_degree': 1.0, 'pure_dyad': False, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0}
+[e6] condition 3/4 {'n': 1000, 'sigma_u': 0.0, 'background_degree': 2.0, 'higher_degree': 1.0, 'pure_dyad': False, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0}
+[e6] condition 4/4 {'n': 3000, 'sigma_u': 0.0, 'background_degree': 2.0, 'higher_degree': 1.0, 'pure_dyad': False, 'background_kind': 'degree', 'blocks': 2, 'gamma': 0.0}
+FINISHED /private/tmp/ihr-development.riUloO/runs/e6/ab6a5e15269506d8/592d2c2113d1

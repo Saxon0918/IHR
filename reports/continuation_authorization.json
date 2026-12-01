@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "authorized": true,
+  "authorized_by": "human_user",
+  "user_instruction": "那你是不是可以继续完成尚未运行的实验呢？",
+  "date_local": "2026-12-02",
+  "scope": "Continue outstanding IHR unknown-background, ablation/noise, real-data and efficiency experiments as an explicitly exploratory extension after the inconclusive initial Oracle gate.",
+  "original_gate_path": "reports/oracle_gate.json",
+  "original_gate_status": "inconclusive_or_no_go",
+  "changes_to_original_gate": "none",
+  "interpretation": "Authorization to continue research is not statistical evidence that the original gate passed. Retain original failures, quality warnings and all negative results."
+}

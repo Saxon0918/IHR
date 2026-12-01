@@ -1,0 +1,24 @@
+experiment: e6
+smoke: false
+seed: 20261202
+max_order: 3
+n: [100, 300, 1000, 3000]
+sigma_u: [0.0, 1.0]
+background_degree: [2.0]
+higher_degree: [1.0]
+pure_dyad: [false]
+repetitions: 20
+time_limit: 1800
+methods: [triangles_residual, estimated_uniform, estimated_degree, klmdl]
+algorithm:
+  prior_degree: 1.0
+  fit:
+    outer_iterations: 20
+    time_limit: 1700
+  inference:
+    exact_limit: 18
+    chains: 4
+    burn_in: 500
+    samples: 1000
+    max_candidates: 100000
+    time_limit: 200

@@ -1,0 +1,329 @@
+{
+  "downloaded_at_utc": "2026-12-01T20:52:25.652460+00:00",
+  "repository": "https://github.com/arbenson/ScHoLP-Data",
+  "commit": "c830836d89870e41c665bfbac60adac42c766970",
+  "tree_response": {
+    "url": "https://api.github.com/repos/arbenson/ScHoLP-Data/git/trees/c830836d89870e41c665bfbac60adac42c766970?recursive=1",
+    "status": "verified_cached",
+    "path": "data/raw/cornell/source_pages/scholp_repository.json",
+    "bytes": 38157,
+    "sha256": "d88d6e62a257f74aad0a08ba69d5b33c2c5c99e46c28238d473e7a432c66f297",
+    "git_blob_sha1": "83e7a73825eb567bb37ca334e397204ef2ccfeaa"
+  },
+  "datasets": {
+    "contact-primary-school": {
+      "canonical_landing_url": "https://www.cs.cornell.edu/~arb/data/contact-primary-school/",
+      "canonical_archive_url": "https://drive.google.com/open?id=1sBHSEIyvVKavAho524Ro4cKL66W6rn-t",
+      "download_source": "original_author_pinned_git_repository_mirror",
+      "landing_page": {
+        "url": "https://www.cs.cornell.edu/~arb/data/contact-primary-school/",
+        "status": "verified_cached",
+        "path": "data/raw/cornell/source_pages/contact-primary-school.html",
+        "bytes": 3753,
+        "sha256": "43fa93f9b294e9b1ff47682d5dc6211acb30832b79266edd4ad3c28bbe17e4e7",
+        "git_blob_sha1": "75efceff7f8917ad0c2d6d132094649c10b207ef"
+      },
+      "expected_from_landing_page": {
+        "nodes": 242,
+        "events": 106879
+      },
+      "files": {
+        "nverts": {
+          "url": "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-primary-school/contact-primary-school-nverts.txt.gz",
+          "status": "downloaded",
+          "path": "data/raw/cornell/contact-primary-school/contact-primary-school-nverts.txt.gz",
+          "http_response": [
+            "200",
+            "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-primary-school/contact-primary-school-nverts.txt.gz"
+          ],
+          "headers": "data/raw/cornell/contact-primary-school/contact-primary-school-nverts.txt.gz.headers",
+          "bytes": 11345,
+          "sha256": "2929d917b74784dde1ccfb823ffc4fe7add2cad2def16875389d913a723bbbd9",
+          "git_blob_sha1": "a04ed27f7a1476bfe5a06cee7b8b26838aba02ba",
+          "uncompressed": {
+            "path": "data/raw/cornell/contact-primary-school/contact-primary-school-nverts.txt",
+            "bytes": 213758,
+            "sha256": "b9a9f5d87508b0811b3626dee34d3c28f9317897db33efedd584a8e3b9a9226f"
+          }
+        },
+        "simplices": {
+          "url": "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-primary-school/contact-primary-school-simplices.txt.gz",
+          "status": "downloaded",
+          "path": "data/raw/cornell/contact-primary-school/contact-primary-school-simplices.txt.gz",
+          "http_response": [
+            "200",
+            "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-primary-school/contact-primary-school-simplices.txt.gz"
+          ],
+          "headers": "data/raw/cornell/contact-primary-school/contact-primary-school-simplices.txt.gz.headers",
+          "bytes": 204811,
+          "sha256": "c1e6331f02b6d256abad242e590c0469acc899881ba014e397ec000716c9ff2e",
+          "git_blob_sha1": "ca52dbb83623f9ed004ef36117b2777db3ae3001",
+          "uncompressed": {
+            "path": "data/raw/cornell/contact-primary-school/contact-primary-school-simplices.txt",
+            "bytes": 799301,
+            "sha256": "6a50bb9cd6744915986f93ff248ff557849dbcef7b17568c692c4e8740497cfb"
+          }
+        },
+        "times": {
+          "url": "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-primary-school/contact-primary-school-times.txt.gz",
+          "status": "downloaded",
+          "path": "data/raw/cornell/contact-primary-school/contact-primary-school-times.txt.gz",
+          "http_response": [
+            "200",
+            "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-primary-school/contact-primary-school-times.txt.gz"
+          ],
+          "headers": "data/raw/cornell/contact-primary-school/contact-primary-school-times.txt.gz.headers",
+          "bytes": 7955,
+          "sha256": "0b6d7c72b5f4197bf30bc5b0c75b9d624ac43d6570b0a77215ce2ae4db7b71ea",
+          "git_blob_sha1": "7bf494a86344f92812830600d9e2426332e21d7a",
+          "uncompressed": {
+            "path": "data/raw/cornell/contact-primary-school/contact-primary-school-times.txt",
+            "bytes": 696244,
+            "sha256": "b4244cf4b6c8febf3a33caa74f82521ee551da35e06172565eb7f7d6cb7aea0d"
+          }
+        }
+      },
+      "auxiliary": {
+        "README.txt": {
+          "url": "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-primary-school/README.txt",
+          "status": "downloaded",
+          "path": "data/raw/cornell/contact-primary-school/README.txt",
+          "http_response": [
+            "200",
+            "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-primary-school/README.txt"
+          ],
+          "headers": "data/raw/cornell/contact-primary-school/README.txt.headers",
+          "bytes": 490,
+          "sha256": "c48782cb3d33fe5d3659ace4ab6f6f8535a6bd0ed8c5c050470ecc3539c5fcb2",
+          "git_blob_sha1": "6c9b215877a842f3fa4c10b2aa46e93a710c6081"
+        },
+        "DATA-DESCRIPTION.txt": {
+          "url": "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-primary-school/DATA-DESCRIPTION.txt",
+          "status": "downloaded",
+          "path": "data/raw/cornell/contact-primary-school/DATA-DESCRIPTION.txt",
+          "http_response": [
+            "200",
+            "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-primary-school/DATA-DESCRIPTION.txt"
+          ],
+          "headers": "data/raw/cornell/contact-primary-school/DATA-DESCRIPTION.txt.headers",
+          "bytes": 971,
+          "sha256": "d441fff6bd1dfe323a7f7a3ee855d2dac7023dab99cf8a837b36f79c729b729c",
+          "git_blob_sha1": "35058b1bba823862df5590972163ff66385290c1"
+        }
+      }
+    },
+    "contact-high-school": {
+      "canonical_landing_url": "https://www.cs.cornell.edu/~arb/data/contact-high-school/",
+      "canonical_archive_url": "https://drive.google.com/open?id=1VA2P62awVYgluOIh1W4NZQQgkQCBk-Eu",
+      "download_source": "original_author_pinned_git_repository_mirror",
+      "landing_page": {
+        "url": "https://www.cs.cornell.edu/~arb/data/contact-high-school/",
+        "status": "verified_cached",
+        "path": "data/raw/cornell/source_pages/contact-high-school.html",
+        "bytes": 3636,
+        "sha256": "c482e80a2f1f4a69466647ce7b8c4dad7af4835262b2a6ac293d489d973b3056",
+        "git_blob_sha1": "d7c8b608a2e66daa9e1301dc33f846f53bdf2875"
+      },
+      "expected_from_landing_page": {
+        "nodes": 327,
+        "events": 172035
+      },
+      "files": {
+        "nverts": {
+          "url": "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-high-school/contact-high-school-nverts.txt.gz",
+          "status": "downloaded",
+          "path": "data/raw/cornell/contact-high-school/contact-high-school-nverts.txt.gz",
+          "http_response": [
+            "200",
+            "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-high-school/contact-high-school-nverts.txt.gz"
+          ],
+          "headers": "data/raw/cornell/contact-high-school/contact-high-school-nverts.txt.gz.headers",
+          "bytes": 11160,
+          "sha256": "14161db20545136bbc616b93570abcf0b7aa970bcf01a59fa93734ce3ac616da",
+          "git_blob_sha1": "ac3cb382af6c90548b5129f25567cf3e0c03305d",
+          "uncompressed": {
+            "path": "data/raw/cornell/contact-high-school/contact-high-school-nverts.txt",
+            "bytes": 344070,
+            "sha256": "00c16332961640f158f7651dec7fed9b69d4a0da2446f9c5fcd8af5c9f53bb9e"
+          }
+        },
+        "simplices": {
+          "url": "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-high-school/contact-high-school-simplices.txt.gz",
+          "status": "downloaded",
+          "path": "data/raw/cornell/contact-high-school/contact-high-school-simplices.txt.gz",
+          "http_response": [
+            "200",
+            "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-high-school/contact-high-school-simplices.txt.gz"
+          ],
+          "headers": "data/raw/cornell/contact-high-school/contact-high-school-simplices.txt.gz.headers",
+          "bytes": 224475,
+          "sha256": "4b3d65ffcd3ec19ad74a4e7ba37678519153bee2a765ec9a39f9796902e38523",
+          "git_blob_sha1": "c6005a6b0940beeb858fc7b3bed948609fe2cd00",
+          "uncompressed": {
+            "path": "data/raw/cornell/contact-high-school/contact-high-school-simplices.txt",
+            "bytes": 1250872,
+            "sha256": "35241fd536981339e67717c9a9c820ffd81225d93ec4a0950532e2d636011bbe"
+          }
+        },
+        "times": {
+          "url": "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-high-school/contact-high-school-times.txt.gz",
+          "status": "downloaded",
+          "path": "data/raw/cornell/contact-high-school/contact-high-school-times.txt.gz",
+          "http_response": [
+            "200",
+            "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-high-school/contact-high-school-times.txt.gz"
+          ],
+          "headers": "data/raw/cornell/contact-high-school/contact-high-school-times.txt.gz.headers",
+          "bytes": 20110,
+          "sha256": "6a748520b78a6567bbb1d9941372d10f03de6d9be2c66aed74f74047d3b0bb8e",
+          "git_blob_sha1": "9e213e506e4c221b230cc63838bc5e37e2e2fbe2",
+          "uncompressed": {
+            "path": "data/raw/cornell/contact-high-school/contact-high-school-times.txt",
+            "bytes": 1892385,
+            "sha256": "d11e5acb07755f3d5603fc4f7b4593bab139824c1c9c1d4a4a67e157deaf9786"
+          }
+        }
+      },
+      "auxiliary": {
+        "README.txt": {
+          "url": "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-high-school/README.txt",
+          "status": "downloaded",
+          "path": "data/raw/cornell/contact-high-school/README.txt",
+          "http_response": [
+            "200",
+            "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-high-school/README.txt"
+          ],
+          "headers": "data/raw/cornell/contact-high-school/README.txt.headers",
+          "bytes": 516,
+          "sha256": "a167b77f83611d9385df1339dfbe52f1e71a025a757da03f6a4e7005146a7da2",
+          "git_blob_sha1": "756cd6aff20454fbe3064dc7abc1e2338ed411cf"
+        },
+        "DATA-DESCRIPTION.txt": {
+          "url": "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-high-school/DATA-DESCRIPTION.txt",
+          "status": "downloaded",
+          "path": "data/raw/cornell/contact-high-school/DATA-DESCRIPTION.txt",
+          "http_response": [
+            "200",
+            "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/contact-high-school/DATA-DESCRIPTION.txt"
+          ],
+          "headers": "data/raw/cornell/contact-high-school/DATA-DESCRIPTION.txt.headers",
+          "bytes": 971,
+          "sha256": "d441fff6bd1dfe323a7f7a3ee855d2dac7023dab99cf8a837b36f79c729b729c",
+          "git_blob_sha1": "35058b1bba823862df5590972163ff66385290c1"
+        }
+      }
+    },
+    "email-Eu": {
+      "canonical_landing_url": "https://www.cs.cornell.edu/~arb/data/email-Eu/",
+      "canonical_archive_url": "https://drive.google.com/open?id=1amLeVudLBDRglCXKlieg6HHE-vu81EVF",
+      "download_source": "original_author_pinned_git_repository_mirror",
+      "landing_page": {
+        "url": "https://www.cs.cornell.edu/~arb/data/email-Eu/",
+        "status": "verified_cached",
+        "path": "data/raw/cornell/source_pages/email-Eu.html",
+        "bytes": 4396,
+        "sha256": "f2b0815e1daaec6780db01128a3000479c4e47d349965a7fae202164b7d940fe",
+        "git_blob_sha1": "fe88dd321c41c02ed0cbe02379cc2ad17214039a"
+      },
+      "expected_from_landing_page": {
+        "nodes": 998,
+        "events": 234760
+      },
+      "files": {
+        "nverts": {
+          "url": "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/email-Eu/email-Eu-nverts.txt.gz",
+          "status": "downloaded",
+          "path": "data/raw/cornell/email-Eu/email-Eu-nverts.txt.gz",
+          "http_response": [
+            "200",
+            "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/email-Eu/email-Eu-nverts.txt.gz"
+          ],
+          "headers": "data/raw/cornell/email-Eu/email-Eu-nverts.txt.gz.headers",
+          "bytes": 68226,
+          "sha256": "293c1d03e00ca7f3f9f0d16cd0b07b63e6c6ea0e1e3c36b3b175228c166bcc2b",
+          "git_blob_sha1": "cb12f106f365afd616bb75a60141d5269fc559f0",
+          "uncompressed": {
+            "path": "data/raw/cornell/email-Eu/email-Eu-nverts.txt",
+            "bytes": 472149,
+            "sha256": "bf45f1fa3d9b6361747c046aaf00b396e93093a5d3d71156959226603bccb6a3"
+          }
+        },
+        "simplices": {
+          "url": "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/email-Eu/email-Eu-simplices.txt.gz",
+          "status": "downloaded",
+          "path": "data/raw/cornell/email-Eu/email-Eu-simplices.txt.gz",
+          "http_response": [
+            "200",
+            "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/email-Eu/email-Eu-simplices.txt.gz"
+          ],
+          "headers": "data/raw/cornell/email-Eu/email-Eu-simplices.txt.gz.headers",
+          "bytes": 590717,
+          "sha256": "9503ada29552aab6fad6e9ac9bf8c6412b1a95da1c6d4241b6aa1175f8bb9c00",
+          "git_blob_sha1": "309aa65cd294abdb02fccfcd64a649d76bfe5acc",
+          "uncompressed": {
+            "path": "data/raw/cornell/email-Eu/email-Eu-simplices.txt",
+            "bytes": 2011771,
+            "sha256": "ef83cf6db0ef26d336f199d7c02c2903fef38a92c2876f6b1de607e3e71f0818"
+          }
+        },
+        "times": {
+          "url": "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/email-Eu/email-Eu-times.txt.gz",
+          "status": "downloaded",
+          "path": "data/raw/cornell/email-Eu/email-Eu-times.txt.gz",
+          "http_response": [
+            "200",
+            "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/email-Eu/email-Eu-times.txt.gz"
+          ],
+          "headers": "data/raw/cornell/email-Eu/email-Eu-times.txt.gz.headers",
+          "bytes": 694731,
+          "sha256": "abd62a7c80341e2f6235124a0d86d71ebca8cdc53e87829ac4918235b2f76d56",
+          "git_blob_sha1": "aefaf91fdb236de9cfad6265b047f2c846c87e82",
+          "uncompressed": {
+            "path": "data/raw/cornell/email-Eu/email-Eu-times.txt",
+            "bytes": 2582360,
+            "sha256": "d850ee7a885c86345691013f609c70009c6e27e5bdc0824414f89bbd7cca4c01"
+          }
+        }
+      },
+      "auxiliary": {
+        "README.txt": {
+          "url": "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/email-Eu/README.txt",
+          "status": "downloaded",
+          "path": "data/raw/cornell/email-Eu/README.txt",
+          "http_response": [
+            "200",
+            "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/email-Eu/README.txt"
+          ],
+          "headers": "data/raw/cornell/email-Eu/README.txt.headers",
+          "bytes": 389,
+          "sha256": "5ca4fb490632d7afc09a267133260c50727dee14a3f246eb84ca7b38e7c8c8c1",
+          "git_blob_sha1": "6494ffdbc3d43052d73d1daae6f947426ca151f2"
+        },
+        "DATA-DESCRIPTION.txt.gz": {
+          "url": "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/email-Eu/DATA-DESCRIPTION.txt.gz",
+          "status": "downloaded",
+          "path": "data/raw/cornell/email-Eu/DATA-DESCRIPTION.txt.gz",
+          "http_response": [
+            "200",
+            "https://raw.githubusercontent.com/arbenson/ScHoLP-Data/c830836d89870e41c665bfbac60adac42c766970/email-Eu/DATA-DESCRIPTION.txt.gz"
+          ],
+          "headers": "data/raw/cornell/email-Eu/DATA-DESCRIPTION.txt.gz.headers",
+          "bytes": 483,
+          "sha256": "78a536c65e365ea70cc87765e300aee6615a2dedb668b9b103f5df50ef67debb",
+          "git_blob_sha1": "5cb0d257673ce1ab29f67e56787f7e05ee9baf9c",
+          "uncompressed": {
+            "path": "data/raw/cornell/email-Eu/DATA-DESCRIPTION.txt",
+            "bytes": 971,
+            "sha256": "d441fff6bd1dfe323a7f7a3ee855d2dac7023dab99cf8a837b36f79c729b729c"
+          }
+        }
+      }
+    }
+  },
+  "failures": [],
+  "license": {
+    "status": "not_identified_on_cornell_pages_or_repository_metadata",
+    "repository_license_field": null,
+    "note": "No explicit license was found; citation requests are not treated as a license."
+  }
+}

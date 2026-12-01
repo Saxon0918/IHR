@@ -1,0 +1,43 @@
+# Four declared channels share each underlying H; no 3x2 noise Cartesian grid.
+experiment: e4
+condition_mode: noise
+smoke: false
+exploratory_continuation: true
+continuation_authorization: reports/continuation_authorization.json
+prior_evidence_status: inconclusive_or_no_go
+seed: 20261202
+max_order: 3
+n: [50, 100]
+sigma_u: [1.5]
+background_degree: [5.0]
+higher_degree: [1.0]
+pure_dyad: [false]
+noise_conditions:
+  - {sensitivity: 1.0, noise_ratio: 0.0}
+  - {sensitivity: 0.9, noise_ratio: 0.0}
+  - {sensitivity: 0.8, noise_ratio: 0.0}
+  - {sensitivity: 0.9, noise_ratio: 0.1}
+noise_parameters_known: true
+repetitions: 10
+bootstrap: 2000
+time_limit: 180
+compute_theory: false
+methods: [oracle_heterogeneous_hard, oracle_heterogeneous, oracle_uniform, klmdl]
+method_settings:
+  oracle_heterogeneous_hard:
+    implementation_method: oracle_heterogeneous
+    observation_model: hard
+resource_limits:
+  max_method_rss_bytes: 1610612736
+  preflight_estimated_models: true
+algorithm:
+  prior_degree: 1.0
+  inference:
+    exact_limit: 14
+    chains: 4
+    burn_in: 500
+    samples: 1000
+    max_candidates: 100000
+    time_limit: 150
+    gibbs_backend: auto
+    noise_candidate_policy: wedge

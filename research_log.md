@@ -1,0 +1,85 @@
+# IHR research log
+
+## 2026-12-02 — implementation and initial verification
+
+Protocol: docs/research_protocol.md, original v1.0 dated 2026-12-01.
+Project destination: user-created IHR repository. Development and verification
+are staged before installation, preserving the existing Git and PyCharm state.
+
+The code implements independent Bernoulli 2/3 generation, exact mathematical
+validation, fixed-parameter posterior inference, regularized empirical Bayes,
+graph-only/Oracle separation, strict set metrics, and versioned E0--E6 runners.
+Formal large-grid studies, unknown-community joint posterior sampling and full
+Bayesian parameter integration are not claimed as completed experiments.
+
+Initial independent modules passed their own tests. Cross-module review found
+and repaired: noise metadata containing true projected edges; missing score-order
+availability; resume without input-content validation; failure records omitted
+from decision-group denominators; stale gates; and Oracle gate method seeds
+overwriting one another. All have targeted regression tests.
+
+Actual verification, experiment scope and decisions are appended below after
+execution. Test fixtures are not research datasets or performance results.
+
+### Executed E0
+
+- Source snapshot commit: `072dfaa3e73e11240369d701f1c73530f6779eb0`.
+- Source SHA256: `a7ce9c84cdb5b00a1f7a47b495b2812c95bc73bdf37fe55b6884431a6b40b746`.
+- 120 tests passed; one third-party fontTools deprecation warning.
+- 18 probability groups, 500 independent networks each, 9000 networks total;
+  54 hidden/false/Oracle-risk metric rows. Maximum absolute standardized
+  difference 3.8549139849; no 6-SE investigation flag. These are finite MC checks.
+- E0 total wall time 41.74 seconds, including 14.35 seconds of pytest.
+- Both appendix parameter groups reproduced to the declared exact tolerances.
+- Wheel packaging and a separate target-directory installation/import/CLI smoke
+  succeeded. No system interpreter packages were changed for IHR itself.
+
+### Executed non-independent stress smoke
+
+The separately declared `reports/e2_mismatch_actual.yaml` fixes n=100,
+m2=100,m3=30,strength=.5, four S1--S4 generators and 10 networks each.
+Public uniform rho=.02 and prior expected degree=1 were fixed before execution;
+they are not fitted using test labels or interpreted as true parameters of the
+fixed-count generator. All failures and MCMC quality warnings remain in raw logs.
+See `reports/e2_mismatch_report.md` for the actual findings, including weaker
+performance of the uniform posterior in high-overlap cases.
+
+## 2026-12-02 — authorized exploratory continuation completed
+
+The user explicitly requested that unfinished experiments continue. The old
+Oracle gate remains `inconclusive_or_no_go`; authorization provenance is saved
+in reports/continuation_authorization.json and in all seven run manifests.
+
+Frozen code commit: `8ae9879cf3163971f28db1fd40fd4a5c33e3db88`; source SHA256:
+`592d2c2113d19e59dc484bb7694dd4014aa274ac0c539a556bd388c392eb7615`.
+E0 passed 153 tests, including accelerated/Python Gibbs equivalence, fresh final
+sampling and resource/manifest regression checks. The 9,000 MC check networks
+reuse the first-stage seeds and are not a new research replication sample.
+
+All seven declared matrices have completed: node-background E3 (640 calls),
+estimated S1--S4 E2 (200), noise (320), ablation (140), real data (144), bounded
+efficiency (60), and the additional single-setting community E3 (160).
+The 1,664 calls have 1,637 returned outputs, 18 unavailable graph-tool calls,
+and nine preflight memory skips; 3,964 decision records remain. The quality
+labels count 1,067 no-warning, 505 nonconverged and 65 sampling-warning calls,
+with unavailable/skipped calls separately retained. Shared-fit copies are not
+independent background fits. Exact saved counts are in the delivery audit.
+
+The main E3 reuses the old 80 graphs, ablation reuses a 20-graph subset, and
+four noise observations share each of 20 latent H. Real method seeds and
+same-source windows are not independent data replications. These dependencies
+are explicit in analysis pairing and prevent pooling every row as a sample.
+
+The heterogeneous Oracle benefits were not stably retained by degree+block
+estimation. Node-degree estimates improved some synthetic settings while
+losing recall, and many fits did not meet the stopping rule. Learned pi reduced
+negative-control false positives together with severe true-triple recall loss.
+Real school/email windows did not show a stable estimated-background advantage.
+These negative outcomes and all quality warnings were preserved without
+retuning thresholds, priors or windows after observing scores.
+
+Efficiency estimated-model runs reached n=1000; n=3000 exceeded the predeclared
+1.5GiB working-set estimate budget and was skipped before allocation. Baselines
+were actually run at n=3000. This is not an OOM observation or full protocol-grid
+completion. Reports/continuation_report.md provides actual coverage and links
+to raw data, descriptive real-data audits, paired analysis and figures.

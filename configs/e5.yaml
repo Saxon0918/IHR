@@ -1,0 +1,26 @@
+experiment: e5
+smoke: false
+seed: 20261202
+max_order: 3
+repetitions: 1
+method_repetitions: 3
+time_limit: 1800
+datasets: []
+# Add actual prepared data, e.g.:
+# - id: contact-primary-school-window1
+#   graph: data/processed/contact-primary-school-window1/graph.json
+#   truth: data/processed/contact-primary-school-window1/truth.json
+methods: [pairwise, all_cliques, triangles_residual, maximal_cliques, estimated_uniform, estimated_degree_block, klmdl, young_2021]
+algorithm:
+  prior_degree: 1.0
+  fit:
+    outer_iterations: 50
+    initializations: [no_high, greedy, prior]
+    time_limit: 1700
+  inference:
+    exact_limit: 18
+    chains: 4
+    burn_in: 500
+    samples: 1000
+    max_candidates: 100000
+    time_limit: 200

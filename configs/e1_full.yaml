@@ -1,0 +1,16 @@
+experiment: e1
+smoke: false
+seed: 20261202
+max_order: 3
+n: [100, 300, 1000, 3000]
+delta2: [-0.6, -0.4, -0.2, 0.0, 0.2, 0.4, 0.6, 0.8]
+delta3: [-0.6, -0.4, -0.2, 0.0, 0.2, 0.4, 0.6, 0.8]
+repetitions: 100
+bootstrap: 2000
+time_limit: 1800
+methods: [triangles_residual, oracle_z]
+algorithm:
+  inference:
+    max_candidates: 100000
+# Resource-limited conditions retain explicit failure/truncation records.
+# This large design has NOT been executed as part of the initial delivery.

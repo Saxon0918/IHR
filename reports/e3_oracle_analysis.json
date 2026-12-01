@@ -1,0 +1,3613 @@
+{
+  "scope": "completed_E3_run_only",
+  "run_manifest": {
+    "run_id": "e3/bf3220a90ca518b6/a7ce9c84cdb5",
+    "experiment": "e3",
+    "status": "completed_with_failures",
+    "config_hash": "bf3220a90ca518b6",
+    "code_commit": "072dfaa3e73e11240369d701f1c73530f6779eb0",
+    "source_sha256": "a7ce9c84cdb5b00a1f7a47b495b2812c95bc73bdf37fe55b6884431a6b40b746",
+    "code_dirty": false,
+    "relative_path": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5",
+    "created_at": "2026-12-01T20:14:50.661412+00:00",
+    "wall_seconds": 914.778664599995,
+    "planned_networks": 80,
+    "generated_networks": 80,
+    "generation_failures": 0,
+    "method_decision_records": 880,
+    "failures": 80,
+    "coverage": "smoke",
+    "no_unrun_results": true
+  },
+  "source_sha256": "a7ce9c84cdb5b00a1f7a47b495b2812c95bc73bdf37fe55b6884431a6b40b746",
+  "config": {
+    "experiment": "e3",
+    "smoke": true,
+    "seed": 20261202,
+    "max_order": 3,
+    "n": [
+      50,
+      100
+    ],
+    "sigma_u": [
+      0.0,
+      1.5
+    ],
+    "background_degree": [
+      5.0
+    ],
+    "higher_degree": [
+      1.0
+    ],
+    "pure_dyad": [
+      false,
+      true
+    ],
+    "repetitions": 10,
+    "bootstrap": 2000,
+    "time_limit": 120,
+    "methods": [
+      "pairwise",
+      "triangles_residual",
+      "oracle_uniform",
+      "oracle_heterogeneous",
+      "local_oracle",
+      "klmdl",
+      "young_2021"
+    ],
+    "algorithm": {
+      "prior_degree": 1.0,
+      "inference": {
+        "exact_limit": 14,
+        "chains": 4,
+        "burn_in": 200,
+        "samples": 400,
+        "max_candidates": 100000,
+        "time_limit": 100
+      }
+    }
+  },
+  "network_method_summary": [
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "pairwise",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": 0.0,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.0,
+      "quality_recall_defined_networks": 10,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "triangles_residual",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.36926960092058886,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.36926960092058886,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": 1.0,
+      "recall_defined_networks": 10,
+      "quality_recall": 1.0,
+      "quality_recall_defined_networks": 10,
+      "fp": 57.5,
+      "fp_defined_networks": 10,
+      "quality_fp": 57.5,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "oracle_uniform",
+      "decision": "marginal_0.5",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 9,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "sampling_warning": 1,
+        "no_warning": 9
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 9,
+      "ap": 0.35942494030283506,
+      "ap_defined_networks": 10,
+      "quality_ap": 0.355891465997038,
+      "quality_ap_defined_networks": 9,
+      "recall": 0.0,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.0,
+      "quality_recall_defined_networks": 9,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 9
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "oracle_heterogeneous",
+      "decision": "marginal_0.5",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 9,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "sampling_warning": 1,
+        "no_warning": 9
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 9,
+      "ap": 0.36504852975146607,
+      "ap_defined_networks": 10,
+      "quality_ap": 0.3587078137763488,
+      "quality_ap_defined_networks": 9,
+      "recall": 0.0,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.0,
+      "quality_recall_defined_networks": 9,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 9
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "local_oracle",
+      "decision": "local_threshold_residual",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 10,
+      "ap": 0.22777601580160906,
+      "ap_defined_networks": 10,
+      "quality_ap": 0.22777601580160906,
+      "quality_ap_defined_networks": 10,
+      "recall": 0.0,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.0,
+      "quality_recall_defined_networks": 10,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "klmdl",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": 0.0,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.0,
+      "quality_recall_defined_networks": 10,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "young_2021",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 0,
+      "quality_acceptable_networks": 0,
+      "status_counts": {
+        "unavailable": 10
+      },
+      "quality_counts": {
+        "not_returned": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": null,
+      "fp_defined_networks": 0,
+      "quality_fp": null,
+      "quality_fp_defined_networks": 0
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "pairwise",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "triangles_residual",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 24.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 24.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "oracle_uniform",
+      "decision": "marginal_0.5",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "oracle_heterogeneous",
+      "decision": "marginal_0.5",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 9,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "sampling_warning": 1,
+        "no_warning": 9
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 9
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "local_oracle",
+      "decision": "local_threshold_residual",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "klmdl",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "young_2021",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 0,
+      "quality_acceptable_networks": 0,
+      "status_counts": {
+        "unavailable": 10
+      },
+      "quality_counts": {
+        "not_returned": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": null,
+      "fp_defined_networks": 0,
+      "quality_fp": null,
+      "quality_fp_defined_networks": 0
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "pairwise",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": 0.0,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.0,
+      "quality_recall_defined_networks": 10,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "triangles_residual",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.16768590224324217,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.16768590224324217,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": 1.0,
+      "recall_defined_networks": 10,
+      "quality_recall": 1.0,
+      "quality_recall_defined_networks": 10,
+      "fp": 159.1,
+      "fp_defined_networks": 10,
+      "quality_fp": 159.1,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "oracle_uniform",
+      "decision": "marginal_0.5",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 10,
+      "ap": 0.6633055115808032,
+      "ap_defined_networks": 10,
+      "quality_ap": 0.6633055115808032,
+      "quality_ap_defined_networks": 10,
+      "recall": 0.0,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.0,
+      "quality_recall_defined_networks": 10,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "oracle_heterogeneous",
+      "decision": "marginal_0.5",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.7387261742376343,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.7387261742376343,
+      "quality_f1_defined_networks": 10,
+      "ap": 0.8114337354731058,
+      "ap_defined_networks": 10,
+      "quality_ap": 0.8114337354731058,
+      "quality_ap_defined_networks": 10,
+      "recall": 0.6389653110047846,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.6389653110047846,
+      "quality_recall_defined_networks": 10,
+      "fp": 1.4,
+      "fp_defined_networks": 10,
+      "quality_fp": 1.4,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "local_oracle",
+      "decision": "local_threshold_residual",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.6348007260231368,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.6348007260231368,
+      "quality_f1_defined_networks": 10,
+      "ap": 0.7157013745596885,
+      "ap_defined_networks": 10,
+      "quality_ap": 0.7157013745596885,
+      "quality_ap_defined_networks": 10,
+      "recall": 0.6662360446570973,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.6662360446570973,
+      "quality_recall_defined_networks": 10,
+      "fp": 6.5,
+      "fp_defined_networks": 10,
+      "quality_fp": 6.5,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "klmdl",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": 0.0,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.0,
+      "quality_recall_defined_networks": 10,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "young_2021",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 0,
+      "quality_acceptable_networks": 0,
+      "status_counts": {
+        "unavailable": 10
+      },
+      "quality_counts": {
+        "not_returned": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": null,
+      "fp_defined_networks": 0,
+      "quality_fp": null,
+      "quality_fp_defined_networks": 0
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "pairwise",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "triangles_residual",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 122.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 122.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "oracle_uniform",
+      "decision": "marginal_0.5",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "oracle_heterogeneous",
+      "decision": "marginal_0.5",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 9,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 9,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 1.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 1.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "local_oracle",
+      "decision": "local_threshold_residual",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 9,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 9,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 1.2,
+      "fp_defined_networks": 10,
+      "quality_fp": 1.2,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "klmdl",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "young_2021",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 0,
+      "quality_acceptable_networks": 0,
+      "status_counts": {
+        "unavailable": 10
+      },
+      "quality_counts": {
+        "not_returned": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": null,
+      "fp_defined_networks": 0,
+      "quality_fp": null,
+      "quality_fp_defined_networks": 0
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "pairwise",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": 0.0,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.0,
+      "quality_recall_defined_networks": 10,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "triangles_residual",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.5551672759105951,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.5551672759105951,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": 1.0,
+      "recall_defined_networks": 10,
+      "quality_recall": 1.0,
+      "quality_recall_defined_networks": 10,
+      "fp": 54.7,
+      "fp_defined_networks": 10,
+      "quality_fp": 54.7,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "oracle_uniform",
+      "decision": "marginal_0.5",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 3,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "sampling_warning": 7,
+        "no_warning": 3
+      },
+      "f1": 0.4726729522590751,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.48109751883336793,
+      "quality_f1_defined_networks": 3,
+      "ap": 0.5405326778800783,
+      "ap_defined_networks": 10,
+      "quality_ap": 0.5349347902000222,
+      "quality_ap_defined_networks": 3,
+      "recall": 0.41748955357507994,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.44097569097569095,
+      "quality_recall_defined_networks": 3,
+      "fp": 11.4,
+      "fp_defined_networks": 10,
+      "quality_fp": 11.666666666666666,
+      "quality_fp_defined_networks": 3
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "oracle_heterogeneous",
+      "decision": "marginal_0.5",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 3,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "sampling_warning": 7,
+        "no_warning": 3
+      },
+      "f1": 0.4717342436622089,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.46697066599683756,
+      "quality_f1_defined_networks": 3,
+      "ap": 0.5377692861675628,
+      "ap_defined_networks": 10,
+      "quality_ap": 0.5024340165126188,
+      "quality_ap_defined_networks": 3,
+      "recall": 0.4167752678607942,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.43686740890688264,
+      "quality_recall_defined_networks": 3,
+      "fp": 11.5,
+      "fp_defined_networks": 10,
+      "quality_fp": 13.333333333333334,
+      "quality_fp_defined_networks": 3
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "local_oracle",
+      "decision": "local_threshold_residual",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.5551672759105951,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.5551672759105951,
+      "quality_f1_defined_networks": 10,
+      "ap": 0.38544548675494245,
+      "ap_defined_networks": 10,
+      "quality_ap": 0.38544548675494245,
+      "quality_ap_defined_networks": 10,
+      "recall": 1.0,
+      "recall_defined_networks": 10,
+      "quality_recall": 1.0,
+      "quality_recall_defined_networks": 10,
+      "fp": 54.7,
+      "fp_defined_networks": 10,
+      "quality_fp": 54.7,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "klmdl",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": 0.0,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.0,
+      "quality_recall_defined_networks": 10,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "young_2021",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 0,
+      "quality_acceptable_networks": 0,
+      "status_counts": {
+        "unavailable": 10
+      },
+      "quality_counts": {
+        "not_returned": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": null,
+      "fp_defined_networks": 0,
+      "quality_fp": null,
+      "quality_fp_defined_networks": 0
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "pairwise",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "triangles_residual",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 21.4,
+      "fp_defined_networks": 10,
+      "quality_fp": 21.4,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "oracle_uniform",
+      "decision": "marginal_0.5",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 12.1,
+      "fp_defined_networks": 10,
+      "quality_fp": 12.1,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "oracle_heterogeneous",
+      "decision": "marginal_0.5",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 12.1,
+      "fp_defined_networks": 10,
+      "quality_fp": 12.1,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "local_oracle",
+      "decision": "local_threshold_residual",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 21.4,
+      "fp_defined_networks": 10,
+      "quality_fp": 21.4,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "klmdl",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "young_2021",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 0,
+      "quality_acceptable_networks": 0,
+      "status_counts": {
+        "unavailable": 10
+      },
+      "quality_counts": {
+        "not_returned": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": null,
+      "fp_defined_networks": 0,
+      "quality_fp": null,
+      "quality_fp_defined_networks": 0
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "pairwise",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": 0.0,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.0,
+      "quality_recall_defined_networks": 10,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "triangles_residual",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.16842836640387213,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.16842836640387213,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": 1.0,
+      "recall_defined_networks": 10,
+      "quality_recall": 1.0,
+      "quality_recall_defined_networks": 10,
+      "fp": 317.6,
+      "fp_defined_networks": 10,
+      "quality_fp": 317.6,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "oracle_uniform",
+      "decision": "marginal_0.5",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 2,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 2,
+        "sampling_warning": 8
+      },
+      "f1": 0.5728366129994036,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.47700258397932815,
+      "quality_f1_defined_networks": 2,
+      "ap": 0.7895010799868103,
+      "ap_defined_networks": 10,
+      "quality_ap": 0.7523535188411783,
+      "quality_ap_defined_networks": 2,
+      "recall": 0.4245857699030669,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.32291666666666663,
+      "quality_recall_defined_networks": 2,
+      "fp": 1.2,
+      "fp_defined_networks": 10,
+      "quality_fp": 1.0,
+      "quality_fp_defined_networks": 2
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "oracle_heterogeneous",
+      "decision": "marginal_0.5",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 9,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 9,
+        "sampling_warning": 1
+      },
+      "f1": 0.8616472615207732,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.8616004055211657,
+      "quality_f1_defined_networks": 9,
+      "ap": 0.9300675421713054,
+      "ap_defined_networks": 10,
+      "quality_ap": 0.9289339957622309,
+      "quality_ap_defined_networks": 9,
+      "recall": 0.8078592351289793,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.8080156375985075,
+      "quality_recall_defined_networks": 9,
+      "fp": 2.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 2.0,
+      "quality_fp_defined_networks": 9
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "local_oracle",
+      "decision": "local_threshold_residual",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.7608490484860172,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.7608490484860172,
+      "quality_f1_defined_networks": 10,
+      "ap": 0.8363037462026064,
+      "ap_defined_networks": 10,
+      "quality_ap": 0.8363037462026064,
+      "quality_ap_defined_networks": 10,
+      "recall": 0.8435964690204122,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.8435964690204122,
+      "quality_recall_defined_networks": 10,
+      "fp": 11.8,
+      "fp_defined_networks": 10,
+      "quality_fp": 11.8,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "klmdl",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": 0.0,
+      "recall_defined_networks": 10,
+      "quality_recall": 0.0,
+      "quality_recall_defined_networks": 10,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "young_2021",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 0,
+      "quality_acceptable_networks": 0,
+      "status_counts": {
+        "unavailable": 10
+      },
+      "quality_counts": {
+        "not_returned": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": null,
+      "fp_defined_networks": 0,
+      "quality_fp": null,
+      "quality_fp_defined_networks": 0
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "pairwise",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "triangles_residual",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 258.2,
+      "fp_defined_networks": 10,
+      "quality_fp": 258.2,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "oracle_uniform",
+      "decision": "marginal_0.5",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 2,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 2,
+        "sampling_warning": 8
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 9,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 2,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 1.8,
+      "fp_defined_networks": 10,
+      "quality_fp": 1.0,
+      "quality_fp_defined_networks": 2
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "oracle_heterogeneous",
+      "decision": "marginal_0.5",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 8,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 8,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 1.5,
+      "fp_defined_networks": 10,
+      "quality_fp": 1.5,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "local_oracle",
+      "decision": "local_threshold_residual",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": 0.0,
+      "f1_defined_networks": 8,
+      "quality_f1": 0.0,
+      "quality_f1_defined_networks": 8,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 1.8,
+      "fp_defined_networks": 10,
+      "quality_fp": 1.8,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "klmdl",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 10,
+      "quality_acceptable_networks": 10,
+      "status_counts": {
+        "ok": 10
+      },
+      "quality_counts": {
+        "no_warning": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": 0.0,
+      "fp_defined_networks": 10,
+      "quality_fp": 0.0,
+      "quality_fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "young_2021",
+      "decision": "set",
+      "planned_networks": 10,
+      "completed_networks": 0,
+      "quality_acceptable_networks": 0,
+      "status_counts": {
+        "unavailable": 10
+      },
+      "quality_counts": {
+        "not_returned": 10
+      },
+      "f1": null,
+      "f1_defined_networks": 0,
+      "quality_f1": null,
+      "quality_f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "quality_ap": null,
+      "quality_ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "quality_recall": null,
+      "quality_recall_defined_networks": 0,
+      "fp": null,
+      "fp_defined_networks": 0,
+      "quality_fp": null,
+      "quality_fp_defined_networks": 0
+    }
+  ],
+  "oracle_paired_comparisons": [
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "scope": "completed_pairs",
+      "paired_networks": 10,
+      "f1": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 10
+      },
+      "ap": {
+        "mean_difference": 0.005623589448630997,
+        "ci95": [
+          -0.003628938757210469,
+          0.015311106640701169
+        ],
+        "defined_pairs": 10
+      },
+      "recall": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 10
+      },
+      "fp": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 10
+      }
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "scope": "quality_acceptable_pairs",
+      "paired_networks": 9,
+      "f1": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 9
+      },
+      "ap": {
+        "mean_difference": 0.0028163477793108193,
+        "ci95": [
+          -0.006071842427963228,
+          0.01182351464264849
+        ],
+        "defined_pairs": 9
+      },
+      "recall": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 9
+      },
+      "fp": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 9
+      }
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "scope": "completed_pairs",
+      "paired_networks": 10,
+      "f1": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "ap": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "recall": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "fp": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 10
+      }
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "scope": "quality_acceptable_pairs",
+      "paired_networks": 9,
+      "f1": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "ap": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "recall": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "fp": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 9
+      }
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "scope": "completed_pairs",
+      "paired_networks": 10,
+      "f1": {
+        "mean_difference": 0.7387261742376343,
+        "ci95": [
+          0.6999705372776786,
+          0.7750246285343908
+        ],
+        "defined_pairs": 10
+      },
+      "ap": {
+        "mean_difference": 0.1481282238923026,
+        "ci95": [
+          0.07021953425169018,
+          0.2337598891959767
+        ],
+        "defined_pairs": 10
+      },
+      "recall": {
+        "mean_difference": 0.6389653110047846,
+        "ci95": [
+          0.5902130183413078,
+          0.6828539673046252
+        ],
+        "defined_pairs": 10
+      },
+      "fp": {
+        "mean_difference": 1.4,
+        "ci95": [
+          0.8,
+          2.0
+        ],
+        "defined_pairs": 10
+      }
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "scope": "quality_acceptable_pairs",
+      "paired_networks": 10,
+      "f1": {
+        "mean_difference": 0.7387261742376343,
+        "ci95": [
+          0.6999705372776786,
+          0.7750246285343908
+        ],
+        "defined_pairs": 10
+      },
+      "ap": {
+        "mean_difference": 0.1481282238923026,
+        "ci95": [
+          0.07021953425169018,
+          0.2337598891959767
+        ],
+        "defined_pairs": 10
+      },
+      "recall": {
+        "mean_difference": 0.6389653110047846,
+        "ci95": [
+          0.5902130183413078,
+          0.6828539673046252
+        ],
+        "defined_pairs": 10
+      },
+      "fp": {
+        "mean_difference": 1.4,
+        "ci95": [
+          0.8,
+          2.0
+        ],
+        "defined_pairs": 10
+      }
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "scope": "completed_pairs",
+      "paired_networks": 10,
+      "f1": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "ap": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "recall": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "fp": {
+        "mean_difference": 1.0,
+        "ci95": [
+          0.7,
+          1.3
+        ],
+        "defined_pairs": 10
+      }
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "scope": "quality_acceptable_pairs",
+      "paired_networks": 10,
+      "f1": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "ap": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "recall": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "fp": {
+        "mean_difference": 1.0,
+        "ci95": [
+          0.7,
+          1.3
+        ],
+        "defined_pairs": 10
+      }
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "scope": "completed_pairs",
+      "paired_networks": 10,
+      "f1": {
+        "mean_difference": -0.0009387085968662001,
+        "ci95": [
+          -0.009276018099547511,
+          0.006462219646181866
+        ],
+        "defined_pairs": 10
+      },
+      "ap": {
+        "mean_difference": -0.002763391712515356,
+        "ci95": [
+          -0.00610364303162306,
+          0.0013440917870354767
+        ],
+        "defined_pairs": 10
+      },
+      "recall": {
+        "mean_difference": -0.0007142857142857118,
+        "ci95": [
+          -0.01071428571428571,
+          0.008571428571428574
+        ],
+        "defined_pairs": 10
+      },
+      "fp": {
+        "mean_difference": 0.1,
+        "ci95": [
+          -0.3,
+          0.6
+        ],
+        "defined_pairs": 10
+      }
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "scope": "quality_acceptable_pairs",
+      "paired_networks": 1,
+      "f1": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 1
+      },
+      "ap": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 1
+      },
+      "recall": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 1
+      },
+      "fp": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 1
+      }
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "scope": "completed_pairs",
+      "paired_networks": 10,
+      "f1": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 10
+      },
+      "ap": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "recall": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "fp": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 10
+      }
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "scope": "quality_acceptable_pairs",
+      "paired_networks": 10,
+      "f1": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 10
+      },
+      "ap": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "recall": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "fp": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 10
+      }
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "scope": "completed_pairs",
+      "paired_networks": 10,
+      "f1": {
+        "mean_difference": 0.28881064852136956,
+        "ci95": [
+          0.23278199057310622,
+          0.3493509192109782
+        ],
+        "defined_pairs": 10
+      },
+      "ap": {
+        "mean_difference": 0.14056646218449514,
+        "ci95": [
+          0.1084145678582039,
+          0.17797752379282097
+        ],
+        "defined_pairs": 10
+      },
+      "recall": {
+        "mean_difference": 0.3832734652259124,
+        "ci95": [
+          0.32392393664918695,
+          0.45112361022829595
+        ],
+        "defined_pairs": 10
+      },
+      "fp": {
+        "mean_difference": 0.8,
+        "ci95": [
+          -0.2,
+          1.9
+        ],
+        "defined_pairs": 10
+      }
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "scope": "quality_acceptable_pairs",
+      "paired_networks": 2,
+      "f1": {
+        "mean_difference": 0.3412769859131449,
+        "ci95": [
+          0.2444444444444444,
+          0.43810952738184544
+        ],
+        "defined_pairs": 2
+      },
+      "ap": {
+        "mean_difference": 0.1545945188143123,
+        "ci95": [
+          0.10144180850623175,
+          0.20774722912239285
+        ],
+        "defined_pairs": 2
+      },
+      "recall": {
+        "mean_difference": 0.44791666666666663,
+        "ci95": [
+          0.3333333333333333,
+          0.5625
+        ],
+        "defined_pairs": 2
+      },
+      "fp": {
+        "mean_difference": 2.5,
+        "ci95": [
+          1.0,
+          4.0
+        ],
+        "defined_pairs": 2
+      }
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "scope": "completed_pairs",
+      "paired_networks": 10,
+      "f1": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 8
+      },
+      "ap": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "recall": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "fp": {
+        "mean_difference": -0.3,
+        "ci95": [
+          -0.9,
+          0.3
+        ],
+        "defined_pairs": 10
+      }
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "scope": "quality_acceptable_pairs",
+      "paired_networks": 2,
+      "f1": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 2
+      },
+      "ap": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "recall": {
+        "mean_difference": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "defined_pairs": 0
+      },
+      "fp": {
+        "mean_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "defined_pairs": 2
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "method": "pairwise",
+      "planned_networks": 80,
+      "recorded_networks": 80,
+      "completed_networks": 80,
+      "quality_acceptable_networks": 80,
+      "status_counts": {
+        "ok": 80
+      },
+      "quality_counts": {
+        "no_warning": 80
+      }
+    },
+    {
+      "method": "triangles_residual",
+      "planned_networks": 80,
+      "recorded_networks": 80,
+      "completed_networks": 80,
+      "quality_acceptable_networks": 80,
+      "status_counts": {
+        "ok": 80
+      },
+      "quality_counts": {
+        "no_warning": 80
+      }
+    },
+    {
+      "method": "oracle_uniform",
+      "planned_networks": 80,
+      "recorded_networks": 80,
+      "completed_networks": 80,
+      "quality_acceptable_networks": 56,
+      "status_counts": {
+        "ok": 80
+      },
+      "quality_counts": {
+        "sampling_warning": 24,
+        "no_warning": 56
+      }
+    },
+    {
+      "method": "oracle_heterogeneous",
+      "planned_networks": 80,
+      "recorded_networks": 80,
+      "completed_networks": 80,
+      "quality_acceptable_networks": 70,
+      "status_counts": {
+        "ok": 80
+      },
+      "quality_counts": {
+        "sampling_warning": 10,
+        "no_warning": 70
+      }
+    },
+    {
+      "method": "local_oracle",
+      "planned_networks": 80,
+      "recorded_networks": 80,
+      "completed_networks": 80,
+      "quality_acceptable_networks": 80,
+      "status_counts": {
+        "ok": 80
+      },
+      "quality_counts": {
+        "no_warning": 80
+      }
+    },
+    {
+      "method": "klmdl",
+      "planned_networks": 80,
+      "recorded_networks": 80,
+      "completed_networks": 80,
+      "quality_acceptable_networks": 80,
+      "status_counts": {
+        "ok": 80
+      },
+      "quality_counts": {
+        "no_warning": 80
+      }
+    },
+    {
+      "method": "young_2021",
+      "planned_networks": 80,
+      "recorded_networks": 80,
+      "completed_networks": 0,
+      "quality_acceptable_networks": 0,
+      "status_counts": {
+        "unavailable": 80
+      },
+      "quality_counts": {
+        "not_returned": 80
+      }
+    }
+  ],
+  "all_posterior_decisions": [
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "oracle_uniform",
+      "decision": "marginal_0.5",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "ap": 0.35942494030283506,
+      "ap_defined_networks": 10,
+      "recall": 0.0,
+      "recall_defined_networks": 10,
+      "fp": 0.0,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "oracle_uniform",
+      "decision": "feasible_map",
+      "completed_networks": 10,
+      "f1": 0.13928582559718605,
+      "f1_defined_networks": 10,
+      "ap": 0.35942494030283506,
+      "ap_defined_networks": 10,
+      "recall": 0.10213868003341689,
+      "recall_defined_networks": 10,
+      "fp": 4.9,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "oracle_uniform",
+      "decision": "joint_map",
+      "completed_networks": 10,
+      "f1": 0.13928582559718605,
+      "f1_defined_networks": 10,
+      "ap": 0.35942494030283506,
+      "ap_defined_networks": 10,
+      "recall": 0.10213868003341689,
+      "recall_defined_networks": 10,
+      "fp": 4.9,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "oracle_heterogeneous",
+      "decision": "marginal_0.5",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "ap": 0.36504852975146607,
+      "ap_defined_networks": 10,
+      "recall": 0.0,
+      "recall_defined_networks": 10,
+      "fp": 0.0,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "oracle_heterogeneous",
+      "decision": "feasible_map",
+      "completed_networks": 10,
+      "f1": 0.1347815535509556,
+      "f1_defined_networks": 10,
+      "ap": 0.36504852975146607,
+      "ap_defined_networks": 10,
+      "recall": 0.10102756892230576,
+      "recall_defined_networks": 10,
+      "fp": 5.0,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "oracle_heterogeneous",
+      "decision": "joint_map",
+      "completed_networks": 10,
+      "f1": 0.1347815535509556,
+      "f1_defined_networks": 10,
+      "ap": 0.36504852975146607,
+      "ap_defined_networks": 10,
+      "recall": 0.10102756892230576,
+      "recall_defined_networks": 10,
+      "fp": 5.0,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "oracle_uniform",
+      "decision": "marginal_0.5",
+      "completed_networks": 10,
+      "f1": null,
+      "f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 0.0,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "oracle_uniform",
+      "decision": "feasible_map",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 1,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 0.1,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "oracle_uniform",
+      "decision": "joint_map",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 1,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 0.1,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "oracle_heterogeneous",
+      "decision": "marginal_0.5",
+      "completed_networks": 10,
+      "f1": null,
+      "f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 0.0,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "oracle_heterogeneous",
+      "decision": "feasible_map",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 2,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 0.2,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "oracle_heterogeneous",
+      "decision": "joint_map",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 2,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 0.2,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "oracle_uniform",
+      "decision": "marginal_0.5",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "ap": 0.6633055115808032,
+      "ap_defined_networks": 10,
+      "recall": 0.0,
+      "recall_defined_networks": 10,
+      "fp": 0.0,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "oracle_uniform",
+      "decision": "feasible_map",
+      "completed_networks": 10,
+      "f1": 0.17527873390493692,
+      "f1_defined_networks": 10,
+      "ap": 0.6633055115808032,
+      "ap_defined_networks": 10,
+      "recall": 0.15846225412014886,
+      "recall_defined_networks": 10,
+      "fp": 7.4,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "oracle_uniform",
+      "decision": "joint_map",
+      "completed_networks": 10,
+      "f1": 0.17992389519525948,
+      "f1_defined_networks": 10,
+      "ap": 0.6633055115808032,
+      "ap_defined_networks": 10,
+      "recall": 0.15846225412014886,
+      "recall_defined_networks": 10,
+      "fp": 6.8,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "oracle_heterogeneous",
+      "decision": "marginal_0.5",
+      "completed_networks": 10,
+      "f1": 0.7387261742376343,
+      "f1_defined_networks": 10,
+      "ap": 0.8114337354731058,
+      "ap_defined_networks": 10,
+      "recall": 0.6389653110047846,
+      "recall_defined_networks": 10,
+      "fp": 1.4,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "oracle_heterogeneous",
+      "decision": "feasible_map",
+      "completed_networks": 10,
+      "f1": 0.7214140648623408,
+      "f1_defined_networks": 10,
+      "ap": 0.8114337354731058,
+      "ap_defined_networks": 10,
+      "recall": 0.6522986443381179,
+      "recall_defined_networks": 10,
+      "fp": 2.3,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "oracle_heterogeneous",
+      "decision": "joint_map",
+      "completed_networks": 10,
+      "f1": 0.7315146357760958,
+      "f1_defined_networks": 10,
+      "ap": 0.8114337354731058,
+      "ap_defined_networks": 10,
+      "recall": 0.6389653110047846,
+      "recall_defined_networks": 10,
+      "fp": 1.6,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "oracle_uniform",
+      "decision": "marginal_0.5",
+      "completed_networks": 10,
+      "f1": null,
+      "f1_defined_networks": 0,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 0.0,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "oracle_uniform",
+      "decision": "feasible_map",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 7.1,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "oracle_uniform",
+      "decision": "joint_map",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 7.1,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "oracle_heterogeneous",
+      "decision": "marginal_0.5",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 9,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 1.0,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "oracle_heterogeneous",
+      "decision": "feasible_map",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 9,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 1.0,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 50,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "oracle_heterogeneous",
+      "decision": "joint_map",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 8,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 0.9,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "oracle_uniform",
+      "decision": "marginal_0.5",
+      "completed_networks": 10,
+      "f1": 0.4726729522590751,
+      "f1_defined_networks": 10,
+      "ap": 0.5405326778800783,
+      "ap_defined_networks": 10,
+      "recall": 0.41748955357507994,
+      "recall_defined_networks": 10,
+      "fp": 11.4,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "oracle_uniform",
+      "decision": "feasible_map",
+      "completed_networks": 10,
+      "f1": 0.5633113298894664,
+      "f1_defined_networks": 10,
+      "ap": 0.5405326778800783,
+      "ap_defined_networks": 10,
+      "recall": 0.7047675131885659,
+      "recall_defined_networks": 10,
+      "fp": 27.1,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "oracle_uniform",
+      "decision": "joint_map",
+      "completed_networks": 10,
+      "f1": 0.5633113298894664,
+      "f1_defined_networks": 10,
+      "ap": 0.5405326778800783,
+      "ap_defined_networks": 10,
+      "recall": 0.7047675131885659,
+      "recall_defined_networks": 10,
+      "fp": 27.1,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "oracle_heterogeneous",
+      "decision": "marginal_0.5",
+      "completed_networks": 10,
+      "f1": 0.4717342436622089,
+      "f1_defined_networks": 10,
+      "ap": 0.5377692861675628,
+      "ap_defined_networks": 10,
+      "recall": 0.4167752678607942,
+      "recall_defined_networks": 10,
+      "fp": 11.5,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "oracle_heterogeneous",
+      "decision": "feasible_map",
+      "completed_networks": 10,
+      "f1": 0.5611111829436961,
+      "f1_defined_networks": 10,
+      "ap": 0.5377692861675628,
+      "ap_defined_networks": 10,
+      "recall": 0.7037501971712498,
+      "recall_defined_networks": 10,
+      "fp": 27.3,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": false,
+      "method": "oracle_heterogeneous",
+      "decision": "joint_map",
+      "completed_networks": 10,
+      "f1": 0.5611111829436961,
+      "f1_defined_networks": 10,
+      "ap": 0.5377692861675628,
+      "ap_defined_networks": 10,
+      "recall": 0.7037501971712498,
+      "recall_defined_networks": 10,
+      "fp": 27.3,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "oracle_uniform",
+      "decision": "marginal_0.5",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 12.1,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "oracle_uniform",
+      "decision": "feasible_map",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 16.2,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "oracle_uniform",
+      "decision": "joint_map",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 16.2,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "oracle_heterogeneous",
+      "decision": "marginal_0.5",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 12.1,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "oracle_heterogeneous",
+      "decision": "feasible_map",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 16.2,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 0.0,
+      "pure_dyad": true,
+      "method": "oracle_heterogeneous",
+      "decision": "joint_map",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 16.2,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "oracle_uniform",
+      "decision": "marginal_0.5",
+      "completed_networks": 10,
+      "f1": 0.5728366129994036,
+      "f1_defined_networks": 10,
+      "ap": 0.7895010799868103,
+      "ap_defined_networks": 10,
+      "recall": 0.4245857699030669,
+      "recall_defined_networks": 10,
+      "fp": 1.2,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "oracle_uniform",
+      "decision": "feasible_map",
+      "completed_networks": 10,
+      "f1": 0.3919869055330083,
+      "f1_defined_networks": 10,
+      "ap": 0.7895010799868103,
+      "ap_defined_networks": 10,
+      "recall": 0.5963427924967135,
+      "recall_defined_networks": 10,
+      "fp": 43.6,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "oracle_uniform",
+      "decision": "joint_map",
+      "completed_networks": 10,
+      "f1": 0.3919869055330083,
+      "f1_defined_networks": 10,
+      "ap": 0.7895010799868103,
+      "ap_defined_networks": 10,
+      "recall": 0.5963427924967135,
+      "recall_defined_networks": 10,
+      "fp": 43.6,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "oracle_heterogeneous",
+      "decision": "marginal_0.5",
+      "completed_networks": 10,
+      "f1": 0.8616472615207732,
+      "f1_defined_networks": 10,
+      "ap": 0.9300675421713054,
+      "ap_defined_networks": 10,
+      "recall": 0.8078592351289793,
+      "recall_defined_networks": 10,
+      "fp": 2.0,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "oracle_heterogeneous",
+      "decision": "feasible_map",
+      "completed_networks": 10,
+      "f1": 0.8561219211268547,
+      "f1_defined_networks": 10,
+      "ap": 0.9300675421713054,
+      "ap_defined_networks": 10,
+      "recall": 0.8173457707939076,
+      "recall_defined_networks": 10,
+      "fp": 2.8,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": false,
+      "method": "oracle_heterogeneous",
+      "decision": "joint_map",
+      "completed_networks": 10,
+      "f1": 0.8431448186672016,
+      "f1_defined_networks": 10,
+      "ap": 0.9300675421713054,
+      "ap_defined_networks": 10,
+      "recall": 0.7969942691253871,
+      "recall_defined_networks": 10,
+      "fp": 2.8,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "oracle_uniform",
+      "decision": "marginal_0.5",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 9,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 1.8,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "oracle_uniform",
+      "decision": "feasible_map",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 41.3,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "oracle_uniform",
+      "decision": "joint_map",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 10,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 41.3,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "oracle_heterogeneous",
+      "decision": "marginal_0.5",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 8,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 1.5,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "oracle_heterogeneous",
+      "decision": "feasible_map",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 8,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 1.5,
+      "fp_defined_networks": 10
+    },
+    {
+      "n": 100,
+      "sigma_u": 1.5,
+      "pure_dyad": true,
+      "method": "oracle_heterogeneous",
+      "decision": "joint_map",
+      "completed_networks": 10,
+      "f1": 0.0,
+      "f1_defined_networks": 7,
+      "ap": null,
+      "ap_defined_networks": 0,
+      "recall": null,
+      "recall_defined_networks": 0,
+      "fp": 1.2,
+      "fp_defined_networks": 10
+    }
+  ],
+  "quality_warning_run_counts": {
+    "rank_split_rhat_above_1.01": 34
+  },
+  "oracle_inference_kind_counts": {
+    "component_exact_gibbs": 124,
+    "exact": 36
+  },
+  "max_component": 456,
+  "largest_reported_rhat": 1.0185823547220592,
+  "smallest_reported_ess": 350.0379252075706,
+  "bootstrap": {
+    "resamples": 2000,
+    "base_seed": 20261202,
+    "method": "network-level paired percentile bootstrap; method seeds averaged within each network first"
+  },
+  "failure_reasons": [
+    {
+      "method": "young_2021",
+      "reason": "ExternalUnavailable: graph-tool unavailable; verified API is graph_tool.inference.CliqueState",
+      "count": 80
+    }
+  ],
+  "oracle_gate": {
+    "status": "inconclusive_or_no_go",
+    "criteria": "at least 2 heterogeneous positive conditions: mean F1_3 gain >=0.03, paired 95% bootstrap CI lower >0, recall loss <=0.10; pure-dyad FP does not increase",
+    "supported_conditions": 1,
+    "pure_dyad_fp_condition": false,
+    "pure_dyad_conditions": 2,
+    "pure_dyad_control_observed": true,
+    "comparisons": [
+      {
+        "condition_id": "12ae72242269",
+        "n": 50,
+        "sigma_u": 0.0,
+        "pure_dyad": false,
+        "paired_networks": 9,
+        "f1_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ap_difference": {
+          "mean": 0.0028163477793108193,
+          "ci95": [
+            -0.005715521064016433,
+            0.012122659042179858
+          ]
+        },
+        "recall_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "fp_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "condition_id": "1cc58e0e8455",
+        "n": 50,
+        "sigma_u": 0.0,
+        "pure_dyad": true,
+        "paired_networks": 9,
+        "fp_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "condition_id": "2c634447aefc",
+        "n": 50,
+        "sigma_u": 1.5,
+        "pure_dyad": true,
+        "paired_networks": 10,
+        "fp_difference": {
+          "mean": 1.0,
+          "ci95": [
+            0.7,
+            1.3
+          ]
+        }
+      },
+      {
+        "condition_id": "5a3f07e5ca1e",
+        "n": 100,
+        "sigma_u": 1.5,
+        "pure_dyad": false,
+        "paired_networks": 2,
+        "f1_difference": {
+          "mean": 0.3412769859131449,
+          "ci95": [
+            0.2444444444444444,
+            0.43810952738184544
+          ]
+        },
+        "ap_difference": {
+          "mean": 0.1545945188143123,
+          "ci95": [
+            0.10144180850623175,
+            0.20774722912239285
+          ]
+        },
+        "recall_difference": {
+          "mean": 0.44791666666666663,
+          "ci95": [
+            0.3333333333333333,
+            0.5625
+          ]
+        },
+        "fp_difference": {
+          "mean": 2.5,
+          "ci95": [
+            1.0,
+            4.0
+          ]
+        },
+        "supported_condition": false
+      },
+      {
+        "condition_id": "94760b1e1ccb",
+        "n": 100,
+        "sigma_u": 1.5,
+        "pure_dyad": true,
+        "paired_networks": 2,
+        "f1_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "fp_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "condition_id": "c073069488c8",
+        "n": 100,
+        "sigma_u": 0.0,
+        "pure_dyad": false,
+        "paired_networks": 1,
+        "f1_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ap_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "fp_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "condition_id": "c35ec7113283",
+        "n": 100,
+        "sigma_u": 0.0,
+        "pure_dyad": true,
+        "paired_networks": 10,
+        "f1_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "fp_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "condition_id": "fc1cece25508",
+        "n": 50,
+        "sigma_u": 1.5,
+        "pure_dyad": false,
+        "paired_networks": 10,
+        "f1_difference": {
+          "mean": 0.7387261742376343,
+          "ci95": [
+            0.6993447910598801,
+            0.7772254175900186
+          ]
+        },
+        "ap_difference": {
+          "mean": 0.1481282238923026,
+          "ci95": [
+            0.07194385027388726,
+            0.23656070626818218
+          ]
+        },
+        "recall_difference": {
+          "mean": 0.6389653110047846,
+          "ci95": [
+            0.587776614832536,
+            0.6869303728070175
+          ]
+        },
+        "fp_difference": {
+          "mean": 1.4,
+          "ci95": [
+            0.8,
+            2.0
+          ]
+        },
+        "supported_condition": true
+      }
+    ],
+    "source_run": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5",
+    "created_at": "2026-12-01T20:15:41.670305+00:00",
+    "source_sha256": "a7ce9c84cdb5b00a1f7a47b495b2812c95bc73bdf37fe55b6884431a6b40b746",
+    "source_config_hash": "bf3220a90ca518b6",
+    "quality_excluded_records": 34,
+    "interpretation": "finite smoke evidence only; not novelty, asymptotic proof, or full method validation"
+  }
+}

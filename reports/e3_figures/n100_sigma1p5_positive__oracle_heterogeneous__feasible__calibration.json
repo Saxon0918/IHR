@@ -1,0 +1,88 @@
+{
+  "bins": [
+    {
+      "count": 348,
+      "positive_count": 0.0,
+      "lower_probability": 0.0,
+      "upper_probability": 0.0,
+      "mean_probability": 0.0,
+      "observed_frequency": 0.0
+    },
+    {
+      "count": 348,
+      "positive_count": 0.0,
+      "lower_probability": 0.0,
+      "upper_probability": 0.000625,
+      "mean_probability": 0.000477728249739317,
+      "observed_frequency": 0.0
+    },
+    {
+      "count": 348,
+      "positive_count": 0.0,
+      "lower_probability": 0.000625,
+      "upper_probability": 0.00125,
+      "mean_probability": 0.0008230085265421246,
+      "observed_frequency": 0.0
+    },
+    {
+      "count": 348,
+      "positive_count": 0.0,
+      "lower_probability": 0.00125,
+      "upper_probability": 0.001875,
+      "mean_probability": 0.0014242097701149426,
+      "observed_frequency": 0.0
+    },
+    {
+      "count": 348,
+      "positive_count": 1.1690140845070423,
+      "lower_probability": 0.001875,
+      "upper_probability": 0.003125,
+      "mean_probability": 0.002254018403367799,
+      "observed_frequency": 0.0033592358750202363
+    },
+    {
+      "count": 348,
+      "positive_count": 1.8309859154929577,
+      "lower_probability": 0.003125,
+      "upper_probability": 0.005,
+      "mean_probability": 0.003793103448275862,
+      "observed_frequency": 0.005261453780152177
+    },
+    {
+      "count": 348,
+      "positive_count": 1.9210526315789473,
+      "lower_probability": 0.005,
+      "upper_probability": 0.00875,
+      "mean_probability": 0.0067424223807927685,
+      "observed_frequency": 0.005520266182698124
+    },
+    {
+      "count": 348,
+      "positive_count": 5.078947368421053,
+      "lower_probability": 0.00875,
+      "upper_probability": 0.0225,
+      "mean_probability": 0.013911637931034485,
+      "observed_frequency": 0.014594676346037509
+    },
+    {
+      "count": 348,
+      "positive_count": 21.0,
+      "lower_probability": 0.0225,
+      "upper_probability": 0.189375,
+      "mean_probability": 0.06501616379310345,
+      "observed_frequency": 0.0603448275862069
+    },
+    {
+      "count": 348,
+      "positive_count": 273.0,
+      "lower_probability": 0.193125,
+      "upper_probability": 1.0,
+      "mean_probability": 0.7764616923560874,
+      "observed_frequency": 0.7844827586206896
+    }
+  ],
+  "ece": 0.0019896111434521547,
+  "binning": "equal_mass",
+  "tie_policy": "proportional_split",
+  "mass": 3480.0
+}

@@ -1,0 +1,23 @@
+experiment: e2
+smoke: true
+seed: 20261202
+max_order: 3
+n: [100]
+stress_kind: [S1, S2, S3, S4]
+strength: [0.0, 0.5, 0.8]
+m2: 100
+m3: 30
+repetitions: 20
+time_limit: 120
+methods: [pairwise, all_cliques, triangles_residual, maximal_cliques, estimated_uniform, estimated_degree]
+algorithm:
+  prior_degree: 1.0
+  fit:
+    outer_iterations: 20
+    initializations: [no_high, greedy, prior]
+  inference:
+    exact_limit: 14
+    chains: 4
+    burn_in: 200
+    samples: 400
+    max_candidates: 100000

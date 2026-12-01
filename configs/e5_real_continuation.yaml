@@ -1,0 +1,94 @@
+experiment: e5
+smoke: true
+seed: 20261202
+max_order: 3
+exploratory_continuation: true
+continuation_authorization: reports/continuation_authorization.json
+repetitions: 1
+method_repetitions: 3
+bootstrap: 2000
+time_limit: 180
+datasets:
+- id: contact-primary-school-w00-n100
+  graph: data/processed/contact-primary-school-w00-n100/graph.json
+  truth: data/processed/contact-primary-school-w00-n100/truth.json
+  source_dataset: contact-primary-school
+  window_index: 0
+  statistical_group: contact-primary-school
+  correlation_group: contact-primary-school
+- id: contact-primary-school-w01-n100
+  graph: data/processed/contact-primary-school-w01-n100/graph.json
+  truth: data/processed/contact-primary-school-w01-n100/truth.json
+  source_dataset: contact-primary-school
+  window_index: 1
+  statistical_group: contact-primary-school
+  correlation_group: contact-primary-school
+- id: contact-high-school-w00-n100
+  graph: data/processed/contact-high-school-w00-n100/graph.json
+  truth: data/processed/contact-high-school-w00-n100/truth.json
+  source_dataset: contact-high-school
+  window_index: 0
+  statistical_group: contact-high-school
+  correlation_group: contact-high-school
+- id: contact-high-school-w01-n100
+  graph: data/processed/contact-high-school-w01-n100/graph.json
+  truth: data/processed/contact-high-school-w01-n100/truth.json
+  source_dataset: contact-high-school
+  window_index: 1
+  statistical_group: contact-high-school
+  correlation_group: contact-high-school
+- id: email-Eu-w00-n100
+  graph: data/processed/email-Eu-w00-n100/graph.json
+  truth: data/processed/email-Eu-w00-n100/truth.json
+  source_dataset: email-Eu
+  window_index: 0
+  statistical_group: email-Eu
+  correlation_group: email-Eu
+- id: email-Eu-w01-n100
+  graph: data/processed/email-Eu-w01-n100/graph.json
+  truth: data/processed/email-Eu-w01-n100/truth.json
+  source_dataset: email-Eu
+  window_index: 1
+  statistical_group: email-Eu
+  correlation_group: email-Eu
+analysis_unit_note: Within-source windows share nodes and are dependent; three method
+  seeds measure algorithm randomness only. Report each window and source, not an independent-window
+  bootstrap.
+methods:
+- pairwise
+- triangles_residual
+- maximal_cliques
+- estimated_uniform
+- estimated_degree
+- estimated_degree_block
+- klmdl
+- young_2021
+algorithm:
+  prior_degree: 1.0
+  external_iterations: 1000
+  fit:
+    outer_iterations: 20
+    initializations:
+    - no_high
+    - greedy
+    - prior
+    time_limit: 170
+    final_budget_fraction: 0.25
+    learn_pi: false
+    inner_inference:
+      chains: 4
+      burn_in: 100
+      samples: 200
+      time_limit: 20
+    final_inference:
+      chains: 4
+      burn_in: 500
+      samples: 1000
+      time_limit: 120
+  inference:
+    exact_limit: 14
+    chains: 4
+    burn_in: 500
+    samples: 1000
+    max_candidates: 5000
+    time_limit: 120

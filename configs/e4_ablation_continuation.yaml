@@ -1,0 +1,104 @@
+# Seven declared variants, not a Cartesian search over settings.
+experiment: e4
+condition_mode: ablation
+smoke: false
+exploratory_continuation: true
+continuation_authorization: reports/continuation_authorization.json
+prior_evidence_status: inconclusive_or_no_go
+seed: 20261202
+max_order: 3
+n: [50]
+sigma_u: [1.5]
+background_degree: [5.0]
+higher_degree: [1.0]
+pure_dyad: [false, true]
+repetitions: 10
+bootstrap: 2000
+time_limit: 180
+compute_theory: true
+methods:
+  - estimated_degree_block_fixed_multistart
+  - estimated_degree_block_learn_pi_strength0p1
+  - estimated_degree_block_learn_pi_strength1
+  - estimated_degree_block_learn_pi_strength10
+  - estimated_degree_block_fixed_init_no_high
+  - estimated_degree_block_fixed_init_greedy
+  - estimated_degree_block_fixed_init_prior
+method_settings:
+  estimated_degree_block_fixed_multistart:
+    implementation_method: estimated_degree_block
+    fit:
+      learn_pi: false
+      initializations: [no_high, greedy, prior]
+  estimated_degree_block_learn_pi_strength0p1:
+    implementation_method: estimated_degree_block
+    fit:
+      learn_pi: true
+      prior_strength_scale: 0.1
+  estimated_degree_block_learn_pi_strength1:
+    implementation_method: estimated_degree_block
+    fit:
+      learn_pi: true
+      prior_strength_scale: 1.0
+  estimated_degree_block_learn_pi_strength10:
+    implementation_method: estimated_degree_block
+    fit:
+      learn_pi: true
+      prior_strength_scale: 10.0
+  estimated_degree_block_fixed_init_no_high:
+    implementation_method: estimated_degree_block
+    fit:
+      learn_pi: false
+      initializations: [no_high]
+  estimated_degree_block_fixed_init_greedy:
+    implementation_method: estimated_degree_block
+    fit:
+      learn_pi: false
+      initializations: [greedy]
+  estimated_degree_block_fixed_init_prior:
+    implementation_method: estimated_degree_block
+    fit:
+      learn_pi: false
+      initializations: [prior]
+resource_limits:
+  max_method_rss_bytes: 1610612736
+  preflight_estimated_models: true
+algorithm:
+  prior_degree: 1.0
+  fit:
+    outer_iterations: 20
+    stable_iterations: 3
+    tolerance: 0.001
+    initializations: [no_high, greedy, prior]
+    learn_pi: false
+    prior_strength_scale: 1.0
+    lambda_u: 1.0
+    lambda_k: 1.0
+    resolution: 1.0
+    max_blocks: 8
+    time_limit: 170
+    final_budget_fraction: 0.25
+    inner_inference:
+      exact_limit: 14
+      chains: 4
+      burn_in: 100
+      samples: 200
+      max_candidates: 100000
+      time_limit: 120
+      gibbs_backend: auto
+    final_inference:
+      exact_limit: 14
+      chains: 4
+      burn_in: 500
+      samples: 1000
+      max_candidates: 100000
+      time_limit: 150
+      gibbs_backend: auto
+  inference:
+    exact_limit: 14
+    chains: 4
+    burn_in: 500
+    samples: 1000
+    max_candidates: 100000
+    time_limit: 150
+    gibbs_backend: auto

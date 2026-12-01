@@ -1,0 +1,93 @@
+# IHR — 可辨识性感知的混合阶数超图重建
+
+本项目按 `docs/research_protocol.md` v1.0 开发。输入是单张无向静态二值图；
+输出潜在真实超边的集合与概率。初期主要研究大小为 2、3 的简单超边，保留嵌套与重叠。
+
+## 运行
+
+使用 Python 3.11+。推荐在 PyCharm 为此项目选择独立解释器。开发验证使用 Python 3.11.7，
+实际包版本见 `requirements.lock` 和各次运行的 `environment.json`。
+
+```bash
+python -m pip install -r requirements.lock
+python -m pip install -e . --no-deps
+python -m ihr e0
+python -m ihr run configs/e1_smoke.yaml
+python -m ihr run configs/e3_oracle_smoke.yaml
+```
+
+不安装 editable package 时，在 PyCharm 将 `src` 标记为 Sources Root，或执行：
+
+```bash
+PYTHONPATH=src python -m ihr e0
+```
+
+`python scripts/run_initial.py` 按 E0 → E1 smoke → E3 Oracle 顺序运行，仅在预注册式
+Oracle smoke 条件得到支持后继续估计背景实验。修改源码、配置或测试后需重新通过 E0；
+断点续跑核对输入哈希及源码哈希。不要一开始启动 `e1_full.yaml` 或所有 E2–E6。
+
+对已准备的普通图重建：
+
+```bash
+python -m ihr reconstruct data/example_graph.json --config configs/reconstruct.yaml --output outputs/example --seed 0
+```
+
+普通入口只接受图和公共设置。Oracle 使用独立函数、单独参数文件和明确的信息标签。
+图 JSON 包含 n、二元 edges 和 public_config；真实超边另存 `truth.json`。
+示例图仅展示输入格式及孤立节点，不假定其潜在真实超边，也不作为研究结果。
+
+## 数学到代码
+
+- `data.py`：验证超图、保留孤立点、OR 投影及共同包含次数、独立/受控生成器。
+- `theory.py`：T2/T4/T6/T7/T8 有限公式、理论区域、小图完整分布与 Oracle 界。
+- `candidates.py`：所有可行 clique（含非极大）、pair 倒排索引、分量及显式截断。
+- `inference.py`：完整概率、局部增量、分量精确后验、Gibbs、MILP、三类结构决策。
+- `background.py`：均匀/节点/社区/联合背景，固定估计分区、正则化 MCEM。
+- `api.py`：图输入与 Oracle 输入分离；图重建函数从不接受真值。
+- `evaluation.py`：严格集合、逐阶风险、full/feasible 宇宙、校准与网络级统计。
+- `experiments.py`：E0–E6 配置、版本/输入哈希、失败记录、预算、断点续跑。
+- `plotting.py`：真实结果图、解析区域图、经验相图及其 CSV/图注/导出清单。
+
+理论中的二元边 D 与投影边 G 不同。固定参数目标对首次覆盖节点对奖励
+`-log(rho)`，每条高阶超边增加 `logit(pi)`。重叠覆盖不重复增加似然。
+边缘概率、边缘化高阶 MAP、联合 MAP 分别输出；投影一致性与恢复正确性分别评价。
+
+## 外部基线
+
+```bash
+python scripts/fetch_external.py
+python -m ihr external-status
+```
+
+KL-MDL 使用作者固定 commit；其依赖可隔离在 `external/klmdl_deps`，具体命令由抓取脚本输出。
+原始代码不修改；输出阶数限制及二元 fallback 语义独立记录。作者仓库未声明许可证，
+缓存用于本地研究，发布代码时需另外确认授权。Young 2021 依赖 graph-tool 的编译环境；
+缺失时保留 unavailable 原因。SHyRe 属监督组、Lizotte 计数模型属于不同输入，未混入主表。
+
+本次本机缓存 `external/klmdl_deps` 的编译依赖适用于 macOS x86_64 / Python 3.11。
+更换解释器或操作系统时，请使用新建的该目录重新安装可选依赖；不要沿用不兼容的二进制缓存。
+
+## 数据与结果
+
+`runs/<experiment>/<config_hash>/<source_hash>/instances/<instance_id>/` 保存普通图、
+独立真值、Oracle 参数、方法设置、不同决策集合、稀疏概率 JSONL、指标和诊断。
+采用 JSONL 替代 Parquet以减少跨环境依赖。未评分默认概率、可评分阶数与候选宇宙显式记录。
+空分母为 null，失败不删除。`results_manifest.json` 索引实际运行；
+`reports/development_report.md` 记录验收结果及本次实际覆盖范围。
+
+真实数据从 Cornell 原始事件文件构造：
+
+```bash
+python -m ihr prepare-cornell --nverts data/raw/example-nverts.txt --simplices data/raw/example-simplices.txt --times data/raw/example-times.txt --max-order 3 --output data/processed/example
+```
+
+过滤大事件后再投影，保留完整位于节点子集内的事件，不截断大事件、不做向下闭包。
+节点范围在过滤前固定。E5 需要真实准备文件，缺失时明确拒绝运行。
+
+## 范围与限制
+
+正式大规模相图、完整 E2–E6、L4/5 研究和完整全贝叶斯参数采样不属于本次初始运行的结果。
+L4 小图数学与推断验证已实现；带噪后验目前支持 n≤8 的完整候选验证，超出范围明确拒绝。
+E3 初版支持均匀高阶先验；社区参数可配置，within/cross/mixed 类型控制仍属后续实验扩展。
+MCEM 固定由观测图估计的分区；工程停止不代表全局收敛，plug-in 概率不保证完整贝叶斯校准。
+采样质量、超时、候选截断、来源版本和实际信息条件均单独记录。

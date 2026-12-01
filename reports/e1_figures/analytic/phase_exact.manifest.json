@@ -1,0 +1,39 @@
+{
+  "generated_at_utc": "2026-12-01T20:24:38.584573+00:00",
+  "matplotlib_version": "3.8.0",
+  "parameters": {
+    "grid_lower": -0.8,
+    "grid_upper": 0.8,
+    "grid_points": 81,
+    "analytic_design_only": true
+  },
+  "caption": "Analytic research-design diagram, not measured algorithm performance. Independent Bernoulli 2/3-order model, fixed positive c2,c3 and -1<delta2,delta3<1. Exact: T5 suffices when max(delta2,delta3)<0; T3 rules out success tending to one when delta2+delta3>=0, with critical ceiling exp(-c2*c3/2). Near-exact: T5 suffices when 3*max(delta2,delta3)<1+delta3. Unmarked regions have no asserted optimal threshold. Boundaries are computed numerically.",
+  "destination": "provisional_general_research_figure",
+  "publisher_requirements": "not_selected_or_verified",
+  "size_inches": [
+    6.4,
+    5.4
+  ],
+  "png_dpi": 300,
+  "missing_data": "NA retained as gaps; never replaced with zero",
+  "files": {
+    ".png": {
+      "path": "reports/e1_figures/analytic/phase_exact.png",
+      "sha256": "db266ae076f86a2b767dcd60819da786d1eaaa6cce84878f24a2cf06aef83919"
+    },
+    ".pdf": {
+      "path": "reports/e1_figures/analytic/phase_exact.pdf",
+      "sha256": "ea347eab316d41de1beb3e38d8977720e6fec4f8d66c069bd91fd39afe9ce2ca"
+    },
+    ".csv": {
+      "path": "reports/e1_figures/analytic/phase_exact.csv",
+      "sha256": "ac22a64eedbf6950f52243322f003816808ef5f469360afc7fe08402d6af9326"
+    },
+    ".caption.txt": {
+      "path": "reports/e1_figures/analytic/phase_exact.caption.txt",
+      "sha256": "fd9d343f4584f1bbe8a9b83285e12677631b5998ba6a389d42a1cb4a6b827ac7"
+    }
+  },
+  "path_base": "project_root",
+  "relocation_note": "Only output path metadata normalized; figure/data checksums unchanged."
+}

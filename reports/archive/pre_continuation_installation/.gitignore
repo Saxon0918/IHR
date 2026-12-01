@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.idea/
+*.egg-info/
+.DS_Store
+.cache/
+.mpl/
+external/
+build/
+dist/
+*.whl
+data/raw/
+data/processed/
+runs/
+!runs/.gitkeep
