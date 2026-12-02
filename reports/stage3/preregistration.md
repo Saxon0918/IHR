@@ -40,7 +40,12 @@ K=binom(n-1,2), scales7/70/5 and fourth scale1000. Four public initial values
 (1.5,.1,.1),(.5,1,1),(-1,1.5,.1),(-2,2,2); add exact b0/tau0/uniform-null and
 zero-background candidates; complete eight-b profile with two starts each.
 Objective is best-found, not a global certificate or a likelihood confidence
-interval. Near-optimal objective tolerance1e-6, b spread>.25 or scaled smallest
+interval. If a nuisance-only profile optimum wins, jointly polish it with b
+unfrozen using the remaining original budget; keep the best feasible result.
+Final joint convergence uses the full feasible projected gradient infinity
+norm<=1e-6, one-sided tau² near tau0, and boundary tolerance1e-8. A successful
+nuisance optimizer alone is not full convergence; preserve both statuses.
+Near-optimal objective tolerance1e-6, b spread>.25 or scaled smallest
 singular value<1e-6 marks weak identification. Jacobian rows use moment scales,
 columns use fixed unit scales[1,1,1] in c/tau/b coordinates (tau0 uses tau²);
 the condition number is coordinate-dependent, not an intrinsic identification
@@ -50,7 +55,9 @@ one-sided domain. Alpha=-infinity is exact zero background; tau is undefined.
 Numerics: Q64 fit/Q128 audit; scaled fitted-moment error>1e-4 triggers a fixed
 Q128 fit/Q256 audit with the remaining original 90s total budget. Preserve
 the first result, parameter changes and all diagnostics; persistent warnings
-remain warnings. PILOT retains Q32/64 and the original four starts. No truth
+remain warnings. PILOT retains Q32/64, the original four starts and numerical
+two-point Jacobian/default1e-8 tolerances to match Appendix B; primary fits use
+the independently validated analytic Jacobian. No truth
 or structural scores select quadrature, weights, domain, start or result.
 GEN-IID calibrates alpha with independent one-dimensional normal quadrature256,
 before drawing iid U; GEN-CAL calls the historical generator unchanged.

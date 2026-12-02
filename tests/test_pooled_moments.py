@@ -1,5 +1,6 @@
 from itertools import combinations, product
 import math
+from types import SimpleNamespace
 
 import numpy as np
 import pytest
@@ -91,6 +92,7 @@ def test_fitting_exposes_boundaries_profile_and_integral_quality():
     pilot=fit_pooled_moments(graph,{"pilot_compatibility":True,"max_nfev":30,"time_limit":10})
     assert pilot.method_id=="MOM-RE3-PILOT" and len(pilot.diagnostics["initializations"])==4
     assert pilot.diagnostics["quadrature_order"]==32 and pilot.diagnostics["profile"]==[]
+    assert pilot.diagnostics["solver_jacobian"]=="2-point"
 
 
 def test_legacy_domain_and_infeasible_asymptotic_inverse_are_explicit():
@@ -109,3 +111,48 @@ def test_legacy_domain_and_infeasible_asymptotic_inverse_are_explicit():
     assert fit_pooled_moments(full).diagnostics["status"]=="not_identifiable"
     with pytest.raises(ValueError,match="Truth/oracle"):
         fit_pooled_moments(graph,{"true_b":1.})
+
+
+@pytest.mark.parametrize("allow_joint_polish",[False,True])
+def test_profile_nuisance_success_never_substitutes_for_joint_stationarity(monkeypatch,allow_joint_polish):
+    import ihr.pooled_moments as module
+    actual_solver=module.least_squares
+    calls={"joint":0}
+    def moments(n,alpha,tau,b,quadrature_order=64):
+        return np.array([0. if alpha==-math.inf else alpha+math.log(n-1),tau,b,0.])
+    def moments_jac(n,alpha,tau,b,quadrature_order=64):
+        jac=np.zeros((4,3));jac[:3]=np.eye(3)
+        if alpha==-math.inf:jac[:,:2]=0.
+        return moments(n,alpha,tau,b,quadrature_order),jac
+    def solver(fun,x0,**kwargs):
+        if len(x0)==3:
+            calls["joint"]+=1
+            if allow_joint_polish and calls["joint"]>4:
+                return actual_solver(fun,x0,**kwargs)
+            x=np.asarray(x0).copy()
+            if calls["joint"]>4:x[2]-=.05
+            fun(x)
+            # A deliberately misleading success flag simulates a solver
+            # stopping before the full b direction is stationary.
+            return SimpleNamespace(x=x,success=True,message="synthetic premature stop",nfev=1,optimality=0.)
+        return actual_solver(fun,x0,**kwargs)
+    monkeypatch.setattr(module,"population_moments",moments)
+    monkeypatch.setattr(module,"population_moments_jacobian",moments_jac)
+    monkeypatch.setattr(module,"network_moments",lambda graph:{"values":[1.,1.,1.,0.]})
+    monkeypatch.setattr(module,"expected_background_degree",lambda *args:.5)
+    monkeypatch.setattr(module,"least_squares",solver)
+    config={"initializations":[[3.,2.,3.],[2.,1.5,3.],[0.,1.5,3.],[-1.,2.,2.]],
+            "profile_b_grid":[.99],"time_limit":10}
+    fit=module.fit_pooled_moments(Graph(6,{(0,1)}),config)
+    diag=fit.diagnostics
+    assert diag["profile_best_before_polish"] and calls["joint"]==5
+    assert diag["joint_polish_record"]["kind"]=="joint_polish_from_profile"
+    assert diag["objective"]<=min(p["objective"] for p in diag["profile"])
+    if allow_joint_polish:
+        assert fit.kappa3==pytest.approx(1.,abs=1e-5)
+        assert diag["converged"] and diag["joint_stationarity"]["passed"]
+    else:
+        assert fit.kappa3==pytest.approx(.99)
+        assert diag["optimizer_converged"] and not diag["converged"]
+        assert diag["status"]=="profile_best_not_joint_stationary"
+        assert diag["joint_stationarity"]["projected_gradient_inf_norm"]>diag["joint_stationarity"]["tolerance"]

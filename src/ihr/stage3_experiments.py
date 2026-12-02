@@ -40,6 +40,14 @@ def _csv(path, rows):
         writer.writeheader(); writer.writerows(jsonable(rows))
 
 
+def _register(root, manifest):
+    path = root / "reports/stage3/results_manifest.json"
+    with _manifest_lock(root / "reports/stage3/.manifest.lock"):
+        registry = json.loads(path.read_text()) if path.exists() else {"schema_version": 1, "experiments": []}
+        registry["experiments"] = [r for r in registry["experiments"] if r["run_id"] != manifest["run_id"]] + [manifest]
+        write_json(path, registry)
+
+
 def _verified_json(path, value):
     if path.exists():
         if content_hash(json.loads(path.read_text())) != content_hash(value):
@@ -286,10 +294,13 @@ def run_stage3(config_path, root, *, resume=True):
     manifest_path = directory / "run_manifest.json"
     if manifest_path.exists() and resume:
         manifest = json.loads(manifest_path.read_text())
+        if manifest["source_sha256"] != version["source_sha256"] or manifest["config_hash"] != cfg_hash:
+            raise ValueError("Completed manifest source/config changed")
         index = directory / "artifact_index.json"
         if sha256_file(index) != manifest["artifact_index_sha256"]: raise ValueError("Run index changed")
         for name, digest in json.loads(index.read_text()).items():
             if sha256_file(directory / name) != digest: raise ValueError("Run artifact changed")
+        _register(root, manifest)
         return directory
     _verified_json(directory / "config.json", config)
     _verified_json(directory / "source_version.json", version)
@@ -314,11 +325,7 @@ def run_stage3(config_path, root, *, resume=True):
                 "artifact_index_sha256": sha256_file(directory / "artifact_index.json"),
                 "split": config["split"], "original_E_R_evidence_modified": False}
     write_json(manifest_path, manifest)
-    path = root / "reports/stage3/results_manifest.json"
-    with _manifest_lock(root / "reports/stage3/.manifest.lock"):
-        registry = json.loads(path.read_text()) if path.exists() else {"schema_version": 1, "experiments": []}
-        registry["experiments"] = [r for r in registry["experiments"] if r["run_id"] != manifest["run_id"]] + [manifest]
-        write_json(path, registry)
+    _register(root, manifest)
     return directory
 
 

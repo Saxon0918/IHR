@@ -52,7 +52,9 @@ def test_completed_and_partial_resume_refuse_mutated_graph(tmp_path, monkeypatch
     monkeypatch.setattr(stage, "_fit", lambda graph, method, config, rng: (
         SharedEstimate(graph.n, -2., .5, .2, 2., method, diagnostics={"status": "ok", "converged": True}), None))
     output = stage.run_stage3(path, tmp_path)
+    (tmp_path / "reports/stage3/results_manifest.json").unlink()
     assert stage.run_stage3(path, tmp_path) == output
+    assert (tmp_path / "reports/stage3/results_manifest.json").exists()
     graph_path = next(output.glob("instances/*/graph.json"))
     original = graph_path.read_text(); graph_path.write_text(original.replace('"n": 6', '"n": 5'))
     with pytest.raises(ValueError, match="artifact changed"):

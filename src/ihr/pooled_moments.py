@@ -227,16 +227,19 @@ def fit_pooled_moments(graph, public_config=None, rng=None):
         "parameter_coordinates": ["c=alpha+log(n-1)", "tau", "b"],
         "parameter_bounds": {"lower": lower.tolist(), "upper": upper.tolist()},
         "exact_zero_background_compared":not pilot, "positive_probability_floor_used":False,
+        "solver_jacobian":"2-point" if pilot else "analytic",
         "global_optimum_certified": False, "statistical_units_are_independent_networks": True}
     if not graph.edges and lower[2] == 0:
         return SharedEstimate(n, -math.inf, None, 0., 0., method, diagnostics={**base,
             "status": "boundary", "converged": True, "objective": 0., "initializations": [],
             "boundary": {"zero_background": True, "b_zero": True}, "tau_identifiable": False,
+            "joint_stationarity":{"applicable":False,"reason":"exact zero residual certifies the objective minimum; tau remains unidentified","zero_objective_certificate":True},
             "background_endpoint": "zero", "weak_identification": True, "wall_seconds": time.perf_counter()-started})
     if len(graph.edges) == math.comb(n, 2):
         return SharedEstimate(n, None, None, None, None, method, diagnostics={**base,
             "status": "not_identifiable", "converged": False, "objective": None,
             "initializations": [], "boundary": {"saturated_observation": True},
+            "joint_stationarity":{"applicable":False,"reason":"saturated observation does not identify shared parameters"},
             "weak_identification": True, "wall_seconds": time.perf_counter()-started})
     starts = config.get("initializations", [[1.5, .1, .1], [.5, 1., 1.], [-1., 1.5, .1], [-2., 2., 2.]])
     starts = [np.asarray(x, float) for x in starts]
@@ -275,7 +278,7 @@ def fit_pooled_moments(graph, public_config=None, rng=None):
             _, jac = evaluate(unpack(z), endpoint)
             return jac[:count, active]/scales[:, None]
         try:
-            fitted = least_squares(residual, x0[active], jac=derivative,
+            fitted = least_squares(residual, x0[active], jac="2-point" if pilot else derivative,
                 bounds=(lower[active], upper[active]), max_nfev=int(config.get("max_nfev", 150)),
                 xtol=float(config.get("xtol", 1e-8 if pilot else 1e-9)), ftol=float(config.get("ftol", 1e-8 if pilot else 1e-9)), gtol=float(config.get("gtol", 1e-8 if pilot else 1e-9)))
             residual(fitted.x)
@@ -324,7 +327,15 @@ def fit_pooled_moments(graph, public_config=None, rng=None):
                     profile_rows.append({"b":float(b), "objective":found[0], "values":found[1].tolist(),
                                          "status":found[3]["status"], "converged":found[3]["converged"]})
                 else: profile_rows.append({"b":float(b), "status":"not_run_time_limit"})
-        objective, x, endpoint, selected = min(solutions, key=lambda v:v[0])
+        objective, x, endpoint, selected = min(solutions, key=lambda v:(v[0],v[3].get("profile_only",False)))
+        profile_best_before_polish = selected.get("profile_only",False)
+        polish_record = None
+        if profile_best_before_polish:
+            # Release b under the original remaining deadline, without losing
+            # a better feasible profile point if polishing fails or worsens it.
+            optimize(x, {}, "joint_polish_from_profile")
+            polish_record = records[-1]
+            objective, x, endpoint, selected = min(solutions, key=lambda v:(v[0],v[3].get("profile_only",False)))
         alpha = -math.inf if endpoint else float(x[0])-math.log(n-1)
         tau = None if endpoint else float(x[1])
         values, jac = population_moments_jacobian(n, alpha, tau or 0., float(x[2]), order)
@@ -336,13 +347,41 @@ def fit_pooled_moments(graph, public_config=None, rng=None):
             step = float(config.get("variance_diagnostic_step",1e-5))
             weighted_jac[:,1] = (population_moments(n,alpha,math.sqrt(step),float(x[2]),order)[:count]-values[:count])/(step*scales)
             coordinate = "c,v=tau^2,b (one-sided at v=0)"
+        residual_final=(values[:count]-observed[:count])/scales
+        stationarity_jac=weighted_jac.copy()
+        stationarity_x=x.copy();stationarity_lower=lower.copy();stationarity_upper=upper.copy()
+        stationarity_coordinates=coordinate
+        boundary_tolerance=float(config.get("stationarity_boundary_tolerance",1e-8))
+        if not endpoint and x[1]<=boundary_tolerance:
+            step=float(config.get("variance_diagnostic_step",1e-5))
+            stationarity_jac[:,1]=(population_moments(n,alpha,math.sqrt(x[1]**2+step),float(x[2]),order)[:count]-values[:count])/(step*scales)
+            stationarity_x[1]=x[1]**2;stationarity_upper[1]=upper[1]**2
+            stationarity_coordinates="c,v=tau^2,b (one-sided near v=0)"
+        full_gradient=2*stationarity_jac.T@residual_final
+        projected_gradient=full_gradient.copy()
+        for j in range(3):
+            at_lower=stationarity_x[j]<=stationarity_lower[j]+boundary_tolerance
+            at_upper=stationarity_x[j]>=stationarity_upper[j]-boundary_tolerance
+            if (at_lower and full_gradient[j]>0) or (at_upper and full_gradient[j]<0):
+                projected_gradient[j]=0.
+        projected_norm=float(np.linalg.norm(projected_gradient,ord=np.inf))
+        stationarity_tolerance=float(config.get("joint_stationarity_tolerance",1e-6))
+        joint_converged=bool(not endpoint and np.isfinite(projected_gradient).all() and projected_norm<=stationarity_tolerance)
+        stationarity={"applicable":not endpoint,"coordinates":stationarity_coordinates,
+            "full_objective_gradient":full_gradient.tolist(),"projected_gradient":projected_gradient.tolist(),
+            "projected_gradient_inf_norm":projected_norm,"tolerance":stationarity_tolerance,
+            "passed":joint_converged,"optimizer_reported_success":selected.get("converged",False),
+            "selected_point_was_profile_only":selected.get("profile_only",False),
+            "reason":"zero-background endpoint needs a background-intensity one-sided check; finite-c gradient cannot certify it" if endpoint else "complete declared box-constraint first-order engineering check, not global certification"}
         singular = np.linalg.svd(weighted_jac, compute_uv=False)
         near = [v for v in solutions if v[0] <= objective+float(config.get("near_optimal_objective_tolerance",1e-6))]
         spread = max(v[1][2] for v in near)-min(v[1][2] for v in near)
         weak = endpoint or singular[-1] < float(config.get("identification_singular_tolerance",1e-6)) or spread > float(config.get("weak_b_spread",.25))
         quad = bool(np.max(error[:count]/scales) > float(config.get("quadrature_scaled_tolerance",1e-4)))
-        status = "quadrature_warning" if quad else "weakly_identified" if weak else selected["status"]
-        diagnostics = {**base, "status":status, "converged":selected.get("converged",False),
+        status = "profile_best_not_joint_stationary" if selected.get("profile_only",False) and not joint_converged else "weakly_identified" if endpoint else "joint_stationarity_warning" if not joint_converged else "quadrature_warning" if quad else "weakly_identified" if weak else "ok"
+        diagnostics = {**base, "status":status, "converged":joint_converged,
+            "optimizer_converged":selected.get("converged",False),"joint_stationarity":stationarity,
+            "profile_best_before_polish":profile_best_before_polish,"joint_polish_record":polish_record,
             "objective":objective, "least_squares_cost":objective/2, "objective_type":"sum_squared_scaled_moment_residuals",
             "residuals":((values[:count]-observed[:count])/scales).tolist(),
             "population_moments":values.tolist(), "held_out_f3_residual":float(values[3]-observed[3]),
