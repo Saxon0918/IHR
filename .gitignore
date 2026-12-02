@@ -18,3 +18,5 @@ runs/
 !runs/.gitkeep
 revision_runs/
 reports/revision/.manifest.lock
+stage3_runs/
+reports/stage3/.manifest.lock

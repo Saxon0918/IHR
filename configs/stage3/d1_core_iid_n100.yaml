@@ -1,0 +1,115 @@
+seed: 20261202031
+split: development
+near_zero_tolerance: 1.0e-05
+moments:
+  moment_scales:
+  - 7
+  - 70
+  - 5
+  - 1000
+  lower_bounds:
+  - -8
+  - 0
+  - 0
+  upper_bounds:
+  - 5
+  - 2.5
+  - 4
+  quadrature_order: 64
+  quadrature_audit_order: 128
+  quadrature_scaled_tolerance: 0.0001
+  max_nfev: 150
+  time_limit: 90
+  profile_b_grid:
+  - 0
+  - 0.25
+  - 0.5
+  - 1
+  - 1.5
+  - 2
+  - 3
+  - 4
+  near_optimal_objective_tolerance: 1.0e-06
+  identification_singular_tolerance: 1.0e-06
+  weak_b_spread: 0.25
+legacy_estimation:
+  lambda_u: 1.0
+  max_kappa3: 4.0
+  max_iterations: 300
+  time_limit: 60
+  initial_strengths:
+  - 0.25
+  - 1.0
+  - 2.0
+  public_kappa3: 1.0
+  legacy_fit:
+    outer_iterations: 20
+    stable_iterations: 3
+    tolerance: 0.001
+    initializations:
+    - no_high
+    - greedy
+    - prior
+    time_limit: 60
+    final_budget_fraction: 0.25
+    inference: &id001
+      exact_limit: 16
+      chains: 4
+      burn_in: 500
+      samples: 1000
+      max_candidates: 100000
+      time_limit: 90
+      gibbs_backend: auto
+    inner_inference:
+      exact_limit: 16
+      chains: 4
+      burn_in: 100
+      samples: 200
+      time_limit: 30
+    final_inference: *id001
+experiment: d1_core
+seed_namespace: 32
+repetitions: 20
+methods:
+- MOM-RE3
+- MOM-RE4
+- MOM-ASYM
+- MOM-ASYM-PROJECTED
+- PE05
+- PE05-CAP4
+- PE07-D
+- PE00-D
+- MOM-RE3-LEGACYDOMAIN
+- PE03-D
+scenarios:
+- id: GEN-IID-n100-tau0-b0
+  generator: GEN-IID
+  n: 100
+  a_n: 5
+  tau: 0
+  b: 0
+- id: GEN-IID-n100-tau0-b1
+  generator: GEN-IID
+  n: 100
+  a_n: 5
+  tau: 0
+  b: 1
+- id: GEN-IID-n100-tau0.5-b1
+  generator: GEN-IID
+  n: 100
+  a_n: 5
+  tau: 0.5
+  b: 1
+- id: GEN-IID-n100-tau1.5-b1
+  generator: GEN-IID
+  n: 100
+  a_n: 5
+  tau: 1.5
+  b: 1
+- id: GEN-IID-n100-tau1.5-b0
+  generator: GEN-IID
+  n: 100
+  a_n: 5
+  tau: 1.5
+  b: 0
+cost_exclusion: No historical MCEM at n300; no structural performance study

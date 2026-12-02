@@ -1,0 +1,42 @@
+experiment: d0_validation
+seed: 20261202031
+seed_namespace: 30
+split: validation
+monte_carlo_repetitions: 200
+monte_carlo_scenarios:
+- id: GEN-IID-n30-tau0-b0
+  generator: GEN-IID
+  n: 30
+  a_n: 5
+  tau: 0
+  b: 0
+- id: GEN-IID-n30-tau0-b1
+  generator: GEN-IID
+  n: 30
+  a_n: 5
+  tau: 0
+  b: 1
+- id: GEN-IID-n30-tau0.5-b1
+  generator: GEN-IID
+  n: 30
+  a_n: 5
+  tau: 0.5
+  b: 1
+- id: GEN-IID-n30-tau1.5-b1
+  generator: GEN-IID
+  n: 30
+  a_n: 5
+  tau: 1.5
+  b: 1
+- id: GEN-IID-n30-tau1.5-b0
+  generator: GEN-IID
+  n: 30
+  a_n: 5
+  tau: 1.5
+  b: 0
+quadrature_orders:
+- 16
+- 32
+- 64
+- 128
+formula_absolute_tolerance: 1.0e-10
