@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "source_sha256": "9d0b06e1688d5ecedd82658e209693c6e81194aa4258d8d549033d64e669187c",
+  "tested_code_commit": "3fdf606c15e433ea10285057218f1601445b7d87",
+  "counts": {
+    "tests": 484,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "source_unchanged_during_tests": true,
+  "pytest_log_sha256": "e45d890ad603ba078663d77eb9f915c108415e33d466eb3fb2420ee9fd6b7a86",
+  "junit_sha256": "fd0c0f5105fe34e201adebcd2186e3a05a2583647396e5b34c283fcc79f6821c",
+  "environment": {
+    "python": "3.11.7 (main, Dec 15 2023, 12:09:04) [Clang 14.0.6 ]",
+    "platform": "Darwin",
+    "machine": "x86_64",
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.11.4",
+      "networkx": "3.1",
+      "pandas": "2.1.4",
+      "matplotlib": "3.8.0",
+      "PyYAML": "6.0.1",
+      "scikit-learn": "1.2.2",
+      "psutil": "5.9.0",
+      "pytest": "8.3.5",
+      "threadpoolctl": "2.2.0",
+      "numba": "0.59.0"
+    },
+    "recorded_at": "2026-12-02T21:28:40.180088+00:00"
+  }
+}
