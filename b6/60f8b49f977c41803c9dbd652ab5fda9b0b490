@@ -1,0 +1,41 @@
+reports/stage3/installation_cli_smoke/diagnostics.json
+  s_9d4e23182119fc::t_750bbe65542a2f 1-1245
+reports/stage3/installation_cli_smoke/posterior_scores.jsonl
+  s_9d4e23182119fc::t_7834e51f77b7bc 1-6
+reports/stage3/installation_cli_smoke/predicted_feasible_map.json
+  s_9d4e23182119fc::t_64f0281e868bf7 1-13
+reports/stage3/installation_cli_smoke/predicted_hyperedges.json
+  s_9d4e23182119fc::t_64d02ec6972741 1-13
+reports/stage3/installation_cli_smoke/predicted_joint_map.json
+  s_9d4e23182119fc::t_c0e283418a8d17 1-13
+reports/stage3/installation_cli_smoke/predicted_marginal_0.5.json
+  s_9d4e23182119fc::t_2eadc4d783cb69 1-13
+reports/stage3/installation_manifest.json
+  s_9d4e23182119fc::t_e7aee2ac468044 1-38
+reports/stage3/installation_pytest.log
+  s_9d4e23182119fc::t_b19846a14e7f13 1-14
+reports/stage3/installation_reconstruction_cli.log
+  s_9d4e23182119fc::t_831d075b75747c 1
+reports/stage3/installation_restore.log
+  s_9d4e23182119fc::t_e1989650fa4bae 1-8
+reports/stage3/installation_stage3_cli.log
+  s_9d4e23182119fc::t_9e01ac72a3c9cc 1-8
+reports/stage3/installation_tests.xml
+  s_9d4e23182119fc::t_8e2f6395c6c1ae 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "b660f8b49f977c41803c9dbd652ab5fda9b0b490",
+  "prompts": {},
+  "sessions": {
+    "s_9d4e23182119fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a232e4-eb58-7793-a848-4b2f15df63ef",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "saxon.zhu <saxon.zhu@htx-inc.com>"
+    }
+  }
+}
