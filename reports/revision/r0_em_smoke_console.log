@@ -1,0 +1,30 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261202 08:06:16.255800 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261202 08:06:16.256232 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 08:06:16.256470 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 08:06:16.256668 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.sse4_2'. Detail: [errno 1] Operation not permitted
+W20261202 08:06:16.256855 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx1_0'. Detail: [errno 1] Operation not permitted
+W20261202 08:06:16.257050 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx2_0'. Detail: [errno 1] Operation not permitted
+W20261202 08:06:16.257237 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi1'. Detail: [errno 1] Operation not permitted
+W20261202 08:06:16.257428 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi2'. Detail: [errno 1] Operation not permitted
+W20261202 08:06:16.257617 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512f'. Detail: [errno 1] Operation not permitted
+W20261202 08:06:16.257822 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512cd'. Detail: [errno 1] Operation not permitted
+W20261202 08:06:16.258049 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512dq'. Detail: [errno 1] Operation not permitted
+W20261202 08:06:16.258244 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512bw'. Detail: [errno 1] Operation not permitted
+W20261202 08:06:16.258435 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512vl'. Detail: [errno 1] Operation not permitted
+[r0_em] exact-em-n8 1/5
+[r0_em] exact-em-n8 2/5
+[r0_em] exact-em-n8 3/5
+[r0_em] exact-em-n8 4/5
+[r0_em] exact-em-n8 5/5
+[r0_em] exact-em-n10 1/5
+[r0_em] exact-em-n10 2/5
+[r0_em] exact-em-n10 3/5
+[r0_em] exact-em-n10 4/5
+[r0_em] exact-em-n10 5/5
+[r0_em] exact-em-n15 1/5
+[r0_em] exact-em-n15 2/5
+[r0_em] exact-em-n15 3/5
+[r0_em] exact-em-n15 4/5
+[r0_em] exact-em-n15 5/5
+/private/tmp/ihr-revision.QqsNCP/revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d

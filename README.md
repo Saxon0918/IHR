@@ -1,6 +1,10 @@
 # IHR — 可辨识性感知的混合阶数超图重建
 
-当前软件版本：0.2.0。首轮结果及后续探索运行分别保存，原始Oracle筛查结论保持不变。
+当前软件版本：0.3.0。修订版已完成有界 R0/R1/核心 R2 开发与实际实验，
+7 个完整运行保存 2,320 条组合/比较记录（2,300 返回结果、20 不适用）。
+均匀强度估计获得开发支持，新的度异质估计器在两个阳性条件中均失败，未进入 R3 确认。
+代码、计算质量、统计单位及负结果见[修订阶段报告](reports/revision/stage_report.md)和
+[完整分析](reports/revision/analysis/REPORT.md)。首轮与后续探索结果分别保存，原始Oracle筛查结论保持不变。
 
 后续七组实际配置已完成，1,664次计划方法调用全部有记录：1,637次返回结果、18次依赖不可用、
 9次资源预检跳过。存在505次未收敛标签和65次采样警告；完整结果与限制见
@@ -27,6 +31,18 @@ python -m ihr run configs/e3_oracle_smoke.yaml
 ```bash
 PYTHONPATH=src python -m ihr e0
 ```
+
+修订开发入口和配置：
+
+```bash
+python -m pytest -q
+PYTHONPATH=src python -m ihr revision configs/revision/r0_validation.yaml
+PYTHONPATH=src python -m ihr revision configs/revision/r2_smoke.yaml
+```
+
+后续配置按 [revision_execution_plan.md](docs/revision_execution_plan.md) 的门槛逐项执行。
+研究数据来自冻结源码 `97ad2ad`；发布修复的 source 与验证单独记录，不能在新 source 下续写旧实验。
+R3–R7 尚未运行，不要一次启动完整协议矩阵。
 
 `python scripts/run_initial.py` 按 E0 → E1 smoke → E3 Oracle 顺序运行，仅在预注册式
 Oracle smoke 条件得到支持后继续估计背景实验。修改源码、配置或测试后需重新通过 E0；
@@ -73,6 +89,9 @@ python -m ihr reconstruct data/example_graph.json --config configs/reconstruct.y
 - `evaluation.py`：严格集合、逐阶风险、full/feasible 宇宙、校准与网络级统计。
 - `experiments.py`：E0–E6 配置、版本/输入哈希、失败记录、预算、断点续跑。
 - `plotting.py`：真实结果图、解析区域图、经验相图及其 CSV/图注/导出清单。
+- `moment_estimation.py`、`composite_likelihood.py`：修订矩估计、八模式三节点概率、快速目标和多初值参数估计。
+- `parameter_sensitivity.py`、`posterior_decision.py`：后验扰动等式/界、联合样本 Expected-F1 决策。
+- `revision_em.py`、`revision_sampling.py`、`revision_validation.py`、`revision_experiments.py`：精确参考、匹配 EM、隔离实验与独立版本记录。
 
 理论中的二元边 D 与投影边 G 不同。固定参数目标对首次覆盖节点对奖励
 `-log(rho)`，每条高阶超边增加 `logit(pi)`。重叠覆盖不重复增加似然。
@@ -130,3 +149,10 @@ MCEM 固定由观测图估计的分区；工程停止不代表全局收敛，plu
 避免单个JSON超过GitHub限制。克隆后先执行 `python results/restore_results.py --verify-only`
 核对归档，再执行 `python results/restore_results.py` 恢复原`runs/`与`data/processed/`路径。
 完整代码、配置、报告、CSV和图表直接版本化；原始第三方下载和依赖缓存通过固定下载脚本准备。
+
+修订版原始结果另存 `results/revision/`，以同一工具恢复，不覆盖 E 系列索引：
+
+```bash
+python results/restore_results.py --manifest results/revision/archive_manifest.json --verify-only
+python results/restore_results.py --manifest results/revision/archive_manifest.json
+```

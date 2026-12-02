@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "legacy_default_manifest": true,
+  "alternate_revision_manifest": true,
+  "restored_prepared_files": 26,
+  "idempotent_restore": true
+}

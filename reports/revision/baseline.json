@@ -1,0 +1,9 @@
+{
+  "baseline_commit": "bbf28e4f160963659771ebce36531c25ecca0f73",
+  "baseline_branch": "main",
+  "baseline_worktree_clean": true,
+  "revision_protocol_sha256": "95cf12ef4288fd090c6bc5111250d0dfe4e8a1bf051eb8e812686fbd7b7279a4",
+  "python": "3.11.7 (main, Dec 15 2023, 12:09:04) [Clang 14.0.6 ]",
+  "original_oracle_gate_status": "inconclusive_or_no_go",
+  "authorization": "Human user explicitly requested real revision implementation and experiments after close reading."
+}

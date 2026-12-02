@@ -1,0 +1,62 @@
+experiment: r1_overlay
+diagnostic_version: 1
+split: development
+seed: 2026120209
+seed_namespace: 31
+reference_run: revision_runs/r1/b3ecb676cf20/2b5ce0fd814d
+reference_run_manifest_sha256: dc01d4632b6ab2958e87df528d41af3131b7967cc633d0863c34fbb8c87e47fe
+reference_artifact_index_sha256: c1bfb87e6bf552291e1d7469a44d3dd99688bc123a9d9b137d9290edec3c7bc8
+reference_config_sha256: 307ca4fca0740e353ce15a6ee7ecd2400f9320b37efeaa644d74ef4dd5ce9467
+required_source_sha256: 2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1
+methods: [PE01-U, PE01-D]
+repetitions: 20
+scenarios:
+  - {id: sensitivity-n100-sigma0.0, n: 100, kappa2: 5, kappa3: 1, sigma_u: 0.0}
+  - {id: sensitivity-n100-sigma1.5, n: 100, kappa2: 5, kappa3: 1, sigma_u: 1.5}
+fit_method_time_limit: 90
+posterior_method_time_limit: 120
+inference:
+  exact_limit: 16
+  chains: 4
+  burn_in: 500
+  samples: 1000
+  max_candidates: 100000
+  time_limit: 90
+  gibbs_backend: auto
+estimation:
+  lambda_u: 1.0
+  public_kappa3: 1.0
+  legacy_fit:
+    prior_expected_degree: 1.0
+    outer_iterations: 20
+    stable_iterations: 3
+    tolerance: 0.001
+    initializations: [no_high, greedy, prior]
+    time_limit: 60
+    final_budget_fraction: 0.25
+    inference: &full
+      exact_limit: 16
+      chains: 4
+      burn_in: 500
+      samples: 1000
+      max_candidates: 100000
+      time_limit: 90
+      gibbs_backend: auto
+    inner_inference:
+      exact_limit: 16
+      chains: 4
+      burn_in: 100
+      samples: 200
+      time_limit: 30
+    final_inference: *full
+decision_id: revision_marginal_strict_gt_0.5
+scope_note: >-
+  Necessary additional R1 development diagnostic proposed after reviewing the
+  original R1 controlled-perturbation results. Not preregistered confirmation;
+  no frozen source/configuration or old result is changed. Reuse the exact 40
+  saved graphs and evaluate two historical MCEM baselines, giving 80 fits and
+  80 separate matched posterior calls, not 160 independent networks. Fixed
+  public kappa3=1 happens to equal the generating triple strength of this batch;
+  this is a prior-matched positive condition, not unknown-pi recovery. Overlay
+  empirical rho errors on existing same-graph perturbation curves descriptively;
+  do not claim a causal fraction of historical performance loss.

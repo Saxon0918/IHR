@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "technical_fixture_only": true,
+  "production_graphs_fitted": 0,
+  "fixture_directory": "/private/tmp/ihr-r1-overlay-fixture-bd8g40yc",
+  "output_directory": "/private/tmp/ihr-r1-overlay-fixture-bd8g40yc/output/51ef31d2d3e5/2b5ce0fd814d",
+  "initial_calls": {
+    "fit": 2,
+    "posterior": 2
+  },
+  "complete_resume_new_calls": {
+    "fit": 0,
+    "posterior": 0
+  },
+  "fit_checkpoint_resume_calls": {
+    "fit": 0,
+    "posterior": 1
+  },
+  "tampered_artifact_rejected": true,
+  "strict_decision_id": "revision_marginal_strict_gt_0.5",
+  "reference_seed_reused": true,
+  "interleaved_component_candidate_order_checked": true,
+  "methods": [
+    "PE01-U",
+    "PE01-D"
+  ],
+  "script_sha256": "cdb37c508eeaf7bc325186aa268947a60819f595643de71cbe6d45a995fd44d8",
+  "production_config_hash": "d8911945d6c2ea40af61577708e119968d88c5f36e3cf4f73e637d617212cf61",
+  "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1"
+}

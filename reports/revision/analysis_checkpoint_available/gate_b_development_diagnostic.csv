@@ -1,0 +1,11 @@
+run_id,n,method,information_regime,graph_only_new_estimator,positive_relative_bias,positive_kappa3_rmse,positive_defined_graphs,absolute_mean_relative_bias_at_most_point2,null_mean_kappa3,null_kappa3_rmse,null_mean_false_expected_triples,status,gate_c_d_e_f
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,300,PE00-U,graph_only,False,,,0,,,,,development_descriptive_diagnostic_only,not_evaluated
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,300,PE04,graph_only,True,0.0187476457178694,0.3735763375542037,20,True,0.08000048203839003,0.16033537646318274,8.000048203839004,development_descriptive_diagnostic_only,not_evaluated
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,300,PE05,graph_only,True,-0.08761843246745926,0.13369944466708394,20,True,0.01496259667827438,0.02931141863596017,1.4962596678274376,development_descriptive_diagnostic_only,not_evaluated
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,300,PE06-U,oracle_pi,False,0.0,0.0,20,True,0.0,0.0,0.0,development_descriptive_diagnostic_only,not_evaluated
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,300,PE07-U,graph_only,True,-0.08761850111913023,0.13369942000493734,20,True,0.014962677265508146,0.02931152180949289,1.4962677265508144,development_descriptive_diagnostic_only,not_evaluated
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,1000,PE00-U,graph_only,False,,,0,,,,,development_descriptive_diagnostic_only,not_evaluated
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,1000,PE04,graph_only,True,-0.06598007003353268,0.18318773085152476,20,True,0.04026022730261852,0.06522823602472261,13.420075767539505,development_descriptive_diagnostic_only,not_evaluated
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,1000,PE05,graph_only,True,-0.010686834026148766,0.04691821337392515,20,True,0.0059602368288150685,0.010302207049825249,1.9867456096050229,development_descriptive_diagnostic_only,not_evaluated
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,1000,PE06-U,oracle_pi,False,-1.1102230246251565e-16,1.1102230246251565e-16,20,True,0.0,0.0,0.0,development_descriptive_diagnostic_only,not_evaluated
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,1000,PE07-U,graph_only,True,-0.010687075033062954,0.0469181104606973,20,True,0.005960233734857922,0.010302196256636649,1.9867445782859736,development_descriptive_diagnostic_only,not_evaluated

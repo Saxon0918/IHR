@@ -1,0 +1,95 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261202 08:41:05.079231 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261202 08:41:05.080022 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 08:41:05.080488 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 08:41:05.080847 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.sse4_2'. Detail: [errno 1] Operation not permitted
+W20261202 08:41:05.081151 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx1_0'. Detail: [errno 1] Operation not permitted
+W20261202 08:41:05.081530 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx2_0'. Detail: [errno 1] Operation not permitted
+W20261202 08:41:05.081856 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi1'. Detail: [errno 1] Operation not permitted
+W20261202 08:41:05.082209 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi2'. Detail: [errno 1] Operation not permitted
+W20261202 08:41:05.082600 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512f'. Detail: [errno 1] Operation not permitted
+W20261202 08:41:05.083077 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512cd'. Detail: [errno 1] Operation not permitted
+W20261202 08:41:05.083523 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512dq'. Detail: [errno 1] Operation not permitted
+W20261202 08:41:05.083933 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512bw'. Detail: [errno 1] Operation not permitted
+W20261202 08:41:05.087050 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512vl'. Detail: [errno 1] Operation not permitted
+[r1_overlay] s000-000 PE01-U: ok / no_warning
+[r1_overlay] s000-000 PE01-D: ok / no_warning
+[r1_overlay] s000-001 PE01-U: ok / no_warning
+[r1_overlay] s000-001 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s000-002 PE01-U: ok / no_warning
+[r1_overlay] s000-002 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s000-003 PE01-U: ok / no_warning
+[r1_overlay] s000-003 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s000-004 PE01-U: ok / no_warning
+[r1_overlay] s000-004 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s000-005 PE01-U: ok / no_warning
+[r1_overlay] s000-005 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s000-006 PE01-U: ok / no_warning
+[r1_overlay] s000-006 PE01-D: ok / no_warning
+[r1_overlay] s000-007 PE01-U: ok / no_warning
+[r1_overlay] s000-007 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s000-008 PE01-U: ok / no_warning
+[r1_overlay] s000-008 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s000-009 PE01-U: ok / no_warning
+[r1_overlay] s000-009 PE01-D: ok / no_warning
+[r1_overlay] s000-010 PE01-U: ok / no_warning
+[r1_overlay] s000-010 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s000-011 PE01-U: ok / no_warning
+[r1_overlay] s000-011 PE01-D: ok / no_warning
+[r1_overlay] s000-012 PE01-U: ok / no_warning
+[r1_overlay] s000-012 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s000-013 PE01-U: ok / no_warning
+[r1_overlay] s000-013 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s000-014 PE01-U: ok / no_warning
+[r1_overlay] s000-014 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s000-015 PE01-U: ok / no_warning
+[r1_overlay] s000-015 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s000-016 PE01-U: ok / no_warning
+[r1_overlay] s000-016 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s000-017 PE01-U: ok / no_warning
+[r1_overlay] s000-017 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s000-018 PE01-U: ok / no_warning
+[r1_overlay] s000-018 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s000-019 PE01-U: ok / no_warning
+[r1_overlay] s000-019 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-000 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-000 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-001 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-001 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-002 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-002 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-003 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-003 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-004 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-004 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-005 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-005 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-006 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-006 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-007 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-007 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-008 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-008 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-009 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-009 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-010 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-010 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-011 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-011 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-012 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-012 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-013 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-013 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-014 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-014 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-015 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-015 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-016 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-016 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-017 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-017 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-018 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-018 PE01-D: ok / fit_or_posterior_warning
+[r1_overlay] s001-019 PE01-U: ok / fit_or_posterior_warning
+[r1_overlay] s001-019 PE01-D: ok / fit_or_posterior_warning
+/private/tmp/ihr-revision.QqsNCP/revision_runs/r1_overlay/d8911945d6c2/2b5ce0fd814d

@@ -1,0 +1,55 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261202 08:12:36.159951 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261202 08:12:36.160372 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 08:12:36.160609 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 08:12:36.160832 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.sse4_2'. Detail: [errno 1] Operation not permitted
+W20261202 08:12:36.161054 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx1_0'. Detail: [errno 1] Operation not permitted
+W20261202 08:12:36.161276 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx2_0'. Detail: [errno 1] Operation not permitted
+W20261202 08:12:36.161485 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi1'. Detail: [errno 1] Operation not permitted
+W20261202 08:12:36.161688 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi2'. Detail: [errno 1] Operation not permitted
+W20261202 08:12:36.161899 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512f'. Detail: [errno 1] Operation not permitted
+W20261202 08:12:36.162107 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512cd'. Detail: [errno 1] Operation not permitted
+W20261202 08:12:36.162309 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512dq'. Detail: [errno 1] Operation not permitted
+W20261202 08:12:36.162508 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512bw'. Detail: [errno 1] Operation not permitted
+W20261202 08:12:36.162734 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512vl'. Detail: [errno 1] Operation not permitted
+[r1] sensitivity-n100-sigma0.0 1/20
+[r1] sensitivity-n100-sigma0.0 2/20
+[r1] sensitivity-n100-sigma0.0 3/20
+[r1] sensitivity-n100-sigma0.0 4/20
+[r1] sensitivity-n100-sigma0.0 5/20
+[r1] sensitivity-n100-sigma0.0 6/20
+[r1] sensitivity-n100-sigma0.0 7/20
+[r1] sensitivity-n100-sigma0.0 8/20
+[r1] sensitivity-n100-sigma0.0 9/20
+[r1] sensitivity-n100-sigma0.0 10/20
+[r1] sensitivity-n100-sigma0.0 11/20
+[r1] sensitivity-n100-sigma0.0 12/20
+[r1] sensitivity-n100-sigma0.0 13/20
+[r1] sensitivity-n100-sigma0.0 14/20
+[r1] sensitivity-n100-sigma0.0 15/20
+[r1] sensitivity-n100-sigma0.0 16/20
+[r1] sensitivity-n100-sigma0.0 17/20
+[r1] sensitivity-n100-sigma0.0 18/20
+[r1] sensitivity-n100-sigma0.0 19/20
+[r1] sensitivity-n100-sigma0.0 20/20
+[r1] sensitivity-n100-sigma1.5 1/20
+[r1] sensitivity-n100-sigma1.5 2/20
+[r1] sensitivity-n100-sigma1.5 3/20
+[r1] sensitivity-n100-sigma1.5 4/20
+[r1] sensitivity-n100-sigma1.5 5/20
+[r1] sensitivity-n100-sigma1.5 6/20
+[r1] sensitivity-n100-sigma1.5 7/20
+[r1] sensitivity-n100-sigma1.5 8/20
+[r1] sensitivity-n100-sigma1.5 9/20
+[r1] sensitivity-n100-sigma1.5 10/20
+[r1] sensitivity-n100-sigma1.5 11/20
+[r1] sensitivity-n100-sigma1.5 12/20
+[r1] sensitivity-n100-sigma1.5 13/20
+[r1] sensitivity-n100-sigma1.5 14/20
+[r1] sensitivity-n100-sigma1.5 15/20
+[r1] sensitivity-n100-sigma1.5 16/20
+[r1] sensitivity-n100-sigma1.5 17/20
+[r1] sensitivity-n100-sigma1.5 18/20
+[r1] sensitivity-n100-sigma1.5 19/20
+[r1] sensitivity-n100-sigma1.5 20/20
+/private/tmp/ihr-revision.QqsNCP/revision_runs/r1/b3ecb676cf20/2b5ce0fd814d

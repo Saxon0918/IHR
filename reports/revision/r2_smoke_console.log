@@ -1,0 +1,45 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261202 08:07:59.485443 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261202 08:07:59.486070 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 08:07:59.486322 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 08:07:59.486613 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.sse4_2'. Detail: [errno 1] Operation not permitted
+W20261202 08:07:59.486913 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx1_0'. Detail: [errno 1] Operation not permitted
+W20261202 08:07:59.487155 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx2_0'. Detail: [errno 1] Operation not permitted
+W20261202 08:07:59.487373 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi1'. Detail: [errno 1] Operation not permitted
+W20261202 08:07:59.487627 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi2'. Detail: [errno 1] Operation not permitted
+W20261202 08:07:59.487830 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512f'. Detail: [errno 1] Operation not permitted
+W20261202 08:07:59.488113 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512cd'. Detail: [errno 1] Operation not permitted
+W20261202 08:07:59.488473 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512dq'. Detail: [errno 1] Operation not permitted
+W20261202 08:07:59.488740 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512bw'. Detail: [errno 1] Operation not permitted
+W20261202 08:07:59.489075 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512vl'. Detail: [errno 1] Operation not permitted
+[r2] U-pos-n50 1/5
+[r2] U-pos-n50 2/5
+[r2] U-pos-n50 3/5
+[r2] U-pos-n50 4/5
+[r2] U-pos-n50 5/5
+[r2] U-null-n50 1/5
+[r2] U-null-n50 2/5
+[r2] U-null-n50 3/5
+[r2] U-null-n50 4/5
+[r2] U-null-n50 5/5
+[r2] U-pos-n100 1/5
+[r2] U-pos-n100 2/5
+[r2] U-pos-n100 3/5
+[r2] U-pos-n100 4/5
+[r2] U-pos-n100 5/5
+[r2] U-null-n100 1/5
+[r2] U-null-n100 2/5
+[r2] U-null-n100 3/5
+[r2] U-null-n100 4/5
+[r2] U-null-n100 5/5
+[r2] D-pos-sigma1.5-n100 1/5
+[r2] D-pos-sigma1.5-n100 2/5
+[r2] D-pos-sigma1.5-n100 3/5
+[r2] D-pos-sigma1.5-n100 4/5
+[r2] D-pos-sigma1.5-n100 5/5
+[r2] D-null-sigma1.5-n100 1/5
+[r2] D-null-sigma1.5-n100 2/5
+[r2] D-null-sigma1.5-n100 3/5
+[r2] D-null-sigma1.5-n100 4/5
+[r2] D-null-sigma1.5-n100 5/5
+/private/tmp/ihr-revision.QqsNCP/revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d

@@ -1,0 +1,111 @@
+{
+  "generated_at_utc": "2026-12-02T00:52:51.614944+00:00",
+  "matplotlib_version": "3.8.0",
+  "parameters": {
+    "analysis_script_sha256": "3cc95627110e752d1e193322fd52bb11486c4d675508ef6efd46c5eda0a6db13",
+    "base_seed": 2026120219,
+    "bootstrap": 2000,
+    "bootstrap_unit": "independent_graph_within_scenario",
+    "source_runs": [
+      {
+        "run_id": "revision_runs/r0/e27f9d5d3bdf/2b5ce0fd814d",
+        "manifest_sha256": "5f598d578958e5f0649863f40d24e829af5d4c265beafba3737323bc8684fb3b",
+        "config_sha256": "3cd3c3adb870359f3340ddc58fcb43fc2432eee6787bcdf1ce559c57bd65f417",
+        "records_sha256": null,
+        "artifact_index_sha256": "6ca822199a5aaa14f6766c6197b073278dd6132cbe1968115f7e0e75afea3ebe",
+        "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+        "artifact_files_verified": 4,
+        "artifact_bytes_verified": 37605
+      },
+      {
+        "run_id": "revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d",
+        "manifest_sha256": "ea588908930be20907beed0f6b7ebadb1affeeca1ac91c421753f4fd8e7f7c42",
+        "config_sha256": "95f9c345e13d6ce92bd160d65162c1b24a9b40c138b7df283368b9aa4f8496e9",
+        "records_sha256": "fefd36f4f5a0254911d80d8e1a36a55f048f62cb94a46ffa5a26319e1d857cb5",
+        "artifact_index_sha256": "ece8fcb2937e073124446de96b9b376a4da915140b1d99d6103816cf006a7fb8",
+        "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+        "artifact_files_verified": 186,
+        "artifact_bytes_verified": 5071690
+      },
+      {
+        "run_id": "revision_runs/r1/b3ecb676cf20/2b5ce0fd814d",
+        "manifest_sha256": "dc01d4632b6ab2958e87df528d41af3131b7967cc633d0863c34fbb8c87e47fe",
+        "config_sha256": "307ca4fca0740e353ce15a6ee7ecd2400f9320b37efeaa644d74ef4dd5ce9467",
+        "records_sha256": "7047475d9977b64ff317d6695367135b88557942b1b335f5e942f2feb368f97f",
+        "artifact_index_sha256": "c1bfb87e6bf552291e1d7469a44d3dd99688bc123a9d9b137d9290edec3c7bc8",
+        "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+        "artifact_files_verified": 2766,
+        "artifact_bytes_verified": 214327010
+      },
+      {
+        "run_id": "revision_runs/r1_overlay/d8911945d6c2/2b5ce0fd814d",
+        "manifest_sha256": "45bb1520e2a69bec3ad3fb1ca295032d98a40c2a8aa2e81c45366ad69b18a3a5",
+        "config_sha256": "68787bca99d139b503e32b2863fb452a2fd42799cf12a1fdb1c7000ad931515e",
+        "records_sha256": "30770d2a47fe2bd6feb60c767f267424992c1b96619e1633c0cc48c0d472176c",
+        "artifact_index_sha256": "9f73441637a6e429a815e9383c9c3a93d8e09afb62414132c3b09b238d624755",
+        "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+        "artifact_files_verified": 892,
+        "artifact_bytes_verified": 99075248
+      },
+      {
+        "run_id": "revision_runs/r2/29a1b8d3bf88/2b5ce0fd814d",
+        "manifest_sha256": "9ce343f54b2cf22b496c2520c7104088b2cea226ca53bfa680520e36c243ccad",
+        "config_sha256": "19b571430574623bec97e8b09e5a3fc6bedd98e34d6bc06d188ec2ad77efded4",
+        "records_sha256": "74cbfab606aa40a9f2694e84b15716eaeafc6a045560a249eb87032da60c9724",
+        "artifact_index_sha256": "cd12bd4689eeb443e53b12b4eb84b0aee070b86fae8ce0e72e4ac151773324fa",
+        "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+        "artifact_files_verified": 1207,
+        "artifact_bytes_verified": 83264067
+      },
+      {
+        "run_id": "revision_runs/r2/d48e9a0971e0/2b5ce0fd814d",
+        "manifest_sha256": "c9e6407d7c33ed9f0fc6261c0e80abc9a2e1bf33389edeef78a3b421a92b7829",
+        "config_sha256": "d3b2114f9c6d96c38499c77b9621b9038e83ad38156f617e28b521657ccd5731",
+        "records_sha256": "31f93c81c559e397d0165d4e375fcc17787f0c613da2945f4f33b6db673b4eee",
+        "artifact_index_sha256": "c1bbb8c4d3b07255b6314f9e7189c18f8afc4baead8893f897749cd68e839b6f",
+        "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+        "artifact_files_verified": 2566,
+        "artifact_bytes_verified": 45353566
+      },
+      {
+        "run_id": "revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d",
+        "manifest_sha256": "cf208bbf9f41838084a5eed62763ed84dee3b826bd3934bfdd44050abb3332c8",
+        "config_sha256": "9fc9b1fbf473c5d04a574f1b700bf1b893acfeaa7287063338e80e9127135a25",
+        "records_sha256": "50d7a4e2f1458433674368127eee95d0d5cb1eeebda324a478326dc3dc52c1ed",
+        "artifact_index_sha256": "23d17920a73abed91deab9828caa401e3c0d36e8ab9775d6aa207bb9b0c08558",
+        "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+        "artifact_files_verified": 566,
+        "artifact_bytes_verified": 21521261
+      }
+    ],
+    "extended_real_policy": "infinite retained, undefined separate, finite-only companions labelled",
+    "software_skill": "scientific-visualization 1.4; provisional general research figures"
+  },
+  "caption": "R2 parameter-estimation graph means and 95% graph-bootstrap intervals for the displayed uniform/heterogeneous scenarios; infinite LogMAE is marked inf rather than silently removed. PE00/PE10 do not estimate kappa3, so their missing points are not zeros. Oracle-D/known-pi and public-fixed-prior information conditions are retained separately in CSV. This is the declared smoke/development split, not independent confirmation. No structure reconstruction or Gate C claim is made.",
+  "destination": "provisional_general_research_figure",
+  "publisher_requirements": "not_selected_or_verified",
+  "size_inches": [
+    12.0,
+    9.899999999999999
+  ],
+  "png_dpi": 300,
+  "missing_data": "NA retained as gaps; never replaced with zero",
+  "files": {
+    ".png": {
+      "path": "reports/revision/analysis/figures/r2_degree_29a1b8d3bf88_2b5ce0fd.png",
+      "sha256": "1fe36786a5d431a8dbcdb5034f42939a3c548633583ddba66e904b447c110dcc"
+    },
+    ".pdf": {
+      "path": "reports/revision/analysis/figures/r2_degree_29a1b8d3bf88_2b5ce0fd.pdf",
+      "sha256": "48afb46956b75a393daaa32f8e2545acbd7086b18ac38f0119bcc09d96acece3"
+    },
+    ".csv": {
+      "path": "reports/revision/analysis/figures/r2_degree_29a1b8d3bf88_2b5ce0fd.csv",
+      "sha256": "01d027e040d53a0603ac6a8b156411ab41fbf8c05d59154900873756d034db9b"
+    },
+    ".caption.txt": {
+      "path": "reports/revision/analysis/figures/r2_degree_29a1b8d3bf88_2b5ce0fd.caption.txt",
+      "sha256": "28282c03e0e70f8da9e5b8bc96eac84d091204516b8a4a52e6099ed97ef43217"
+    }
+  }
+}

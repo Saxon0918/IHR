@@ -1,0 +1,7 @@
+configuration,config_hash,experiment,split,planned_executions,status,complete_matching_run_ids,conditional_gate_b
+configs/revision/r0_em_smoke.yaml,b9a5fc2e40b7781ef6354f2aee7b5059ee126f9bf1adfa7ebd4137457ea4fa65,r0_em,smoke,60,completed,"[""revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d""]",False
+configs/revision/r0_validation.yaml,e27f9d5d3bdff8984c64dbc69a53c4a54e78fe49d26b8e1981c345161219f295,r0,smoke,0,completed,"[""revision_runs/r0/e27f9d5d3bdf/2b5ce0fd814d""]",False
+configs/revision/r1_sensitivity_development.yaml,b3ecb676cf2072308f66a9302aa83cb6b89b7e4467df647553e26cc4043d09bc,r1,development,520,not_completed,[],False
+configs/revision/r2_degree_development.yaml,29a1b8d3bf88520ef95a041546f781b7ddc6a4e4bc851ce0cb7d0ae4547c212d,r2,development,480,conditional_not_completed,[],True
+configs/revision/r2_smoke.yaml,fd2771a6a4cb5ab55dbad5940cc625e472f90df56edfa31296ded67b3a05faa2,r2,smoke,220,completed,"[""revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d""]",False
+configs/revision/r2_uniform_development.yaml,d48e9a0971e007bc4d97ac9e43697a62bac6454538d016e988846e7a31ec7c19,r2,development,960,not_completed,[],False

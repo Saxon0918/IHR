@@ -1,0 +1,11 @@
+{
+  "comparisons": 60,
+  "unexplained_errors": [],
+  "fit_status_counts": {
+    "exact_ok": 42,
+    "mcem_ok": 8,
+    "mcem_fit_warning": 40,
+    "exact_fit_warning": 18,
+    "mcem_sampling_warning": 12
+  }
+}

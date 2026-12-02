@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "study_source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+  "analysis_script_sha256": "3cc95627110e752d1e193322fd52bb11486c4d675508ef6efd46c5eda0a6db13",
+  "analysis_source_snapshot": "reports/revision/analysis/analysis_sources/3cc95627110e752d1e193322fd52bb11486c4d675508ef6efd46c5eda0a6db13.py",
+  "complete_runs": 7,
+  "planned_record_units": 2320,
+  "recorded": 2320,
+  "completed": 2300,
+  "quality_accepted": 1955,
+  "original_artifacts_sha_verified": 8187,
+  "original_bytes_sha_verified": 468650447,
+  "table_hashes_verified": 17,
+  "figure_manifests_verified": 8,
+  "figure_export_file_hashes_verified": 32,
+  "overlay_reference_matches": 80,
+  "infinite_mom_errors_retained": true,
+  "zero_quality_pair_intersections_explicit": true,
+  "actual_visual_inspection": [
+    "r2_uniform_d48e9a0971e0_2b5ce0fd",
+    "r1_b3ecb676cf20_2b5ce0fd_sensitivity-n100-sigma0p0",
+    "r2_degree_29a1b8d3bf88_2b5ce0fd",
+    "r1_mcem_overlay_sensitivity-n100-sigma1p5",
+    "r0_em_matched_objective"
+  ],
+  "note": "Figures inspected across final/checkpoint versions with same data; final D and overlay PNGs viewed directly; no new inference or fitting."
+}

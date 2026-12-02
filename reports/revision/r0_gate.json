@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "scope": "configured_mathematical_regression_and_matched_EM_development_scope",
+  "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+  "code_commit": "97ad2ad5e16256049821db1ac096683b4d1baf25",
+  "created_at": "2026-12-02T00:06:13.899246+00:00",
+  "development_authorized": true,
+  "full_protocol_gate_A_passed": false,
+  "math_report_sha256": "27f4c242b7582bd58b8ad351ebfcaf4999fed53a6f73306968defd5f493b26d5",
+  "tests_sha256": "5b135e179634e3f9a477a67f1fd0f4376fdd530e5e30dcfb3bbcc5e0c3f26a6f",
+  "partial_checks": [
+    "R0-07 full EM matrix",
+    "R0-13 complete protocol isolation matrix"
+  ],
+  "decision": "All critical equations and regressions passed; matched EM controls have no unexplained errors. Proceed with predeclared development matrices, not confirmation. Fit/sampling warnings remain outcomes, not corrected by retuning.",
+  "gate_A_configured_scope_passed": true,
+  "full_R0_20_50_EM_design_completed": false,
+  "reviewed_at": "2026-12-02T00:12:33.333563+00:00",
+  "em_smoke_integrity_sha256": "a67407b4781bd2a677637a1e2139c965391db2dc1e462f87a721d34b9ff7d27e",
+  "integration_smoke_run": "revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d",
+  "integration_smoke_manifest_sha256": "cf208bbf9f41838084a5eed62763ed84dee3b826bd3934bfdd44050abb3332c8"
+}

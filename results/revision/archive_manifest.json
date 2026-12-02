@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "purpose": "Lossless original revision outputs; previous E-series archives unchanged",
+  "archive_format": "tar.gz regular project-relative files; normalized metadata",
+  "file_index": {
+    "path": "results/revision/file_index.jsonl.gz",
+    "sha256": "4d7062505290876c8953a4abf4d21158ec2c2a8cd7960d953b18a24936e401ec",
+    "file_count": 8201
+  },
+  "archives": [
+    {
+      "path": "results/revision/archives/revision_runs__r0__e27f9d5d3bdf__2b5ce0fd814d.tar.gz",
+      "root": "revision_runs/r0/e27f9d5d3bdf/2b5ce0fd814d",
+      "run_id": "revision_runs/r0/e27f9d5d3bdf/2b5ce0fd814d",
+      "status": "completed_with_warnings",
+      "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+      "file_count": 6,
+      "uncompressed_bytes": 38726,
+      "compressed_bytes": 9677,
+      "sha256": "be8bfae4402fefd5bdbe1bed7a44dfb84f005f78689342d701a54cab51bc8e2c"
+    },
+    {
+      "path": "results/revision/archives/revision_runs__r0_em__b9a5fc2e40b7__2b5ce0fd814d.tar.gz",
+      "root": "revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d",
+      "run_id": "revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d",
+      "status": "completed",
+      "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+      "file_count": 188,
+      "uncompressed_bytes": 5093848,
+      "compressed_bytes": 654099,
+      "sha256": "93d077f43a43efd7d6ec2ff75fcde1e00e362397a08cf5a6491dc86c17d0386a"
+    },
+    {
+      "path": "results/revision/archives/revision_runs__r1__b3ecb676cf20__2b5ce0fd814d.tar.gz",
+      "root": "revision_runs/r1/b3ecb676cf20/2b5ce0fd814d",
+      "run_id": "revision_runs/r1/b3ecb676cf20/2b5ce0fd814d",
+      "status": "completed_with_warnings",
+      "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+      "file_count": 2768,
+      "uncompressed_bytes": 214664234,
+      "compressed_bytes": 21104247,
+      "sha256": "783796972fef66c824ac9e76056041d5c82c9cc2a7f6af4f337f4d29723b5e0b"
+    },
+    {
+      "path": "results/revision/archives/revision_runs__r1_overlay__d8911945d6c2__2b5ce0fd814d.tar.gz",
+      "root": "revision_runs/r1_overlay/d8911945d6c2/2b5ce0fd814d",
+      "run_id": "revision_runs/r1_overlay/d8911945d6c2/2b5ce0fd814d",
+      "status": "completed_with_warnings",
+      "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+      "file_count": 894,
+      "uncompressed_bytes": 99183725,
+      "compressed_bytes": 7222822,
+      "sha256": "a7f2e5e7bb333f20f8c1c0b0785226ee5ab9ef222050dd5a38b30919840ad334"
+    },
+    {
+      "path": "results/revision/archives/revision_runs__r2__29a1b8d3bf88__2b5ce0fd814d.tar.gz",
+      "root": "revision_runs/r2/29a1b8d3bf88/2b5ce0fd814d",
+      "run_id": "revision_runs/r2/29a1b8d3bf88/2b5ce0fd814d",
+      "status": "completed",
+      "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+      "file_count": 1209,
+      "uncompressed_bytes": 83398360,
+      "compressed_bytes": 16741431,
+      "sha256": "dc1a285fc5c7ce1fe159c9c2488c97d439e8ffbd7b047b2829d8f73cb5488001"
+    },
+    {
+      "path": "results/revision/archives/revision_runs__r2__d48e9a0971e0__2b5ce0fd814d.tar.gz",
+      "root": "revision_runs/r2/d48e9a0971e0/2b5ce0fd814d",
+      "run_id": "revision_runs/r2/d48e9a0971e0/2b5ce0fd814d",
+      "status": "completed",
+      "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+      "file_count": 2568,
+      "uncompressed_bytes": 45636937,
+      "compressed_bytes": 4260774,
+      "sha256": "1636dbfcba70990ce6f575a4dbe21cfeca71f767927ab3c78240604552961ca9"
+    },
+    {
+      "path": "results/revision/archives/revision_runs__r2__fd2771a6a4cb__2b5ce0fd814d.tar.gz",
+      "root": "revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d",
+      "run_id": "revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d",
+      "status": "completed",
+      "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+      "file_count": 568,
+      "uncompressed_bytes": 21584436,
+      "compressed_bytes": 3149243,
+      "sha256": "12dd653c4977adc22fc496152682b9da02dd969760eaf16893129b8be0e2dac9"
+    }
+  ],
+  "total_files": 8201,
+  "total_uncompressed_bytes": 469600266,
+  "total_archive_bytes": 53142293
+}

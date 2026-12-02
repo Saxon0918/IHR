@@ -1,0 +1,76 @@
+{
+  "created_at_utc": "2026-12-02T00:19:45.352603+00:00",
+  "analysis_script_sha256": "4d0f839f34e1c00122f24744c22a8bcf667e7cb2a237fdc0fd0f684808ec5b19",
+  "analysis_version": "revision_phase_ab_analysis_v1",
+  "python": "3.11.7",
+  "numpy": "1.26.4",
+  "pandas": "2.1.4",
+  "selected_source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+  "selected_splits": [
+    "development"
+  ],
+  "selected_experiments": [
+    "r1"
+  ],
+  "analysis_source_snapshot": "reports/revision/analysis_checkpoint_r1/analysis_sources/4d0f839f34e1c00122f24744c22a8bcf667e7cb2a237fdc0fd0f684808ec5b19.py",
+  "sources": [
+    {
+      "run_id": "revision_runs/r1/b3ecb676cf20/2b5ce0fd814d",
+      "manifest_sha256": "dc01d4632b6ab2958e87df528d41af3131b7967cc633d0863c34fbb8c87e47fe",
+      "config_sha256": "307ca4fca0740e353ce15a6ee7ecd2400f9320b37efeaa644d74ef4dd5ce9467",
+      "records_sha256": "7047475d9977b64ff317d6695367135b88557942b1b335f5e942f2feb368f97f",
+      "artifact_index_sha256": "c1bfb87e6bf552291e1d7469a44d3dd99688bc123a9d9b137d9290edec3c7bc8",
+      "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1"
+    }
+  ],
+  "revision_registry_sha256": "2be2898ef5a9c4561821577e388ff0fff36705624b186639b25e4acbac744e2d",
+  "skipped_incomplete_runs": [
+    {
+      "run_id": "revision_runs/r0/e27f9d5d3bdf/2b5ce0fd814d",
+      "status": "completed_with_warnings",
+      "reason": "other_split_not_requested"
+    },
+    {
+      "run_id": "revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d",
+      "status": "completed",
+      "reason": "other_split_not_requested"
+    },
+    {
+      "run_id": "revision_runs/r2/d48e9a0971e0/2b5ce0fd814d",
+      "status": "completed",
+      "reason": "other_experiment_not_requested"
+    },
+    {
+      "run_id": "revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d",
+      "status": "completed",
+      "reason": "other_split_not_requested"
+    }
+  ],
+  "bootstrap_resamples": 2000,
+  "base_seed": 2026120219,
+  "quantile_convention": "empirical_order_statistic_inverted_cdf_extended_real",
+  "scope": "development/smoke; no independent confirmation, no automated Gate C/D/E/F",
+  "actual_completed_runs": 1,
+  "planned_executions_in_complete_runs": 520,
+  "recorded_executions": 520,
+  "auxiliary_reference_joint_calls": 40,
+  "em_comparisons": 0,
+  "em_fits_saved": 0,
+  "graphs_are_not_summed_across_reused_interventions": true,
+  "table_hashes": {
+    "declared_run_plan.csv": "e01a70a73b447e130ecf881966aad0684ea1c03e54b00d07467dbbd806333098",
+    "execution_coverage.csv": "450c47b865afa0460cdca6d713896508abdff86811773abad4ff1675599225be",
+    "all_records.csv": "8f95e561dc72f020cb812e774f0b726aefc30d069458ccbe0850c6bc54af48b7",
+    "metric_summary.csv": "bc32eeb708775f6759c323cf76c0c2c051e169ca11d363a86eb8745bf7b9dfb6",
+    "paired_differences.csv": "d6b1c3ae245101333a08b12b379544719a56d1bbda52e1408a5b47fddb8ff26b",
+    "gate_b_development_diagnostic.csv": "700fe702d284d640f358d7868e5e2825042d266795221138aa0e63e254816576",
+    "em_fit_summary.csv": "700fe702d284d640f358d7868e5e2825042d266795221138aa0e63e254816576",
+    "em_trajectories.csv": "700fe702d284d640f358d7868e5e2825042d266795221138aa0e63e254816576",
+    "em_paired_comparisons.csv": "700fe702d284d640f358d7868e5e2825042d266795221138aa0e63e254816576",
+    "reference_joint_coverage.csv": "108ee43a0e0275ce80592d93f2e26c1786f392a9ab4e0c049099dd1d1c0b0b3b",
+    "conditional_error_summary.csv": "883a0c29ac7e9f1838e2d6735d92ff85265108dc3be5c22a83878f721c549dc6",
+    "conditional_error_aggregate.csv": "daf48e01ad223c2193207856a77d9e0545084a27af3f47545b0595d949e282fe",
+    "r1_pairing_audit.csv": "2d19f4e45bc6ff44c8110e38a6e67fbba27df8b429a9be5e3a2821e7b23fa7bf"
+  },
+  "figure_count": 2
+}

@@ -59,3 +59,28 @@ synthetic T2/T7 numerical bound is transferred to them. In-sample background
 logloss against D is descriptive and is not an Oracle risk lower bound or a
 held-out generalization error. Empirical findings and resource coverage belong
 in reports/continuation_report.md and its linked saved-results audits.
+
+## Revision mathematical references — 2026-12-02
+
+New automated references cover moments, C1 eight patterns, direct/fast CL,
+gradients, latent-state evidence/posteriors, matched exact EM, conditional odds,
+TV/component bounds, attainable posterior maxima, and joint Expected-F1. R0
+uses nine full-H parameter settings (four n3, four n4, one n5); the n5 check
+enumerates 2^20 states and only four conditional observed graphs. Full EM
+20/50 development/confirmation and the complete isolation matrix are not
+claimed. Critical formula checks passed; R0 overall coverage remains partial.
+
+Uniform interior unpenalized MOM-triangle and triad CL share a unique global
+optimum, also for positive weighted edge/triad objectives. The proof, clipping
+exceptions and boundary treatment are in reports/revision/
+uniform_mom_cl_equivalence.md. This is not full-G likelihood sufficiency or a
+novelty proof. At pi=0, LT=(n-2)LE, so zero-strength degree triad CL with the same
+ridge reduces to the naive background objective; this does not prove universal
+impossibility of estimating shared strength under degree heterogeneity.
+
+No genuine perturbation-bound violation was found. Global and candidate-weighted
+component bounds are often nearly vacuous. Main marginal Monte Carlo error and
+warnings in sparse auxiliary joint samples remain distinct limitations. Exact
+Expected-F1 implementation has small-set exhaustive checks; R4 experiments and
+count-information R7 experiments have not been performed. Study source 2b5ce0fd
+and later release source must be kept distinct in verification artifacts.

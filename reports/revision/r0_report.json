@@ -1,0 +1,876 @@
+{
+  "status": "partial",
+  "gate_a_passed": false,
+  "gate_note": "Coverage is explicit; full EM study and complete ordinary-method isolation require separate evidence",
+  "scope": "mathematical validation only; not performance or independent confirmation",
+  "checks": {
+    "R0-01": {
+      "status": "pass",
+      "description": "full-H generation and triad distributions",
+      "comparisons": 489,
+      "maximum_absolute_error": 2.220446049250313e-16,
+      "maximum_positive_violation": null,
+      "notes": [],
+      "absolute_tolerance": 1e-10
+    },
+    "R0-02": {
+      "status": "pass",
+      "description": "joint void and disjoint edge probabilities",
+      "comparisons": 117,
+      "maximum_absolute_error": 1.6653345369377348e-16,
+      "maximum_positive_violation": null,
+      "notes": [],
+      "absolute_tolerance": 1e-10
+    },
+    "R0-03": {
+      "status": "pass",
+      "description": "direct and fast triad objectives",
+      "comparisons": 240,
+      "maximum_absolute_error": 7.105427357601002e-15,
+      "maximum_positive_violation": null,
+      "notes": [],
+      "absolute_tolerance": 1e-10
+    },
+    "R0-04": {
+      "status": "pass",
+      "description": "triad gradient finite differences",
+      "comparisons": 74,
+      "maximum_absolute_error": 1.1942268840492432e-09,
+      "maximum_positive_violation": null,
+      "notes": [],
+      "absolute_tolerance": 1e-06
+    },
+    "R0-05": {
+      "status": "pass",
+      "description": "population moment inversions",
+      "comparisons": 310,
+      "maximum_absolute_error": 1.1879386363489175e-14,
+      "maximum_positive_violation": 0.0,
+      "notes": [],
+      "sample_boundary_diagnostics": {
+        "status": "complete",
+        "converged": true,
+        "convergence_reason": "moment_solution",
+        "objective_type": "mom_triangle",
+        "objective_scale": "graph_subgraph_densities",
+        "information_regime": "graph_only",
+        "raw_moments": {
+          "edge_count": 3,
+          "wedge_count": 2,
+          "disjoint_count": 1,
+          "triangle_count": 0,
+          "m": 0.5,
+          "w": 0.16666666666666666,
+          "d": 0.3333333333333333,
+          "t": 0.0
+        },
+        "raw_pi": null,
+        "denominator": null,
+        "negative_raw_pi": false,
+        "lower_clipped": true,
+        "upper_clipped": false,
+        "boundary_zero": true,
+        "boundary_upper": false,
+        "initializations": [],
+        "initialization_seeds": [],
+        "kappa3_max": null,
+        "density_pi_upper": 0.2928932188134525,
+        "pi_upper": 0.2928932188134525,
+        "triangle_target": 0.0,
+        "triangle_feasible_min": 0.125,
+        "triangle_feasible_max": 0.3106601717798213,
+        "triangle_moment_residual": 0.125,
+        "wall_seconds": 3.845100582111627e-05,
+        "pi_legalization_delta": null
+      },
+      "absolute_tolerance": 1e-10
+    },
+    "R0-06": {
+      "status": "pass",
+      "description": "native evidence/full score/higher and dyad posteriors",
+      "comparisons": 4526,
+      "maximum_absolute_error": 3.171629625597916e-13,
+      "maximum_positive_violation": null,
+      "notes": [
+        "n=5: deterministic 4-observation subset under budget"
+      ],
+      "absolute_tolerance": 1e-10
+    },
+    "R0-07": {
+      "status": "partial",
+      "description": "matched exact EM and MCEM trajectories",
+      "comparisons": 3,
+      "maximum_absolute_error": null,
+      "maximum_positive_violation": 0.0,
+      "notes": [
+        "One n4 trajectory only; n8/10/15 development/confirmation matrix not run by this validator"
+      ],
+      "comparison": {
+        "status": "completed",
+        "candidate_count": 1,
+        "max_component": 1,
+        "component_limit": 10,
+        "resource_reason": null,
+        "estimated_largest_states": 2,
+        "same_initialization": true,
+        "same_penalty": true,
+        "penalty": {
+          "lambda_u": 1.0,
+          "pi_beta": [
+            1.0,
+            1.0
+          ]
+        },
+        "shared_initialization": {
+          "theta": [
+            0.6931471805599452
+          ],
+          "pi": 0.16666666666666666
+        },
+        "algorithm_seeds": [
+          66316749,
+          2930678937
+        ],
+        "exact_estimate": {
+          "n": 4,
+          "method_id": "PE11-U",
+          "rho": [
+            {
+              "pair": [
+                0,
+                1
+              ],
+              "probability": 0.6055695999235834
+            },
+            {
+              "pair": [
+                0,
+                2
+              ],
+              "probability": 0.6055695999235834
+            },
+            {
+              "pair": [
+                0,
+                3
+              ],
+              "probability": 0.6055695999235834
+            },
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "probability": 0.6055695999235834
+            },
+            {
+              "pair": [
+                1,
+                3
+              ],
+              "probability": 0.6055695999235834
+            },
+            {
+              "pair": [
+                2,
+                3
+              ],
+              "probability": 0.6055695999235834
+            }
+          ],
+          "pi": 0.07602229303632602,
+          "information_regime": "graph_only",
+          "parameters": {
+            "model": "uniform",
+            "theta": [
+              0.4287268035272029
+            ],
+            "alpha": 0.4287268035272029,
+            "u": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "diagnostics": {
+            "status": "fit_warning",
+            "converged": false,
+            "convergence_reason": "maximum_iterations",
+            "wall_seconds": 0.0053449700062628835,
+            "mode": "exact",
+            "trace": [
+              {
+                "iteration": 0,
+                "theta": [
+                  0.6931471805599452
+                ],
+                "alpha": 0.6931471805599452,
+                "u_summary": {
+                  "mean": 0.0,
+                  "std": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "pi": 0.16666666666666666,
+                "kappa3": 0.5,
+                "expected_triads": 0.40298507462686567,
+                "mean_coverage": 0.30223880597014924,
+                "coverage_denominator": "observed_pairs",
+                "observed_log_evidence": -4.0325580716676654,
+                "observed_objective": -4.0325580716676654,
+                "best_state_joint_proxy": -4.548371236944695,
+                "background_penalty": 0.0,
+                "e_step_kind": "exact",
+                "sampling_quality": "not_applicable_exact",
+                "preceding_mstep": null
+              },
+              {
+                "iteration": 1,
+                "theta": [
+                  0.40339255424707904
+                ],
+                "alpha": 0.40339255424707904,
+                "u_summary": {
+                  "mean": 0.0,
+                  "std": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "pi": 0.10074626865671643,
+                "kappa3": 0.3022388059701493,
+                "expected_triads": 0.3420899321539813,
+                "mean_coverage": 0.256567449115486,
+                "coverage_denominator": "observed_pairs",
+                "observed_log_evidence": -3.882789229605847,
+                "observed_objective": -3.882789229605847,
+                "best_state_joint_proxy": -4.301476261609597,
+                "background_penalty": 0.0,
+                "e_step_kind": "exact",
+                "sampling_quality": "not_applicable_exact",
+                "preceding_mstep": {
+                  "success": true,
+                  "status": 0,
+                  "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+                  "iterations": 4,
+                  "q": -4.039277252105972,
+                  "gradient_norm": 2.054161429843049e-08,
+                  "all_pairs": 6,
+                  "bounds": {
+                    "intercept": [
+                      -30,
+                      30
+                    ],
+                    "raw_effects": [
+                      -20.0,
+                      20.0
+                    ]
+                  },
+                  "q_change_same_estep": 0.13012298614162354,
+                  "expected_triads": 0.40298507462686567,
+                  "pi_update_full_universe": 4,
+                  "pi_before": 0.16666666666666666,
+                  "pi_after": 0.10074626865671643
+                },
+                "observed_objective_change": 0.1497688420618184,
+                "observed_objective_nondecreasing": true,
+                "parameter_change": 0.28975462631286614
+              },
+              {
+                "iteration": 2,
+                "theta": [
+                  0.3978191826703197
+                ],
+                "alpha": 0.3978191826703197,
+                "u_summary": {
+                  "mean": 0.0,
+                  "std": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "pi": 0.0855224830384953,
+                "kappa3": 0.2565674491154859,
+                "expected_triads": 0.3040891721453041,
+                "mean_coverage": 0.2280668791089781,
+                "coverage_denominator": "observed_pairs",
+                "observed_log_evidence": -3.874060279983121,
+                "observed_objective": -3.874060279983121,
+                "best_state_joint_proxy": -4.236594027737448,
+                "background_penalty": 0.0,
+                "e_step_kind": "exact",
+                "sampling_quality": "not_applicable_exact",
+                "preceding_mstep": {
+                  "success": true,
+                  "status": 0,
+                  "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+                  "iterations": 3,
+                  "q": -4.0424954870369,
+                  "gradient_norm": 4.689866273110965e-10,
+                  "all_pairs": 6,
+                  "bounds": {
+                    "intercept": [
+                      -30,
+                      30
+                    ],
+                    "raw_effects": [
+                      -20.0,
+                      20.0
+                    ]
+                  },
+                  "q_change_same_estep": 0.005386927938640262,
+                  "expected_triads": 0.3420899321539813,
+                  "pi_update_full_universe": 4,
+                  "pi_before": 0.10074626865671643,
+                  "pi_after": 0.0855224830384953
+                },
+                "observed_objective_change": 0.008728949622725857,
+                "observed_objective_nondecreasing": true,
+                "parameter_change": 0.01522378561822113
+              },
+              {
+                "iteration": 3,
+                "theta": [
+                  0.4287268035272029
+                ],
+                "alpha": 0.4287268035272029,
+                "u_summary": {
+                  "mean": 0.0,
+                  "std": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "pi": 0.07602229303632602,
+                "kappa3": 0.22806687910897805,
+                "expected_triads": 0.2703388672303166,
+                "mean_coverage": 0.20275415042273742,
+                "coverage_denominator": "observed_pairs",
+                "observed_log_evidence": -3.868062548305077,
+                "observed_objective": -3.868062548305077,
+                "best_state_joint_proxy": -4.183237602605098,
+                "background_penalty": 0.0,
+                "e_step_kind": "exact",
+                "sampling_quality": "not_applicable_exact",
+                "preceding_mstep": {
+                  "success": true,
+                  "status": 0,
+                  "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+                  "iterations": 3,
+                  "q": -4.024131927594028,
+                  "gradient_norm": 9.006245371701027e-08,
+                  "all_pairs": 6,
+                  "bounds": {
+                    "intercept": [
+                      -30,
+                      30
+                    ],
+                    "raw_effects": [
+                      -20.0,
+                      20.0
+                    ]
+                  },
+                  "q_change_same_estep": 0.003076144342617937,
+                  "expected_triads": 0.3040891721453041,
+                  "pi_update_full_universe": 4,
+                  "pi_before": 0.0855224830384953,
+                  "pi_after": 0.07602229303632602
+                },
+                "observed_objective_change": 0.0059977316780441825,
+                "observed_objective_nondecreasing": true,
+                "parameter_change": 0.0309076208568832
+              }
+            ],
+            "objective_type": "observed_log_evidence_minus_logistic_ridge_plus_beta_log_density",
+            "objective_scale": "raw_full_observed_evidence",
+            "objective_value": -3.868062548305077,
+            "parameter_uncertainty_integrated": false,
+            "learn_pi": true,
+            "pi_beta": [
+              1.0,
+              1.0
+            ],
+            "lambda_u": 1.0,
+            "lambda_k": 1.0,
+            "pi_bounds": [
+              0.0,
+              0.999999999999
+            ],
+            "pi_boundary_zero": false,
+            "pi_at_upper_bound": false,
+            "initial_theta": [
+              0.6931471805599452
+            ],
+            "initial_pi": 0.16666666666666666,
+            "initial_parameter_digest": "65731be6e2a7daa087f5b8648c29a54eeb541182f5cbca71dd3cf1639b0e0d42",
+            "parameter_stability_reached": false,
+            "mstep_failures": 0,
+            "sampling_warning_count": 0,
+            "initialization_rng": "deterministic_public_configuration",
+            "initialization_seeds": [],
+            "selection_rule": "last_evaluated_state_for_matched_trajectory",
+            "global_optimum_certified": false
+          }
+        },
+        "mcem_estimate": {
+          "n": 4,
+          "method_id": "PE11-U-MCEM-control",
+          "rho": [
+            {
+              "pair": [
+                0,
+                1
+              ],
+              "probability": 0.6008880141959926
+            },
+            {
+              "pair": [
+                0,
+                2
+              ],
+              "probability": 0.6008880141959926
+            },
+            {
+              "pair": [
+                0,
+                3
+              ],
+              "probability": 0.6008880141959926
+            },
+            {
+              "pair": [
+                1,
+                2
+              ],
+              "probability": 0.6008880141959926
+            },
+            {
+              "pair": [
+                1,
+                3
+              ],
+              "probability": 0.6008880141959926
+            },
+            {
+              "pair": [
+                2,
+                3
+              ],
+              "probability": 0.6008880141959926
+            }
+          ],
+          "pi": 0.08124999999999999,
+          "information_regime": "graph_only",
+          "parameters": {
+            "model": "uniform",
+            "theta": [
+              0.40916654103463057
+            ],
+            "alpha": 0.40916654103463057,
+            "u": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "diagnostics": {
+            "status": "fit_warning",
+            "converged": false,
+            "convergence_reason": "maximum_iterations",
+            "wall_seconds": 0.027621146000456065,
+            "mode": "mcem",
+            "trace": [
+              {
+                "iteration": 0,
+                "theta": [
+                  0.6931471805599452
+                ],
+                "alpha": 0.6931471805599452,
+                "u_summary": {
+                  "mean": 0.0,
+                  "std": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "pi": 0.16666666666666666,
+                "kappa3": 0.5,
+                "expected_triads": 0.45,
+                "mean_coverage": 0.3375,
+                "coverage_denominator": "observed_pairs",
+                "observed_log_evidence": -4.0325580716676654,
+                "observed_objective": -4.0325580716676654,
+                "best_state_joint_proxy": -4.548371236944695,
+                "background_penalty": 0.0,
+                "e_step_kind": "component_exact_gibbs",
+                "sampling_quality": "engineering_warning",
+                "preceding_mstep": null
+              },
+              {
+                "iteration": 1,
+                "theta": [
+                  0.37085956020665173
+                ],
+                "alpha": 0.37085956020665173,
+                "u_summary": {
+                  "mean": 0.0,
+                  "std": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "pi": 0.11249999999999999,
+                "kappa3": 0.33749999999999997,
+                "expected_triads": 0.35,
+                "mean_coverage": 0.26249999999999996,
+                "coverage_denominator": "observed_pairs",
+                "observed_log_evidence": -3.890500487897328,
+                "observed_objective": -3.890500487897328,
+                "best_state_joint_proxy": -4.367977391261842,
+                "background_penalty": 0.0,
+                "e_step_kind": "component_exact_gibbs",
+                "sampling_quality": "engineering_warning",
+                "preceding_mstep": {
+                  "success": true,
+                  "status": 0,
+                  "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+                  "iterations": 4,
+                  "q": -4.057477162824572,
+                  "gradient_norm": 2.7142052161366337e-08,
+                  "all_pairs": 6,
+                  "bounds": {
+                    "intercept": [
+                      -30,
+                      30
+                    ],
+                    "raw_effects": [
+                      -20.0,
+                      20.0
+                    ]
+                  },
+                  "q_change_same_estep": 0.12021545056988447,
+                  "expected_triads": 0.45,
+                  "pi_update_full_universe": 4,
+                  "pi_before": 0.16666666666666666,
+                  "pi_after": 0.11249999999999999
+                },
+                "observed_objective_change": 0.14205758377033728,
+                "observed_objective_nondecreasing": true,
+                "parameter_change": 0.32228762035329345
+              },
+              {
+                "iteration": 2,
+                "theta": [
+                  0.3855389438308285
+                ],
+                "alpha": 0.3855389438308285,
+                "u_summary": {
+                  "mean": 0.0,
+                  "std": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "pi": 0.08750000000000002,
+                "kappa3": 0.26250000000000007,
+                "expected_triads": 0.325,
+                "mean_coverage": 0.24375000000000002,
+                "coverage_denominator": "observed_pairs",
+                "observed_log_evidence": -3.8755786492222173,
+                "observed_objective": -3.8755786492222173,
+                "best_state_joint_proxy": -4.250409451668283,
+                "background_penalty": 0.0,
+                "e_step_kind": "component_exact_gibbs",
+                "sampling_quality": "engineering_warning",
+                "preceding_mstep": {
+                  "success": true,
+                  "status": 0,
+                  "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+                  "iterations": 3,
+                  "q": -4.049440501565044,
+                  "gradient_norm": 8.293183695329276e-09,
+                  "all_pairs": 6,
+                  "bounds": {
+                    "intercept": [
+                      -30,
+                      30
+                    ],
+                    "raw_effects": [
+                      -20.0,
+                      20.0
+                    ]
+                  },
+                  "q_change_same_estep": 0.01359125645917647,
+                  "expected_triads": 0.35,
+                  "pi_update_full_universe": 4,
+                  "pi_before": 0.11249999999999999,
+                  "pi_after": 0.08750000000000002
+                },
+                "observed_objective_change": 0.014921838675110877,
+                "observed_objective_nondecreasing": true,
+                "parameter_change": 0.024999999999999967
+              },
+              {
+                "iteration": 3,
+                "theta": [
+                  0.40916654103463057
+                ],
+                "alpha": 0.40916654103463057,
+                "u_summary": {
+                  "mean": 0.0,
+                  "std": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "pi": 0.08124999999999999,
+                "kappa3": 0.24374999999999997,
+                "expected_triads": 0.225,
+                "mean_coverage": 0.16875,
+                "coverage_denominator": "observed_pairs",
+                "observed_log_evidence": -3.8714845549899035,
+                "observed_objective": -3.8714845549899035,
+                "best_state_joint_proxy": -4.213378161459038,
+                "background_penalty": 0.0,
+                "e_step_kind": "component_exact_gibbs",
+                "sampling_quality": "engineering_warning",
+                "preceding_mstep": {
+                  "success": true,
+                  "status": 0,
+                  "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+                  "iterations": 3,
+                  "q": -4.035899774443303,
+                  "gradient_norm": 3.7704550370776246e-08,
+                  "all_pairs": 6,
+                  "bounds": {
+                    "intercept": [
+                      -30,
+                      30
+                    ],
+                    "raw_effects": [
+                      -20.0,
+                      20.0
+                    ]
+                  },
+                  "q_change_same_estep": 0.0014026124711579158,
+                  "expected_triads": 0.325,
+                  "pi_update_full_universe": 4,
+                  "pi_before": 0.08750000000000002,
+                  "pi_after": 0.08124999999999999
+                },
+                "observed_objective_change": 0.004094094232313772,
+                "observed_objective_nondecreasing": true,
+                "parameter_change": 0.023627597203802087
+              }
+            ],
+            "objective_type": "observed_log_evidence_minus_logistic_ridge_plus_beta_log_density",
+            "objective_scale": "raw_full_observed_evidence",
+            "objective_value": -3.8714845549899035,
+            "parameter_uncertainty_integrated": false,
+            "learn_pi": true,
+            "pi_beta": [
+              1.0,
+              1.0
+            ],
+            "lambda_u": 1.0,
+            "lambda_k": 1.0,
+            "pi_bounds": [
+              0.0,
+              0.999999999999
+            ],
+            "pi_boundary_zero": false,
+            "pi_at_upper_bound": false,
+            "initial_theta": [
+              0.6931471805599452
+            ],
+            "initial_pi": 0.16666666666666666,
+            "initial_parameter_digest": "65731be6e2a7daa087f5b8648c29a54eeb541182f5cbca71dd3cf1639b0e0d42",
+            "parameter_stability_reached": false,
+            "mstep_failures": 0,
+            "sampling_warning_count": 4,
+            "initialization_rng": "deterministic_public_configuration",
+            "initialization_seeds": [],
+            "selection_rule": "last_evaluated_state_for_matched_trajectory",
+            "global_optimum_certified": false
+          }
+        },
+        "exact_observed_evidence_trace": [
+          -4.0325580716676654,
+          -3.882789229605847,
+          -3.874060279983121,
+          -3.868062548305077
+        ],
+        "mcem_observed_evidence_trace": [
+          -4.0325580716676654,
+          -3.890500487897328,
+          -3.8755786492222173,
+          -3.8714845549899035
+        ],
+        "mcem_control_note": "Exact evidence is evaluated for diagnostics only; MC E-step uses its declared finite samples; no monotonicity guarantee",
+        "global_optimum_certified": false
+      },
+      "absolute_tolerance": 1e-10
+    },
+    "R0-08": {
+      "status": "pass",
+      "description": "conditional odds, sigmoid and full posterior reweighting",
+      "comparisons": 17896,
+      "maximum_absolute_error": 1.6930901125533637e-14,
+      "maximum_positive_violation": 0.0,
+      "notes": [],
+      "absolute_tolerance": 1e-10
+    },
+    "R0-09": {
+      "status": "pass",
+      "description": "TV and candidate-component stability bounds",
+      "comparisons": 443,
+      "maximum_absolute_error": 0.0,
+      "maximum_positive_violation": 0.0,
+      "notes": [
+        "Additional n6 disconnected-triangle component cancellation; not full-H n6 enumeration"
+      ],
+      "absolute_tolerance": 1e-10
+    },
+    "R0-10": {
+      "status": "pass",
+      "description": "fixed-parameter posterior attainable upper bound",
+      "comparisons": 832,
+      "maximum_absolute_error": null,
+      "maximum_positive_violation": 2.220446049250313e-16,
+      "notes": [],
+      "absolute_tolerance": 1e-10
+    },
+    "R0-11": {
+      "status": "pass",
+      "description": "expected-F1 versus all prediction sets",
+      "comparisons": 292,
+      "maximum_absolute_error": 3.9968028886505635e-15,
+      "maximum_positive_violation": null,
+      "notes": [],
+      "absolute_tolerance": 1e-10
+    },
+    "R0-12": {
+      "status": "pass",
+      "description": "legal boundaries and invalid input rejection",
+      "comparisons": 7,
+      "maximum_absolute_error": 0.0,
+      "maximum_positive_violation": null,
+      "notes": [],
+      "absolute_tolerance": 1e-10
+    },
+    "R0-13": {
+      "status": "partial",
+      "description": "graph-only estimator truth replacement isolation",
+      "comparisons": 1,
+      "maximum_absolute_error": 0.0,
+      "maximum_positive_violation": null,
+      "notes": [
+        "PE11 graph-only API replacement check; other method adapters require their own isolation tests"
+      ],
+      "truth_hashes": [
+        "304f3a92769cf34f0b4615f02c2f87bb5e8fcd28fb1e2847d161c44873d1165c",
+        "39075eaa45d5fa1c356d538b9cb9658bddf0a85e16e2a56857ca7fc52badeeec"
+      ],
+      "absolute_tolerance": 1e-10
+    },
+    "R0-14": {
+      "status": "pass",
+      "description": "historical test regressions",
+      "comparisons": 0,
+      "maximum_absolute_error": null,
+      "maximum_positive_violation": null,
+      "notes": [],
+      "exit_code": 0,
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_api_boundaries.py",
+        "tests/test_background.py",
+        "tests/test_continuation.py",
+        "tests/test_core.py",
+        "tests/test_evaluation.py",
+        "tests/test_inference.py",
+        "tests/test_integration_contract.py",
+        "tests/test_real_data_preparation.py",
+        "tests/test_runner.py",
+        "tests/test_theory.py"
+      ],
+      "stdout": "........................................................................ [ 47%]\n........................................................................ [ 94%]\n.........                                                                [100%]\n=============================== warnings summary ===============================\ntests/test_evaluation.py::test_plot_exports_real_test_metrics_and_analytic_regions\n  /opt/anaconda3/lib/python3.11/site-packages/fontTools/misc/py23.py:11: DeprecationWarning: The py23 module has been deprecated and will be removed in a future release. Please update your code.\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n153 passed, 1 warning in 18.43s\n",
+      "stderr": "",
+      "absolute_tolerance": 1e-10
+    }
+  },
+  "full_h_coverage": [
+    {
+      "n": 3,
+      "case": 0,
+      "states": 16,
+      "status": "completed"
+    },
+    {
+      "n": 3,
+      "case": 1,
+      "states": 16,
+      "status": "completed"
+    },
+    {
+      "n": 3,
+      "case": 2,
+      "states": 16,
+      "status": "completed"
+    },
+    {
+      "n": 3,
+      "case": 3,
+      "states": 16,
+      "status": "completed"
+    },
+    {
+      "n": 4,
+      "case": 0,
+      "states": 1024,
+      "status": "completed"
+    },
+    {
+      "n": 4,
+      "case": 1,
+      "states": 1024,
+      "status": "completed"
+    },
+    {
+      "n": 4,
+      "case": 2,
+      "states": 1024,
+      "status": "completed"
+    },
+    {
+      "n": 4,
+      "case": 3,
+      "states": 1024,
+      "status": "completed"
+    },
+    {
+      "n": 5,
+      "case": 0,
+      "states": 1048576,
+      "status": "completed"
+    }
+  ],
+  "optional_modules": {
+    "composite": true,
+    "moments": true,
+    "sensitivity": true,
+    "decision": true
+  },
+  "config": {
+    "experiment": "r0",
+    "seed": 2026120209,
+    "split": "smoke",
+    "n_values": [
+      3,
+      4,
+      5
+    ],
+    "full_n5_cases": 1,
+    "run_historical_tests": true,
+    "seed_namespace": 10
+  },
+  "wall_seconds": 23.362838283996098
+}

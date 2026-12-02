@@ -1,0 +1,49 @@
+{
+  "generated_at_utc": "2026-12-02T00:19:45.348217+00:00",
+  "matplotlib_version": "3.8.0",
+  "parameters": {
+    "analysis_script_sha256": "4d0f839f34e1c00122f24744c22a8bcf667e7cb2a237fdc0fd0f684808ec5b19",
+    "base_seed": 2026120219,
+    "bootstrap": 2000,
+    "bootstrap_unit": "independent_graph_within_scenario",
+    "source_runs": [
+      {
+        "run_id": "revision_runs/r1/b3ecb676cf20/2b5ce0fd814d",
+        "manifest_sha256": "dc01d4632b6ab2958e87df528d41af3131b7967cc633d0863c34fbb8c87e47fe",
+        "config_sha256": "307ca4fca0740e353ce15a6ee7ecd2400f9320b37efeaa644d74ef4dd5ce9467",
+        "records_sha256": "7047475d9977b64ff317d6695367135b88557942b1b335f5e942f2feb368f97f",
+        "artifact_index_sha256": "c1bfb87e6bf552291e1d7469a44d3dd99688bc123a9d9b137d9290edec3c7bc8",
+        "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1"
+      }
+    ],
+    "extended_real_policy": "infinite retained, undefined separate, finite-only companions labelled",
+    "software_skill": "scientific-visualization 1.4; provisional general research figures"
+  },
+  "caption": "Points and 95% paired-graph bootstrap intervals use the same H/G for all 13 interventions; labels distinguish systematic, independent, node-shared, prior and multiplicative changes. The reference posterior is a Monte Carlo estimate when a component is not exact, so observed posterior differences contain sampling error; apparent bound excess is not a mathematical counterexample. All warnings are retained. Conditional-odds bounds and full marginal changes are distinct quantities; three conditioning sources remain separate in conditional_error_summary.csv.",
+  "destination": "provisional_general_research_figure",
+  "publisher_requirements": "not_selected_or_verified",
+  "size_inches": [
+    13.0,
+    8.0
+  ],
+  "png_dpi": 300,
+  "missing_data": "NA retained as gaps; never replaced with zero",
+  "files": {
+    ".png": {
+      "path": "reports/revision/analysis_checkpoint_r1/figures/r1_b3ecb676cf20_2b5ce0fd_sensitivity-n100-sigma1.png",
+      "sha256": "ea3bcecb35267ab374a1a77a4b5d6571cf2c6d1f1ce3d2d625bdcc3f2a37d52c"
+    },
+    ".pdf": {
+      "path": "reports/revision/analysis_checkpoint_r1/figures/r1_b3ecb676cf20_2b5ce0fd_sensitivity-n100-sigma1.pdf",
+      "sha256": "0cffcc40ee731d9ed1593991b655adfab213af6c065f7ba4d0b3287671372436"
+    },
+    ".csv": {
+      "path": "reports/revision/analysis_checkpoint_r1/figures/r1_b3ecb676cf20_2b5ce0fd_sensitivity-n100-sigma1.csv",
+      "sha256": "22587057b59d959436294cb9a69884402e1414824f19b26e44d3806c4086addb"
+    },
+    ".caption.txt": {
+      "path": "reports/revision/analysis_checkpoint_r1/figures/r1_b3ecb676cf20_2b5ce0fd_sensitivity-n100-sigma1.caption.txt",
+      "sha256": "3ec73f6c84d157256ad2fc6ddc9a28ef4744b052ad043dfcf4dd210db154b827"
+    }
+  }
+}

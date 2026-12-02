@@ -1,0 +1,81 @@
+{
+  "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+  "development_support": true,
+  "scope": "predeclared uniform development diagnostic, not independent confirmation or Gate C/D/E",
+  "criterion": "All20 positive estimates at each n300/n1000 defined; abs(mean relative bias)<=.2. RMSE and null strength/zero outcomes reported alongside; zero support also covered by unit tests.",
+  "supporting_graph_only_methods": [
+    "PE04",
+    "PE05",
+    "PE07-U"
+  ],
+  "summary": [
+    {
+      "method_id": "PE04",
+      "n": 300,
+      "positive_defined": 20,
+      "mean_relative_bias": 0.0187476457178694,
+      "rmse_kappa3": 0.3735763375542037,
+      "null_defined": 20,
+      "null_mean_kappa3": 0.08000048203839003,
+      "null_zero_count": 12,
+      "suggested_bias_diagnostic_met": true
+    },
+    {
+      "method_id": "PE04",
+      "n": 1000,
+      "positive_defined": 20,
+      "mean_relative_bias": -0.06598007003353268,
+      "rmse_kappa3": 0.18318773085152476,
+      "null_defined": 20,
+      "null_mean_kappa3": 0.04026022730261852,
+      "null_zero_count": 8,
+      "suggested_bias_diagnostic_met": true
+    },
+    {
+      "method_id": "PE05",
+      "n": 300,
+      "positive_defined": 20,
+      "mean_relative_bias": -0.08761843246745926,
+      "rmse_kappa3": 0.13369944466708394,
+      "null_defined": 20,
+      "null_mean_kappa3": 0.01496259667827438,
+      "null_zero_count": 11,
+      "suggested_bias_diagnostic_met": true
+    },
+    {
+      "method_id": "PE05",
+      "n": 1000,
+      "positive_defined": 20,
+      "mean_relative_bias": -0.010686834026148766,
+      "rmse_kappa3": 0.04691821337392515,
+      "null_defined": 20,
+      "null_mean_kappa3": 0.0059602368288150685,
+      "null_zero_count": 9,
+      "suggested_bias_diagnostic_met": true
+    },
+    {
+      "method_id": "PE07-U",
+      "n": 300,
+      "positive_defined": 20,
+      "mean_relative_bias": -0.08761850111913023,
+      "rmse_kappa3": 0.13369942000493734,
+      "null_defined": 20,
+      "null_mean_kappa3": 0.014962677265508146,
+      "null_zero_count": 11,
+      "suggested_bias_diagnostic_met": true
+    },
+    {
+      "method_id": "PE07-U",
+      "n": 1000,
+      "positive_defined": 20,
+      "mean_relative_bias": -0.010687075033062954,
+      "rmse_kappa3": 0.0469181104606973,
+      "null_defined": 20,
+      "null_mean_kappa3": 0.005960233734857922,
+      "null_zero_count": 9,
+      "suggested_bias_diagnostic_met": true
+    }
+  ],
+  "run_id": "revision_runs/r2/d48e9a0971e0/2b5ce0fd814d",
+  "run_manifest_sha256": "c9e6407d7c33ed9f0fc6261c0e80abc9a2e1bf33389edeef78a3b421a92b7829"
+}

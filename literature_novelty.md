@@ -47,3 +47,21 @@ are implementation contributions to this project, not claims of new inference
 principles. Background-model failure and structural ambiguity remain evidence
 to assess C2/C3, not evidence that a universal recovery claim has been proved.
 See reports/continuation_report.md for actual completed scope and limitations.
+
+## Revision evidence and novelty boundary — 2026-12-02
+
+The revision implements established moment estimation, composite likelihood,
+regularized logistic backgrounds, EM and Bayes F-measure decisions with explicit
+information regimes and exact references. No new literature search or theorem-
+by-theorem originality review was completed in this development run. SUGM,
+composite-likelihood and F-measure references in docs/revision_protocol.md still
+require detailed comparison before a novelty claim.
+
+The new uniform equivalence proof explains why MOM-triangle and uniform triad
+CL agree in the feasible interior; agreement is not two independent discoveries.
+The degree triad candidate failed the two declared positive development settings,
+so there is no model-superiority or confirmation claim. Perturbation/component
+bounds and finite-sample limitations remain useful diagnostic candidates, but
+loose empirical bounds and prior-matched MCEM overlays do not establish a
+universal recovery method or causal decomposition of prior failures. Full
+results and limitations: reports/revision/stage_report.md.

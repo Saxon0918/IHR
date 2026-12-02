@@ -1,0 +1,131 @@
+run_id,experiment,split,scenario,method,planned,recorded,not_recorded,completed,quality_accepted,completion_rate,quality_rate,status_counts,quality_counts,kappa3_estimator,kappa3_eligible_planned,kappa3_estimates_defined,rho_estimates_defined,boundary_zero_defined,boundary_zero_true,boundary_zero_rate_defined,boundary_upper_defined,boundary_upper_true,boundary_upper_rate_defined,moment_negative_raw_defined,moment_negative_raw_true,moment_negative_raw_rate_defined,moment_lower_clipped_defined,moment_lower_clipped_true,moment_lower_clipped_rate_defined,moment_upper_clipped_defined,moment_upper_clipped_true,moment_upper_clipped_rate_defined
+revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d,r0_em,smoke,exact-em-n8,uniform_fixed,5,5,0,5,1,1.0,0.2,"{""ok"": 5}","{""fit_warning"": 4, ""no_warning"": 1}",,,,,,,,,,,,,,,,,,,
+revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d,r0_em,smoke,exact-em-n8,uniform_unknown,5,5,0,5,1,1.0,0.2,"{""ok"": 5}","{""fit_warning"": 4, ""no_warning"": 1}",,,,,,,,,,,,,,,,,,,
+revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d,r0_em,smoke,exact-em-n8,degree_fixed,5,5,0,5,1,1.0,0.2,"{""ok"": 5}","{""fit_warning"": 4, ""no_warning"": 1}",,,,,,,,,,,,,,,,,,,
+revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d,r0_em,smoke,exact-em-n8,degree_unknown,5,5,0,5,1,1.0,0.2,"{""ok"": 5}","{""fit_warning"": 4, ""no_warning"": 1}",,,,,,,,,,,,,,,,,,,
+revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d,r0_em,smoke,exact-em-n10,uniform_fixed,5,5,0,5,1,1.0,0.2,"{""ok"": 5}","{""fit_warning"": 4, ""no_warning"": 1}",,,,,,,,,,,,,,,,,,,
+revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d,r0_em,smoke,exact-em-n10,uniform_unknown,5,5,0,5,1,1.0,0.2,"{""ok"": 5}","{""fit_warning"": 4, ""no_warning"": 1}",,,,,,,,,,,,,,,,,,,
+revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d,r0_em,smoke,exact-em-n10,degree_fixed,5,5,0,5,1,1.0,0.2,"{""ok"": 5}","{""fit_warning"": 4, ""no_warning"": 1}",,,,,,,,,,,,,,,,,,,
+revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d,r0_em,smoke,exact-em-n10,degree_unknown,5,5,0,5,1,1.0,0.2,"{""ok"": 5}","{""fit_warning"": 4, ""no_warning"": 1}",,,,,,,,,,,,,,,,,,,
+revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d,r0_em,smoke,exact-em-n15,uniform_fixed,5,5,0,5,0,1.0,0.0,"{""ok"": 5}","{""fit_warning"": 5}",,,,,,,,,,,,,,,,,,,
+revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d,r0_em,smoke,exact-em-n15,uniform_unknown,5,5,0,5,0,1.0,0.0,"{""ok"": 5}","{""fit_warning"": 5}",,,,,,,,,,,,,,,,,,,
+revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d,r0_em,smoke,exact-em-n15,degree_fixed,5,5,0,5,0,1.0,0.0,"{""ok"": 5}","{""fit_warning"": 5}",,,,,,,,,,,,,,,,,,,
+revision_runs/r0_em/b9a5fc2e40b7/2b5ce0fd814d,r0_em,smoke,exact-em-n15,degree_unknown,5,5,0,5,0,1.0,0.0,"{""ok"": 5}","{""fit_warning"": 5}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma0.0,reference,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma0.0,bias_-0.5,20,20,0,20,11,1.0,0.55,"{""ok"": 20}","{""no_warning"": 11, ""sampling_warning"": 9}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma0.0,bias_-0.2,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma0.0,bias_0.2,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma0.0,bias_0.5,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma0.0,bias_1.0,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma0.0,independent_0.25,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma0.0,independent_0.5,20,20,0,20,17,1.0,0.85,"{""ok"": 20}","{""no_warning"": 17, ""sampling_warning"": 3}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma0.0,node_shared_0.25,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma0.0,node_shared_0.5,20,20,0,20,14,1.0,0.7,"{""ok"": 20}","{""no_warning"": 14, ""sampling_warning"": 6}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma0.0,prior_-1.0,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma0.0,prior_1.0,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma0.0,multiply_1.4,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma1.5,reference,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma1.5,bias_-0.5,20,20,0,20,19,1.0,0.95,"{""ok"": 20}","{""no_warning"": 19, ""sampling_warning"": 1}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma1.5,bias_-0.2,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma1.5,bias_0.2,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma1.5,bias_0.5,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma1.5,bias_1.0,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma1.5,independent_0.25,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma1.5,independent_0.5,20,20,0,20,19,1.0,0.95,"{""ok"": 20}","{""no_warning"": 19, ""sampling_warning"": 1}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma1.5,node_shared_0.25,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma1.5,node_shared_0.5,20,20,0,20,19,1.0,0.95,"{""ok"": 20}","{""no_warning"": 19, ""sampling_warning"": 1}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma1.5,prior_-1.0,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma1.5,prior_1.0,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r1/b3ecb676cf20/2b5ce0fd814d,r1,development,sensitivity-n100-sigma1.5,multiply_1.4,20,20,0,0,0,0.0,0.0,"{""not_applicable"": 20}","{""not_applicable"": 20}",,,,,,,,,,,,,,,,,,,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n50,PE00-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",False,0.0,0.0,20.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n50,PE01-U,20,20,0,20,19,1.0,0.95,"{""ok"": 20}","{""fit_warning"": 1, ""no_warning"": 19}",True,20.0,20.0,20.0,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n50,PE03-U,20,20,0,20,0,1.0,0.0,"{""ok"": 20}","{""fit_warning"": 20}",True,20.0,20.0,20.0,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n50,PE04,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,8.0,0.4,20.0,0.0,0.0,20.0,8.0,0.4,20.0,8.0,0.4,20.0,0.0,0.0
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n50,PE05,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,2.0,0.1,20.0,0.0,0.0,20.0,0.0,0.0,20.0,2.0,0.1,20.0,0.0,0.0
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n50,PE06-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n50,PE07-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,2.0,0.1,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n50,PE00-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",False,0.0,0.0,20.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n50,PE01-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n50,PE03-U,20,20,0,20,1,1.0,0.05,"{""ok"": 20}","{""fit_warning"": 19, ""no_warning"": 1}",True,20.0,20.0,20.0,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n50,PE04,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,11.0,0.55,20.0,0.0,0.0,20.0,11.0,0.55,20.0,11.0,0.55,20.0,0.0,0.0
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n50,PE05,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,12.0,0.6,20.0,0.0,0.0,20.0,0.0,0.0,20.0,12.0,0.6,20.0,0.0,0.0
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n50,PE06-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,20.0,1.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n50,PE07-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,12.0,0.6,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n100,PE00-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",False,0.0,0.0,20.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n100,PE01-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n100,PE03-U,20,20,0,20,10,1.0,0.5,"{""ok"": 20}","{""fit_warning"": 10, ""no_warning"": 10}",True,20.0,20.0,20.0,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n100,PE04,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,2.0,0.1,20.0,0.0,0.0,20.0,2.0,0.1,20.0,2.0,0.1,20.0,0.0,0.0
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n100,PE05,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,0.0,0.0,20.0,0.0,0.0,20.0,0.0,0.0,20.0,0.0,0.0,20.0,0.0,0.0
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n100,PE06-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n100,PE07-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,0.0,0.0,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n100,PE00-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",False,0.0,0.0,20.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n100,PE01-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n100,PE03-U,20,20,0,20,1,1.0,0.05,"{""ok"": 20}","{""fit_warning"": 19, ""no_warning"": 1}",True,20.0,20.0,20.0,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n100,PE04,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,12.0,0.6,20.0,0.0,0.0,20.0,12.0,0.6,20.0,12.0,0.6,20.0,0.0,0.0
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n100,PE05,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,14.0,0.7,20.0,0.0,0.0,20.0,0.0,0.0,20.0,14.0,0.7,20.0,0.0,0.0
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n100,PE06-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,20.0,1.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n100,PE07-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,14.0,0.7,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n300,PE00-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",False,0.0,0.0,20.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n300,PE04,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,0.0,0.0,20.0,0.0,0.0,20.0,0.0,0.0,20.0,0.0,0.0,20.0,0.0,0.0
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n300,PE05,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,0.0,0.0,20.0,0.0,0.0,20.0,0.0,0.0,20.0,0.0,0.0,20.0,0.0,0.0
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n300,PE06-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n300,PE07-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,0.0,0.0,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n300,PE00-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",False,0.0,0.0,20.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n300,PE04,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,12.0,0.6,20.0,0.0,0.0,20.0,12.0,0.6,20.0,12.0,0.6,20.0,0.0,0.0
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n300,PE05,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,11.0,0.55,20.0,0.0,0.0,20.0,0.0,0.0,20.0,11.0,0.55,20.0,0.0,0.0
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n300,PE06-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,20.0,1.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n300,PE07-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,11.0,0.55,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n1000,PE00-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",False,0.0,0.0,20.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n1000,PE04,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,0.0,0.0,20.0,0.0,0.0,20.0,0.0,0.0,20.0,0.0,0.0,20.0,0.0,0.0
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n1000,PE05,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,0.0,0.0,20.0,0.0,0.0,20.0,0.0,0.0,20.0,0.0,0.0,20.0,0.0,0.0
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n1000,PE06-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-pos-n1000,PE07-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,0.0,0.0,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n1000,PE00-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",False,0.0,0.0,20.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n1000,PE04,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,8.0,0.4,20.0,0.0,0.0,20.0,8.0,0.4,20.0,8.0,0.4,20.0,0.0,0.0
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n1000,PE05,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,9.0,0.45,20.0,0.0,0.0,20.0,0.0,0.0,20.0,9.0,0.45,20.0,0.0,0.0
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n1000,PE06-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,20.0,1.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/d48e9a0971e0/2b5ce0fd814d,r2,development,U-null-n1000,PE07-U,20,20,0,20,20,1.0,1.0,"{""ok"": 20}","{""no_warning"": 20}",True,20.0,20.0,20.0,20.0,9.0,0.45,20.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-pos-n50,PE00-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",False,0.0,0.0,5.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-pos-n50,PE01-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-pos-n50,PE03-U,5,5,0,5,0,1.0,0.0,"{""ok"": 5}","{""fit_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-pos-n50,PE04,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,5.0,0.0,0.0,5.0,0.0,0.0,5.0,0.0,0.0,5.0,0.0,0.0
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-pos-n50,PE05,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,5.0,0.0,0.0,5.0,0.0,0.0,5.0,0.0,0.0,5.0,0.0,0.0
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-pos-n50,PE06-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-pos-n50,PE07-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-null-n50,PE00-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",False,0.0,0.0,5.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-null-n50,PE01-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-null-n50,PE03-U,5,5,0,5,0,1.0,0.0,"{""ok"": 5}","{""fit_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-null-n50,PE04,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,3.0,0.6,5.0,0.0,0.0,5.0,3.0,0.6,5.0,3.0,0.6,5.0,0.0,0.0
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-null-n50,PE05,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,2.0,0.4,5.0,0.0,0.0,5.0,0.0,0.0,5.0,2.0,0.4,5.0,0.0,0.0
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-null-n50,PE06-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,5.0,1.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-null-n50,PE07-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,2.0,0.4,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-pos-n100,PE00-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",False,0.0,0.0,5.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-pos-n100,PE01-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-pos-n100,PE03-U,5,5,0,5,1,1.0,0.2,"{""ok"": 5}","{""fit_warning"": 4, ""no_warning"": 1}",True,5.0,5.0,5.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-pos-n100,PE04,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,5.0,0.0,0.0,5.0,0.0,0.0,5.0,0.0,0.0,5.0,0.0,0.0
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-pos-n100,PE05,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,5.0,0.0,0.0,5.0,0.0,0.0,5.0,0.0,0.0,5.0,0.0,0.0
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-pos-n100,PE06-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-pos-n100,PE07-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-null-n100,PE00-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",False,0.0,0.0,5.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-null-n100,PE01-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-null-n100,PE03-U,5,5,0,5,0,1.0,0.0,"{""ok"": 5}","{""fit_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-null-n100,PE04,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,3.0,0.6,5.0,0.0,0.0,5.0,3.0,0.6,5.0,3.0,0.6,5.0,0.0,0.0
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-null-n100,PE05,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,3.0,0.6,5.0,0.0,0.0,5.0,0.0,0.0,5.0,3.0,0.6,5.0,0.0,0.0
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-null-n100,PE06-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,5.0,1.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,U-null-n100,PE07-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,3.0,0.6,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,D-pos-sigma1.5-n100,PE00-D,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",False,0.0,0.0,5.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,D-pos-sigma1.5-n100,PE01-D,5,5,0,5,0,1.0,0.0,"{""ok"": 5}","{""fit_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,D-pos-sigma1.5-n100,PE03-D,5,5,0,5,0,1.0,0.0,"{""ok"": 5}","{""fit_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,D-pos-sigma1.5-n100,PE05,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,5.0,5.0,1.0,5.0,0.0,0.0,5.0,0.0,0.0,5.0,5.0,1.0
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,D-pos-sigma1.5-n100,PE06-D,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,D-pos-sigma1.5-n100,PE07-D,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,5.0,1.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,D-pos-sigma1.5-n100,PE07-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,D-pos-sigma1.5-n100,PE10-D,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",False,0.0,0.0,5.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,D-null-sigma1.5-n100,PE00-D,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",False,0.0,0.0,5.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,D-null-sigma1.5-n100,PE01-D,5,5,0,5,0,1.0,0.0,"{""ok"": 5}","{""fit_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,D-null-sigma1.5-n100,PE03-D,5,5,0,5,1,1.0,0.2,"{""ok"": 5}","{""no_warning"": 1, ""sampling_warning"": 4}",True,5.0,5.0,5.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,D-null-sigma1.5-n100,PE05,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,5.0,5.0,1.0,5.0,0.0,0.0,5.0,0.0,0.0,5.0,5.0,1.0
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,D-null-sigma1.5-n100,PE06-D,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,5.0,1.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,D-null-sigma1.5-n100,PE07-D,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,5.0,1.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,D-null-sigma1.5-n100,PE07-U,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",True,5.0,5.0,5.0,5.0,0.0,0.0,5.0,0.0,0.0,0.0,0.0,,0.0,0.0,,0.0,0.0,
+revision_runs/r2/fd2771a6a4cb/2b5ce0fd814d,r2,smoke,D-null-sigma1.5-n100,PE10-D,5,5,0,5,5,1.0,1.0,"{""ok"": 5}","{""no_warning"": 5}",False,0.0,0.0,5.0,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,

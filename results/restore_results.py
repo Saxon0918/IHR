@@ -23,11 +23,12 @@ def safe_path(root, name):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--verify-only',action='store_true',help='Read and hash every archived file without restoring it')
+    parser.add_argument('--manifest',type=Path,default=Path('results/archive_manifest.json'),help='Project-relative archive manifest (use results/revision/archive_manifest.json for revision runs)')
     parser.add_argument('--destination',type=Path,help='Restore under this project root; default is the repository root')
     args=parser.parse_args()
     repository=Path(__file__).resolve().parents[1]
     root=(args.destination or repository).resolve()
-    manifest=json.loads((repository/'results/archive_manifest.json').read_text())
+    manifest=json.loads(safe_path(repository,args.manifest.as_posix()).read_text())
     index=safe_path(repository,manifest['file_index']['path'])
     if file_sha(index)!=manifest['file_index']['sha256']:raise ValueError('File index checksum mismatch')
     with gzip.open(index,'rt') as stream:entries=[json.loads(line) for line in stream]

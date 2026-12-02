@@ -1,0 +1,17 @@
+{
+  "status": "ready_for_review_not_executed",
+  "production_graphs_fitted": 0,
+  "config_hash": "d8911945d6c2ea40af61577708e119968d88c5f36e3cf4f73e637d617212cf61",
+  "script_sha256": "cdb37c508eeaf7bc325186aa268947a60819f595643de71cbe6d45a995fd44d8",
+  "config_file_sha256": "03aad8997c304a15e0028d401ebb27c053e1af12c1a66795e467e31181de0f24",
+  "declaration_file_sha256": "fa2ef30bfdb1a82c920cef174bdd942367bf738244135fdea206f9b096d9a3db",
+  "fixture_validation_sha256": "aa6ef13eb8526015aea4efa07f4fe71330d7de05c75b020a8f073003feeff7e5",
+  "source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+  "reference_run": "revision_runs/r1/b3ecb676cf20/2b5ce0fd814d",
+  "reference_run_manifest_sha256": "dc01d4632b6ab2958e87df528d41af3131b7967cc633d0863c34fbb8c87e47fe",
+  "planned_independent_networks": 40,
+  "planned_fits": 80,
+  "planned_matched_posteriors": 80,
+  "technical_fixture": "n8_interleaved_components_passed",
+  "review_note": "Candidate keys/order are obtained from the complete public enumerator and checked against original joint-sample candidates; reference score dictionary insertion order is not used."
+}

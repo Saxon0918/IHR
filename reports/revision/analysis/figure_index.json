@@ -1,0 +1,98 @@
+[
+  {
+    "stem": "r2_degree_29a1b8d3bf88_2b5ce0fd",
+    "alt_text": "R2 parameter-estimation graph means and 95% graph-bootstrap intervals for the displayed uniform/heterogeneous scenarios; infinite LogMAE is marked inf rather than silently removed. PE00/PE10 do not estimate kappa3, so their missing points are not zeros. Oracle-D/known-pi and public-fixed-prior information conditions are retained separately in CSV. This is the declared smoke/development split, not independent confirmation. No structure reconstruction or Gate C claim is made.",
+    "files": {
+      "png": "reports/revision/analysis/figures/r2_degree_29a1b8d3bf88_2b5ce0fd.png",
+      "pdf": "reports/revision/analysis/figures/r2_degree_29a1b8d3bf88_2b5ce0fd.pdf",
+      "csv": "reports/revision/analysis/figures/r2_degree_29a1b8d3bf88_2b5ce0fd.csv",
+      "manifest.json": "reports/revision/analysis/figures/r2_degree_29a1b8d3bf88_2b5ce0fd.manifest.json",
+      "caption.txt": "reports/revision/analysis/figures/r2_degree_29a1b8d3bf88_2b5ce0fd.caption.txt"
+    },
+    "matplotlib": "3.8.0"
+  },
+  {
+    "stem": "r2_uniform_d48e9a0971e0_2b5ce0fd",
+    "alt_text": "Graph means and RMSE with 95% graph bootstrap intervals (2000 seeded resamples); independent graph counts and all missing/undefined values are in the CSV. PE00 estimates no pi and has gaps, not zero kappa3. Oracle-pi and public-fixed-prior methods are separate information conditions, not graph-only unknown-pi competitors. Missing methods at large n stay gaps. Interior uniform PE05 and PE07-U are algebraically equivalent under inactive parameter bounds; their agreement is not independent validation (see uniform_mom_cl_equivalence.md). Boundary behavior can differ. Development results do not establish confirmation or Gate C/D/E/F.",
+    "files": {
+      "png": "reports/revision/analysis/figures/r2_uniform_d48e9a0971e0_2b5ce0fd.png",
+      "pdf": "reports/revision/analysis/figures/r2_uniform_d48e9a0971e0_2b5ce0fd.pdf",
+      "csv": "reports/revision/analysis/figures/r2_uniform_d48e9a0971e0_2b5ce0fd.csv",
+      "manifest.json": "reports/revision/analysis/figures/r2_uniform_d48e9a0971e0_2b5ce0fd.manifest.json",
+      "caption.txt": "reports/revision/analysis/figures/r2_uniform_d48e9a0971e0_2b5ce0fd.caption.txt"
+    },
+    "matplotlib": "3.8.0"
+  },
+  {
+    "stem": "r2_degree_fd2771a6a4cb_2b5ce0fd",
+    "alt_text": "R2 parameter-estimation graph means and 95% graph-bootstrap intervals for the displayed uniform/heterogeneous scenarios; infinite LogMAE is marked inf rather than silently removed. PE00/PE10 do not estimate kappa3, so their missing points are not zeros. Oracle-D/known-pi and public-fixed-prior information conditions are retained separately in CSV. This is the declared smoke/development split, not independent confirmation. No structure reconstruction or Gate C claim is made.",
+    "files": {
+      "png": "reports/revision/analysis/figures/r2_degree_fd2771a6a4cb_2b5ce0fd.png",
+      "pdf": "reports/revision/analysis/figures/r2_degree_fd2771a6a4cb_2b5ce0fd.pdf",
+      "csv": "reports/revision/analysis/figures/r2_degree_fd2771a6a4cb_2b5ce0fd.csv",
+      "manifest.json": "reports/revision/analysis/figures/r2_degree_fd2771a6a4cb_2b5ce0fd.manifest.json",
+      "caption.txt": "reports/revision/analysis/figures/r2_degree_fd2771a6a4cb_2b5ce0fd.caption.txt"
+    },
+    "matplotlib": "3.8.0"
+  },
+  {
+    "stem": "r1_b3ecb676cf20_2b5ce0fd_sensitivity-n100-sigma0p0",
+    "alt_text": "Points and 95% paired-graph bootstrap intervals use the same H/G for all 13 interventions; labels distinguish systematic, independent, node-shared, prior and multiplicative changes. The reference posterior is a Monte Carlo estimate when a component is not exact, so observed posterior differences contain sampling error; apparent bound excess is not a mathematical counterexample. All warnings are retained. Conditional-odds bounds and full marginal changes are distinct quantities; three conditioning sources remain separate in conditional_error_summary.csv.",
+    "files": {
+      "png": "reports/revision/analysis/figures/r1_b3ecb676cf20_2b5ce0fd_sensitivity-n100-sigma0p0.png",
+      "pdf": "reports/revision/analysis/figures/r1_b3ecb676cf20_2b5ce0fd_sensitivity-n100-sigma0p0.pdf",
+      "csv": "reports/revision/analysis/figures/r1_b3ecb676cf20_2b5ce0fd_sensitivity-n100-sigma0p0.csv",
+      "manifest.json": "reports/revision/analysis/figures/r1_b3ecb676cf20_2b5ce0fd_sensitivity-n100-sigma0p0.manifest.json",
+      "caption.txt": "reports/revision/analysis/figures/r1_b3ecb676cf20_2b5ce0fd_sensitivity-n100-sigma0p0.caption.txt"
+    },
+    "matplotlib": "3.8.0"
+  },
+  {
+    "stem": "r1_b3ecb676cf20_2b5ce0fd_sensitivity-n100-sigma1p5",
+    "alt_text": "Points and 95% paired-graph bootstrap intervals use the same H/G for all 13 interventions; labels distinguish systematic, independent, node-shared, prior and multiplicative changes. The reference posterior is a Monte Carlo estimate when a component is not exact, so observed posterior differences contain sampling error; apparent bound excess is not a mathematical counterexample. All warnings are retained. Conditional-odds bounds and full marginal changes are distinct quantities; three conditioning sources remain separate in conditional_error_summary.csv.",
+    "files": {
+      "png": "reports/revision/analysis/figures/r1_b3ecb676cf20_2b5ce0fd_sensitivity-n100-sigma1p5.png",
+      "pdf": "reports/revision/analysis/figures/r1_b3ecb676cf20_2b5ce0fd_sensitivity-n100-sigma1p5.pdf",
+      "csv": "reports/revision/analysis/figures/r1_b3ecb676cf20_2b5ce0fd_sensitivity-n100-sigma1p5.csv",
+      "manifest.json": "reports/revision/analysis/figures/r1_b3ecb676cf20_2b5ce0fd_sensitivity-n100-sigma1p5.manifest.json",
+      "caption.txt": "reports/revision/analysis/figures/r1_b3ecb676cf20_2b5ce0fd_sensitivity-n100-sigma1p5.caption.txt"
+    },
+    "matplotlib": "3.8.0"
+  },
+  {
+    "stem": "r1_mcem_overlay_sensitivity-n100-sigma0p0",
+    "alt_text": "Grey points summarize controlled interventions; marked MCEM points use actual fits on the identical R1 graphs and matched posterior candidate universe/budget/seed. Intervals are 95% graph-bootstrap intervals; every point gives its defined graph count in CSV. If a stage fails, different series may have different valid graph subsets; deltas themselves always use the same-graph reference. This mechanism diagnostic was added after examining development results, is not preregistered confirmation, and cannot allocate complete causal shares: scalar LogMAE does not specify the full spatial error pattern. Public kappa3=1 matches this synthetic batch's true intensity. Fit quality and posterior quality remain separate in coverage tables; all completed warnings are retained.",
+    "files": {
+      "png": "reports/revision/analysis/figures/r1_mcem_overlay_sensitivity-n100-sigma0p0.png",
+      "pdf": "reports/revision/analysis/figures/r1_mcem_overlay_sensitivity-n100-sigma0p0.pdf",
+      "csv": "reports/revision/analysis/figures/r1_mcem_overlay_sensitivity-n100-sigma0p0.csv",
+      "manifest.json": "reports/revision/analysis/figures/r1_mcem_overlay_sensitivity-n100-sigma0p0.manifest.json",
+      "caption.txt": "reports/revision/analysis/figures/r1_mcem_overlay_sensitivity-n100-sigma0p0.caption.txt"
+    },
+    "matplotlib": "3.8.0"
+  },
+  {
+    "stem": "r1_mcem_overlay_sensitivity-n100-sigma1p5",
+    "alt_text": "Grey points summarize controlled interventions; marked MCEM points use actual fits on the identical R1 graphs and matched posterior candidate universe/budget/seed. Intervals are 95% graph-bootstrap intervals; every point gives its defined graph count in CSV. If a stage fails, different series may have different valid graph subsets; deltas themselves always use the same-graph reference. This mechanism diagnostic was added after examining development results, is not preregistered confirmation, and cannot allocate complete causal shares: scalar LogMAE does not specify the full spatial error pattern. Public kappa3=1 matches this synthetic batch's true intensity. Fit quality and posterior quality remain separate in coverage tables; all completed warnings are retained.",
+    "files": {
+      "png": "reports/revision/analysis/figures/r1_mcem_overlay_sensitivity-n100-sigma1p5.png",
+      "pdf": "reports/revision/analysis/figures/r1_mcem_overlay_sensitivity-n100-sigma1p5.pdf",
+      "csv": "reports/revision/analysis/figures/r1_mcem_overlay_sensitivity-n100-sigma1p5.csv",
+      "manifest.json": "reports/revision/analysis/figures/r1_mcem_overlay_sensitivity-n100-sigma1p5.manifest.json",
+      "caption.txt": "reports/revision/analysis/figures/r1_mcem_overlay_sensitivity-n100-sigma1p5.caption.txt"
+    },
+    "matplotlib": "3.8.0"
+  },
+  {
+    "stem": "r0_em_matched_objective",
+    "alt_text": "Each point averages paired exact/MCEM fits on the same graphs (five planned per n); two fits are not two independent networks. The profile is a budgeted best-found value, not a global optimum certificate. CSV intervals are exploratory graph-bootstrap intervals. Failed/skipped fits remain in coverage denominators. Saved comparisons do not contain final structural probabilities/AP/F1; no inference was launched to invent those metrics.",
+    "files": {
+      "png": "reports/revision/analysis/figures/r0_em_matched_objective.png",
+      "pdf": "reports/revision/analysis/figures/r0_em_matched_objective.pdf",
+      "csv": "reports/revision/analysis/figures/r0_em_matched_objective.csv",
+      "manifest.json": "reports/revision/analysis/figures/r0_em_matched_objective.manifest.json",
+      "caption.txt": "reports/revision/analysis/figures/r0_em_matched_objective.caption.txt"
+    },
+    "matplotlib": "3.8.0"
+  }
+]

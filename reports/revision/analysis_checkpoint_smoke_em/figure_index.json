@@ -1,0 +1,26 @@
+[
+  {
+    "stem": "r2_degree_fd2771a6a4cb_2b5ce0fd",
+    "alt_text": "R2 parameter-estimation graph means and 95% graph-bootstrap intervals for the displayed uniform/heterogeneous scenarios; infinite LogMAE is marked inf rather than silently removed. PE00/PE10 do not estimate kappa3, so their missing points are not zeros. Oracle-D/known-pi and public-fixed-prior information conditions are retained separately in CSV. This is the declared smoke/development split, not independent confirmation. No structure reconstruction or Gate C claim is made.",
+    "files": {
+      "png": "reports/revision/analysis_checkpoint_smoke_em/figures/r2_degree_fd2771a6a4cb_2b5ce0fd.png",
+      "pdf": "reports/revision/analysis_checkpoint_smoke_em/figures/r2_degree_fd2771a6a4cb_2b5ce0fd.pdf",
+      "csv": "reports/revision/analysis_checkpoint_smoke_em/figures/r2_degree_fd2771a6a4cb_2b5ce0fd.csv",
+      "manifest.json": "reports/revision/analysis_checkpoint_smoke_em/figures/r2_degree_fd2771a6a4cb_2b5ce0fd.manifest.json",
+      "caption.txt": "reports/revision/analysis_checkpoint_smoke_em/figures/r2_degree_fd2771a6a4cb_2b5ce0fd.caption.txt"
+    },
+    "matplotlib": "3.8.0"
+  },
+  {
+    "stem": "r0_em_matched_objective",
+    "alt_text": "Each point averages paired exact/MCEM fits on the same graphs (five planned per n); two fits are not two independent networks. The profile is a budgeted best-found value, not a global optimum certificate. CSV intervals are exploratory graph-bootstrap intervals. Failed/skipped fits remain in coverage denominators. Saved comparisons do not contain final structural probabilities/AP/F1; no inference was launched to invent those metrics.",
+    "files": {
+      "png": "reports/revision/analysis_checkpoint_smoke_em/figures/r0_em_matched_objective.png",
+      "pdf": "reports/revision/analysis_checkpoint_smoke_em/figures/r0_em_matched_objective.pdf",
+      "csv": "reports/revision/analysis_checkpoint_smoke_em/figures/r0_em_matched_objective.csv",
+      "manifest.json": "reports/revision/analysis_checkpoint_smoke_em/figures/r0_em_matched_objective.manifest.json",
+      "caption.txt": "reports/revision/analysis_checkpoint_smoke_em/figures/r0_em_matched_objective.caption.txt"
+    },
+    "matplotlib": "3.8.0"
+  }
+]

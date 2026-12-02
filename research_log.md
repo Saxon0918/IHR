@@ -83,3 +83,30 @@ Efficiency estimated-model runs reached n=1000; n=3000 exceeded the predeclared
 were actually run at n=3000. This is not an OOM observation or full protocol-grid
 completion. Reports/continuation_report.md provides actual coverage and links
 to raw data, descriptive real-data audits, paired analysis and figures.
+
+## Revision development and experiments — 2026-12-02
+
+Implemented revision Phase A/B and core R2 at frozen commit 97ad2ad / source
+2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1.
+All 284 tests passed, including the 153 historical tests. Seven runs completed:
+R0, 60 matched EM comparisons, 220 R2 smoke records, 520 paired R1 records,
+960 uniform and 480 degree R2 records, and an 80-combination same-graph MCEM
+overlay. There are 2320 record units (2300 returned, 20 illegal-perturbation NA),
+1955 with no quality warning; this is not 2320 independent graphs. The studies
+generated 305 H; the overlay reuses R1's 40 H and runs a fresh matched posterior.
+
+Uniform MOM-triangle recovered shared strength well at n300/1000; its interior
+optimum equals uniform triad CL. Degree triad CL selected zero strength in all
+40 positive graphs and had worse paired background and strength errors than
+historical unknown-degree MCEM. This does not support proceeding to R3.
+R1 distinguishes ranking from a fixed decision threshold; actual MCEM overlay
+is a post-inspection development diagnostic with prior-matched public strength,
+not causal attribution or independent confirmation. Sparse joint diagnostics
+and many fits retain warnings. Infinite log errors are preserved.
+
+See reports/revision/stage_report.md and analysis/REPORT.md for counts, CIs,
+quality subsets, the partial R0 scope and bounded resource design. Seven
+lossless archives preserve 8201 files with per-file hashes. Original E-series
+results, indexes and inconclusive_or_no_go remain unchanged. R3--R7 were not
+run. A separately versioned post-study public-prior dispatch fix must retain
+the original study source and tests rather than relabeling old data.
