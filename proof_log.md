@@ -84,3 +84,9 @@ warnings in sparse auxiliary joint samples remain distinct limitations. Exact
 Expected-F1 implementation has small-set exhaustive checks; R4 experiments and
 count-information R7 experiments have not been performed. Study source 2b5ce0fd
 and later release source must be kept distinct in verification artifacts.
+
+Release verification adds 10 prior-dispatch regression cases, for 294 passing
+tests. Nondefault expected degrees now reach native initialization and Beta
+shapes; explicitly conflicting public/native declarations are rejected.
+Default-one frozen/release function fits agree on all four PE01/PE03 U/D
+combinations. This is technical compatibility, not another research sample.

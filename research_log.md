@@ -110,3 +110,13 @@ lossless archives preserve 8201 files with per-file hashes. Original E-series
 results, indexes and inconclusive_or_no_go remain unchanged. R3--R7 were not
 run. A separately versioned post-study public-prior dispatch fix must retain
 the original study source and tests rather than relabeling old data.
+
+Post-study API correction committed as 17381db. Released source
+457ddcf143f611c0e5136c9a8478b96ac7b95941bf7c8b44939ae9ca8efe2586
+passes 294 tests (10 additional regression cases). Eight actual technical fits
+compare the frozen and release PE01/PE03 U/D dispatcher functions at public
+kappa3=1 on an identical small graph and seed: rho, pi, parameters and initial
+prior/shapes agree exactly. Timing fields are excluded. Original research
+validation/gate/source bundle hashes remained unchanged. No performance
+matrix was rerun or relabeled. See release_source_tests.json and
+release_compatibility_manifest.json for the separate release evidence.

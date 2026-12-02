@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "study_commit": "97ad2ad5e16256049821db1ac096683b4d1baf25",
+  "study_source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+  "release_code_commit": "17381db6d952774f2101c2998458cebb2b874005",
+  "release_source_sha256": "457ddcf143f611c0e5136c9a8478b96ac7b95941bf7c8b44939ae9ca8efe2586",
+  "frozen_dispatch_file_sha256": "4350c665c38b679d58be09cd4648a12a0810af8f887a42c10b4b367c08e6371d",
+  "default_public_kappa3": 1.0,
+  "comparisons": [
+    {
+      "method": "PE01-U",
+      "seed": 2026120209,
+      "actual_fits": 2,
+      "rho_exact_equal": true,
+      "pi_exact_equal": true,
+      "parameters_exact_equal": true,
+      "prior_initial_and_shapes_equal": true,
+      "max_abs_rho_difference": 0.0,
+      "pi": 0.047619047619047616,
+      "scope": "technical_default_one_compatibility_not_research"
+    },
+    {
+      "method": "PE01-D",
+      "seed": 2026120209,
+      "actual_fits": 2,
+      "rho_exact_equal": true,
+      "pi_exact_equal": true,
+      "parameters_exact_equal": true,
+      "prior_initial_and_shapes_equal": true,
+      "max_abs_rho_difference": 0.0,
+      "pi": 0.047619047619047616,
+      "scope": "technical_default_one_compatibility_not_research"
+    },
+    {
+      "method": "PE03-U",
+      "seed": 2026120209,
+      "actual_fits": 2,
+      "rho_exact_equal": true,
+      "pi_exact_equal": true,
+      "parameters_exact_equal": true,
+      "prior_initial_and_shapes_equal": true,
+      "max_abs_rho_difference": 0.0,
+      "pi": 0.02657402014915516,
+      "scope": "technical_default_one_compatibility_not_research"
+    },
+    {
+      "method": "PE03-D",
+      "seed": 2026120209,
+      "actual_fits": 2,
+      "rho_exact_equal": true,
+      "pi_exact_equal": true,
+      "parameters_exact_equal": true,
+      "prior_initial_and_shapes_equal": true,
+      "max_abs_rho_difference": 0.0,
+      "pi": 0.026544889081735343,
+      "scope": "technical_default_one_compatibility_not_research"
+    }
+  ],
+  "excluded_from_comparison": "wall-clock and timing diagnostics",
+  "studies_rerun": false,
+  "original_study_artifact_hashes": {
+    "current_source_tests.json": "5b135e179634e3f9a477a67f1fd0f4376fdd530e5e30dcfb3bbcc5e0c3f26a6f",
+    "revision_pytest.log": "635d4e525294ee73bbf8e7de25b964138e2a7648bb0c03d97c16687dd35e691b",
+    "revision_tests.xml": "142c22f0e6a265f2c95c9ae50e9103fdf048fdb85788c16986525adab7b7088e",
+    "r0_report.json": "27f4c242b7582bd58b8ad351ebfcaf4999fed53a6f73306968defd5f493b26d5",
+    "r0_report.md": "bb1c581c63abab16c6957ddf14c81a6703fbfb78d21ddd8c4cea4ab22df12ea9",
+    "r0_gate.json": "4146a6c19c199a0f421f6e1116dfdc2bf9ce3300a149c937b2ba61c9ab8c52f8",
+    "results_manifest.json": "65e1ec0d4d4ec74739e290768bc59e6a0d222c318283a0391c7cba0d2845f0f8",
+    "source_increment.bundle": "53267e8a9fe08fe17edcd963b277c1f3294f0b6dab604fba976fdc037ded7a87"
+  }
+}
