@@ -1,0 +1,13 @@
+experiment: s1c_holdout
+scope: S1-only
+seed: 20261203051
+bootstrap_draws: 2000
+primary_covariance: RAW
+primary_R: 500
+primary_set: EXT5-C10
+primary_ratio_max: 0.8
+primary_confidence: 0.975
+descriptive_confidence: 0.95
+alarm_ratio: 1.2
+native_threads: 1
+wall_budget_seconds: 7200

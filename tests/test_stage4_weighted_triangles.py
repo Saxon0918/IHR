@@ -201,3 +201,27 @@ def test_weighted_underflow_does_not_mislabel_ratio_as_zero_support():
     assert integral["numerical_diagnostics"][0]["ratio_undefined_reason"]=="numerical_underflow"
     assert exact["status"]=="ok" and exact["zero_support_ms"]==[1]
     assert exact["numerical_diagnostics"][0]["ratio_undefined_reason"]=="zero_support_event"
+
+
+@pytest.mark.parametrize("b",[0.,1e-25,1e-15])
+def test_sparse_background_keeps_unrounded_logmissing_and_old_c0_identity(b):
+    n=7;alpha=-40.;K=math.comb(n-1,2);N=n-3;pi=b/K
+    result=population_weighted_triangle_moments(n,alpha,0.,b,[0,1,N],return_jacobian=True)
+    old,jac=population_moments_jacobian(n,alpha,0.,b)
+    assert result["total"][0]>0
+    assert result["total"][0]==pytest.approx(old[2],rel=2e-14,abs=0.)
+    assert result["jacobian"]["total"][0,[0,2]]==pytest.approx(jac[2,[0,2]],rel=2e-14,abs=0.)
+    assert result["jacobian"]["total"][0,1]==0.
+    # Independent uniform-effect finite formula, with stable elementary probabilities.
+    logmissing=-np.logaddexp(0.,alpha);rho=expit(alpha)
+    for j,m in enumerate([0,1,N]):
+        F=3*m*N-3*math.comb(m,2);d=N-m
+        R=-math.expm1(logmissing+d*math.log1p(-pi))
+        retention=math.exp(F*math.log1p(-pi)+3*m*logmissing)
+        true=b*retention;false=K*math.exp((F+1)*math.log1p(-pi)+3*m*logmissing)*R**3
+        assert result["false"][j]>0
+        assert result["true"][j]==pytest.approx(true,rel=2e-14,abs=0.)
+        assert result["false"][j]==pytest.approx(false,rel=2e-14,abs=0.)
+        dfalse=K*math.exp((F+1)*math.log1p(-pi)+3*m*logmissing)*(3*R**2*rho*math.exp(logmissing+d*math.log1p(-pi))-3*m*rho*R**3)
+        dtrue=-3*m*rho*true
+        assert result["jacobian"]["total"][j,0]==pytest.approx(dtrue+dfalse,rel=3e-14,abs=0.)

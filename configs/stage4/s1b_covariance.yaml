@@ -1,0 +1,20 @@
+experiment: s1b_covariance
+scope: S1-only
+seed: 20261203051
+n: [100, 300]
+tau: [0, 0.5, 1.5]
+b: [0, 1]
+a_n: 5
+calibration_R: 500
+prefixes: [20, 50, 100, 200, 500]
+evaluation_R: 200
+extra_calibration_batches: 3
+extra_calibration_R: 200
+extra_conditions: [[300, 1.5, 1], [300, 1.5, 0], [300, 0, 1]]
+shrinkages: [0.2, 0.05, 0.5]
+epsilon_relative: 1.0e-10
+calibration_bootstrap_draws: 200
+insertion_R: 200
+insertion_candidates: 8
+native_threads: 1
+wall_budget_seconds: 7200

@@ -1,0 +1,9 @@
+experiment: s1e_error_sources
+scope: S1-only
+seed: 20261203051
+first_evaluation_graphs: 30
+methods: [O0, O1, O2, O3]
+fit_seconds: 30
+O4: not_scheduled
+native_threads: 1
+wall_budget_seconds: 7200

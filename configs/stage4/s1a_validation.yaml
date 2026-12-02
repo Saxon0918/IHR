@@ -1,0 +1,10 @@
+experiment: s1a_validation
+scope: S1-only
+seed: 20261203051
+exact_max_n: 4
+array_budget_bytes: 268435456
+formula_absolute_tolerance: 1.0e-10
+gradient_tolerance: 1.0e-6
+psd_relative_tolerance: 1.0e-10
+native_threads: 1
+wall_budget_seconds: 7200

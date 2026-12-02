@@ -60,7 +60,7 @@ def observed_weighted_triangles(graph,m,return_candidate_weights=False):
 
 def _weighted_kernel(n,alpha,effects,weights,b,ms,effect_derivative=None):
     K=math.comb(n-1,2);N=n-3;pi=b/K
-    D,_,dD=_pair_background(alpha,effects,effect_derivative)
+    D,logmissing,dD=_pair_background(alpha,effects,effect_derivative)
     unique=tuple(dict.fromkeys(ms));positions={m:j for j,m in enumerate(unique)}
     size=len(unique);S0=np.zeros(size);S1=np.zeros(size)
     dS0=np.zeros((size,2));dS1=np.zeros((size,3))
@@ -71,7 +71,7 @@ def _weighted_kernel(n,alpha,effects,weights,b,ms,effect_derivative=None):
         d=N-m
         # Missing probability is formed directly from its stable background D.
         survival=_q_power(pi,d)
-        R=-np.expm1(np.log(D,where=D>0,out=np.full_like(D,-math.inf))+
+        R=-np.expm1(logmissing+
                     (0. if d==0 else -math.inf if pi==1 else d*math.log1p(-pi)))
         dR=None
         if effect_derivative is not None:

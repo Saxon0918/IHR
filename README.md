@@ -1,6 +1,10 @@
 # IHR — 可辨识性感知的混合阶数超图重建
 
-当前软件版本：0.5.0。第四阶段按协议第32节仅执行 S0 数学、数值与历史诊断。
+当前软件版本：0.6.0。新增独立 S1 信息验证、事件数量协方差分解、分层边界研究与冻结对比评价。
+本轮范围见[补充契约](STAGE4_S1_CONTRACT.md)、[S1预注册](reports/stage4/s1/preregistration.md)和
+[S1阶段报告](reports/stage4/s1/development_report.md)。S1的局部对比与Oracle机制研究不是新的可部署GMM或结构重建算法。
+
+0.5.0按协议第32节仅执行 S0 数学、数值与历史诊断。
 新增有界缺边矩、外部邻域加权三角形、局部信息和可逆 parallel 条件检验基础模块；
 不包含已获验证的新 GMM 估计器、结构恢复或 S1–S6 实验。
 范围见[Stage4契约](STAGE4_CONTRACT.md)、[理论审计](reports/stage4/theory_audit.md)与
@@ -81,6 +85,19 @@ python results/restore_results.py --manifest results/stage4/archive_manifest.jso
 
 原始结果按源码/配置 hash 独立保存；历史20图协方差为描述性开发诊断。
 通过 S0 不自动启动后续研究。普通图统计API不接收潜在真值，标签只在单独评价入口使用。
+
+S1使用新的源码冻结和独立样本命名空间；原S0归档不改写：
+
+```bash
+python scripts/verify_stage4_s1_source.py
+PYTHONPATH=src python -m ihr stage4-s1 configs/stage4/s1a_validation.yaml
+PYTHONPATH=src python -m ihr stage4-s1 configs/stage4/s1b_covariance.yaml
+PYTHONPATH=src python -m ihr stage4-s1 configs/stage4/s1c_holdout.yaml
+PYTHONPATH=src python -m ihr stage4-s1 configs/stage4/s1d_boundary.yaml
+PYTHONPATH=src python -m ihr stage4-s1 configs/stage4/s1e_error_sources.yaml
+```
+
+S1e由保存的独立证据门槛控制；S2–S6不会自动运行。首次克隆需先按对应archive_manifest恢复已注册原始结果，再使用缓存续读命令。
 
 `python scripts/run_initial.py` 按 E0 → E1 smoke → E3 Oracle 顺序运行，仅在预注册式
 Oracle smoke 条件得到支持后继续估计背景实验。修改源码、配置或测试后需重新通过 E0；

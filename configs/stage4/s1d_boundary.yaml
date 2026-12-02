@@ -1,0 +1,23 @@
+experiment: s1d_boundary
+scope: S1-only
+seed: 20261203051
+n: [100, 300]
+tau: 1.5
+a_n: 5
+lambda3: [0, 0.1, 0.25, 0.5, 1, 2, 5]
+fixed_b: [0.1, 0.25, 0.5, 1]
+direct_R: 100
+critical_lambda_R: 300
+critical_lambda: [0, 1, 5]
+stratum_R: 100
+smoke_prefix_R: 30
+tail_R: 100
+tail_tolerance: 1.0e-6
+bootstrap_draws: 2000
+stratum_bootstrap_draws: 200
+anchors: [0, 1]
+anchor_covariance: RAW
+anchor_R: 500
+anchor_sets: [RE3, EXT3-C10, EXT5-C10, EXT5-C20]
+native_threads: 1
+wall_budget_seconds: 7200
