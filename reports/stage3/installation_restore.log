@@ -1,0 +1,8 @@
+Verified stage3_runs__d0_historical__6279dccb7aac__081d63499bde.tar.gz: 1207 files
+Verified stage3_runs__d0_validation__4496556aa3bc__081d63499bde.tar.gz: 5009 files
+Verified stage3_runs__d1_core__6b72d7a31a50__081d63499bde.tar.gz: 2407 files
+Verified stage3_runs__d1_core__9715709766b5__081d63499bde.tar.gz: 4007 files
+Verified stage3_runs__d1_core__d2a8d98e06e0__081d63499bde.tar.gz: 3607 files
+Verified stage3_runs__d1_odds__32a22db63902__081d63499bde.tar.gz: 907 files
+Verified stage3_runs__d1_smoke__6e007b6e9fa0__081d63499bde.tar.gz: 1867 files
+{"status": "passed", "verified_files": 19011, "restored_files": 19011, "verify_only": false}

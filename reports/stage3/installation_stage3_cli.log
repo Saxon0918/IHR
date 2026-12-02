@@ -1,0 +1,8 @@
+usage: ihr stage3 [-h] [--no-resume] config
+
+positional arguments:
+  config
+
+options:
+  -h, --help   show this help message and exit
+  --no-resume

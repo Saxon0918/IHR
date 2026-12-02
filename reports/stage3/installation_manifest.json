@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "source": "/private/tmp/ihr-stage3-work",
+  "target": "/Users/saxon.zhu/PycharmProjects/IHR",
+  "source_commit": "c06322a6f0c44aa23ec522d57ca6cc4d335bbd88",
+  "target_base": "e02107ed9d5af8f72d40303b4b6388143abb66fe",
+  "study_source_sha256": "081d63499bde0f951482325ef85315f8bde9172394eca719133a2fb67b5cdd6c",
+  "baseline_files_verified": 943,
+  "baseline_sha256": "7c05ac2b5bde738f19a6e2d6ea2a58fcdfa7c40f3ba4f142599342a1ea52e0c8",
+  "raw_files_preflight_verified": 19011,
+  "source_tests": {
+    "tests": 377,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "complete_runs": 7,
+  "record_units": 4445,
+  "apply": true,
+  "target_tests": {
+    "tests": 377,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "raw_files_verified": 19011,
+  "old_evidence_files_unchanged": 934,
+  "installed_git_head": "c06322a6f0c44aa23ec522d57ca6cc4d335bbd88",
+  "installed_package_version": "0.4.0",
+  "wall_seconds": 103.13914835799369,
+  "logs": {
+    "installation_restore.log": "27b8c81c5540cc3d2c1f46fd2cbbd5051bb6a576305d1fc6ec14642f6c4f6d98",
+    "installation_pytest.log": "3bd202692a033827d4a42b88d6057496d5f3de16583e6be3c2c40c581d8787c6",
+    "installation_tests.xml": "e8c08f8a05d1d35e3597905321b42c0b0110ae7064c07d87799e2e7549762959",
+    "installation_stage3_cli.log": "b3d4f05257eaa13e5286544b8adce5439380d8953f4797d195c7fd439faaa161",
+    "installation_reconstruction_cli.log": "46544f0ac741dcf42cd6e6bcf5b0621f4605baa0a63f22f610789ba3da9be41c"
+  }
+}

@@ -1,0 +1,6 @@
+{"default_score": 0.0, "schema_version": 1, "universe": "full"}
+{"edge": [0, 1], "probability": 0.047501339548873034}
+{"edge": [0, 1, 2], "probability": 0.9990881989727906}
+{"edge": [0, 2], "probability": 0.047501339548873034}
+{"edge": [1, 2], "probability": 0.047501339548873034}
+{"edge": [3, 4], "probability": 1.0}
