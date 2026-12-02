@@ -27,5 +27,6 @@ def test_holdout_never_refits_and_marks_primary_interval(tmp_path,monkeypatch):
     result=module.run_holdout(tmp_path,tmp_path/"out",config,{"source_sha256":"technical"})
     assert result["status"]=="completed" and not result["calibration_weights_retrained_on_evaluation"]
     assert len(result["primary_comparisons"])==1 and result["primary_comparisons"][0]["confidence"]==.975
+    assert result["primary_comparisons"][0]["primary"] is True
     assert not result["gate_B_eligible_for_S1e"]  # incomplete technical fixture, not 12 study scenes
     assert (tmp_path/"out/primary_comparisons.csv").exists()

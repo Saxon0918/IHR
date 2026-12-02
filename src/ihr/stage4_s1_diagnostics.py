@@ -350,7 +350,8 @@ def run_error_sources(root,directory,config,version):
             selected=[r for r in scene_rows if r["mode"]==mode]
             b_errors=_metric([r["b_error"] for r in selected])
             terms=_term_summary(selected,("linear_squared","curvature_squared","fit_squared","linear_curvature_cross","linear_fit_cross","curvature_fit_cross"))
-            summary={**s,"mode":mode,"planned_graphs":first,"fitted_graphs":len(selected),"b":b_errors,
+            summary={**s,"scenario":s,"true_b":s["b"],"true_tau":s["tau"],"true_alpha":s["alpha"],
+                "mode":mode,"planned_graphs":first,"fitted_graphs":len(selected),"b":b_errors,
                 "alpha":_metric([r["alpha_error"] for r in selected]),"tau":_metric([r["tau_error"] for r in selected]),
                 "a_n":_metric([r["a_n_error"] for r in selected]),
                 "b_zero":sum(bool(r["b_zero"]) for r in selected),"zero_background":sum(bool(r["zero_background"]) for r in selected),

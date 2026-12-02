@@ -52,7 +52,7 @@ def run_holdout(root,directory,config,version):
         if s["tau"]==1.5 and s["b"]==1:
             chosen={label:fit for label,fit in frozen.items() if fit.get("covariance_method")=="RAW" and fit.get("calibration_R")==500 and fit.get("batch",0)==0 and fit.get("moment_set") in ("RE3","EXT5-C10")}
             left=next(k for k,f in chosen.items() if f["moment_set"]=="EXT5-C10");right=next(k for k,f in chosen.items() if f["moment_set"]=="RE3")
-            main=evaluate_frozen_contrasts(chosen,ev["X"],np.array(refs[sid]["values"]),1.,n=s["n"],N3=ev["N3"],comparisons=[(left,right)],
+            main=evaluate_frozen_contrasts(chosen,ev["X"],np.array(refs[sid]["values"]),1.,n=s["n"],N3=ev["N3"],comparisons=[{"left":left,"right":right,"primary":True}],
                 bootstrap_draws=config["bootstrap_draws"],rng=np.random.default_rng(seed_for(config["seed"],s,"BOOT",0)),confidence=config["primary_confidence"],evaluation_hash=ev["evaluation_hash"])
             save_gzip(directory/"primary"/f"{sid}.json.gz",main)
             primary.extend([{**s,**r} for r in main["comparisons"]])
