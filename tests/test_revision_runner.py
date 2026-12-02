@@ -1,4 +1,5 @@
 """Revision integration contracts: permissions, reproducibility, artifacts and metrics."""
+from copy import deepcopy
 import json
 import math
 from pathlib import Path
@@ -6,6 +7,7 @@ from pathlib import Path
 import numpy as np
 import pytest
 import yaml
+from threadpoolctl import threadpool_limits
 
 from ihr.data import Graph, Hypergraph, all_pairs
 from ihr.inference import PosteriorResult
@@ -43,6 +45,81 @@ def test_truth_only_information_cannot_enter_normal_dispatch():
         re.estimate_parameters(graph, "PE05", {}, np.random.default_rng(0), oracle_dyads=graph)
     result = re.estimate_parameters(graph, "PE05", {"moments": {"kappa3_max": .01}}, np.random.default_rng(0))
     assert result.kappa3 <= .01 + 1e-12
+
+
+def _small_legacy_dispatch_config():
+    return {"legacy_fit": {"outer_iterations": 1, "initializations": ["no_high"],
+                           "time_limit": 10, "inference": {"exact_limit": 16}}}
+
+
+@pytest.mark.parametrize("method_id", ["PE01-U", "PE01-D", "PE03-U", "PE03-D"])
+def test_legacy_dispatch_nondefault_public_prior_reaches_actual_fit(method_id):
+    graph = Graph(6, ((0, 1), (0, 2), (1, 2), (4, 5)))
+    config = {**_small_legacy_dispatch_config(), "public_kappa3": 2.5}
+    original = deepcopy(config)
+    with threadpool_limits(limits=1):
+        result = re.estimate_parameters(graph, method_id, config, np.random.default_rng(105))
+        consistent = deepcopy(config)
+        consistent["legacy_fit"]["prior_expected_degree"] = {3: 2.5}
+        explicit = re.estimate_parameters(graph, method_id, consistent, np.random.default_rng(105))
+    assert config == original
+    for fitted in (result, explicit):
+        assert fitted.diagnostics["pi_initial"][3] == pytest.approx(.25)
+        assert fitted.diagnostics["pi_prior_shapes"][3] == pytest.approx((2.5, 7.5))
+        assert fitted.diagnostics["model"] == ("degree" if method_id.endswith("-D") else "uniform")
+        assert fitted.diagnostics["learn_pi"] == method_id.startswith("PE03")
+        assert fitted.diagnostics["runs"][0]["trace"][0]["pi"][3] == pytest.approx(.25)
+        if method_id.startswith("PE01"):
+            assert fitted.pi == pytest.approx(.25)
+            assert fitted.information_regime == "graph_and_public_prior"
+        else:
+            assert fitted.pi != pytest.approx(.25)
+            assert fitted.information_regime == "graph_only"
+    assert explicit.pi == pytest.approx(result.pi)
+    assert explicit.rho == pytest.approx(result.rho)
+
+
+@pytest.mark.parametrize("method_id,native_degree", [
+    ("PE01-U", 3.5), ("PE01-D", {3: 3.5}),
+    ("PE03-U", {"3": 3.5}), ("PE03-D", {}),
+])
+def test_legacy_dispatch_rejects_conflicting_explicit_prior_before_fit(monkeypatch, method_id, native_degree):
+    import ihr.background as background
+    def must_not_fit(*args, **kwargs):
+        pytest.fail("Conflicting prior declarations reached the historical fitter")
+    monkeypatch.setattr(background, "fit_background", must_not_fit)
+    config = {"public_kappa3": 2.5, "legacy_fit": {"prior_expected_degree": native_degree}}
+    original = deepcopy(config)
+    with pytest.raises(ValueError, match="Conflicting public_kappa3.*prior_expected_degree"):
+        re.estimate_parameters(Graph(6, ((0, 1),)), method_id, config, np.random.default_rng(105))
+    assert config == original
+
+
+def test_legacy_dispatch_native_only_and_default_prior_remain_effective():
+    graph = Graph(6, ((0, 1), (0, 2), (1, 2), (4, 5)))
+    native = _small_legacy_dispatch_config()
+    native["legacy_fit"]["prior_expected_degree"] = {"3": 3.5}
+    original = deepcopy(native)
+    with threadpool_limits(limits=1):
+        explicit = re.estimate_parameters(graph, "PE01-U", native, np.random.default_rng(105))
+        default = re.estimate_parameters(graph, "PE01-U", _small_legacy_dispatch_config(), np.random.default_rng(105))
+    assert native == original
+    assert explicit.pi == pytest.approx(.35)
+    assert explicit.diagnostics["pi_prior_shapes"][3] == pytest.approx((3.5, 6.5))
+    assert default.pi == pytest.approx(.1)
+    assert default.diagnostics["pi_initial"][3] == pytest.approx(.1)
+
+
+def test_legacy_dispatch_known_pi_remains_separate_from_public_prior():
+    graph = Graph(6, ((0, 1), (0, 2), (1, 2), (4, 5)))
+    config = {**_small_legacy_dispatch_config(), "public_kappa3": 2.5}
+    with threadpool_limits(limits=1):
+        result = re.estimate_parameters(graph, "PE02-U", config, np.random.default_rng(105), known_pi=.07)
+    assert result.pi == pytest.approx(.07)
+    assert result.diagnostics["pi_initial"][3] == pytest.approx(.07)
+    assert result.diagnostics["pi_prior_shapes"][3] == pytest.approx((2.5, 7.5))
+    assert result.information_regime == "oracle_pi"
+    assert result.diagnostics["learn_pi"] is False
 
 
 def test_null_branch_is_exact_and_does_not_hide_candidate_truncation():

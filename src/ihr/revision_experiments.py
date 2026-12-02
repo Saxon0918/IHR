@@ -162,7 +162,14 @@ def estimate_parameters(graph, method_id, public_config, rng, *, known_pi=None, 
         fit = dict(config.get("legacy_fit", {}))
         fit["lambda_u"] = float(config.get("lambda_u", 1))
         fit["learn_pi"] = method_id.startswith("PE03")
-        fit.setdefault("prior_degree", float(config.get("public_kappa3", 1)))
+        # Native historical fitting reads prior_expected_degree. Both public
+        # declarations may be supplied, but must describe the same triple prior.
+        if "public_kappa3" in config and "prior_expected_degree" in fit:
+            degrees = fit["prior_expected_degree"]
+            native_degree = degrees.get(3, degrees.get("3", 1.0)) if isinstance(degrees, dict) else degrees
+            if float(config["public_kappa3"]) != float(native_degree):
+                raise ValueError("Conflicting public_kappa3 and legacy_fit.prior_expected_degree")
+        fit.setdefault("prior_expected_degree", float(config.get("public_kappa3", 1)))
         if method_id.startswith("PE02"):
             if known_pi is None: raise ValueError("PE02 requires known pi")
             fit["pi"] = {3: known_pi}
