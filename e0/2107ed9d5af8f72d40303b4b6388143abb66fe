@@ -1,0 +1,41 @@
+reports/revision/installation_cli_smoke.log
+  s_34867bc35343ef::t_d1a564d5767eae 1
+reports/revision/installation_cli_smoke/diagnostics.json
+  s_34867bc35343ef::t_d1a564d5767eae 1-1245
+reports/revision/installation_cli_smoke/predicted_joint_map.json
+  s_34867bc35343ef::t_d1a564d5767eae 1-13
+reports/revision/installation_cli_smoke/predicted_marginal_0.5.json
+  s_34867bc35343ef::t_d1a564d5767eae 1-13
+reports/revision/installation_cli_smoke/predicted_feasible_map.json
+  s_34867bc35343ef::t_d1a564d5767eae 1-13
+reports/revision/installation_cli_smoke/posterior_scores.jsonl
+  s_34867bc35343ef::t_d1a564d5767eae 1-6
+reports/revision/installation_cli_smoke/predicted_hyperedges.json
+  s_34867bc35343ef::t_d1a564d5767eae 1-13
+reports/revision/installation_cli_help.log
+  s_34867bc35343ef::t_b4ee31bea7b761 1-23
+reports/revision/installation_manifest.json
+  s_34867bc35343ef::t_6a5fda4154b313 1-255
+reports/revision/installation_pytest.log
+  s_34867bc35343ef::t_8cad52e22e058a 1-13
+reports/revision/installation_restore.log
+  s_34867bc35343ef::t_78ea56d6c1e047 1-8
+reports/revision/installation_tests.xml
+  s_34867bc35343ef::t_0aaf77d60c31ef 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "e02107ed9d5af8f72d40303b4b6388143abb66fe",
+  "prompts": {},
+  "sessions": {
+    "s_34867bc35343ef": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a232e4-eb58-7793-a848-4b2f15df63ef",
+        "model": "unknown"
+      },
+      "human_author": "saxon.zhu <saxon.zhu@htx-inc.com>"
+    }
+  }
+}
