@@ -1,0 +1,7 @@
+usage: ihr stage4 [-h] config
+
+positional arguments:
+  config
+
+options:
+  -h, --help  show this help message and exit

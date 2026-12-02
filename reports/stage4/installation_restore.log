@@ -1,0 +1,3 @@
+Verified stage4_runs__s0_validation__01d1080c944f__9d0b06e1688d.tar.gz: 11 files
+Verified stage4_runs__s0_history__1b3cd424bfb9__9d0b06e1688d.tar.gz: 1336 files
+{"status": "passed", "verified_files": 1347, "restored_files": 1347, "verify_only": false}

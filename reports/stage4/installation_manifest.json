@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "source_commit": "77536024dcd87e03df2a8be283c7bc3377b5bd37",
+  "target_base": "b660f8b49f977c41803c9dbd652ab5fda9b0b490",
+  "source_sha256": "9d0b06e1688d5ecedd82658e209693c6e81194aa4258d8d549033d64e669187c",
+  "preserved_files": 1539,
+  "apply": true,
+  "target_tests": {
+    "tests": 484,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "old_tracked_files_unchanged": 1539,
+  "target_head": "77536024dcd87e03df2a8be283c7bc3377b5bd37",
+  "logs": {
+    "installation_raw_verify.log": "d977bccbe70566aa107f872da978fec6872f8b750810c722997346b3c32097aa",
+    "installation_cli.log": "4412b096205c289e3c9b30cf1af0c49352a9c4ce5c0805bcbf303c167fd60162",
+    "installation_tests.xml": "434c655989c9b547e4c8b37fe1ce5773871c8afdbc03365df9b185e3712ea25d",
+    "installation_pytest.log": "ac0d9e88a06601a2a6f6b81b332e56f8ae14dc6486abf855dcce78317d5ea3ab",
+    "installation_restore.log": "546410a3b064a1d0681e6fcc3d257df535cdaee2a3dac3b26fc8ae96a11fcd20"
+  }
+}
