@@ -1,0 +1,1245 @@
+{
+  "status": "complete",
+  "inference_kind": "exact",
+  "candidate_count": 1,
+  "candidate_truncated": false,
+  "candidate_universe": "all_observed_cliques",
+  "components": [
+    {
+      "kind": "exact",
+      "candidates": 1,
+      "states": 2,
+      "status": "complete"
+    }
+  ],
+  "max_component": 1,
+  "exact_candidate_fraction": 1.0,
+  "wall_seconds": 0.0007731340010650456,
+  "fixed_parameters": true,
+  "noise": {
+    "sensitivity": 1.0,
+    "false_positive": 0.0
+  },
+  "noise_support": "hard_noiseless_projection",
+  "evidence_scope": "complete_model",
+  "decision_objectives": {
+    "marginal_edges": "unconstrained_Hamming_Bayes_at_0.5",
+    "feasible_edges": "marginalized_higher_MAP_then_conditional_dyad_modes",
+    "joint_map_edges": "joint_D_Z_MAP"
+  },
+  "map_status": "exact",
+  "mixing_guaranteed": false,
+  "posterior_exact_for_complete_model": true,
+  "posterior_condition": "complete candidate support",
+  "restricted_log_joint_mass_G_and_omitted_zero": null,
+  "sampling_quality": "not_applicable_exact",
+  "quality_warnings": [],
+  "finite_time_mixing_guaranteed": false,
+  "candidate_space_restricted": false,
+  "candidate_recall": null,
+  "candidate_recall_status": "requires_truth_in_evaluation_only",
+  "candidate_count_by_size": {
+    "3": 1
+  },
+  "candidate_cache_hit": true,
+  "coverage_objective_submodularity_claimed": true,
+  "validation_seconds": 7.352299871854484e-05,
+  "candidate_enumeration_seconds": 1.6409001545980573e-05,
+  "terms_setup_seconds": 8.32009973237291e-05,
+  "inference_seconds": 0.000477305002277717,
+  "decisions_seconds": 9.782599227037281e-05,
+  "minimum_tracked_ess": null,
+  "ess_per_second": null,
+  "ess_per_second_definition": "minimum defined tracked ESS across Gibbs components divided by total component-inference wall seconds",
+  "declared_draws_completed": true,
+  "gibbs_backends": [],
+  "fit_parameter_digest": "bdc8a46803a61e74d23e59b4a4df709fd350689486cc1b0cfee2cdef28ac4e8a",
+  "final_inference_new_call": true,
+  "background_fit": {
+    "status": "engineering_converged",
+    "converged": true,
+    "model": "degree",
+    "inference": "regularized_empirical_Bayes_exact_EM",
+    "parameter_uncertainty_integrated": false,
+    "learn_pi": false,
+    "pi_initial": {
+      "3": 0.1
+    },
+    "pi_prior_shapes": {
+      "3": [
+        1.0,
+        9.0
+      ]
+    },
+    "pi_denominator": "full binomial(n,k) universe",
+    "initialization_selection": "marginal_log_evidence_plus_parameter_prior",
+    "selected_initialization": "no_high",
+    "initializations_requested": [
+      "no_high",
+      "greedy",
+      "prior"
+    ],
+    "initializations_completed": 3,
+    "runs": [
+      {
+        "initialization": "no_high",
+        "status": "engineering_converged",
+        "iterations": 10,
+        "trace": [
+          {
+            "iteration": 0,
+            "log_evidence_plus_prior": -8.946210483497348,
+            "best_state_joint_proxy": -9.463920721332066,
+            "background_penalty": 0.5622283294183994,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 7,
+              "q": -7.745052044565109,
+              "gradient_norm": 5.304967549278215e-09,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              }
+            }
+          },
+          {
+            "iteration": 1,
+            "log_evidence_plus_prior": -8.261047807053252,
+            "best_state_joint_proxy": -8.410350314130456,
+            "background_penalty": 0.25830763193664924,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 7,
+              "q": -7.057573527344543,
+              "gradient_norm": 2.7934574180558097e-08,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 0.36425785004164624
+            },
+            "exact_evidence_change": 0.6851626764440955,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.3795878377787271
+          },
+          {
+            "iteration": 2,
+            "log_evidence_plus_prior": -7.683003361913056,
+            "best_state_joint_proxy": -7.708241873914027,
+            "background_penalty": 0.16034966880668727,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 8,
+              "q": -5.829447948118652,
+              "gradient_norm": 5.1571818923310436e-08,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 0.3193833683665819
+            },
+            "exact_evidence_change": 0.578044445140196,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.37158403529205625
+          },
+          {
+            "iteration": 3,
+            "log_evidence_plus_prior": -7.384176509626908,
+            "best_state_joint_proxy": -7.388100676220706,
+            "background_penalty": 0.22785840244968003,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 6,
+              "q": -4.542809362157293,
+              "gradient_norm": 5.410260604632347e-08,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 0.20029141184207688
+            },
+            "exact_evidence_change": 0.29882685228614836,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.2804327801224022
+          },
+          {
+            "iteration": 4,
+            "log_evidence_plus_prior": -7.325961882976224,
+            "best_state_joint_proxy": -7.3273813097353635,
+            "background_penalty": 0.3074885061180668,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 6,
+              "q": -3.872291515665737,
+              "gradient_norm": 3.7600933217913025e-09,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 0.04427429822622564
+            },
+            "exact_evidence_change": 0.058214626650683776,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.11982995063617417
+          },
+          {
+            "iteration": 5,
+            "log_evidence_plus_prior": -7.32073187557317,
+            "best_state_joint_proxy": -7.32175214758556,
+            "background_penalty": 0.33799465092025016,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+              "iterations": 5,
+              "q": -3.6610460610610733,
+              "gradient_norm": 3.332384977332111e-07,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 0.0041637822328359775
+            },
+            "exact_evidence_change": 0.005230007403054238,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.03477932725537457
+          },
+          {
+            "iteration": 6,
+            "log_evidence_plus_prior": -7.320399214718329,
+            "best_state_joint_proxy": -7.3213361835373645,
+            "background_penalty": 0.34617996974585047,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+              "iterations": 4,
+              "q": -3.607103541322753,
+              "gradient_norm": 1.4656870877740224e-06,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 0.0002681977981255912
+            },
+            "exact_evidence_change": 0.0003326608548404053,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.008673005446089376
+          },
+          {
+            "iteration": 7,
+            "log_evidence_plus_prior": -7.3203801454113195,
+            "best_state_joint_proxy": -7.321298095227754,
+            "background_penalty": 0.3481698481264859,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+              "iterations": 4,
+              "q": -3.594150116022782,
+              "gradient_norm": 5.038428845685136e-07,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 1.542175737689888e-05
+            },
+            "exact_evidence_change": 1.906930700990017e-05,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.0020704069139004955
+          },
+          {
+            "iteration": 8,
+            "log_evidence_plus_prior": -7.32037908062718,
+            "best_state_joint_proxy": -7.321292587028181,
+            "background_penalty": 0.348641800381654,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 4,
+              "q": -3.5910870937967405,
+              "gradient_norm": 1.2833236798932198e-07,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 8.617487896600551e-07
+            },
+            "exact_evidence_change": 1.064784139970243e-06,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.0004888896962396202
+          },
+          {
+            "iteration": 9,
+            "log_evidence_plus_prior": -7.320379021545069,
+            "best_state_joint_proxy": -7.3212914840714545,
+            "background_penalty": 0.3487531646534568,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 3,
+              "q": -3.590365457160549,
+              "gradient_norm": 1.4803496724866833e-07,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 4.782453943974474e-08
+            },
+            "exact_evidence_change": 5.908211075933423e-08,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.00011514264257180179
+          },
+          {
+            "iteration": 10,
+            "log_evidence_plus_prior": -7.320379018271593,
+            "best_state_joint_proxy": -7.321291235242217,
+            "background_penalty": 0.34877928721237533,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 3,
+              "q": -3.5901955900170464,
+              "gradient_norm": 3.2331762797328245e-08,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 2.6498518934658932e-09
+            },
+            "exact_evidence_change": 3.2734757127172998e-09,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 2.7101306250154742e-05
+          }
+        ],
+        "converged": true
+      },
+      {
+        "initialization": "greedy",
+        "status": "engineering_converged",
+        "iterations": 6,
+        "trace": [
+          {
+            "iteration": 0,
+            "log_evidence_plus_prior": -7.334516889218961,
+            "best_state_joint_proxy": -7.334959670387428,
+            "background_penalty": 0.4231165139880892,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 6,
+              "q": -3.142524544203471,
+              "gradient_norm": 1.3876707524477298e-07,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              }
+            }
+          },
+          {
+            "iteration": 1,
+            "log_evidence_plus_prior": -7.321016394666966,
+            "best_state_joint_proxy": -7.321800319821481,
+            "background_penalty": 0.36371330683340547,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 5,
+              "q": -3.494906498964905,
+              "gradient_norm": 2.495062269780268e-08,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 0.01119372786094619
+            },
+            "exact_evidence_change": 0.013500494551995423,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.053655549516388124
+          },
+          {
+            "iteration": 2,
+            "log_evidence_plus_prior": -7.320412791849274,
+            "best_state_joint_proxy": -7.321293757107812,
+            "background_penalty": 0.35218074566658203,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 5,
+              "q": -3.5682140756030196,
+              "gradient_norm": 1.1133638705147307e-10,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 0.0004912314032905485
+            },
+            "exact_evidence_change": 0.000603602817691673,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.011576151987583381
+          },
+          {
+            "iteration": 3,
+            "log_evidence_plus_prior": -7.320380869518453,
+            "best_state_joint_proxy": -7.321285618523824,
+            "background_penalty": 0.34957998395690026,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+              "iterations": 4,
+              "q": -3.5850086374056165,
+              "gradient_norm": 7.974349654326314e-07,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 2.5873271845000545e-05
+            },
+            "exact_evidence_change": 3.1922330821387845e-05,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.0026730285599948626
+          },
+          {
+            "iteration": 4,
+            "log_evidence_plus_prior": -7.3203791203674875,
+            "best_state_joint_proxy": -7.321289519040318,
+            "background_penalty": 0.3489735071379667,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 4,
+              "q": -3.5889363954511806,
+              "gradient_norm": 1.730074801343398e-07,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 1.4163535198008503e-06
+            },
+            "exact_evidence_change": 1.7491509654021797e-06,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.0006262909386981875
+          },
+          {
+            "iteration": 5,
+            "log_evidence_plus_prior": -7.320379023741214,
+            "best_state_joint_proxy": -7.321290754860477,
+            "background_penalty": 0.3488309996473501,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 3,
+              "q": -3.5898593664585334,
+              "gradient_norm": 1.9189612426180355e-07,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 7.822455616590673e-08
+            },
+            "exact_evidence_change": 9.662627320494721e-08,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.00014723278429710842
+          },
+          {
+            "iteration": 6,
+            "log_evidence_plus_prior": -7.320379018393154,
+            "best_state_joint_proxy": -7.321291063238918,
+            "background_penalty": 0.34879760699096074,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 3,
+              "q": -3.5900764935259892,
+              "gradient_norm": 4.142014515502304e-08,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 4.3293364448970806e-09
+            },
+            "exact_evidence_change": 5.34806066099236e-09,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 3.4639501359981524e-05
+          }
+        ],
+        "converged": true
+      },
+      {
+        "initialization": "prior",
+        "status": "engineering_converged",
+        "iterations": 10,
+        "trace": [
+          {
+            "iteration": 0,
+            "log_evidence_plus_prior": -8.946210483497348,
+            "best_state_joint_proxy": -9.463920721332066,
+            "background_penalty": 0.5622283294183994,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 7,
+              "q": -7.745052044565109,
+              "gradient_norm": 5.304967549278215e-09,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              }
+            }
+          },
+          {
+            "iteration": 1,
+            "log_evidence_plus_prior": -8.261047807053252,
+            "best_state_joint_proxy": -8.410350314130456,
+            "background_penalty": 0.25830763193664924,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 7,
+              "q": -7.057573527344543,
+              "gradient_norm": 2.7934574180558097e-08,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 0.36425785004164624
+            },
+            "exact_evidence_change": 0.6851626764440955,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.3795878377787271
+          },
+          {
+            "iteration": 2,
+            "log_evidence_plus_prior": -7.683003361913056,
+            "best_state_joint_proxy": -7.708241873914027,
+            "background_penalty": 0.16034966880668727,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 8,
+              "q": -5.829447948118652,
+              "gradient_norm": 5.1571818923310436e-08,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 0.3193833683665819
+            },
+            "exact_evidence_change": 0.578044445140196,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.37158403529205625
+          },
+          {
+            "iteration": 3,
+            "log_evidence_plus_prior": -7.384176509626908,
+            "best_state_joint_proxy": -7.388100676220706,
+            "background_penalty": 0.22785840244968003,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 6,
+              "q": -4.542809362157293,
+              "gradient_norm": 5.410260604632347e-08,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 0.20029141184207688
+            },
+            "exact_evidence_change": 0.29882685228614836,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.2804327801224022
+          },
+          {
+            "iteration": 4,
+            "log_evidence_plus_prior": -7.325961882976224,
+            "best_state_joint_proxy": -7.3273813097353635,
+            "background_penalty": 0.3074885061180668,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 6,
+              "q": -3.872291515665737,
+              "gradient_norm": 3.7600933217913025e-09,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 0.04427429822622564
+            },
+            "exact_evidence_change": 0.058214626650683776,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.11982995063617417
+          },
+          {
+            "iteration": 5,
+            "log_evidence_plus_prior": -7.32073187557317,
+            "best_state_joint_proxy": -7.32175214758556,
+            "background_penalty": 0.33799465092025016,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+              "iterations": 5,
+              "q": -3.6610460610610733,
+              "gradient_norm": 3.332384977332111e-07,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 0.0041637822328359775
+            },
+            "exact_evidence_change": 0.005230007403054238,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.03477932725537457
+          },
+          {
+            "iteration": 6,
+            "log_evidence_plus_prior": -7.320399214718329,
+            "best_state_joint_proxy": -7.3213361835373645,
+            "background_penalty": 0.34617996974585047,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+              "iterations": 4,
+              "q": -3.607103541322753,
+              "gradient_norm": 1.4656870877740224e-06,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 0.0002681977981255912
+            },
+            "exact_evidence_change": 0.0003326608548404053,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.008673005446089376
+          },
+          {
+            "iteration": 7,
+            "log_evidence_plus_prior": -7.3203801454113195,
+            "best_state_joint_proxy": -7.321298095227754,
+            "background_penalty": 0.3481698481264859,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+              "iterations": 4,
+              "q": -3.594150116022782,
+              "gradient_norm": 5.038428845685136e-07,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 1.542175737689888e-05
+            },
+            "exact_evidence_change": 1.906930700990017e-05,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.0020704069139004955
+          },
+          {
+            "iteration": 8,
+            "log_evidence_plus_prior": -7.32037908062718,
+            "best_state_joint_proxy": -7.321292587028181,
+            "background_penalty": 0.348641800381654,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 4,
+              "q": -3.5910870937967405,
+              "gradient_norm": 1.2833236798932198e-07,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 8.617487896600551e-07
+            },
+            "exact_evidence_change": 1.064784139970243e-06,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.0004888896962396202
+          },
+          {
+            "iteration": 9,
+            "log_evidence_plus_prior": -7.320379021545069,
+            "best_state_joint_proxy": -7.3212914840714545,
+            "background_penalty": 0.3487531646534568,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 3,
+              "q": -3.590365457160549,
+              "gradient_norm": 1.4803496724866833e-07,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 4.782453943974474e-08
+            },
+            "exact_evidence_change": 5.908211075933423e-08,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 0.00011514264257180179
+          },
+          {
+            "iteration": 10,
+            "log_evidence_plus_prior": -7.320379018271593,
+            "best_state_joint_proxy": -7.321291235242217,
+            "background_penalty": 0.34877928721237533,
+            "pi": {
+              "3": 0.1
+            },
+            "inference_status": "complete",
+            "inference_kind": "exact",
+            "sampling_quality": "not_applicable_exact",
+            "declared_draws_completed": true,
+            "preceding_mstep": {
+              "success": true,
+              "status": 0,
+              "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "iterations": 3,
+              "q": -3.5901955900170464,
+              "gradient_norm": 3.2331762797328245e-08,
+              "all_pairs": 15,
+              "bounds": {
+                "intercept": [
+                  -30,
+                  30
+                ],
+                "raw_effects": [
+                  -20.0,
+                  20.0
+                ]
+              },
+              "q_change_same_estep": 2.6498518934658932e-09
+            },
+            "exact_evidence_change": 3.2734757127172998e-09,
+            "exact_evidence_monotone": true,
+            "relative_parameter_change": 2.7101306250154742e-05
+          }
+        ],
+        "converged": true
+      }
+    ],
+    "partition": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "partition_kind": "not_applicable",
+    "partition_updated": false,
+    "alpha": -2.575199949338156,
+    "u": [
+      -0.22125636531284382,
+      -0.22125636531284382,
+      -0.22125636531284382,
+      0.48068917590679033,
+      0.48068917590679033,
+      -0.2976092558750491
+    ],
+    "block_coefficients": {},
+    "all_pair_count": 15,
+    "negative_pairs_included": true,
+    "wall_seconds": 0.38203983299899846,
+    "log_evidence_plus_prior": -7.320379018271593,
+    "best_state_joint_proxy": -7.321291235242217,
+    "stopping_rule": {
+      "relative_parameter_tolerance": 0.001,
+      "consecutive_iterations": 3,
+      "is_convergence_proof": false
+    },
+    "mstep_constraints": "center u within each fixed community; K_(0,0)=0; bounded effects; ridge regularization",
+    "mstep_failure_count": 0,
+    "small_n_prior_boundary_policy": "Public expected-degree prior means at 0/1 are regularized to [pi_epsilon,1-pi_epsilon]; actual pi_initial and Beta shapes are recorded",
+    "inner_inference_config": {
+      "exact_limit": 18,
+      "chains": 4,
+      "burn_in": 500,
+      "samples": 1000,
+      "max_candidates": 100000,
+      "time_limit": 120
+    },
+    "final_inference": {
+      "new_call": true,
+      "reused_inner_draws": false,
+      "parameter_posterior_match": true,
+      "parameter_digest": "bdc8a46803a61e74d23e59b4a4df709fd350689486cc1b0cfee2cdef28ac4e8a",
+      "requested_config": {
+        "exact_limit": 18,
+        "chains": 4,
+        "burn_in": 500,
+        "samples": 1000,
+        "max_candidates": 100000,
+        "time_limit": 120
+      },
+      "available_wall_seconds": 119.61902736200136,
+      "reserved_budget_fraction": 0.25,
+      "wall_seconds": 0.0009413289953954518,
+      "status": "complete",
+      "sampling_quality": "not_applicable_exact",
+      "inference_kind": "exact",
+      "declared_draws_completed": true,
+      "candidate_space_restricted": false
+    },
+    "rho_pi_digest": "bdc8a46803a61e74d23e59b4a4df709fd350689486cc1b0cfee2cdef28ac4e8a",
+    "rho_summary": {
+      "count": 15,
+      "min": 0.0433527091418706,
+      "mean": 0.07616781869876775,
+      "max": 0.16605871085106813,
+      "std": 0.031794028096361435
+    },
+    "initialization_differences": [
+      {
+        "first": "no_high",
+        "second": "greedy",
+        "rho_rmse": 2.7264445379991393e-06,
+        "pi_max_absolute_difference": 0.0,
+        "inner_higher_probability_mae": 1.7196792823082063e-07,
+        "first_parameter_digest": "bdc8a46803a61e74d23e59b4a4df709fd350689486cc1b0cfee2cdef28ac4e8a",
+        "second_parameter_digest": "11ad5440b566bca0fc2febf87367dc26f7fa54732bd91e091c8fbd1c59ea4cdf"
+      },
+      {
+        "first": "no_high",
+        "second": "prior",
+        "rho_rmse": 0.0,
+        "pi_max_absolute_difference": 0.0,
+        "inner_higher_probability_mae": 0.0,
+        "first_parameter_digest": "bdc8a46803a61e74d23e59b4a4df709fd350689486cc1b0cfee2cdef28ac4e8a",
+        "second_parameter_digest": "bdc8a46803a61e74d23e59b4a4df709fd350689486cc1b0cfee2cdef28ac4e8a"
+      },
+      {
+        "first": "greedy",
+        "second": "prior",
+        "rho_rmse": 2.7264445379991393e-06,
+        "pi_max_absolute_difference": 0.0,
+        "inner_higher_probability_mae": 1.7196792823082063e-07,
+        "first_parameter_digest": "11ad5440b566bca0fc2febf87367dc26f7fa54732bd91e091c8fbd1c59ea4cdf",
+        "second_parameter_digest": "bdc8a46803a61e74d23e59b4a4df709fd350689486cc1b0cfee2cdef28ac4e8a"
+      }
+    ]
+  },
+  "log_evidence": -6.971599731059218,
+  "score_storage": "sparse; omitted reported posterior estimates are zero",
+  "default_score": 0.0
+}

@@ -1,0 +1,255 @@
+{
+  "status": "passed",
+  "source": "/private/tmp/ihr-revision.QqsNCP",
+  "target": "/Users/saxon.zhu/PycharmProjects/IHR",
+  "source_commit": "016af877345ef3c08ea7064119f265ddb99f5eae",
+  "target_base": "bbf28e4f160963659771ebce36531c25ecca0f73",
+  "release_source_sha256": "457ddcf143f611c0e5136c9a8478b96ac7b95941bf7c8b44939ae9ca8efe2586",
+  "study_source_sha256": "2b5ce0fd814d224f228aba08241c729b7aff6dc9212546187bfb7bbdff05b0a1",
+  "baseline_manifest_sha256": "f1923a1cfaa05c15c656d96ce5afe56a6f3bf8c76100cf94854a279bfb598d84",
+  "baseline_files_verified": 722,
+  "complete_runs": 7,
+  "record_units": 2320,
+  "raw_files_preflight_verified": 8201,
+  "release_tests": 294,
+  "apply": true,
+  "target_tests_passed": 294,
+  "target_raw_files_verified": 8201,
+  "original_evidence_files_unchanged": 127,
+  "original_oracle_gate": {
+    "status": "inconclusive_or_no_go",
+    "criteria": "at least 2 heterogeneous positive conditions: mean F1_3 gain >=0.03, paired 95% bootstrap CI lower >0, recall loss <=0.10; pure-dyad FP does not increase",
+    "supported_conditions": 1,
+    "pure_dyad_fp_condition": false,
+    "pure_dyad_conditions": 2,
+    "pure_dyad_control_observed": true,
+    "comparisons": [
+      {
+        "condition_id": "12ae72242269",
+        "n": 50,
+        "sigma_u": 0.0,
+        "pure_dyad": false,
+        "paired_networks": 9,
+        "f1_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ap_difference": {
+          "mean": 0.0028163477793108193,
+          "ci95": [
+            -0.005715521064016433,
+            0.012122659042179858
+          ]
+        },
+        "recall_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "fp_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "condition_id": "1cc58e0e8455",
+        "n": 50,
+        "sigma_u": 0.0,
+        "pure_dyad": true,
+        "paired_networks": 9,
+        "fp_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "condition_id": "2c634447aefc",
+        "n": 50,
+        "sigma_u": 1.5,
+        "pure_dyad": true,
+        "paired_networks": 10,
+        "fp_difference": {
+          "mean": 1.0,
+          "ci95": [
+            0.7,
+            1.3
+          ]
+        }
+      },
+      {
+        "condition_id": "5a3f07e5ca1e",
+        "n": 100,
+        "sigma_u": 1.5,
+        "pure_dyad": false,
+        "paired_networks": 2,
+        "f1_difference": {
+          "mean": 0.3412769859131449,
+          "ci95": [
+            0.2444444444444444,
+            0.43810952738184544
+          ]
+        },
+        "ap_difference": {
+          "mean": 0.1545945188143123,
+          "ci95": [
+            0.10144180850623175,
+            0.20774722912239285
+          ]
+        },
+        "recall_difference": {
+          "mean": 0.44791666666666663,
+          "ci95": [
+            0.3333333333333333,
+            0.5625
+          ]
+        },
+        "fp_difference": {
+          "mean": 2.5,
+          "ci95": [
+            1.0,
+            4.0
+          ]
+        },
+        "supported_condition": false
+      },
+      {
+        "condition_id": "94760b1e1ccb",
+        "n": 100,
+        "sigma_u": 1.5,
+        "pure_dyad": true,
+        "paired_networks": 2,
+        "f1_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "fp_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "condition_id": "c073069488c8",
+        "n": 100,
+        "sigma_u": 0.0,
+        "pure_dyad": false,
+        "paired_networks": 1,
+        "f1_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ap_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "fp_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "condition_id": "c35ec7113283",
+        "n": 100,
+        "sigma_u": 0.0,
+        "pure_dyad": true,
+        "paired_networks": 10,
+        "f1_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "fp_difference": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "condition_id": "fc1cece25508",
+        "n": 50,
+        "sigma_u": 1.5,
+        "pure_dyad": false,
+        "paired_networks": 10,
+        "f1_difference": {
+          "mean": 0.7387261742376343,
+          "ci95": [
+            0.6993447910598801,
+            0.7772254175900186
+          ]
+        },
+        "ap_difference": {
+          "mean": 0.1481282238923026,
+          "ci95": [
+            0.07194385027388726,
+            0.23656070626818218
+          ]
+        },
+        "recall_difference": {
+          "mean": 0.6389653110047846,
+          "ci95": [
+            0.587776614832536,
+            0.6869303728070175
+          ]
+        },
+        "fp_difference": {
+          "mean": 1.4,
+          "ci95": [
+            0.8,
+            2.0
+          ]
+        },
+        "supported_condition": true
+      }
+    ],
+    "source_run": "runs/e3/bf3220a90ca518b6/a7ce9c84cdb5",
+    "created_at": "2026-12-01T20:15:41.670305+00:00",
+    "source_sha256": "a7ce9c84cdb5b00a1f7a47b495b2812c95bc73bdf37fe55b6884431a6b40b746",
+    "source_config_hash": "bf3220a90ca518b6",
+    "quality_excluded_records": 34,
+    "interpretation": "finite smoke evidence only; not novelty, asymptotic proof, or full method validation"
+  },
+  "wall_seconds": 87.7387248879968,
+  "logs": {
+    "installation_restore.log": "c195b7b3670e7d781df2a3b8a195f966c55ec6450eb44b999cdd7eabdbb7679c",
+    "installation_pytest.log": "3f5fed4accc39d386caf7a656e238cd415aede0345bc08d148390cb580300323",
+    "installation_tests.xml": "d528e82e359ca47a065a1972342adfc27ccb64fcb3bc7d6c49a1dfae67508717",
+    "installation_cli_help.log": "8a5f99382a5668bf1ce2731d7fec696f4027400f46fb3a20e6ed2d6e1f711593",
+    "installation_cli_smoke.log": "c03ef56db6adb7b084640c420df7aac4534b4ab1b1e0259173415f1aff0d5fb9"
+  }
+}
