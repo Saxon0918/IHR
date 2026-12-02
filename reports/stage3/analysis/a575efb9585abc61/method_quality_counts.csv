@@ -1,0 +1,248 @@
+b,experiment,final_sampling_assessed_calls,final_sampling_quality_counts,final_sampling_warning_calls,final_sampling_warning_fraction_of_assessed_calls,fit_status_counts,generator,method_id,n,planned_records,quality_status_counts,returned_records,run_id,scenario,tau,warnings_are_not_new_independent_networks
+1.0,d0_historical,0,{},0,,"{""ok"": 20}",GEN-CAL-HISTORICAL,MOM-RE3-PILOT,100,20,"{""no_warning"": 20}",20,stage3_runs/d0_historical/6279dccb7aac/081d63499bde,D-pos-sigma0.5-n100,0.5,True
+1.0,d0_historical,0,{},0,,"{""ok"": 20}",GEN-CAL-HISTORICAL,MOM-RE4-PILOT,100,20,"{""no_warning"": 20}",20,stage3_runs/d0_historical/6279dccb7aac/081d63499bde,D-pos-sigma0.5-n100,0.5,True
+1.0,d0_historical,0,{},0,,"{""ok"": 20}",GEN-CAL-HISTORICAL,MOM-RE3,100,20,"{""no_warning"": 20}",20,stage3_runs/d0_historical/6279dccb7aac/081d63499bde,D-pos-sigma0.5-n100,0.5,True
+1.0,d0_historical,0,{},0,,"{""ok"": 20}",GEN-CAL-HISTORICAL,MOM-RE4,100,20,"{""no_warning"": 20}",20,stage3_runs/d0_historical/6279dccb7aac/081d63499bde,D-pos-sigma0.5-n100,0.5,True
+1.0,d0_historical,0,{},0,,"{""None"": 20}",GEN-CAL-HISTORICAL,D0-PROFILE,100,20,"{""ok"": 20}",20,stage3_runs/d0_historical/6279dccb7aac/081d63499bde,D-pos-sigma0.5-n100,0.5,True
+1.0,d0_historical,0,{},0,,"{""ok"": 20}",GEN-CAL-HISTORICAL,MOM-RE3-PILOT,100,20,"{""no_warning"": 20}",20,stage3_runs/d0_historical/6279dccb7aac/081d63499bde,D-pos-sigma1.5-n100,1.5,True
+1.0,d0_historical,0,{},0,,"{""ok"": 20}",GEN-CAL-HISTORICAL,MOM-RE4-PILOT,100,20,"{""no_warning"": 20}",20,stage3_runs/d0_historical/6279dccb7aac/081d63499bde,D-pos-sigma1.5-n100,1.5,True
+1.0,d0_historical,0,{},0,,"{""ok"": 20}",GEN-CAL-HISTORICAL,MOM-RE3,100,20,"{""no_warning"": 20}",20,stage3_runs/d0_historical/6279dccb7aac/081d63499bde,D-pos-sigma1.5-n100,1.5,True
+1.0,d0_historical,0,{},0,,"{""ok"": 20}",GEN-CAL-HISTORICAL,MOM-RE4,100,20,"{""no_warning"": 20}",20,stage3_runs/d0_historical/6279dccb7aac/081d63499bde,D-pos-sigma1.5-n100,1.5,True
+1.0,d0_historical,0,{},0,,"{""None"": 20}",GEN-CAL-HISTORICAL,D0-PROFILE,100,20,"{""ok"": 20}",20,stage3_runs/d0_historical/6279dccb7aac/081d63499bde,D-pos-sigma1.5-n100,1.5,True
+0.0,d0_historical,0,{},0,,"{""ok"": 20}",GEN-CAL-HISTORICAL,MOM-RE3-PILOT,100,20,"{""no_warning"": 20}",20,stage3_runs/d0_historical/6279dccb7aac/081d63499bde,D-null-sigma1.5-n100,1.5,True
+0.0,d0_historical,0,{},0,,"{""ok"": 20}",GEN-CAL-HISTORICAL,MOM-RE4-PILOT,100,20,"{""no_warning"": 20}",20,stage3_runs/d0_historical/6279dccb7aac/081d63499bde,D-null-sigma1.5-n100,1.5,True
+0.0,d0_historical,0,{},0,,"{""ok"": 20}",GEN-CAL-HISTORICAL,MOM-RE3,100,20,"{""no_warning"": 20}",20,stage3_runs/d0_historical/6279dccb7aac/081d63499bde,D-null-sigma1.5-n100,1.5,True
+0.0,d0_historical,0,{},0,,"{""ok"": 20}",GEN-CAL-HISTORICAL,MOM-RE4,100,20,"{""no_warning"": 20}",20,stage3_runs/d0_historical/6279dccb7aac/081d63499bde,D-null-sigma1.5-n100,1.5,True
+0.0,d0_historical,0,{},0,,"{""None"": 20}",GEN-CAL-HISTORICAL,D0-PROFILE,100,20,"{""ok"": 20}",20,stage3_runs/d0_historical/6279dccb7aac/081d63499bde,D-null-sigma1.5-n100,1.5,True
+,d0_validation,0,{},0,,"{""None"": 200}",GEN-IID,STATISTICS-MC,30,200,"{""not_applicable_statistics_only"": 200}",0,stage3_runs/d0_validation/4496556aa3bc/081d63499bde,GEN-IID-n30-tau0-b0,,True
+,d0_validation,0,{},0,,"{""None"": 200}",GEN-IID,STATISTICS-MC,30,200,"{""not_applicable_statistics_only"": 200}",0,stage3_runs/d0_validation/4496556aa3bc/081d63499bde,GEN-IID-n30-tau0-b1,,True
+,d0_validation,0,{},0,,"{""None"": 200}",GEN-IID,STATISTICS-MC,30,200,"{""not_applicable_statistics_only"": 200}",0,stage3_runs/d0_validation/4496556aa3bc/081d63499bde,GEN-IID-n30-tau0.5-b1,,True
+,d0_validation,0,{},0,,"{""None"": 200}",GEN-IID,STATISTICS-MC,30,200,"{""not_applicable_statistics_only"": 200}",0,stage3_runs/d0_validation/4496556aa3bc/081d63499bde,GEN-IID-n30-tau1.5-b1,,True
+,d0_validation,0,{},0,,"{""None"": 200}",GEN-IID,STATISTICS-MC,30,200,"{""not_applicable_statistics_only"": 200}",0,stage3_runs/d0_validation/4496556aa3bc/081d63499bde,GEN-IID-n30-tau1.5-b0,,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-CAL,MOM-RE3,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-CAL,MOM-RE4,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""complete"": 4, ""moment_infeasible"": 16}",GEN-CAL,MOM-ASYM,100,20,"{""fit_warning"": 16, ""no_warning"": 4}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""complete"": 4, ""projected"": 16}",GEN-CAL,MOM-ASYM-PROJECTED,100,20,"{""fit_warning"": 16, ""no_warning"": 4}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-CAL,PE05,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-CAL,PE05-CAP4,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-CAL,PE07-D,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-CAL,PE00-D,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-CAL,MOM-RE3-LEGACYDOMAIN,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_core,20,"{""no_engineering_warning"": 20}",0,0.0,"{""max_iterations"": 20}",GEN-CAL,PE03-D,100,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-CAL,MOM-RE3,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-CAL,MOM-RE4,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""moment_infeasible"": 20}",GEN-CAL,MOM-ASYM,100,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""projected"": 20}",GEN-CAL,MOM-ASYM-PROJECTED,100,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-CAL,PE05,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-CAL,PE05-CAP4,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-CAL,PE07-D,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-CAL,PE00-D,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-CAL,MOM-RE3-LEGACYDOMAIN,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+1,d1_core,20,"{""no_engineering_warning"": 20}",0,0.0,"{""max_iterations"": 20}",GEN-CAL,PE03-D,100,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-CAL,MOM-RE3,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-CAL,MOM-RE4,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""moment_infeasible"": 20}",GEN-CAL,MOM-ASYM,100,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""projected"": 20}",GEN-CAL,MOM-ASYM-PROJECTED,100,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""complete"": 20}",GEN-CAL,PE05,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""complete"": 20}",GEN-CAL,PE05-CAP4,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-CAL,PE07-D,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-CAL,PE00-D,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-CAL,MOM-RE3-LEGACYDOMAIN,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_core,20,"{""engineering_warning"": 6, ""no_engineering_warning"": 14}",6,0.3,"{""engineering_converged"": 18, ""max_iterations"": 2}",GEN-CAL,PE03-D,100,20,"{""fit_warning"": 2, ""no_warning"": 12, ""sampling_warning"": 6}",20,stage3_runs/d1_core/6b72d7a31a50/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""ok"": 4, ""weakly_identified"": 16}",GEN-IID,MOM-RE3,100,20,"{""no_warning"": 4, ""weak_identification"": 16}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+0,d1_core,0,{},0,,"{""ok"": 6, ""weakly_identified"": 14}",GEN-IID,MOM-RE4,100,20,"{""no_warning"": 6, ""weak_identification"": 14}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+0,d1_core,0,{},0,,"{""moment_infeasible"": 20}",GEN-IID,MOM-ASYM,100,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+0,d1_core,0,{},0,,"{""projected"": 20}",GEN-IID,MOM-ASYM-PROJECTED,100,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+0,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+0,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05-CAP4,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE07-D,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE00-D,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+0,d1_core,0,{},0,,"{""ok"": 8, ""weakly_identified"": 12}",GEN-IID,MOM-RE3-LEGACYDOMAIN,100,20,"{""no_warning"": 8, ""weak_identification"": 12}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+0,d1_core,20,"{""not_applicable_exact"": 20}",0,0.0,"{""engineering_converged"": 15, ""max_iterations"": 5}",GEN-IID,PE03-D,100,20,"{""fit_warning"": 5, ""no_warning"": 15}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+1,d1_core,0,{},0,,"{""ok"": 12, ""weakly_identified"": 8}",GEN-IID,MOM-RE3,100,20,"{""no_warning"": 12, ""weak_identification"": 8}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""ok"": 12, ""weakly_identified"": 8}",GEN-IID,MOM-RE4,100,20,"{""no_warning"": 12, ""weak_identification"": 8}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""moment_infeasible"": 20}",GEN-IID,MOM-ASYM,100,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""projected"": 20}",GEN-IID,MOM-ASYM-PROJECTED,100,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05-CAP4,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE07-D,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE00-D,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""ok"": 11, ""weakly_identified"": 9}",GEN-IID,MOM-RE3-LEGACYDOMAIN,100,20,"{""no_warning"": 11, ""weak_identification"": 9}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_core,20,"{""no_engineering_warning"": 16, ""not_applicable_exact"": 4}",0,0.0,"{""max_iterations"": 20}",GEN-IID,PE03-D,100,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE3,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE4,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""complete"": 5, ""moment_infeasible"": 15}",GEN-IID,MOM-ASYM,100,20,"{""fit_warning"": 15, ""no_warning"": 5}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""complete"": 5, ""projected"": 15}",GEN-IID,MOM-ASYM-PROJECTED,100,20,"{""fit_warning"": 15, ""no_warning"": 5}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05-CAP4,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE07-D,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE00-D,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE3-LEGACYDOMAIN,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_core,20,"{""no_engineering_warning"": 19, ""not_applicable_exact"": 1}",0,0.0,"{""max_iterations"": 20}",GEN-IID,PE03-D,100,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE3,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE4,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""moment_infeasible"": 20}",GEN-IID,MOM-ASYM,100,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""projected"": 20}",GEN-IID,MOM-ASYM-PROJECTED,100,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05-CAP4,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE07-D,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE00-D,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE3-LEGACYDOMAIN,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_core,20,"{""no_engineering_warning"": 20}",0,0.0,"{""max_iterations"": 20}",GEN-IID,PE03-D,100,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE3,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE4,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""complete"": 1, ""moment_infeasible"": 19}",GEN-IID,MOM-ASYM,100,20,"{""fit_warning"": 19, ""no_warning"": 1}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""complete"": 1, ""projected"": 19}",GEN-IID,MOM-ASYM-PROJECTED,100,20,"{""fit_warning"": 19, ""no_warning"": 1}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05-CAP4,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE07-D,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE00-D,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE3-LEGACYDOMAIN,100,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_core,20,"{""engineering_warning"": 6, ""no_engineering_warning"": 14}",6,0.3,"{""engineering_converged"": 20}",GEN-IID,PE03-D,100,20,"{""no_warning"": 14, ""sampling_warning"": 6}",20,stage3_runs/d1_core/9715709766b5/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""ok"": 14, ""weakly_identified"": 6}",GEN-IID,MOM-RE3,300,20,"{""no_warning"": 14, ""weak_identification"": 6}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b0,0,True
+0,d1_core,0,{},0,,"{""ok"": 15, ""weakly_identified"": 5}",GEN-IID,MOM-RE4,300,20,"{""no_warning"": 15, ""weak_identification"": 5}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b0,0,True
+0,d1_core,0,{},0,,"{""complete"": 4, ""moment_infeasible"": 16}",GEN-IID,MOM-ASYM,300,20,"{""fit_warning"": 16, ""no_warning"": 4}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b0,0,True
+0,d1_core,0,{},0,,"{""complete"": 4, ""projected"": 16}",GEN-IID,MOM-ASYM-PROJECTED,300,20,"{""fit_warning"": 16, ""no_warning"": 4}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b0,0,True
+0,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b0,0,True
+0,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05-CAP4,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b0,0,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE07-D,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b0,0,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE00-D,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b0,0,True
+0,d1_core,0,{},0,,"{""ok"": 14, ""weakly_identified"": 6}",GEN-IID,MOM-RE3-LEGACYDOMAIN,300,20,"{""no_warning"": 14, ""weak_identification"": 6}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b0,0,True
+1,d1_core,0,{},0,,"{""ok"": 14, ""weakly_identified"": 6}",GEN-IID,MOM-RE3,300,20,"{""no_warning"": 14, ""weak_identification"": 6}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""ok"": 15, ""weakly_identified"": 5}",GEN-IID,MOM-RE4,300,20,"{""no_warning"": 15, ""weak_identification"": 5}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""complete"": 1, ""moment_infeasible"": 19}",GEN-IID,MOM-ASYM,300,20,"{""fit_warning"": 19, ""no_warning"": 1}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""complete"": 1, ""projected"": 19}",GEN-IID,MOM-ASYM-PROJECTED,300,20,"{""fit_warning"": 19, ""no_warning"": 1}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05-CAP4,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE07-D,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE00-D,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""ok"": 14, ""weakly_identified"": 6}",GEN-IID,MOM-RE3-LEGACYDOMAIN,300,20,"{""no_warning"": 14, ""weak_identification"": 6}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0-b1,0,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE3,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE4,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,MOM-ASYM,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,MOM-ASYM-PROJECTED,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05-CAP4,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE07-D,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE00-D,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE3-LEGACYDOMAIN,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau0.5-b1,0.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE3,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE4,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""moment_infeasible"": 20}",GEN-IID,MOM-ASYM,300,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""projected"": 20}",GEN-IID,MOM-ASYM-PROJECTED,300,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05-CAP4,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE07-D,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE00-D,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b1,1.5,True
+1,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE3-LEGACYDOMAIN,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b1,1.5,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE3,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE4,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""moment_infeasible"": 20}",GEN-IID,MOM-ASYM,300,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""projected"": 20}",GEN-IID,MOM-ASYM-PROJECTED,300,20,"{""fit_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""complete"": 20}",GEN-IID,PE05-CAP4,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE07-D,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,PE00-D,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b0,1.5,True
+0,d1_core,0,{},0,,"{""ok"": 20}",GEN-IID,MOM-RE3-LEGACYDOMAIN,300,20,"{""no_warning"": 20}",20,stage3_runs/d1_core/d2a8d98e06e0/081d63499bde,GEN-IID-n300-tau1.5-b0,1.5,True
+1,d1_odds,0,{},0,,"{""None"": 20}",GEN-ODDS,STATISTICS,100,20,"{""not_applicable_statistics_only"": 20}",20,stage3_runs/d1_odds/32a22db63902/081d63499bde,GEN-ODDS-n100-tau0.5-b1,0.5,True
+1,d1_odds,0,{},0,,"{""None"": 20}",GEN-ODDS,STATISTICS,100,20,"{""not_applicable_statistics_only"": 20}",20,stage3_runs/d1_odds/32a22db63902/081d63499bde,GEN-ODDS-n100-tau1.5-b1,1.5,True
+0,d1_odds,0,{},0,,"{""None"": 20}",GEN-ODDS,STATISTICS,100,20,"{""not_applicable_statistics_only"": 20}",20,stage3_runs/d1_odds/32a22db63902/081d63499bde,GEN-ODDS-n100-tau1.5-b0,1.5,True
+1,d1_odds,0,{},0,,"{""None"": 20}",GEN-ODDS,STATISTICS,300,20,"{""not_applicable_statistics_only"": 20}",20,stage3_runs/d1_odds/32a22db63902/081d63499bde,GEN-ODDS-n300-tau0.5-b1,0.5,True
+1,d1_odds,0,{},0,,"{""None"": 20}",GEN-ODDS,STATISTICS,300,20,"{""not_applicable_statistics_only"": 20}",20,stage3_runs/d1_odds/32a22db63902/081d63499bde,GEN-ODDS-n300-tau1.5-b1,1.5,True
+0,d1_odds,0,{},0,,"{""None"": 20}",GEN-ODDS,STATISTICS,300,20,"{""not_applicable_statistics_only"": 20}",20,stage3_runs/d1_odds/32a22db63902/081d63499bde,GEN-ODDS-n300-tau1.5-b0,1.5,True
+1,d1_odds,0,{},0,,"{""None"": 20}",GEN-ODDS,STATISTICS,1000,20,"{""not_applicable_statistics_only"": 20}",20,stage3_runs/d1_odds/32a22db63902/081d63499bde,GEN-ODDS-n1000-tau0.5-b1,0.5,True
+1,d1_odds,0,{},0,,"{""None"": 20}",GEN-ODDS,STATISTICS,1000,20,"{""not_applicable_statistics_only"": 20}",20,stage3_runs/d1_odds/32a22db63902/081d63499bde,GEN-ODDS-n1000-tau1.5-b1,1.5,True
+0,d1_odds,0,{},0,,"{""None"": 20}",GEN-ODDS,STATISTICS,1000,20,"{""not_applicable_statistics_only"": 20}",20,stage3_runs/d1_odds/32a22db63902/081d63499bde,GEN-ODDS-n1000-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""ok"": 1, ""weakly_identified"": 4}",GEN-IID,MOM-RE3,100,5,"{""no_warning"": 1, ""weak_identification"": 4}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+0,d1_smoke,0,{},0,,"{""ok"": 3, ""weakly_identified"": 2}",GEN-IID,MOM-RE4,100,5,"{""no_warning"": 3, ""weak_identification"": 2}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+0,d1_smoke,0,{},0,,"{""moment_infeasible"": 5}",GEN-IID,MOM-ASYM,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+0,d1_smoke,0,{},0,,"{""projected"": 5}",GEN-IID,MOM-ASYM-PROJECTED,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+0,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-IID,PE05,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+0,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-IID,PE05-CAP4,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+0,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,PE07-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+0,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,PE00-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+0,d1_smoke,0,{},0,,"{""ok"": 1, ""weakly_identified"": 4}",GEN-IID,MOM-RE3-LEGACYDOMAIN,100,5,"{""no_warning"": 1, ""weak_identification"": 4}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b0,0,True
+1,d1_smoke,0,{},0,,"{""ok"": 4, ""weakly_identified"": 1}",GEN-IID,MOM-RE3,100,5,"{""no_warning"": 4, ""weak_identification"": 1}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""ok"": 3, ""weakly_identified"": 2}",GEN-IID,MOM-RE4,100,5,"{""no_warning"": 3, ""weak_identification"": 2}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""moment_infeasible"": 5}",GEN-IID,MOM-ASYM,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""projected"": 5}",GEN-IID,MOM-ASYM-PROJECTED,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-IID,PE05,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-IID,PE05-CAP4,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,PE07-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,PE00-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""ok"": 4, ""weakly_identified"": 1}",GEN-IID,MOM-RE3-LEGACYDOMAIN,100,5,"{""no_warning"": 4, ""weak_identification"": 1}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,MOM-RE3,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,MOM-RE4,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""moment_infeasible"": 5}",GEN-IID,MOM-ASYM,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""projected"": 5}",GEN-IID,MOM-ASYM-PROJECTED,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-IID,PE05,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-IID,PE05-CAP4,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,PE07-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,PE00-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,MOM-RE3-LEGACYDOMAIN,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_smoke,5,"{""no_engineering_warning"": 5}",0,0.0,"{""max_iterations"": 5}",GEN-IID,PE03-D,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,MOM-RE3,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,MOM-RE4,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_smoke,0,{},0,,"{""moment_infeasible"": 5}",GEN-IID,MOM-ASYM,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_smoke,0,{},0,,"{""projected"": 5}",GEN-IID,MOM-ASYM-PROJECTED,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-IID,PE05,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-IID,PE05-CAP4,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,PE07-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,PE00-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,MOM-RE3-LEGACYDOMAIN,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+1,d1_smoke,5,"{""no_engineering_warning"": 5}",0,0.0,"{""max_iterations"": 5}",GEN-IID,PE03-D,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b1,1.5,True
+0,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,MOM-RE3,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,MOM-RE4,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""moment_infeasible"": 5}",GEN-IID,MOM-ASYM,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""projected"": 5}",GEN-IID,MOM-ASYM-PROJECTED,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-IID,PE05,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-IID,PE05-CAP4,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,PE07-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,PE00-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-IID,MOM-RE3-LEGACYDOMAIN,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_smoke,5,"{""engineering_warning"": 4, ""no_engineering_warning"": 1}",4,0.8,"{""engineering_converged"": 5}",GEN-IID,PE03-D,100,5,"{""no_warning"": 1, ""sampling_warning"": 4}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-IID-n100-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""ok"": 1, ""weakly_identified"": 4}",GEN-CAL,MOM-RE3,100,5,"{""no_warning"": 1, ""weak_identification"": 4}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b0,0,True
+0,d1_smoke,0,{},0,,"{""ok"": 2, ""weakly_identified"": 3}",GEN-CAL,MOM-RE4,100,5,"{""no_warning"": 2, ""weak_identification"": 3}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b0,0,True
+0,d1_smoke,0,{},0,,"{""moment_infeasible"": 5}",GEN-CAL,MOM-ASYM,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b0,0,True
+0,d1_smoke,0,{},0,,"{""projected"": 5}",GEN-CAL,MOM-ASYM-PROJECTED,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b0,0,True
+0,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-CAL,PE05,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b0,0,True
+0,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-CAL,PE05-CAP4,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b0,0,True
+0,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,PE07-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b0,0,True
+0,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,PE00-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b0,0,True
+0,d1_smoke,0,{},0,,"{""ok"": 2, ""weakly_identified"": 3}",GEN-CAL,MOM-RE3-LEGACYDOMAIN,100,5,"{""no_warning"": 2, ""weak_identification"": 3}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b0,0,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,MOM-RE3,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,MOM-RE4,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""moment_infeasible"": 5}",GEN-CAL,MOM-ASYM,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""projected"": 5}",GEN-CAL,MOM-ASYM-PROJECTED,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-CAL,PE05,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-CAL,PE05-CAP4,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,PE07-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,PE00-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""ok"": 4, ""weakly_identified"": 1}",GEN-CAL,MOM-RE3-LEGACYDOMAIN,100,5,"{""no_warning"": 4, ""weak_identification"": 1}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0-b1,0,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,MOM-RE3,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,MOM-RE4,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""complete"": 3, ""moment_infeasible"": 2}",GEN-CAL,MOM-ASYM,100,5,"{""fit_warning"": 2, ""no_warning"": 3}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""complete"": 3, ""projected"": 2}",GEN-CAL,MOM-ASYM-PROJECTED,100,5,"{""fit_warning"": 2, ""no_warning"": 3}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-CAL,PE05,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-CAL,PE05-CAP4,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,PE07-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,PE00-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,MOM-RE3-LEGACYDOMAIN,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau0.5-b1,0.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,MOM-RE3,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,MOM-RE4,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+1,d1_smoke,0,{},0,,"{""moment_infeasible"": 5}",GEN-CAL,MOM-ASYM,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+1,d1_smoke,0,{},0,,"{""projected"": 5}",GEN-CAL,MOM-ASYM-PROJECTED,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+1,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-CAL,PE05,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+1,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-CAL,PE05-CAP4,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,PE07-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,PE00-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+1,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,MOM-RE3-LEGACYDOMAIN,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b1,1.5,True
+0,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,MOM-RE3,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,MOM-RE4,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""moment_infeasible"": 5}",GEN-CAL,MOM-ASYM,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""projected"": 5}",GEN-CAL,MOM-ASYM-PROJECTED,100,5,"{""fit_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-CAL,PE05,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""complete"": 5}",GEN-CAL,PE05-CAP4,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,PE07-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,PE00-D,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True
+0,d1_smoke,0,{},0,,"{""ok"": 5}",GEN-CAL,MOM-RE3-LEGACYDOMAIN,100,5,"{""no_warning"": 5}",5,stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde,GEN-CAL-n100-tau1.5-b0,1.5,True

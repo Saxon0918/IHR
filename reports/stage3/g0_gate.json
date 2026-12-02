@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "scope": "configured D0-1..4 identities, old failure profiles, formula MC and full regression; no performance gate claimed",
+  "source_sha256": "081d63499bde0f951482325ef85315f8bde9172394eca719133a2fb67b5cdd6c",
+  "code_commit": "6b17e64847e2339970a83676478411a0862f6756",
+  "created_at": "2026-12-02T11:17:40.963507+00:00",
+  "source_tests_sha256": "754c5a8e5dbd1d16ebce3c97d5d6d5595ce6868ab7ded2f79c27c93fde8b14ab",
+  "validation_path": "stage3_runs/d0_validation/4496556aa3bc/081d63499bde/validation.json",
+  "validation_sha256": "dd676d15cc750576a58ea8d3a096e50c927701f1ec852847fa1db8076f8cc0ee",
+  "deterministic_cases": {
+    "full_latent_effect_settings": 6,
+    "numerical_checks": 28,
+    "old_objective_checks": 216
+  },
+  "formula_mc_graphs": 1000,
+  "formula_mc_interval_warnings": 0,
+  "history_review_complete": true,
+  "confirmation_authorized": false,
+  "decision": "All configured mathematical controls agree. Permit frozen 50-graph D1 smoke; preserve historical null and strong-heterogeneity failures. No D2/D3 authorization.",
+  "historical_review_sha256": "2cb79373daae877abad17a17685b8ad10166b885d1e4a0cb8604d2ee91368877",
+  "history_raw_identity_max_error": 3.0254909688665066e-10,
+  "history_normalized_objective_max_error": 3.069544618483633e-12,
+  "history_score_max_error": 2.4868995751603507e-14,
+  "floating_point_note": "Raw dependence subtracts quantities about1e5; absolute cancellation3.03e-10 gives normalized objective difference3.07e-12, not a genuine identity violation. Small-graph deterministic checks retain1e-10 tolerance.",
+  "historical_reviewed_at": "2026-12-02T11:21:30.138751+00:00",
+  "historical_review_record_path": "reports/stage3/historical_review.json"
+}

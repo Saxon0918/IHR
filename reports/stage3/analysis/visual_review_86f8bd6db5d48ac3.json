@@ -1,0 +1,426 @@
+{
+  "analysis_key": "86f8bd6db5d48ac3",
+  "analysis_audit_sha256": "a04b6a14c4f519b2c4198c523862f139faa7dd5606addc71263d3998685220a1",
+  "status": "representative_visual_review_completed",
+  "all_34_figures_visually_reviewed": false,
+  "representative_figures_reviewed": [
+    {
+      "path": "figures/estimated_b_d1_core_GEN-IID_n300.png",
+      "sha256": "715821b4efb8f6f81ae4a9690664d5f6fa9b1dadab958774c50128db8c7b480b",
+      "visually_reviewed": true,
+      "review_mode": "same-byte PNG previously viewed during full-seven-run review",
+      "notes": "Labels and markers legible; plotted finite points/intervals and reference lines visible; source data retained."
+    },
+    {
+      "path": "figures/paired_mae_d1_core_GEN-IID_n100.png",
+      "sha256": "ec134163e979317ea7067d71bb932f824de4b2add642b6f51c9506281ce6ab89",
+      "visually_reviewed": true,
+      "review_mode": "final-key PNG directly viewed",
+      "notes": "Labels and markers legible; plotted finite points/intervals and reference lines visible; source data retained."
+    },
+    {
+      "path": "figures/null_estimate_ecdf_d1_core_GEN-IID_n300.png",
+      "sha256": "bfb746b0178e6f2bcd997d5c8aa10737ab5f1278790f927dd894d1d0ef82f9c9",
+      "visually_reviewed": true,
+      "review_mode": "final-key PNG directly viewed",
+      "notes": "Labels and markers legible; plotted finite points/intervals and reference lines visible; source data retained."
+    },
+    {
+      "path": "figures/historical_composite_profiles.png",
+      "sha256": "4ed65f15ec562e397b372e76b5c7197b1f53136dde01a99caa355694b610bf58",
+      "visually_reviewed": true,
+      "review_mode": "same-byte PNG previously viewed during full-seven-run review",
+      "notes": "Labels and markers legible; plotted finite points/intervals and reference lines visible; source data retained."
+    },
+    {
+      "path": "figures/gen_odds_false_triangle_trends.png",
+      "sha256": "447cfc4b5c2e007493e1d1963dc8f5c9158c2f28cee92099868591390921c400",
+      "visually_reviewed": true,
+      "review_mode": "final-key PNG directly viewed",
+      "notes": "Labels and markers legible; plotted finite points/intervals and reference lines visible; source data retained."
+    }
+  ],
+  "all_34_png_metadata_checked": true,
+  "png_metadata": [
+    {
+      "path": "figures/estimated_b_d0_historical_GEN-CAL-HISTORICAL_n100.png",
+      "width_pixels": 2700,
+      "height_pixels": 700,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/estimated_b_d1_core_GEN-CAL_n100.png",
+      "width_pixels": 2700,
+      "height_pixels": 700,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/estimated_b_d1_core_GEN-IID_n100.png",
+      "width_pixels": 2700,
+      "height_pixels": 1400,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/estimated_b_d1_core_GEN-IID_n300.png",
+      "width_pixels": 2700,
+      "height_pixels": 1400,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/estimated_b_d1_smoke_GEN-CAL_n100.png",
+      "width_pixels": 2700,
+      "height_pixels": 1400,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/estimated_b_d1_smoke_GEN-IID_n100.png",
+      "width_pixels": 2700,
+      "height_pixels": 1400,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/null_estimate_ecdf_d0_historical_GEN-CAL-HISTORICAL_n100.png",
+      "width_pixels": 1000,
+      "height_pixels": 740,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/null_estimate_ecdf_d1_core_GEN-CAL_n100.png",
+      "width_pixels": 1000,
+      "height_pixels": 740,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/null_estimate_ecdf_d1_core_GEN-IID_n100.png",
+      "width_pixels": 2000,
+      "height_pixels": 740,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/null_estimate_ecdf_d1_core_GEN-IID_n300.png",
+      "width_pixels": 2000,
+      "height_pixels": 740,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/null_estimate_ecdf_d1_smoke_GEN-CAL_n100.png",
+      "width_pixels": 2000,
+      "height_pixels": 740,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/null_estimate_ecdf_d1_smoke_GEN-IID_n100.png",
+      "width_pixels": 2000,
+      "height_pixels": 740,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/historical_composite_profiles.png",
+      "width_pixels": 2700,
+      "height_pixels": 2000,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/historical_zero_scores.png",
+      "width_pixels": 2600,
+      "height_pixels": 1400,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/paired_mae_d0_historical_GEN-CAL-HISTORICAL_n100.png",
+      "width_pixels": 1800,
+      "height_pixels": 600,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/paired_mae_d1_core_GEN-CAL_n100.png",
+      "width_pixels": 1800,
+      "height_pixels": 800,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/paired_mae_d1_core_GEN-IID_n100.png",
+      "width_pixels": 1800,
+      "height_pixels": 1200,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/paired_mae_d1_core_GEN-IID_n300.png",
+      "width_pixels": 1800,
+      "height_pixels": 950,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/paired_mae_d1_smoke_GEN-CAL_n100.png",
+      "width_pixels": 1800,
+      "height_pixels": 950,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/paired_mae_d1_smoke_GEN-IID_n100.png",
+      "width_pixels": 1800,
+      "height_pixels": 1100,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/gen_odds_false_triangle_trends.png",
+      "width_pixels": 2000,
+      "height_pixels": 800,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/moment_profiles_d0_historical_GEN-CAL-HISTORICAL_n100.png",
+      "width_pixels": 2400,
+      "height_pixels": 600,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/moment_profiles_d1_core_GEN-CAL_n100.png",
+      "width_pixels": 2400,
+      "height_pixels": 600,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/moment_profiles_d1_core_GEN-IID_n100.png",
+      "width_pixels": 2400,
+      "height_pixels": 1200,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/moment_profiles_d1_core_GEN-IID_n300.png",
+      "width_pixels": 2400,
+      "height_pixels": 1200,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/moment_profiles_d1_smoke_GEN-CAL_n100.png",
+      "width_pixels": 2400,
+      "height_pixels": 1200,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/moment_profiles_d1_smoke_GEN-IID_n100.png",
+      "width_pixels": 2400,
+      "height_pixels": 1200,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/numerical_condition_d0_historical_GEN-CAL-HISTORICAL_n100.png",
+      "width_pixels": 2400,
+      "height_pixels": 840,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/numerical_condition_d1_core_GEN-CAL_n100.png",
+      "width_pixels": 2400,
+      "height_pixels": 840,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/numerical_condition_d1_core_GEN-IID_n100.png",
+      "width_pixels": 2400,
+      "height_pixels": 840,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/numerical_condition_d1_core_GEN-IID_n300.png",
+      "width_pixels": 2400,
+      "height_pixels": 840,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/numerical_condition_d1_smoke_GEN-CAL_n100.png",
+      "width_pixels": 2400,
+      "height_pixels": 840,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/numerical_condition_d1_smoke_GEN-IID_n100.png",
+      "width_pixels": 2400,
+      "height_pixels": 840,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    },
+    {
+      "path": "figures/validation_monte_carlo_population_moments.png",
+      "width_pixels": 2400,
+      "height_pixels": 1400,
+      "mode": "RGBA",
+      "dpi": [
+        199.9996,
+        199.9996
+      ],
+      "opaque": true
+    }
+  ],
+  "all_159_analysis_output_hashes_checked": true,
+  "all_136_figure_export_hashes_checked": true,
+  "all_high_ODDS_values_and_SD_visible": true,
+  "supersedes_ODDS_visualization_in": "a575efb9585abc61",
+  "numerical_CSVs_unchanged_from_a575": 53,
+  "scope": "5 representative figure families; programmatic metadata/hash audit covers all 34 figures. No journal/accessibility compliance certification."
+}

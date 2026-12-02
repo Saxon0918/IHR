@@ -1,0 +1,75 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261202 19:27:44.972638 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261202 19:27:44.973210 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 19:27:44.973490 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 19:27:44.973733 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.sse4_2'. Detail: [errno 1] Operation not permitted
+W20261202 19:27:44.973978 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx1_0'. Detail: [errno 1] Operation not permitted
+W20261202 19:27:44.974205 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx2_0'. Detail: [errno 1] Operation not permitted
+W20261202 19:27:44.974434 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi1'. Detail: [errno 1] Operation not permitted
+W20261202 19:27:44.974654 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi2'. Detail: [errno 1] Operation not permitted
+W20261202 19:27:44.974859 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512f'. Detail: [errno 1] Operation not permitted
+W20261202 19:27:44.975064 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512cd'. Detail: [errno 1] Operation not permitted
+W20261202 19:27:44.975314 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512dq'. Detail: [errno 1] Operation not permitted
+W20261202 19:27:44.975535 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512bw'. Detail: [errno 1] Operation not permitted
+W20261202 19:27:44.975764 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512vl'. Detail: [errno 1] Operation not permitted
+{"instance": "s000-000", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 10}
+{"instance": "s000-001", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 20}
+{"instance": "s000-002", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 30}
+{"instance": "s000-003", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 40}
+{"instance": "s000-004", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 50}
+{"instance": "s000-005", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 60}
+{"instance": "s000-006", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 70}
+{"instance": "s000-007", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 80}
+{"instance": "s000-008", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 90}
+{"instance": "s000-009", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 100}
+{"instance": "s000-010", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 110}
+{"instance": "s000-011", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 120}
+{"instance": "s000-012", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 130}
+{"instance": "s000-013", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 140}
+{"instance": "s000-014", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 150}
+{"instance": "s000-015", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 160}
+{"instance": "s000-016", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 170}
+{"instance": "s000-017", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 180}
+{"instance": "s000-018", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 190}
+{"instance": "s000-019", "scenario": "GEN-CAL-n100-tau0.5-b1", "records_so_far": 200}
+{"instance": "s001-000", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 210}
+{"instance": "s001-001", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 220}
+{"instance": "s001-002", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 230}
+{"instance": "s001-003", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 240}
+{"instance": "s001-004", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 250}
+{"instance": "s001-005", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 260}
+{"instance": "s001-006", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 270}
+{"instance": "s001-007", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 280}
+{"instance": "s001-008", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 290}
+{"instance": "s001-009", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 300}
+{"instance": "s001-010", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 310}
+{"instance": "s001-011", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 320}
+{"instance": "s001-012", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 330}
+{"instance": "s001-013", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 340}
+{"instance": "s001-014", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 350}
+{"instance": "s001-015", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 360}
+{"instance": "s001-016", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 370}
+{"instance": "s001-017", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 380}
+{"instance": "s001-018", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 390}
+{"instance": "s001-019", "scenario": "GEN-CAL-n100-tau1.5-b1", "records_so_far": 400}
+{"instance": "s002-000", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 410}
+{"instance": "s002-001", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 420}
+{"instance": "s002-002", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 430}
+{"instance": "s002-003", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 440}
+{"instance": "s002-004", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 450}
+{"instance": "s002-005", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 460}
+{"instance": "s002-006", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 470}
+{"instance": "s002-007", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 480}
+{"instance": "s002-008", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 490}
+{"instance": "s002-009", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 500}
+{"instance": "s002-010", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 510}
+{"instance": "s002-011", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 520}
+{"instance": "s002-012", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 530}
+{"instance": "s002-013", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 540}
+{"instance": "s002-014", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 550}
+{"instance": "s002-015", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 560}
+{"instance": "s002-016", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 570}
+{"instance": "s002-017", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 580}
+{"instance": "s002-018", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 590}
+{"instance": "s002-019", "scenario": "GEN-CAL-n100-tau1.5-b0", "records_so_far": 600}
+/private/tmp/ihr-stage3-work/stage3_runs/d1_core/6b72d7a31a50/081d63499bde

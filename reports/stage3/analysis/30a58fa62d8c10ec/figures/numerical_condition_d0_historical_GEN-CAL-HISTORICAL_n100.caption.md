@@ -1,0 +1,3 @@
+Per-graph MOM-RE3/RE4 scaled-Jacobian condition numbers and normalized numerical quadrature differences, shown on explicit base-10 logarithms. Only positive finite values have log-axis points; exact zeros, undefined and infinite counts are explicitly listed in the CSV and retained in numerical_quality.csv. Different quadrature attempts remain one graph-method record; these are numerical diagnostics, not sampling uncertainty.
+
+General research figure; no journal-specific acceptance claimed. Raw rows and missing values are available in the CSV. Numeric refits, methods and starts are not new networks.

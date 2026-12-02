@@ -1,0 +1,4 @@
+checks,failed,passed,run_id,section,status
+6,0,6,stage3_runs/d0_validation/4496556aa3bc/081d63499bde,exact_identities,passed
+28,0,28,stage3_runs/d0_validation/4496556aa3bc/081d63499bde,numerical_identities,passed
+216,0,216,stage3_runs/d0_validation/4496556aa3bc/081d63499bde,old_objective_identities,passed

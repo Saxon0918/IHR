@@ -1,0 +1,22 @@
+{
+  "source_sha256": "081d63499bde0f951482325ef85315f8bde9172394eca719133a2fb67b5cdd6c",
+  "run_id": "stage3_runs/d1_smoke/6e007b6e9fa0/081d63499bde",
+  "run_manifest_sha256": "e564a1e8c32cf4d9b6b653729d8b67f60af6bfe2fc92b172ffb4108ae07d4f3b",
+  "records": 465,
+  "statuses": {
+    "returned": 465
+  },
+  "quality_counts": {
+    "weak_identification": 25,
+    "fit_warning": 104,
+    "no_warning": 332,
+    "sampling_warning": 4
+  },
+  "independent_new_graphs": 50,
+  "main_fits": 100,
+  "main_numeric_errors": [],
+  "main_persistent_quadrature_warnings": 0,
+  "main_quadrature_refits": 0,
+  "allow_low_cost_core": true,
+  "decision_scope": "Allow predeclared low-cost D1 development only if numeric audit passes. Not G1 statistical success, not D2/D3 authorization. Weak identification/fit warnings remain empirical outcomes."
+}

@@ -90,3 +90,27 @@ tests. Nondefault expected degrees now reach native initialization and Beta
 shapes; explicitly conflicting public/native declarations are rejected.
 Default-one frozen/release function fits agree on all four PE01/PE03 U/D
 combinations. This is technical compatibility, not another research sample.
+
+## Stage3 independent references and calibration proof — 2026-12-02
+
+New source081d6349 passes377 tests incl all294 prior release tests. Six n3/n4
+full U/D/Z settings,28 numerical checks and216 old-objective combinations pass.
+1000 independent formula-validation graphs give20 moment means with recorded
+SE/approximate Bonferroni-t intervals; all include their analytic values. This
+simulation does not certify a general CLT or coverage theorem. Eq19--21 use
+unobserved internal positions, preserve other Z and covered dyads, and integrate
+the whole graph rather than incorrectly factor random-effect components.
+
+Historical60 profiles have480 fixed-strength points with same original penalty;
+all are best-found grid maximized at b0. Boundary SE+SD is negative in all
+condition means, but local derivative/grid evidence is not a global theorem.
+Profile nuisance optimizer success cannot certify full joint stationarity;
+final moment fits check the feasible projected gradient and tau² boundary.
+
+reports/stage3/sparse_calibration_lemma.md gives a cross-reviewed complete
+restricted argument: IID/CAL calibrated odds roots converge to a; sample sums
+with finite E W² bound conditional false-triangle expectation in probability;
+conditional Markov yields F=OP1. Together T=Ntrue+F and binomial triple variance
+give positive b triangle-rate OP(n^-1/2), null OP(n^-1). For CAL, no uniform
+unconditional EF=O1 is inferred. The proof does not supply empirical f2 LLN/CLT,
+finite-n global Gaussian moment identification or structural recovery guarantees.

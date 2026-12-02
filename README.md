@@ -1,9 +1,15 @@
 # IHR — 可辨识性感知的混合阶数超图重建
 
-当前软件版本：0.3.0。修订版已完成有界 R0/R1/核心 R2 开发与实际实验，
+当前软件版本：0.4.0。第三阶段已完成有界 D0/D1 开发与实际实验：
+7个运行、4,445条记录，包含490张新开发/统计图、1000张公式验证图和60张历史复用图。
+377项回归测试通过；原始结果19,011文件无损归档。三矩估计在弱异质正例改善，
+强异质非劣及null控制仍未获得支持，未进入D2确认或D3结构恢复。
+详见[第三阶段实测报告](reports/stage3/development_report.md)和[阶段决策](reports/stage3/decision_log.md)。
+
+0.3.0修订版已完成有界 R0/R1/核心 R2 开发与实际实验，
 7 个完整运行保存 2,320 条组合/比较记录（2,300 返回结果、20 不适用）。
 均匀强度估计获得开发支持，新的度异质估计器在两个阳性条件中均失败，未进入 R3 确认。
-发布版本通过 294 项测试；生成本批研究数据的冻结版本通过 284 项测试，两者分别留档。
+该发布版本通过 294 项测试；生成该批研究数据的冻结版本通过 284 项测试，两者分别留档。
 代码、计算质量、统计单位及负结果见[修订阶段报告](reports/revision/stage_report.md)和
 [完整分析](reports/revision/analysis/REPORT.md)。首轮与后续探索结果分别保存，原始Oracle筛查结论保持不变。
 
@@ -44,6 +50,19 @@ PYTHONPATH=src python -m ihr revision configs/revision/r2_smoke.yaml
 后续配置按 [revision_execution_plan.md](docs/revision_execution_plan.md) 的门槛逐项执行。
 研究数据来自冻结源码 `97ad2ad`；发布修复的 source 与验证单独记录，不能在新 source 下续写旧实验。
 R3–R7 尚未运行，不要一次启动完整协议矩阵。
+
+第三阶段的共享参数估计与研究入口：
+
+```python
+from ihr.pooled_moments import fit_pooled_moments
+shared = fit_pooled_moments(graph, {"mode": "MOM-RE3"})
+```
+
+`shared` 返回总体 alpha/tau/b 等参数及诊断，不返回逐节点背景或已经确认的真实超边。
+复现实验前先阅读 `reports/stage3/preregistration.md`；配置位于 `configs/stage3/`。
+`python scripts/verify_stage3_source.py` 保存当前源测试证据，
+`python -m ihr stage3 configs/stage3/d0_validation.yaml` 运行数学核查；G0及后续开发门槛须单独审阅。
+当前源和既有E/R研究源不同，历史结果在原冻结版本或独立副本中复现，避免覆盖便捷报告路径。
 
 `python scripts/run_initial.py` 按 E0 → E1 smoke → E3 Oracle 顺序运行，仅在预注册式
 Oracle smoke 条件得到支持后继续估计背景实验。修改源码、配置或测试后需重新通过 E0；
@@ -93,6 +112,8 @@ python -m ihr reconstruct data/example_graph.json --config configs/reconstruct.y
 - `moment_estimation.py`、`composite_likelihood.py`：修订矩估计、八模式三节点概率、快速目标和多初值参数估计。
 - `parameter_sensitivity.py`、`posterior_decision.py`：后验扰动等式/界、联合样本 Expected-F1 决策。
 - `revision_em.py`、`revision_sampling.py`、`revision_validation.py`、`revision_experiments.py`：精确参考、匹配 EM、隔离实验与独立版本记录。
+- `pooled_moments.py`、`random_effects_generator.py`：共享随机效应矩估计、IID/ODDS生成与原CAL适配。
+- `stage3_diagnostics.py`、`cavity_inference.py`、`conditional_null.py`：旧目标分解、全图积分精确参考与小图条件null。
 
 理论中的二元边 D 与投影边 G 不同。固定参数目标对首次覆盖节点对奖励
 `-log(rho)`，每条高阶超边增加 `logit(pi)`。重叠覆盖不重复增加似然。
@@ -156,4 +177,11 @@ MCEM 固定由观测图估计的分区；工程停止不代表全局收敛，plu
 ```bash
 python results/restore_results.py --manifest results/revision/archive_manifest.json --verify-only
 python results/restore_results.py --manifest results/revision/archive_manifest.json
+```
+
+第三阶段原始结果另存 `results/stage3/`：
+
+```bash
+python results/restore_results.py --manifest results/stage3/archive_manifest.json --verify-only
+python results/restore_results.py --manifest results/stage3/archive_manifest.json
 ```

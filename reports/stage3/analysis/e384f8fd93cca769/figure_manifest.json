@@ -1,0 +1,16 @@
+[
+  {
+    "figure": "validation_monte_carlo_population_moments",
+    "caption": "Separate formula validation: empirical moment means from independently generated GEN-IID graphs compared with analytic population moments. Intervals are the saved Bonferroni-adjusted Student-t intervals with nominal 99% family target over 20 moment checks; finite-sample simultaneous coverage is not guaranteed. These 1,000 low-cost validation graphs do not enter estimator-performance or development-sample denominators. No parameters are fitted.",
+    "files": {
+      "figures/validation_monte_carlo_population_moments.csv": "d6d2f2457a87ae0ab35d0ce7353732d7f3b55de7d9070e8dad7ef39ee3fdbad7",
+      "figures/validation_monte_carlo_population_moments.caption.md": "792dd5159edf0d37078a497e96d3aca09c66d633aa302fe17322ae90541d439e",
+      "figures/validation_monte_carlo_population_moments.png": "d9c4c675adc5919b962e19bbba3b6ede438d8a9284ee07f57cd78800b047b77c",
+      "figures/validation_monte_carlo_population_moments.pdf": "dff4c501848cfed2196f36d9ff9672531784387beb0e6412e0f7184210bb3364"
+    },
+    "width_inches": 12.0,
+    "height_inches": 7.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  }
+]

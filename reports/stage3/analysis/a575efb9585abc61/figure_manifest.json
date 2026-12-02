@@ -1,0 +1,478 @@
+[
+  {
+    "figure": "estimated_b_d0_historical_GEN-CAL-HISTORICAL_n100",
+    "caption": "Each point is one graph-method estimate; horizontal dashed lines show true b. Distinct method markers indicate no-warning estimates; x marks quality warnings. Counts under each method are finite estimates/planned records. Undefined or infinite estimates have no finite-axis point and remain explicit in the numeric tables; none are set to zero.",
+    "files": {
+      "figures/estimated_b_d0_historical_GEN-CAL-HISTORICAL_n100.csv": "b9da8caafeba18602f8501d19072469102cdb454ad42f2a19b0acd8d301abdb4",
+      "figures/estimated_b_d0_historical_GEN-CAL-HISTORICAL_n100.caption.md": "0decdbd76e2dd9225648fb61c47145c5dd65b1033ec5471ccc36d60a1c8c4ad1",
+      "figures/estimated_b_d0_historical_GEN-CAL-HISTORICAL_n100.png": "6a6136645af506b7b6859317ed09f9b58ff86ee8ea7c112080ffbbf2b8ce0f1d",
+      "figures/estimated_b_d0_historical_GEN-CAL-HISTORICAL_n100.pdf": "54fd8ab75bcb135f0f721c2a98700eaf30a4213e33ac698c3a49ab1bf72eeb45"
+    },
+    "width_inches": 13.5,
+    "height_inches": 3.5,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "estimated_b_d1_core_GEN-CAL_n100",
+    "caption": "Each point is one graph-method estimate; horizontal dashed lines show true b. Distinct method markers indicate no-warning estimates; x marks quality warnings. Counts under each method are finite estimates/planned records. Undefined or infinite estimates have no finite-axis point and remain explicit in the numeric tables; none are set to zero.",
+    "files": {
+      "figures/estimated_b_d1_core_GEN-CAL_n100.csv": "3a03e5a4b129f30a38a29fdeb5dc2c1499198588917793eb9e5b05d76d34d95f",
+      "figures/estimated_b_d1_core_GEN-CAL_n100.caption.md": "0decdbd76e2dd9225648fb61c47145c5dd65b1033ec5471ccc36d60a1c8c4ad1",
+      "figures/estimated_b_d1_core_GEN-CAL_n100.png": "14eed2932bfa6dc587cf0cd2c01c8a4e9f8a18ff2c558ee88d7b1083887fbddd",
+      "figures/estimated_b_d1_core_GEN-CAL_n100.pdf": "508f2f635dcc118aae817f17dbca309aeea4914b83c8bbec1040c97a3c04b90e"
+    },
+    "width_inches": 13.5,
+    "height_inches": 3.5,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "estimated_b_d1_core_GEN-IID_n100",
+    "caption": "Each point is one graph-method estimate; horizontal dashed lines show true b. Distinct method markers indicate no-warning estimates; x marks quality warnings. Counts under each method are finite estimates/planned records. Undefined or infinite estimates have no finite-axis point and remain explicit in the numeric tables; none are set to zero.",
+    "files": {
+      "figures/estimated_b_d1_core_GEN-IID_n100.csv": "f2044af6b034b5138b38f11980c755fcc71ee4fc48d090a405022e8c49f1f3ab",
+      "figures/estimated_b_d1_core_GEN-IID_n100.caption.md": "0decdbd76e2dd9225648fb61c47145c5dd65b1033ec5471ccc36d60a1c8c4ad1",
+      "figures/estimated_b_d1_core_GEN-IID_n100.png": "223539f1a0fe9e899a837b02ced0103dafb46d61596dea7ddca8e3ee36940068",
+      "figures/estimated_b_d1_core_GEN-IID_n100.pdf": "b06b19e85c8302be518c952698339c368cea1ec78737f8f73e0b935aa4d52e59"
+    },
+    "width_inches": 13.5,
+    "height_inches": 7.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "estimated_b_d1_core_GEN-IID_n300",
+    "caption": "Each point is one graph-method estimate; horizontal dashed lines show true b. Distinct method markers indicate no-warning estimates; x marks quality warnings. Counts under each method are finite estimates/planned records. Undefined or infinite estimates have no finite-axis point and remain explicit in the numeric tables; none are set to zero.",
+    "files": {
+      "figures/estimated_b_d1_core_GEN-IID_n300.csv": "52eef1bf25cb07f2fed254b42edb5416893321d9e0b01e572ba4494a98eab5d4",
+      "figures/estimated_b_d1_core_GEN-IID_n300.caption.md": "0decdbd76e2dd9225648fb61c47145c5dd65b1033ec5471ccc36d60a1c8c4ad1",
+      "figures/estimated_b_d1_core_GEN-IID_n300.png": "715821b4efb8f6f81ae4a9690664d5f6fa9b1dadab958774c50128db8c7b480b",
+      "figures/estimated_b_d1_core_GEN-IID_n300.pdf": "22e1400b991a3ca57b3245c94cf99557d93a37690e0471f8f8f6208c852218c8"
+    },
+    "width_inches": 13.5,
+    "height_inches": 7.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "estimated_b_d1_smoke_GEN-CAL_n100",
+    "caption": "Each point is one graph-method estimate; horizontal dashed lines show true b. Distinct method markers indicate no-warning estimates; x marks quality warnings. Counts under each method are finite estimates/planned records. Undefined or infinite estimates have no finite-axis point and remain explicit in the numeric tables; none are set to zero.",
+    "files": {
+      "figures/estimated_b_d1_smoke_GEN-CAL_n100.csv": "d5ad9877ccb7819dfdcb1835832ca0553afc15213b8c3633653e77a21a66357c",
+      "figures/estimated_b_d1_smoke_GEN-CAL_n100.caption.md": "0decdbd76e2dd9225648fb61c47145c5dd65b1033ec5471ccc36d60a1c8c4ad1",
+      "figures/estimated_b_d1_smoke_GEN-CAL_n100.png": "487e1feb0c55a1d74fc51a72ce510e342870c158838bf6b51a47cf5bbf1d1b7f",
+      "figures/estimated_b_d1_smoke_GEN-CAL_n100.pdf": "42a99b99e635896f2f9588d33482173c2fcf4f5208a1f0c51998ee5e8cb89da6"
+    },
+    "width_inches": 13.5,
+    "height_inches": 7.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "estimated_b_d1_smoke_GEN-IID_n100",
+    "caption": "Each point is one graph-method estimate; horizontal dashed lines show true b. Distinct method markers indicate no-warning estimates; x marks quality warnings. Counts under each method are finite estimates/planned records. Undefined or infinite estimates have no finite-axis point and remain explicit in the numeric tables; none are set to zero.",
+    "files": {
+      "figures/estimated_b_d1_smoke_GEN-IID_n100.csv": "354ff7fa47e8dfe2dd637dbfb82104a43fa8b6c8ccd0d68f9321b2e893ceec36",
+      "figures/estimated_b_d1_smoke_GEN-IID_n100.caption.md": "0decdbd76e2dd9225648fb61c47145c5dd65b1033ec5471ccc36d60a1c8c4ad1",
+      "figures/estimated_b_d1_smoke_GEN-IID_n100.png": "b74761440f3ab6dba5a55d213c1aa2b43f576adc03e1724c8dfaf030bcc1e351",
+      "figures/estimated_b_d1_smoke_GEN-IID_n100.pdf": "4cd9af008375ada18831ab553ff8da0900e755d808aa2f6254f0137bf32d6bb3"
+    },
+    "width_inches": 13.5,
+    "height_inches": 7.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "null_estimate_ecdf_d0_historical_GEN-CAL-HISTORICAL_n100",
+    "caption": "Empirical distributions of finite b estimates on true b=0 graphs; exact zero estimates are retained. Each graph contributes once per method. Legend counts are finite/planned fits; undefined/infinite values and fit failures remain in the full tables. The implied count n*b_hat/3 is not an observed structural false-positive count. All returned qualities are included.",
+    "files": {
+      "figures/null_estimate_ecdf_d0_historical_GEN-CAL-HISTORICAL_n100.csv": "909c844d97e4f2a06d5f2da56103db05a42649687aa53d49743625729fab036b",
+      "figures/null_estimate_ecdf_d0_historical_GEN-CAL-HISTORICAL_n100.caption.md": "d468c5db7cf536d4e2e21e9725a706275f9007d5c60f3e323305f30b0b7490d3",
+      "figures/null_estimate_ecdf_d0_historical_GEN-CAL-HISTORICAL_n100.png": "0430227d0566b9a40c0a332b5cb497d2c14bc86c81b24cb3ae31c2faa554c235",
+      "figures/null_estimate_ecdf_d0_historical_GEN-CAL-HISTORICAL_n100.pdf": "c0e117bd54a7d26f23be1a939783bd9f0c1afa578eca6d5828da8aa507d6f913"
+    },
+    "width_inches": 5.0,
+    "height_inches": 3.7,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "null_estimate_ecdf_d1_core_GEN-CAL_n100",
+    "caption": "Empirical distributions of finite b estimates on true b=0 graphs; exact zero estimates are retained. Each graph contributes once per method. Legend counts are finite/planned fits; undefined/infinite values and fit failures remain in the full tables. The implied count n*b_hat/3 is not an observed structural false-positive count. All returned qualities are included.",
+    "files": {
+      "figures/null_estimate_ecdf_d1_core_GEN-CAL_n100.csv": "c9f681b4fd614bd4a552a4f97b1f6b2edfec013ab4807b70881f4a16bb283c69",
+      "figures/null_estimate_ecdf_d1_core_GEN-CAL_n100.caption.md": "d468c5db7cf536d4e2e21e9725a706275f9007d5c60f3e323305f30b0b7490d3",
+      "figures/null_estimate_ecdf_d1_core_GEN-CAL_n100.png": "5adca567a59a54dc6ee48e73875d9e0cd8738373c9e0a5dc54dbad273d4cc08c",
+      "figures/null_estimate_ecdf_d1_core_GEN-CAL_n100.pdf": "f79d14adebac04ca80d5a92fc8ce8a93cbd5865e1b67ab97bb3ba1a48dbd05fb"
+    },
+    "width_inches": 5.0,
+    "height_inches": 3.7,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "null_estimate_ecdf_d1_core_GEN-IID_n100",
+    "caption": "Empirical distributions of finite b estimates on true b=0 graphs; exact zero estimates are retained. Each graph contributes once per method. Legend counts are finite/planned fits; undefined/infinite values and fit failures remain in the full tables. The implied count n*b_hat/3 is not an observed structural false-positive count. All returned qualities are included.",
+    "files": {
+      "figures/null_estimate_ecdf_d1_core_GEN-IID_n100.csv": "7cc7dd94d6f9242d31c2e07193096b4a9be07c5ebc7737955634f97d8814437f",
+      "figures/null_estimate_ecdf_d1_core_GEN-IID_n100.caption.md": "d468c5db7cf536d4e2e21e9725a706275f9007d5c60f3e323305f30b0b7490d3",
+      "figures/null_estimate_ecdf_d1_core_GEN-IID_n100.png": "0b3420e240219275f048b2c60dfd4b50afb84e43fddb1a1bd32515258c4583c8",
+      "figures/null_estimate_ecdf_d1_core_GEN-IID_n100.pdf": "cd227d8407492883717fdab8263e144d22e362928329654fa6cbc707789ffcd1"
+    },
+    "width_inches": 10.0,
+    "height_inches": 3.7,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "null_estimate_ecdf_d1_core_GEN-IID_n300",
+    "caption": "Empirical distributions of finite b estimates on true b=0 graphs; exact zero estimates are retained. Each graph contributes once per method. Legend counts are finite/planned fits; undefined/infinite values and fit failures remain in the full tables. The implied count n*b_hat/3 is not an observed structural false-positive count. All returned qualities are included.",
+    "files": {
+      "figures/null_estimate_ecdf_d1_core_GEN-IID_n300.csv": "fb4ebbdb568387906fb968fb8b762671a1d43a3bb94816719a1c51c74389805e",
+      "figures/null_estimate_ecdf_d1_core_GEN-IID_n300.caption.md": "d468c5db7cf536d4e2e21e9725a706275f9007d5c60f3e323305f30b0b7490d3",
+      "figures/null_estimate_ecdf_d1_core_GEN-IID_n300.png": "bfb746b0178e6f2bcd997d5c8aa10737ab5f1278790f927dd894d1d0ef82f9c9",
+      "figures/null_estimate_ecdf_d1_core_GEN-IID_n300.pdf": "7388cc312763821a7ccd2061772e5ad200246f91b946543e1dd6e32d0f818bdf"
+    },
+    "width_inches": 10.0,
+    "height_inches": 3.7,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "null_estimate_ecdf_d1_smoke_GEN-CAL_n100",
+    "caption": "Empirical distributions of finite b estimates on true b=0 graphs; exact zero estimates are retained. Each graph contributes once per method. Legend counts are finite/planned fits; undefined/infinite values and fit failures remain in the full tables. The implied count n*b_hat/3 is not an observed structural false-positive count. All returned qualities are included.",
+    "files": {
+      "figures/null_estimate_ecdf_d1_smoke_GEN-CAL_n100.csv": "d00381f9d9614ef33f18c9238080d138f647f0b1e281358af708705d68604d54",
+      "figures/null_estimate_ecdf_d1_smoke_GEN-CAL_n100.caption.md": "d468c5db7cf536d4e2e21e9725a706275f9007d5c60f3e323305f30b0b7490d3",
+      "figures/null_estimate_ecdf_d1_smoke_GEN-CAL_n100.png": "d283555a819d5612a76814be38c25fa15c284675a4b4107ed0933733cbeb5b70",
+      "figures/null_estimate_ecdf_d1_smoke_GEN-CAL_n100.pdf": "50f0e4339f6ee8675bfabafca986e50760d263def7518f9c656894817e04f571"
+    },
+    "width_inches": 10.0,
+    "height_inches": 3.7,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "null_estimate_ecdf_d1_smoke_GEN-IID_n100",
+    "caption": "Empirical distributions of finite b estimates on true b=0 graphs; exact zero estimates are retained. Each graph contributes once per method. Legend counts are finite/planned fits; undefined/infinite values and fit failures remain in the full tables. The implied count n*b_hat/3 is not an observed structural false-positive count. All returned qualities are included.",
+    "files": {
+      "figures/null_estimate_ecdf_d1_smoke_GEN-IID_n100.csv": "cbe3936410d595dbe8d3f197ff5d5738f4724945126d006817e085c23175879c",
+      "figures/null_estimate_ecdf_d1_smoke_GEN-IID_n100.caption.md": "d468c5db7cf536d4e2e21e9725a706275f9007d5c60f3e323305f30b0b7490d3",
+      "figures/null_estimate_ecdf_d1_smoke_GEN-IID_n100.png": "7a215fc053ed914fa72021690403124ca82e4d605cf421ae665294f29dd64f42",
+      "figures/null_estimate_ecdf_d1_smoke_GEN-IID_n100.pdf": "97915e230d701b7db3e95dc766d0c03787fc5ef6d260c1f99a74d40380cc2e6c"
+    },
+    "width_inches": 10.0,
+    "height_inches": 3.7,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "historical_composite_profiles",
+    "caption": "Historical 60 development networks, reused for mechanism diagnosis. Changes are relative to each graph's b=0 point. Blue thin lines show individual refitted-background profiles; thick lines show graph means. Orange dashed lines use true backgrounds as a separate Oracle diagnostic. The negative-penalty panel is sign-reversed so its change contributes directly to the objective. No profile is a sampling confidence interval.",
+    "files": {
+      "figures/historical_composite_profiles.csv": "b0997b743b25bcdde121a37121bc830dd65b940cafa5d201055be01078220fd5",
+      "figures/historical_composite_profiles.caption.md": "4525199b61f9b85ab3e5adeffa0be4cfb8142b0bf3ee49e924ff99a0b66b37ba",
+      "figures/historical_composite_profiles.png": "4ed65f15ec562e397b372e76b5c7197b1f53136dde01a99caa355694b610bf58",
+      "figures/historical_composite_profiles.pdf": "c47c98705cdfbf95f5d4d5c7a01b485869afa37ac354eade98ce133b1a21360c"
+    },
+    "width_inches": 13.5,
+    "height_inches": 10.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "historical_zero_scores",
+    "caption": "Each point is one historical graph's fixed-background one-sided derivative at b=0. Top-row blue circles use the refitted zero model; bottom-row orange squares use true backgrounds. Rows and contributions have separate, explicitly labelled vertical scales so all extreme Oracle values remain visible without hiding fitted zero-model scores. S_E is the edge contribution, S_D the scaled dependence contribution, and total their sum at omega=1. A negative local score does not certify a global zero optimum.",
+    "files": {
+      "figures/historical_zero_scores.csv": "0b3ea32ac55efd2439a89403dcc3b9b2ad7038a666119326b405935cd8230ba9",
+      "figures/historical_zero_scores.caption.md": "fa95fb7d0c16ac4c195c253d17c295dc22b671a43ff48868750de709a52288dd",
+      "figures/historical_zero_scores.png": "af8331ef359ca7a48ac88d40f765102073b970cbc781bae9ce10783eafbb16c1",
+      "figures/historical_zero_scores.pdf": "a0e54deb443c14fa9f94104e813fa6b776c1c45293bc78b01db99a5922475186"
+    },
+    "width_inches": 13.0,
+    "height_inches": 7.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "paired_mae_d0_historical_GEN-CAL-HISTORICAL_n100",
+    "caption": "Points are graph-paired mean absolute-error differences and bars are 95% percentile intervals from 2,000 graph bootstrap draws. Only pairs with both estimates defined contribute; labels retain defined/planned graph counts. All returned qualities are included. These are development comparisons, without multiplicity-adjusted confirmation or equivalence claims; a CI containing zero does not establish equivalence.",
+    "files": {
+      "figures/paired_mae_d0_historical_GEN-CAL-HISTORICAL_n100.csv": "09552a7bcd855d7653a22b94e24f2df9deef2acc0d5c1b9cadfb5005a3b08512",
+      "figures/paired_mae_d0_historical_GEN-CAL-HISTORICAL_n100.caption.md": "81678494fced069427653d1c9eecbf463e0e14b451f6a710d8a8acc2139ff6bf",
+      "figures/paired_mae_d0_historical_GEN-CAL-HISTORICAL_n100.png": "0da6fc54366cc48d7728a09e9b6fbadee21487a40b1bd1616e0d56042da74f96",
+      "figures/paired_mae_d0_historical_GEN-CAL-HISTORICAL_n100.pdf": "3cd3d307ff21cb29184cb28fe4ec075894816a848cd2f9c14859acc005d051cd"
+    },
+    "width_inches": 9.0,
+    "height_inches": 3.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "paired_mae_d1_core_GEN-CAL_n100",
+    "caption": "Points are graph-paired mean absolute-error differences and bars are 95% percentile intervals from 2,000 graph bootstrap draws. Only pairs with both estimates defined contribute; labels retain defined/planned graph counts. All returned qualities are included. These are development comparisons, without multiplicity-adjusted confirmation or equivalence claims; a CI containing zero does not establish equivalence.",
+    "files": {
+      "figures/paired_mae_d1_core_GEN-CAL_n100.csv": "43488fbff205d41578b9f1b1d40b118a5ac11c38e021e1b3d9dc669d9b56f571",
+      "figures/paired_mae_d1_core_GEN-CAL_n100.caption.md": "81678494fced069427653d1c9eecbf463e0e14b451f6a710d8a8acc2139ff6bf",
+      "figures/paired_mae_d1_core_GEN-CAL_n100.png": "8858b3503e180256a536032deb9c8adc136d788e392ddaa81726783693e53a4a",
+      "figures/paired_mae_d1_core_GEN-CAL_n100.pdf": "33bf5750c454dec1f9b83e7a51459125ba1ab0b633109011bfe2322b3a7925e6"
+    },
+    "width_inches": 9.0,
+    "height_inches": 4.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "paired_mae_d1_core_GEN-IID_n100",
+    "caption": "Points are graph-paired mean absolute-error differences and bars are 95% percentile intervals from 2,000 graph bootstrap draws. Only pairs with both estimates defined contribute; labels retain defined/planned graph counts. All returned qualities are included. These are development comparisons, without multiplicity-adjusted confirmation or equivalence claims; a CI containing zero does not establish equivalence.",
+    "files": {
+      "figures/paired_mae_d1_core_GEN-IID_n100.csv": "b529af0fc4858a2a2e659176a1e748bfa5153d3d6cc587cdd2385f2c070b7dd4",
+      "figures/paired_mae_d1_core_GEN-IID_n100.caption.md": "81678494fced069427653d1c9eecbf463e0e14b451f6a710d8a8acc2139ff6bf",
+      "figures/paired_mae_d1_core_GEN-IID_n100.png": "ec134163e979317ea7067d71bb932f824de4b2add642b6f51c9506281ce6ab89",
+      "figures/paired_mae_d1_core_GEN-IID_n100.pdf": "c3a3728b3cf6ac76a409d079aaf81978ee498fa0ecc96ff9fb9799f511dbe3f1"
+    },
+    "width_inches": 9.0,
+    "height_inches": 6.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "paired_mae_d1_core_GEN-IID_n300",
+    "caption": "Points are graph-paired mean absolute-error differences and bars are 95% percentile intervals from 2,000 graph bootstrap draws. Only pairs with both estimates defined contribute; labels retain defined/planned graph counts. All returned qualities are included. These are development comparisons, without multiplicity-adjusted confirmation or equivalence claims; a CI containing zero does not establish equivalence.",
+    "files": {
+      "figures/paired_mae_d1_core_GEN-IID_n300.csv": "3085f8491e8e5b19123ce5804a505d88ac44e7157991d1ad8e19bb0aead81d61",
+      "figures/paired_mae_d1_core_GEN-IID_n300.caption.md": "81678494fced069427653d1c9eecbf463e0e14b451f6a710d8a8acc2139ff6bf",
+      "figures/paired_mae_d1_core_GEN-IID_n300.png": "f0fb2086166e8cac5bb7135c752b1d04288c2e6496e4607463f6884cbefc9a71",
+      "figures/paired_mae_d1_core_GEN-IID_n300.pdf": "b9e3ad8ec58396a71393b4420fae38017922eba93585b603e7166763057b600c"
+    },
+    "width_inches": 9.0,
+    "height_inches": 4.75,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "paired_mae_d1_smoke_GEN-CAL_n100",
+    "caption": "Points are graph-paired mean absolute-error differences and bars are 95% percentile intervals from 2,000 graph bootstrap draws. Only pairs with both estimates defined contribute; labels retain defined/planned graph counts. All returned qualities are included. These are development comparisons, without multiplicity-adjusted confirmation or equivalence claims; a CI containing zero does not establish equivalence.",
+    "files": {
+      "figures/paired_mae_d1_smoke_GEN-CAL_n100.csv": "25a0c8a5b94a602a3a0a028a6f8c891031ccc9e787c8bd18b77bd1d1cf15557e",
+      "figures/paired_mae_d1_smoke_GEN-CAL_n100.caption.md": "81678494fced069427653d1c9eecbf463e0e14b451f6a710d8a8acc2139ff6bf",
+      "figures/paired_mae_d1_smoke_GEN-CAL_n100.png": "8f4c8a2c348c48194789df149cbdfefe67ca24e6c37929b431e4804f767a2c09",
+      "figures/paired_mae_d1_smoke_GEN-CAL_n100.pdf": "1164d57ada151f992352c7e1853fcf53e2fde79b287462643ab81bd08f29ad75"
+    },
+    "width_inches": 9.0,
+    "height_inches": 4.75,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "paired_mae_d1_smoke_GEN-IID_n100",
+    "caption": "Points are graph-paired mean absolute-error differences and bars are 95% percentile intervals from 2,000 graph bootstrap draws. Only pairs with both estimates defined contribute; labels retain defined/planned graph counts. All returned qualities are included. These are development comparisons, without multiplicity-adjusted confirmation or equivalence claims; a CI containing zero does not establish equivalence.",
+    "files": {
+      "figures/paired_mae_d1_smoke_GEN-IID_n100.csv": "42e7f0aaa5cb1eb4ef3a0e7e9edcc3976ed5032b596d1f6c85dc40622b247edd",
+      "figures/paired_mae_d1_smoke_GEN-IID_n100.caption.md": "81678494fced069427653d1c9eecbf463e0e14b451f6a710d8a8acc2139ff6bf",
+      "figures/paired_mae_d1_smoke_GEN-IID_n100.png": "eab8e7a8f8e7bad816dfc3ed73e651ccbc46e80a776ba1961b76e391af502849",
+      "figures/paired_mae_d1_smoke_GEN-IID_n100.pdf": "99d110598b81c6ba1723c36d4376920fe56e1f40629289ceef914fc593e52a81"
+    },
+    "width_inches": 9.0,
+    "height_inches": 5.5,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "gen_odds_false_triangle_trends",
+    "caption": "GEN-ODDS graphs only; fixed odds intensity a_infty=5, separated from matched finite-a_n experiments. Points are graph means and error bars are between-graph SD. The F/|Z| ratio is undefined when the realized true-triad count is zero, including all true-null graphs; those ratios remain missing and are never set to zero. F counts triangles whose own true triad is absent, not an algorithm's predicted false positives.",
+    "files": {
+      "figures/gen_odds_false_triangle_trends.csv": "452a9f2231ddd62d28c7ff6a920143ea38d03959b306c1ba51c6e8eee476ced7",
+      "figures/gen_odds_false_triangle_trends.caption.md": "99bfcfe0a94950c7e5e7277b2e4b9eb1105dd468f34f1e380bc47f0742b32e29",
+      "figures/gen_odds_false_triangle_trends.png": "9606ad0d1f12b1156ea4cb709982e0285ec39a67b99fafb0398cda184f3332b5",
+      "figures/gen_odds_false_triangle_trends.pdf": "534e645da827d6a63adc77befd603b24c623f0bd2371579776b315fda373bdae"
+    },
+    "width_inches": 10.0,
+    "height_inches": 4.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "moment_profiles_d0_historical_GEN-CAL-HISTORICAL_n100",
+    "caption": "Every line is one graph's best-found MOM-RE3 fixed-b minimum-distance profile, relative to its own minimum over this grid. Missing/nonreturned profile points remain gaps. Flat profiles indicate numerical/statistical ambiguity; the curves are not confidence intervals.",
+    "files": {
+      "figures/moment_profiles_d0_historical_GEN-CAL-HISTORICAL_n100.csv": "bd37d75b79d03824127ceca26dcbc50a730663189eb26d037a349a3daba2655f",
+      "figures/moment_profiles_d0_historical_GEN-CAL-HISTORICAL_n100.caption.md": "55ac2ea51606a3ab22cbe570ce717c52ee92de16d229768086f6cbcda5866ad9",
+      "figures/moment_profiles_d0_historical_GEN-CAL-HISTORICAL_n100.png": "ec563ae9e1f6454bdf7f19c9fb0ceee74e889243de2c3681ebb98458b6eaccb9",
+      "figures/moment_profiles_d0_historical_GEN-CAL-HISTORICAL_n100.pdf": "4252c5e93ae45fea6ff401b6a91e2655328e4364ab14a0709200841773ed39c7"
+    },
+    "width_inches": 12.0,
+    "height_inches": 3.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "moment_profiles_d1_core_GEN-CAL_n100",
+    "caption": "Every line is one graph's best-found MOM-RE3 fixed-b minimum-distance profile, relative to its own minimum over this grid. Missing/nonreturned profile points remain gaps. Flat profiles indicate numerical/statistical ambiguity; the curves are not confidence intervals.",
+    "files": {
+      "figures/moment_profiles_d1_core_GEN-CAL_n100.csv": "5088399a6ca5816d5f4428a5c5a4c753082b6f9e7dcb7b26a416f09d875306fa",
+      "figures/moment_profiles_d1_core_GEN-CAL_n100.caption.md": "55ac2ea51606a3ab22cbe570ce717c52ee92de16d229768086f6cbcda5866ad9",
+      "figures/moment_profiles_d1_core_GEN-CAL_n100.png": "81318877fb075edcf820b67bc129e86f7ada8d700ebaf6b5c88e771aed4f5575",
+      "figures/moment_profiles_d1_core_GEN-CAL_n100.pdf": "fd1a112b34c1d02df26850e007a126bd6f33d5f7e95e4bb3c51784bd365a6836"
+    },
+    "width_inches": 12.0,
+    "height_inches": 3.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "moment_profiles_d1_core_GEN-IID_n100",
+    "caption": "Every line is one graph's best-found MOM-RE3 fixed-b minimum-distance profile, relative to its own minimum over this grid. Missing/nonreturned profile points remain gaps. Flat profiles indicate numerical/statistical ambiguity; the curves are not confidence intervals.",
+    "files": {
+      "figures/moment_profiles_d1_core_GEN-IID_n100.csv": "a6fbbcec447a06e4e15ebc4f60a3e5c09f9a413b02fc5d1404869f2d70124fee",
+      "figures/moment_profiles_d1_core_GEN-IID_n100.caption.md": "55ac2ea51606a3ab22cbe570ce717c52ee92de16d229768086f6cbcda5866ad9",
+      "figures/moment_profiles_d1_core_GEN-IID_n100.png": "fec1eb97dadaee86fe53c38dde9589c8c78931aa24cf9871495f662a88602449",
+      "figures/moment_profiles_d1_core_GEN-IID_n100.pdf": "f33f8312b8ec4142a8f27c5b774b4cc48265cb59af152640ceee28b23a328e25"
+    },
+    "width_inches": 12.0,
+    "height_inches": 6.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "moment_profiles_d1_core_GEN-IID_n300",
+    "caption": "Every line is one graph's best-found MOM-RE3 fixed-b minimum-distance profile, relative to its own minimum over this grid. Missing/nonreturned profile points remain gaps. Flat profiles indicate numerical/statistical ambiguity; the curves are not confidence intervals.",
+    "files": {
+      "figures/moment_profiles_d1_core_GEN-IID_n300.csv": "71af9e265860a69437e7618b7597a8e9f89e14ba1019d8937a971e91c27bd001",
+      "figures/moment_profiles_d1_core_GEN-IID_n300.caption.md": "55ac2ea51606a3ab22cbe570ce717c52ee92de16d229768086f6cbcda5866ad9",
+      "figures/moment_profiles_d1_core_GEN-IID_n300.png": "5f06e99c007091efb3fe31972c26dbf84ec353a01fd2547b15dc12ac011ee3d9",
+      "figures/moment_profiles_d1_core_GEN-IID_n300.pdf": "6789ee079ddbb9c1822b54937c3ef26229f9da37b8a1c085ce6a04c26db9bf88"
+    },
+    "width_inches": 12.0,
+    "height_inches": 6.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "moment_profiles_d1_smoke_GEN-CAL_n100",
+    "caption": "Every line is one graph's best-found MOM-RE3 fixed-b minimum-distance profile, relative to its own minimum over this grid. Missing/nonreturned profile points remain gaps. Flat profiles indicate numerical/statistical ambiguity; the curves are not confidence intervals.",
+    "files": {
+      "figures/moment_profiles_d1_smoke_GEN-CAL_n100.csv": "e5be94de9a40117e1fb7a2b995d27227beb7edf7ebe75a6b84da7f8caf070af0",
+      "figures/moment_profiles_d1_smoke_GEN-CAL_n100.caption.md": "55ac2ea51606a3ab22cbe570ce717c52ee92de16d229768086f6cbcda5866ad9",
+      "figures/moment_profiles_d1_smoke_GEN-CAL_n100.png": "3c7a97d596097d49cf6df0971c23212a44b2ed37f456e3ab7105e68d61859dca",
+      "figures/moment_profiles_d1_smoke_GEN-CAL_n100.pdf": "3a3bf78a63b588068de1a26dfc7f26cf27e4656954cf3ed0cf279e251f6aac7f"
+    },
+    "width_inches": 12.0,
+    "height_inches": 6.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "moment_profiles_d1_smoke_GEN-IID_n100",
+    "caption": "Every line is one graph's best-found MOM-RE3 fixed-b minimum-distance profile, relative to its own minimum over this grid. Missing/nonreturned profile points remain gaps. Flat profiles indicate numerical/statistical ambiguity; the curves are not confidence intervals.",
+    "files": {
+      "figures/moment_profiles_d1_smoke_GEN-IID_n100.csv": "b126215abc2f8f3368357701c23bd5a2fbf02f21a64314a0af9b0b712df41e19",
+      "figures/moment_profiles_d1_smoke_GEN-IID_n100.caption.md": "55ac2ea51606a3ab22cbe570ce717c52ee92de16d229768086f6cbcda5866ad9",
+      "figures/moment_profiles_d1_smoke_GEN-IID_n100.png": "63beee7ae70f494ec38c6ba950230995ab0606fca9877e634d603633933329c6",
+      "figures/moment_profiles_d1_smoke_GEN-IID_n100.pdf": "685ebaf93d0074673d0dc975ed3a93f09e9ab634fa680f6d4db9295ca4f2feb9"
+    },
+    "width_inches": 12.0,
+    "height_inches": 6.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "numerical_condition_d0_historical_GEN-CAL-HISTORICAL_n100",
+    "caption": "Per-graph MOM-RE3/RE4 scaled-Jacobian condition numbers and normalized numerical quadrature differences, shown on explicit base-10 logarithms. Only positive finite values have log-axis points; exact zeros, undefined and infinite counts are explicitly listed in the CSV and retained in numerical_quality.csv. Different quadrature attempts remain one graph-method record; these are numerical diagnostics, not sampling uncertainty.",
+    "files": {
+      "figures/numerical_condition_d0_historical_GEN-CAL-HISTORICAL_n100.csv": "b928d793f03485c2231c5fab797bd55f66f4d2f32bfcad6f8d97f2f201306aac",
+      "figures/numerical_condition_d0_historical_GEN-CAL-HISTORICAL_n100.caption.md": "cf3249d1de784f60ecfb9c942bd4014f37e397bcafe74678326c5b8d6c91b1dc",
+      "figures/numerical_condition_d0_historical_GEN-CAL-HISTORICAL_n100.png": "c7f23b34fc48b6fc99955e6cc66198c5d4e916bdb19aa1753b2ae8bd7b866dc6",
+      "figures/numerical_condition_d0_historical_GEN-CAL-HISTORICAL_n100.pdf": "c8bbffb9d449853a495ad00025a8b7e8549f209195271a53fc4db8b828974aa8"
+    },
+    "width_inches": 12.0,
+    "height_inches": 4.2,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "numerical_condition_d1_core_GEN-CAL_n100",
+    "caption": "Per-graph MOM-RE3/RE4 scaled-Jacobian condition numbers and normalized numerical quadrature differences, shown on explicit base-10 logarithms. Only positive finite values have log-axis points; exact zeros, undefined and infinite counts are explicitly listed in the CSV and retained in numerical_quality.csv. Different quadrature attempts remain one graph-method record; these are numerical diagnostics, not sampling uncertainty.",
+    "files": {
+      "figures/numerical_condition_d1_core_GEN-CAL_n100.csv": "3051b7aa272c348be5064e57ec448347743d3a6eb8e1a093fe53a1d2f06820c8",
+      "figures/numerical_condition_d1_core_GEN-CAL_n100.caption.md": "cf3249d1de784f60ecfb9c942bd4014f37e397bcafe74678326c5b8d6c91b1dc",
+      "figures/numerical_condition_d1_core_GEN-CAL_n100.png": "3c3c686fa87280d663ce5be268602608b2870c4b5746e97c2b604ab11c65adc3",
+      "figures/numerical_condition_d1_core_GEN-CAL_n100.pdf": "b869a1de5af92cf8893161982f21b82b75622e14d0e9a3c1a1bab380b10824c0"
+    },
+    "width_inches": 12.0,
+    "height_inches": 4.2,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "numerical_condition_d1_core_GEN-IID_n100",
+    "caption": "Per-graph MOM-RE3/RE4 scaled-Jacobian condition numbers and normalized numerical quadrature differences, shown on explicit base-10 logarithms. Only positive finite values have log-axis points; exact zeros, undefined and infinite counts are explicitly listed in the CSV and retained in numerical_quality.csv. Different quadrature attempts remain one graph-method record; these are numerical diagnostics, not sampling uncertainty.",
+    "files": {
+      "figures/numerical_condition_d1_core_GEN-IID_n100.csv": "32de5026240a458534758bf47ad5a8765ce80f201abf47ec1b45122f6698b143",
+      "figures/numerical_condition_d1_core_GEN-IID_n100.caption.md": "cf3249d1de784f60ecfb9c942bd4014f37e397bcafe74678326c5b8d6c91b1dc",
+      "figures/numerical_condition_d1_core_GEN-IID_n100.png": "95c82613ad91dcce9cec7800aa86aff8a56ccfed0b0b3f55f062380966294932",
+      "figures/numerical_condition_d1_core_GEN-IID_n100.pdf": "158f71fc2ede8b79d25c8b21fd8787ad69701a864f3e1550206413be8c648efb"
+    },
+    "width_inches": 12.0,
+    "height_inches": 4.2,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "numerical_condition_d1_core_GEN-IID_n300",
+    "caption": "Per-graph MOM-RE3/RE4 scaled-Jacobian condition numbers and normalized numerical quadrature differences, shown on explicit base-10 logarithms. Only positive finite values have log-axis points; exact zeros, undefined and infinite counts are explicitly listed in the CSV and retained in numerical_quality.csv. Different quadrature attempts remain one graph-method record; these are numerical diagnostics, not sampling uncertainty.",
+    "files": {
+      "figures/numerical_condition_d1_core_GEN-IID_n300.csv": "77a56b540c165e6a1c0a62078b77745e2aba1e809027e35d9410fabfc8c0633d",
+      "figures/numerical_condition_d1_core_GEN-IID_n300.caption.md": "cf3249d1de784f60ecfb9c942bd4014f37e397bcafe74678326c5b8d6c91b1dc",
+      "figures/numerical_condition_d1_core_GEN-IID_n300.png": "7b4ce2aec2806ff1b782e65b016fee8b876d3be353f7621d986c75bb123af224",
+      "figures/numerical_condition_d1_core_GEN-IID_n300.pdf": "2286f09ca85402263499a90811443a99ddaac247610760270ba856eac51f5910"
+    },
+    "width_inches": 12.0,
+    "height_inches": 4.2,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "numerical_condition_d1_smoke_GEN-CAL_n100",
+    "caption": "Per-graph MOM-RE3/RE4 scaled-Jacobian condition numbers and normalized numerical quadrature differences, shown on explicit base-10 logarithms. Only positive finite values have log-axis points; exact zeros, undefined and infinite counts are explicitly listed in the CSV and retained in numerical_quality.csv. Different quadrature attempts remain one graph-method record; these are numerical diagnostics, not sampling uncertainty.",
+    "files": {
+      "figures/numerical_condition_d1_smoke_GEN-CAL_n100.csv": "8f358152ecec2af69cf4ad2e51a5db264ae370ae47de330521456c301d36bddc",
+      "figures/numerical_condition_d1_smoke_GEN-CAL_n100.caption.md": "cf3249d1de784f60ecfb9c942bd4014f37e397bcafe74678326c5b8d6c91b1dc",
+      "figures/numerical_condition_d1_smoke_GEN-CAL_n100.png": "54a7a2d7de943c998446222a639f6bcf3926f4f7a3118b10d0b751e13db0bb3c",
+      "figures/numerical_condition_d1_smoke_GEN-CAL_n100.pdf": "4ce8b6b6ab38b5b8e6f4fb33afccf5d3bc9cd3100ca17e19a3e640406ff91e72"
+    },
+    "width_inches": 12.0,
+    "height_inches": 4.2,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "numerical_condition_d1_smoke_GEN-IID_n100",
+    "caption": "Per-graph MOM-RE3/RE4 scaled-Jacobian condition numbers and normalized numerical quadrature differences, shown on explicit base-10 logarithms. Only positive finite values have log-axis points; exact zeros, undefined and infinite counts are explicitly listed in the CSV and retained in numerical_quality.csv. Different quadrature attempts remain one graph-method record; these are numerical diagnostics, not sampling uncertainty.",
+    "files": {
+      "figures/numerical_condition_d1_smoke_GEN-IID_n100.csv": "8d82b17ee59a0b2fd345b53a99356f95e569e90c5784277fb98da3b645e6b0fd",
+      "figures/numerical_condition_d1_smoke_GEN-IID_n100.caption.md": "cf3249d1de784f60ecfb9c942bd4014f37e397bcafe74678326c5b8d6c91b1dc",
+      "figures/numerical_condition_d1_smoke_GEN-IID_n100.png": "804d026e2b835909c571eb9f20bb95f7f8374d881bb37f0d4a148fd0b64fd75b",
+      "figures/numerical_condition_d1_smoke_GEN-IID_n100.pdf": "17032d362762697d8c2aefb132b60667e566610d0514bd49bb9f693fc10105ef"
+    },
+    "width_inches": 12.0,
+    "height_inches": 4.2,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  },
+  {
+    "figure": "validation_monte_carlo_population_moments",
+    "caption": "Separate formula validation: empirical moment means from independently generated GEN-IID graphs compared with analytic population moments. Intervals are the saved Bonferroni-adjusted Student-t intervals with nominal 99% family target over 20 moment checks; finite-sample simultaneous coverage is not guaranteed. These 1,000 low-cost validation graphs do not enter estimator-performance or development-sample denominators. No parameters are fitted.",
+    "files": {
+      "figures/validation_monte_carlo_population_moments.csv": "d6d2f2457a87ae0ab35d0ce7353732d7f3b55de7d9070e8dad7ef39ee3fdbad7",
+      "figures/validation_monte_carlo_population_moments.caption.md": "792dd5159edf0d37078a497e96d3aca09c66d633aa302fe17322ae90541d439e",
+      "figures/validation_monte_carlo_population_moments.png": "39dfb325aa89bdd4f52d0887f1e6b6b9ad4c8366552720e3ea669e9178f6f1a7",
+      "figures/validation_monte_carlo_population_moments.pdf": "af0843fd80dccdca1209d8c861d86b80eddd03af02015204dde8d5b92aa9da4f"
+    },
+    "width_inches": 12.0,
+    "height_inches": 7.0,
+    "png_dpi": 200,
+    "publisher_requirements": "not specified"
+  }
+]

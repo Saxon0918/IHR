@@ -1,0 +1,41 @@
+{
+  "status": "no_go_for_D2_confirmation",
+  "scope": "fixed D1 development screen; not an independent confirmation",
+  "source_sha256": "081d63499bde0f951482325ef85315f8bde9172394eca719133a2fb67b5cdd6c",
+  "candidate": "MOM-RE3",
+  "comparison": "PE03-D graph-only unknown-strength historical MCEM at n100",
+  "absolute_noninferiority_margin": 0.05,
+  "bootstrap_draws": 2000,
+  "statistical_unit": "same independently generated H/G, paired within run/scenario/replicate",
+  "weak_positive_supported_descriptively": true,
+  "strong_positive_noninferiority_supported": false,
+  "strong_positive_one_sided95_upper": {
+    "GEN-IID": 0.201901,
+    "GEN-CAL": 0.280755
+  },
+  "null_harm_not_offset_by_positive_benefit": true,
+  "null_b_mae": {
+    "GEN-IID": {
+      "MOM-RE3": 0.202709,
+      "PE03-D": 4.851e-05
+    },
+    "GEN-CAL": {
+      "MOM-RE3": 0.297453,
+      "PE03-D": 0.004428
+    }
+  },
+  "positive_joint_no_warning_pairs": {
+    "GEN-IID_weak": 0,
+    "GEN-IID_strong": 0,
+    "GEN-CAL_weak": 0,
+    "GEN-CAL_strong": 0
+  },
+  "quality_subset_interpretation": "positive comparison undefined; null joint-quality sensitivity still shows harm",
+  "n300_scope": "RE3 improves b MAE with scale, but no n300 MCEM benchmark and no actual structural FP experiment",
+  "D2_authorized": false,
+  "D3_authorized": false,
+  "large_D4_D5_authorized": false,
+  "formal_confirmation_performed": false,
+  "original_E_R_gates_unchanged": true,
+  "reason": "Weak heterogeneity improves; strong noninferiority and null control do not meet the predeclared development requirements. Preserve current failure; do not retune and call it confirmation."
+}

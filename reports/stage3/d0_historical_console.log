@@ -1,0 +1,75 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261202 19:17:42.507048 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261202 19:17:42.507520 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 19:17:42.507797 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261202 19:17:42.508024 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.sse4_2'. Detail: [errno 1] Operation not permitted
+W20261202 19:17:42.508220 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx1_0'. Detail: [errno 1] Operation not permitted
+W20261202 19:17:42.508401 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx2_0'. Detail: [errno 1] Operation not permitted
+W20261202 19:17:42.508584 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi1'. Detail: [errno 1] Operation not permitted
+W20261202 19:17:42.508761 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi2'. Detail: [errno 1] Operation not permitted
+W20261202 19:17:42.508952 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512f'. Detail: [errno 1] Operation not permitted
+W20261202 19:17:42.509124 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512cd'. Detail: [errno 1] Operation not permitted
+W20261202 19:17:42.509306 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512dq'. Detail: [errno 1] Operation not permitted
+W20261202 19:17:42.509479 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512bw'. Detail: [errno 1] Operation not permitted
+W20261202 19:17:42.509650 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512vl'. Detail: [errno 1] Operation not permitted
+{"historical": 1, "records_so_far": 5}
+{"historical": 2, "records_so_far": 10}
+{"historical": 3, "records_so_far": 15}
+{"historical": 4, "records_so_far": 20}
+{"historical": 5, "records_so_far": 25}
+{"historical": 6, "records_so_far": 30}
+{"historical": 7, "records_so_far": 35}
+{"historical": 8, "records_so_far": 40}
+{"historical": 9, "records_so_far": 45}
+{"historical": 10, "records_so_far": 50}
+{"historical": 11, "records_so_far": 55}
+{"historical": 12, "records_so_far": 60}
+{"historical": 13, "records_so_far": 65}
+{"historical": 14, "records_so_far": 70}
+{"historical": 15, "records_so_far": 75}
+{"historical": 16, "records_so_far": 80}
+{"historical": 17, "records_so_far": 85}
+{"historical": 18, "records_so_far": 90}
+{"historical": 19, "records_so_far": 95}
+{"historical": 20, "records_so_far": 100}
+{"historical": 21, "records_so_far": 105}
+{"historical": 22, "records_so_far": 110}
+{"historical": 23, "records_so_far": 115}
+{"historical": 24, "records_so_far": 120}
+{"historical": 25, "records_so_far": 125}
+{"historical": 26, "records_so_far": 130}
+{"historical": 27, "records_so_far": 135}
+{"historical": 28, "records_so_far": 140}
+{"historical": 29, "records_so_far": 145}
+{"historical": 30, "records_so_far": 150}
+{"historical": 31, "records_so_far": 155}
+{"historical": 32, "records_so_far": 160}
+{"historical": 33, "records_so_far": 165}
+{"historical": 34, "records_so_far": 170}
+{"historical": 35, "records_so_far": 175}
+{"historical": 36, "records_so_far": 180}
+{"historical": 37, "records_so_far": 185}
+{"historical": 38, "records_so_far": 190}
+{"historical": 39, "records_so_far": 195}
+{"historical": 40, "records_so_far": 200}
+{"historical": 41, "records_so_far": 205}
+{"historical": 42, "records_so_far": 210}
+{"historical": 43, "records_so_far": 215}
+{"historical": 44, "records_so_far": 220}
+{"historical": 45, "records_so_far": 225}
+{"historical": 46, "records_so_far": 230}
+{"historical": 47, "records_so_far": 235}
+{"historical": 48, "records_so_far": 240}
+{"historical": 49, "records_so_far": 245}
+{"historical": 50, "records_so_far": 250}
+{"historical": 51, "records_so_far": 255}
+{"historical": 52, "records_so_far": 260}
+{"historical": 53, "records_so_far": 265}
+{"historical": 54, "records_so_far": 270}
+{"historical": 55, "records_so_far": 275}
+{"historical": 56, "records_so_far": 280}
+{"historical": 57, "records_so_far": 285}
+{"historical": 58, "records_so_far": 290}
+{"historical": 59, "records_so_far": 295}
+{"historical": 60, "records_so_far": 300}
+/private/tmp/ihr-stage3-work/stage3_runs/d0_historical/6279dccb7aac/081d63499bde

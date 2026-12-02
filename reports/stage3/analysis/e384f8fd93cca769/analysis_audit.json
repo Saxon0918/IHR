@@ -1,0 +1,73 @@
+{
+  "status": "completed",
+  "analysis_key": "e384f8fd93cca769",
+  "script_sha256": "0626ba12bdeb1d430ba63514fcecc4b0d70c5123872224f703e2719eaaba0665",
+  "analysis_source": "reports/stage3/analysis_sources/0626ba12bdeb1d430ba63514fcecc4b0d70c5123872224f703e2719eaaba0665.py",
+  "bootstrap_repetitions": 2000,
+  "bootstrap_master": 20261202031,
+  "bootstrap_namespace": 991,
+  "run_counts": [
+    {
+      "run_id": "stage3_runs/d0_validation/4496556aa3bc/081d63499bde",
+      "experiment": "d0_validation",
+      "source_sha256": "081d63499bde0f951482325ef85315f8bde9172394eca719133a2fb67b5cdd6c",
+      "config_hash": "4496556aa3bce7afe9d9f9967675416425f14ba8fabdcb0abff6cb3e9dfcd5d2",
+      "closed_manifest_records": 1000,
+      "analysis_planned_records": 1000,
+      "independent_graph_inputs": 0,
+      "historical_reused_graphs": 0,
+      "new_development_graphs": 0,
+      "validation_monte_carlo_graphs_planned": 1000,
+      "validation_monte_carlo_graphs": 1000,
+      "validation_monte_carlo_failures": 0,
+      "record_status_counts": {
+        "generated": 1000
+      },
+      "quality_counts": {
+        "not_applicable_statistics_only": 1000
+      },
+      "verified_artifacts": 5007,
+      "verified_bytes": 16133835
+    }
+  ],
+  "ignored_incomplete_manifests": [],
+  "input_manifests": {
+    "stage3_runs/d0_validation/4496556aa3bc/081d63499bde/run_manifest.json": "bb55b5ee2df4737da2d0b8b15bfad1960cf9ad9dca6599839e56a40d8ab5dc54"
+  },
+  "output_hashes": {
+    "REPORT.md": "b97106903ccfe3d3c897ca6bf375247befc0f80ab8851b6d2e4149674b75552a",
+    "all_records.csv": "902a5b18baabfeac25bd7f514f10ccb5700f46f3e4afa23612a0824abed08345",
+    "all_records.json": "792581ed8b7e30a36c252beed4847e87577a026efb35f57daf3cd9f45d5f8b21",
+    "data_units.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "figure_manifest.json": "3d2e901419cf179eec1b99f42b87e157cd9e6595494f36562224fa172d8c8e68",
+    "figures/validation_monte_carlo_population_moments.caption.md": "792dd5159edf0d37078a497e96d3aca09c66d633aa302fe17322ae90541d439e",
+    "figures/validation_monte_carlo_population_moments.csv": "d6d2f2457a87ae0ab35d0ce7353732d7f3b55de7d9070e8dad7ef39ee3fdbad7",
+    "figures/validation_monte_carlo_population_moments.pdf": "dff4c501848cfed2196f36d9ff9672531784387beb0e6412e0f7184210bb3364",
+    "figures/validation_monte_carlo_population_moments.png": "d9c4c675adc5919b962e19bbba3b6ede438d8a9284ee07f57cd78800b047b77c",
+    "gen_odds_statistics_summary.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "historical_pilot_reproduction.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "historical_profile_initializations.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "historical_profiles.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "historical_zero_score_summary.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "historical_zero_scores.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "moment_profiles.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "numerical_quality.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "paired_b_mae_differences.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "parameter_summary.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "quality_subset_parameter_summary.csv": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "run_counts.csv": "8a86444b1dd1b2ed40f80cfb49ac66cc1bbbc54a75d18e6ddd491be6257ca7da",
+    "validation_records.csv": "902a5b18baabfeac25bd7f514f10ccb5700f46f3e4afa23612a0824abed08345",
+    "validation_records.json": "792581ed8b7e30a36c252beed4847e87577a026efb35f57daf3cd9f45d5f8b21",
+    "validation_statistics_summary.csv": "d6d2f2457a87ae0ab35d0ce7353732d7f3b55de7d9070e8dad7ef39ee3fdbad7"
+  },
+  "figure_count": 1,
+  "D2_confirmation_performed": false,
+  "D3_structure_performed": false,
+  "numerical_refits_are_new_graphs": false,
+  "visual_inspection_completed": false,
+  "software_versions": {
+    "python": "3.11.7 (main, Dec 15 2023, 12:09:04) [Clang 14.0.6 ]",
+    "numpy": "1.26.4",
+    "pandas": "2.1.4"
+  }
+}

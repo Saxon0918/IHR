@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "scope": "configured critical mathematics/regression and independent formula MC; historical failure profile review still pending",
+  "source_sha256": "081d63499bde0f951482325ef85315f8bde9172394eca719133a2fb67b5cdd6c",
+  "code_commit": "6b17e64847e2339970a83676478411a0862f6756",
+  "created_at": "2026-12-02T11:17:40.963507+00:00",
+  "source_tests_sha256": "754c5a8e5dbd1d16ebce3c97d5d6d5595ce6868ab7ded2f79c27c93fde8b14ab",
+  "validation_path": "stage3_runs/d0_validation/4496556aa3bc/081d63499bde/validation.json",
+  "validation_sha256": "dd676d15cc750576a58ea8d3a096e50c927701f1ec852847fa1db8076f8cc0ee",
+  "deterministic_cases": {
+    "full_latent_effect_settings": 6,
+    "numerical_checks": 28,
+    "old_objective_checks": 216
+  },
+  "formula_mc_graphs": 1000,
+  "formula_mc_interval_warnings": 0,
+  "history_review_complete": false,
+  "confirmation_authorized": false,
+  "decision": "Permit D0 historical mechanism reproduction. Review all profile/gradient outputs before new D1 smoke. No formal asymptotic or performance success claimed.",
+  "regression_tests": 377,
+  "raw_report_contains_full_checks": true
+}

@@ -1,0 +1,3 @@
+Each point is one historical graph's fixed-background one-sided derivative at b=0. Top-row blue circles use the refitted zero model; bottom-row orange squares use true backgrounds. Rows and contributions have separate, explicitly labelled vertical scales so all extreme Oracle values remain visible without hiding fitted zero-model scores. S_E is the edge contribution, S_D the scaled dependence contribution, and total their sum at omega=1. A negative local score does not certify a global zero optimum.
+
+General research figure; no journal-specific acceptance claimed. Raw rows and missing values are available in the CSV. Numeric refits, methods and starts are not new networks.

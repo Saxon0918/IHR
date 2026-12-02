@@ -120,3 +120,33 @@ prior/shapes agree exactly. Timing fields are excluded. Original research
 validation/gate/source bundle hashes remained unchanged. No performance
 matrix was rerun or relabeled. See release_source_tests.json and
 release_compatibility_manifest.json for the separate release evidence.
+
+## Stage3 bounded D0/D1 evidence — 2026-12-02
+
+Study code6b17e64847e2339970a83676478411a0862f6756 / source
+081d63499bde0f951482325ef85315f8bde9172394eca719133a2fb67b5cdd6c remained
+frozen through all seven runs. Full377 regressions passed without skips; six
+analysis-contract tests passed separately. Pre-study review corrected profile
+nuisance-success versus joint-stationarity labeling before any study began.
+
+4445 records comprise1000 formula-MC statistics,240 historical fits+60 profiles,
+465 smoke method rows,2500 core method rows and180 ODDS statistics. D1 uses490
+new H (310 fitted-network inputs+180 statistics-only); historical60 and independent
+formula-MC1000 are separate units. All outputs and quality/missing statuses are
+preserved. Raw19011 files/610264308bytes are losslessly archived underresults/stage3.
+
+MOM-RE3 improves weak heterogeneity but does not meet strong-positive .05
+noninferiority or null requirements. IIDn100 weak/strong/null bMAE is
+.247365/.412064/.202709; old unknown-degree MCEM is .719640/.301069/.000049.
+CALn100 values are .255393/.434937/.297453 versus .569217/.291843/.004428.
+Both positive MCEM quality intersections are empty, explicitly NA. Null harm
+also remains in the joint-no-warning subsets. RE4 worsens strong/null outcomes.
+Atn300 RE3 strongMAE falls to.221443; null meanb=.152884 still implies15.29 model
+expected triples, not measured FP. Large-n MCEM and structural predictions were
+not run in this matrix. No D2/D3 confirmation follows from these data.
+
+Exact D0 controls and historical profiles reproduce the protocol. The new
+calibration/tightness lemma is a restricted mathematical result, not finite-n
+global identification, f2 LLN/CLT or originality. Full scope, warnings, paired
+bootstrap intervals, generator differences and archive commands are in
+reports/stage3/development_report.md. Previous E/R data and gates are unchanged.

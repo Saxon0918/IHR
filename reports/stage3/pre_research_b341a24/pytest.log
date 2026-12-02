@@ -1,0 +1,16 @@
+........................................................................ [ 19%]
+........................................................................ [ 38%]
+......................s................................................. [ 57%]
+........................................................................ [ 76%]
+........................................................................ [ 96%]
+...............                                                          [100%]
+=============================== warnings summary ===============================
+tests/test_evaluation.py::test_plot_exports_real_test_metrics_and_analytic_regions
+  /opt/anaconda3/lib/python3.11/site-packages/fontTools/misc/py23.py:11: DeprecationWarning: The py23 module has been deprecated and will be removed in a future release. Please update your code.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+-- generated xml file: /private/tmp/ihr-stage3-work/reports/stage3/tests.xml ---
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_real_data_preparation.py:133: actual real-data cache is optional in a clean checkout
+374 passed, 1 skipped, 1 warning in 27.49s

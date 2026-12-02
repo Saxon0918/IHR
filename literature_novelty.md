@@ -65,3 +65,20 @@ bounds and finite-sample limitations remain useful diagnostic candidates, but
 loose empirical bounds and prior-matched MCEM overlays do not establish a
 universal recovery method or causal decomposition of prior failures. Full
 results and limitations: reports/revision/stage_report.md.
+
+## Stage3 scope and novelty — 2026-12-02
+
+Shared random-effects moments, Gauss--Hermite integration, minimum-distance
+fitting, degree-conditioned beta-model null tests and Bayes cavity identities
+remain established principles. The restricted IID/CAL calibration lemma and
+its hypotheses are documented in reports/stage3/sparse_calibration_lemma.md;
+no first-in-literature or complete finite-n identification claim is made.
+The protocol's requested detailed comparison to SUGM, sparse beta theory and
+random-intersection moment estimators has not become an originality certificate.
+
+Actual D0/D1 data support weak-heterogeneity gains but retain strong/null
+failures, higher-moment harm, finite-scale false triangles and computation
+warnings. No D2/D3 structural confirmation or new real-data/general superiority
+claim follows. Scientific Agent Skills resource, critical-appraisal and figure
+workflow guidance is acknowledged using the existing software reference above;
+this stage did not freshly verify latest bibliographic metadata.

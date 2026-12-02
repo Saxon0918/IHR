@@ -1,0 +1,147 @@
+{
+  "source_sha256": "081d63499bde0f951482325ef85315f8bde9172394eca719133a2fb67b5cdd6c",
+  "run_id": "stage3_runs/d0_historical/6279dccb7aac/081d63499bde",
+  "run_manifest_sha256": "a60cb016ce221366da73bf2355c52671e5c325d7ecda715b67bdba080305383b",
+  "records": 300,
+  "statuses": {
+    "returned": 300
+  },
+  "quality_counts": {
+    "no_warning": 240,
+    "ok": 60
+  },
+  "independent_historical_graphs": 60,
+  "profile_points": 480,
+  "profile_point_statuses": {
+    "ok": 480
+  },
+  "zero_score_graphs": 60,
+  "max_profile_identity_error": 3.0254909688665066e-10,
+  "max_profile_objective_error": 3.069544618483633e-12,
+  "max_score_analytic_error": 2.4868995751603507e-14,
+  "all_grid_points_finite": true,
+  "method_scenarios": [
+    {
+      "scenario": "D-null-sigma1.5-n100",
+      "method": "MOM-RE3",
+      "n": 20,
+      "defined": 20,
+      "mean_b": 0.15203320740599696,
+      "sd_b": 0.1892481814590003,
+      "mae_b": 0.15203320740599696,
+      "near_zero": 10
+    },
+    {
+      "scenario": "D-null-sigma1.5-n100",
+      "method": "MOM-RE3-PILOT",
+      "n": 20,
+      "defined": 20,
+      "mean_b": 0.1520334877766029,
+      "sd_b": 0.1892486140698329,
+      "mae_b": 0.1520334877766029,
+      "near_zero": 10
+    },
+    {
+      "scenario": "D-null-sigma1.5-n100",
+      "method": "MOM-RE4",
+      "n": 20,
+      "defined": 20,
+      "mean_b": 0.6785279249409012,
+      "sd_b": 0.6753536332103331,
+      "mae_b": 0.6785279249409012,
+      "near_zero": 7
+    },
+    {
+      "scenario": "D-null-sigma1.5-n100",
+      "method": "MOM-RE4-PILOT",
+      "n": 20,
+      "defined": 20,
+      "mean_b": 0.6785275668297319,
+      "sd_b": 0.6753536944134361,
+      "mae_b": 0.6785275668297319,
+      "near_zero": 7
+    },
+    {
+      "scenario": "D-pos-sigma0.5-n100",
+      "method": "MOM-RE3",
+      "n": 20,
+      "defined": 20,
+      "mean_b": 0.8993509270936431,
+      "sd_b": 0.3401869672168956,
+      "mae_b": 0.29196655453827836,
+      "near_zero": 0
+    },
+    {
+      "scenario": "D-pos-sigma0.5-n100",
+      "method": "MOM-RE3-PILOT",
+      "n": 20,
+      "defined": 20,
+      "mean_b": 0.899350927066559,
+      "sd_b": 0.34018696721092967,
+      "mae_b": 0.29196655456319764,
+      "near_zero": 0
+    },
+    {
+      "scenario": "D-pos-sigma0.5-n100",
+      "method": "MOM-RE4",
+      "n": 20,
+      "defined": 20,
+      "mean_b": 0.920402375091283,
+      "sd_b": 0.3404846358205045,
+      "mae_b": 0.2848784832118241,
+      "near_zero": 0
+    },
+    {
+      "scenario": "D-pos-sigma0.5-n100",
+      "method": "MOM-RE4-PILOT",
+      "n": 20,
+      "defined": 20,
+      "mean_b": 0.9204023738635909,
+      "sd_b": 0.3404846352247194,
+      "mae_b": 0.2848784827898053,
+      "near_zero": 0
+    },
+    {
+      "scenario": "D-pos-sigma1.5-n100",
+      "method": "MOM-RE3",
+      "n": 20,
+      "defined": 20,
+      "mean_b": 1.0195092963692431,
+      "sd_b": 0.5030736491092653,
+      "mae_b": 0.4033645411229291,
+      "near_zero": 2
+    },
+    {
+      "scenario": "D-pos-sigma1.5-n100",
+      "method": "MOM-RE3-PILOT",
+      "n": 20,
+      "defined": 20,
+      "mean_b": 1.0195093507865063,
+      "sd_b": 0.5030736875205016,
+      "mae_b": 0.4033645800492464,
+      "near_zero": 2
+    },
+    {
+      "scenario": "D-pos-sigma1.5-n100",
+      "method": "MOM-RE4",
+      "n": 20,
+      "defined": 20,
+      "mean_b": 1.515561760491795,
+      "sd_b": 0.9774713478242347,
+      "mae_b": 0.9832222492580176,
+      "near_zero": 3
+    },
+    {
+      "scenario": "D-pos-sigma1.5-n100",
+      "method": "MOM-RE4-PILOT",
+      "n": 20,
+      "defined": 20,
+      "mean_b": 1.5155606250472633,
+      "sd_b": 0.9774701886218317,
+      "mae_b": 0.9832211122209816,
+      "near_zero": 3
+    }
+  ],
+  "allow_new_smoke": true,
+  "interpretation": "Configured numerical mechanism reproduction only. Local scores do not certify global optima; all optimizer and pilot warnings retained."
+}

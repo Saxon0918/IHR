@@ -1,0 +1,3 @@
+Separate formula validation: empirical moment means from independently generated GEN-IID graphs compared with analytic population moments. Intervals are the saved Bonferroni-adjusted Student-t intervals with nominal 99% family target over 20 moment checks; finite-sample simultaneous coverage is not guaranteed. These 1,000 low-cost validation graphs do not enter estimator-performance or development-sample denominators. No parameters are fitted.
+
+General research figure; no journal-specific acceptance claimed. Raw rows and missing values are available in the CSV. Numeric refits, methods and starts are not new networks.

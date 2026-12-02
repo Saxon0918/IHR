@@ -1,0 +1,3 @@
+Historical 60 development networks, reused for mechanism diagnosis. Changes are relative to each graph's b=0 point. Blue thin lines show individual refitted-background profiles; thick lines show graph means. Orange dashed lines use true backgrounds as a separate Oracle diagnostic. The negative-penalty panel is sign-reversed so its change contributes directly to the objective. No profile is a sampling confidence interval.
+
+General research figure; no journal-specific acceptance claimed. Raw rows and missing values are available in the CSV. Numeric refits, methods and starts are not new networks.
