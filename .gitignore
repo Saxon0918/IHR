@@ -16,3 +16,5 @@ data/raw/
 data/processed/
 runs/
 !runs/.gitkeep
+revision_runs/
+reports/revision/.manifest.lock

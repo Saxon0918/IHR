@@ -1,0 +1,67 @@
+experiment: r1
+seed: 2026120209
+split: development
+repetitions: 20
+method_time_limit: 120
+inference:
+  exact_limit: 16
+  chains: 4
+  burn_in: 500
+  samples: 1000
+  max_candidates: 100000
+  time_limit: 90
+  gibbs_backend: auto
+perturbations:
+- id: reference
+  kind: bias
+  value: 0
+- id: bias_-0.5
+  kind: bias
+  value: -0.5
+- id: bias_-0.2
+  kind: bias
+  value: -0.2
+- id: bias_0.2
+  kind: bias
+  value: 0.2
+- id: bias_0.5
+  kind: bias
+  value: 0.5
+- id: bias_1.0
+  kind: bias
+  value: 1.0
+- id: independent_0.25
+  kind: independent
+  value: 0.25
+- id: independent_0.5
+  kind: independent
+  value: 0.5
+- id: node_shared_0.25
+  kind: node_shared
+  value: 0.25
+- id: node_shared_0.5
+  kind: node_shared
+  value: 0.5
+- id: prior_-1.0
+  kind: prior
+  value: -1.0
+- id: prior_1.0
+  kind: prior
+  value: 1.0
+- id: multiply_1.4
+  kind: multiply
+  value: 1.4
+scenarios:
+- id: sensitivity-n100-sigma0.0
+  n: 100
+  kappa2: 5
+  kappa3: 1
+  sigma_u: 0.0
+- id: sensitivity-n100-sigma1.5
+  n: 100
+  kappa2: 5
+  kappa3: 1
+  sigma_u: 1.5
+scope_note: Single-factor development; n300/n1000, full strength grid and interaction
+  scans deferred.
+seed_namespace: 12

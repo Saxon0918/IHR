@@ -1,0 +1,10 @@
+experiment: r0
+seed: 2026120209
+split: smoke
+n_values:
+- 3
+- 4
+- 5
+full_n5_cases: 1
+run_historical_tests: true
+seed_namespace: 10

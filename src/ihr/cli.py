@@ -28,6 +28,9 @@ def main(argv=None):
     run = sub.add_parser("run", help="Run a versioned E1--E6 YAML experiment with resume")
     run.add_argument("config", type=Path)
     run.add_argument("--no-resume", action="store_true")
+    revision = sub.add_parser("revision", help="Run a gated, separately versioned Phase A/B revision configuration")
+    revision.add_argument("config", type=Path)
+    revision.add_argument("--no-resume", action="store_true")
     gate = sub.add_parser("oracle-gate", help="Assess predeclared E3 Oracle smoke screen")
     gate.add_argument("run_directory", type=Path)
     reconstruct_cmd = sub.add_parser("reconstruct", help="Reconstruct using graph and public configuration only")
@@ -53,6 +56,9 @@ def main(argv=None):
         print(run_e0(args.root))
     elif args.command == "run":
         print(run_experiment(args.config, args.root, resume=not args.no_resume))
+    elif args.command == "revision":
+        from .revision_experiments import run_revision
+        print(run_revision(args.config, args.root, resume=not args.no_resume))
     elif args.command == "oracle-gate":
         print(json.dumps(assess_oracle_gate(args.run_directory, args.root), ensure_ascii=False, indent=2))
     elif args.command == "reconstruct":

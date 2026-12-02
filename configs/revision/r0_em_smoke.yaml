@@ -1,0 +1,52 @@
+experiment: r0_em
+seed: 2026120209
+split: smoke
+repetitions: 5
+scenarios:
+- id: exact-em-n8
+  n: 8
+  kappa2: 2
+  kappa3: 0.5
+  sigma_u: 0
+- id: exact-em-n10
+  n: 10
+  kappa2: 2
+  kappa3: 0.5
+  sigma_u: 0
+- id: exact-em-n15
+  n: 15
+  kappa2: 2
+  kappa3: 0.5
+  sigma_u: 0
+comparisons:
+- id: uniform_fixed
+  model: uniform
+  fixed_pi: true
+  learn_pi: false
+- id: uniform_unknown
+  model: uniform
+  fixed_pi: false
+  learn_pi: true
+- id: degree_fixed
+  model: degree
+  fixed_pi: true
+  learn_pi: false
+- id: degree_unknown
+  model: degree
+  fixed_pi: false
+  learn_pi: true
+estimation:
+  component_limit: 16
+  outer_iterations: 20
+  lambda_u: 1.0
+  pi_beta:
+  - 1.0
+  - 1.0
+  kappa3_max: 4.0
+  chains: 4
+  burn_in: 100
+  samples: 200
+  time_limit: 60
+scope_note: 'Computational smoke: 5 graphs per n, all four comparisons; full 20/50
+  graph EM design is not claimed.'
+seed_namespace: 11

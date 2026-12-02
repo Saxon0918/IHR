@@ -1,0 +1,96 @@
+seed: 2026120209
+split: smoke
+repetitions: 5
+method_time_limit: 90
+estimation:
+  lambda_u: 1.0
+  max_kappa3: 4.0
+  max_iterations: 300
+  time_limit: 60
+  initial_strengths:
+  - 0.25
+  - 1.0
+  - 2.0
+  public_kappa3: 1.0
+  legacy_fit:
+    outer_iterations: 20
+    stable_iterations: 3
+    tolerance: 0.001
+    initializations:
+    - no_high
+    - greedy
+    - prior
+    time_limit: 60
+    final_budget_fraction: 0.25
+    inference: &id001
+      exact_limit: 16
+      chains: 4
+      burn_in: 500
+      samples: 1000
+      max_candidates: 100000
+      time_limit: 90
+      gibbs_backend: auto
+    inner_inference:
+      exact_limit: 16
+      chains: 4
+      burn_in: 100
+      samples: 200
+      time_limit: 30
+    final_inference: *id001
+budget_note: Development only; no independent-confirmation claim. n>=300 excludes
+  costly historical MCEM in this bounded matrix.
+experiment: r2
+methods: &id002
+- PE00-U
+- PE01-U
+- PE03-U
+- PE04
+- PE05
+- PE06-U
+- PE07-U
+scenarios:
+- id: U-pos-n50
+  n: 50
+  kappa2: 5
+  kappa3: 1
+  sigma_u: 0
+  methods: *id002
+- id: U-null-n50
+  n: 50
+  kappa2: 5
+  kappa3: 0
+  sigma_u: 0
+  methods: *id002
+- id: U-pos-n100
+  n: 100
+  kappa2: 5
+  kappa3: 1
+  sigma_u: 0
+  methods: *id002
+- id: U-null-n100
+  n: 100
+  kappa2: 5
+  kappa3: 0
+  sigma_u: 0
+  methods: *id002
+- id: D-pos-sigma1.5-n100
+  n: 100
+  kappa2: 5
+  kappa3: 1
+  sigma_u: 1.5
+  methods: &id003
+  - PE00-D
+  - PE01-D
+  - PE03-D
+  - PE05
+  - PE06-D
+  - PE07-D
+  - PE07-U
+  - PE10-D
+- id: D-null-sigma1.5-n100
+  n: 100
+  kappa2: 5
+  kappa3: 0
+  sigma_u: 1.5
+  methods: *id003
+seed_namespace: 20
