@@ -28,3 +28,25 @@ def test_supplied_historical_bound_warning_is_real():
     result=audit_historical_bounds(root)
     assert result["internal_rows"]==42 and result["internal_violations"]==5
     assert all(not r["information_clipped"] for r in result["rows"])
+
+
+def test_concurrent_completed_phases_do_not_lose_registry_entries(tmp_path):
+    import json
+    from concurrent.futures import ThreadPoolExecutor
+    from ihr.stage4_s1_experiments import register_s1_manifest
+    path=tmp_path/"results_manifest.json"
+    manifests=[{"run_id":str(i),"status":"completed"} for i in range(24)]
+    with ThreadPoolExecutor(max_workers=8) as executor:
+        list(executor.map(lambda row:register_s1_manifest(path,row),manifests))
+    result=json.loads(path.read_text())
+    assert {r["run_id"] for r in result["experiments"]}=={str(i) for i in range(24)}
+    register_s1_manifest(path,manifests[0])
+    assert len(json.loads(path.read_text())["experiments"])==24
+
+
+def test_registry_refuses_different_completed_manifest(tmp_path):
+    from ihr.stage4_s1_experiments import register_s1_manifest
+    path=tmp_path/"registry.json"
+    register_s1_manifest(path,{"run_id":"x","status":"completed","source":"old"})
+    with pytest.raises(ValueError,match="no overwrite"):
+        register_s1_manifest(path,{"run_id":"x","status":"completed","source":"changed"})

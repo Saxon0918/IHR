@@ -1,6 +1,6 @@
 # IHR — 可辨识性感知的混合阶数超图重建
 
-当前软件版本：0.6.0。新增独立 S1 信息验证、事件数量协方差分解、分层边界研究与冻结对比评价。
+当前软件版本：0.6.1。新增独立 S1 信息验证、事件数量协方差分解、分层边界研究与冻结对比评价。
 本轮范围见[补充契约](STAGE4_S1_CONTRACT.md)、[S1预注册](reports/stage4/s1/preregistration.md)和
 [S1阶段报告](reports/stage4/s1/development_report.md)。S1的局部对比与Oracle机制研究不是新的可部署GMM或结构重建算法。
 
@@ -98,6 +98,9 @@ PYTHONPATH=src python -m ihr stage4-s1 configs/stage4/s1e_error_sources.yaml
 ```
 
 S1e由保存的独立证据门槛控制；S2–S6不会自动运行。首次克隆需先按对应archive_manifest恢复已注册原始结果，再使用缓存续读命令。
+本批研究使用0.6.0冻结源码 `50226171b08d`。0.6.1修复并发阶段的登记表竞争写入，数值算法未变；
+研究验证保存在`reports/stage4/s1/study_source_*`，发布验证使用该目录的`source_*`。
+旧研究在原冻结提交复现；当前发布源码另建run id，不能续写旧源码的研究结果。
 
 `python scripts/run_initial.py` 按 E0 → E1 smoke → E3 Oracle 顺序运行，仅在预注册式
 Oracle smoke 条件得到支持后继续估计背景实验。修改源码、配置或测试后需重新通过 E0；

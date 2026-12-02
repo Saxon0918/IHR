@@ -14,7 +14,7 @@ import yaml
 from threadpoolctl import threadpool_limits
 
 from .io import content_hash,sha256_file,write_json,jsonable
-from .provenance import environment,utc_now
+from .provenance import environment,utc_now,_manifest_lock
 from .experiments import monitored_budget
 from .stage4_experiments import stage4_version,verify_run
 from .stage4_s1_simulation import simulation_record,population_alpha,population_diagnostic,simulate_iid,observed_statistics,SCALES
@@ -201,6 +201,19 @@ def audit_historical_bounds(root):
         "historical_source_file_sha256":sha256_file(Path(root)/"reports/stage4/information_summary.csv")}
 
 
+def register_s1_manifest(path,manifest):
+    """Publish against fresh state under a lock; concurrent phases retain both."""
+    path=Path(path)
+    with _manifest_lock(path.with_name(".manifest.lock")):
+        registry=json.loads(path.read_text()) if path.exists() else {"schema_version":1,"experiments":[]}
+        existing=[r for r in registry["experiments"] if r["run_id"]==manifest["run_id"]]
+        if existing:
+            if len(existing)!=1 or content_hash(existing[0])!=content_hash(manifest):
+                raise ValueError("Registered completed manifest differs; no overwrite allowed")
+            return
+        registry["experiments"].append(manifest);write_json(path,registry)
+
+
 def run_s1(config_path,root):
     root=Path(root).resolve();config=yaml.safe_load(Path(config_path).read_text());exp=config.get("experiment")
     allowed=("s1a_validation","s1b_covariance","s1c_holdout","s1d_boundary","s1e_error_sources")
@@ -258,6 +271,6 @@ def run_s1(config_path,root):
     manifest={"run_id":run_id,"experiment":exp,"source_sha256":v["source_sha256"],"code_commit":v["code_commit"],"config_hash":content_hash(config),
         "status":status,"error":error,"created_at":utc_now(),"wall_seconds":time.perf_counter()-started,"resources":resources,
         "artifact_index_sha256":sha256_file(directory/"artifact_index.json"),"raw_artifacts":len(index),"scope":"S1-only"}
-    write_json(directory/"run_manifest.json",manifest);registry["experiments"].append(manifest);write_json(registry_path,registry)
+    write_json(directory/"run_manifest.json",manifest);register_s1_manifest(registry_path,manifest)
     if status!="completed":raise RuntimeError(f"{error}; failed evidence preserved at {directory}")
     return directory

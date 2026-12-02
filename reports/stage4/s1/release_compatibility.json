@@ -1,0 +1,12 @@
+{
+  "study_source_sha256": "50226171b08d7f69e84725069aabb64b6c122ab86a0f893ff1a0d86027a17f6e",
+  "study_implementation_commit": "cf1470d1041962283b7467f61cebfc21fdcd9294",
+  "added_functions": [
+    "register_s1_manifest"
+  ],
+  "changed_existing_functions": [
+    "run_s1"
+  ],
+  "seed_and_graph_generation_and_calibration_functions_AST_unchanged": true,
+  "research_raw_files_rewritten": false
+}
