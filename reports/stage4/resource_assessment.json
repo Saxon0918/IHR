@@ -1,0 +1,14 @@
+{
+  "assessment_date": "2026-12-03 Asia/Shanghai",
+  "host_cpu_logical": null,
+  "host_cpu_physical": 6,
+  "memory_total_bytes": 17179869184,
+  "memory_available_bytes_at_probe": 5716398080,
+  "disk_free_bytes_at_probe": 65469247488,
+  "affinity": "unknown on this macOS sandbox",
+  "accelerator_assumed": false,
+  "native_threads_per_process": 1,
+  "maximum_concurrent_study_processes": 2,
+  "reference_array_budget_bytes": 268435456,
+  "rss_measurement": "sampled process-tree RSS at 10ms; includes interpreter and imported libraries; not exact allocation peak"
+}

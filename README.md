@@ -1,6 +1,12 @@
 # IHR — 可辨识性感知的混合阶数超图重建
 
-当前软件版本：0.4.0。第三阶段已完成有界 D0/D1 开发与实际实验：
+当前软件版本：0.5.0。第四阶段按协议第32节仅执行 S0 数学、数值与历史诊断。
+新增有界缺边矩、外部邻域加权三角形、局部信息和可逆 parallel 条件检验基础模块；
+不包含已获验证的新 GMM 估计器、结构恢复或 S1–S6 实验。
+范围见[Stage4契约](STAGE4_CONTRACT.md)、[理论审计](reports/stage4/theory_audit.md)与
+[阶段报告](reports/stage4/development_report.md)。
+
+第三阶段0.4.0已完成有界 D0/D1 开发与实际实验：
 7个运行、4,445条记录，包含490张新开发/统计图、1000张公式验证图和60张历史复用图。
 377项回归测试通过；原始结果19,011文件无损归档。三矩估计在弱异质正例改善，
 强异质非劣及null控制仍未获得支持，未进入D2确认或D3结构恢复。
@@ -63,6 +69,18 @@ shared = fit_pooled_moments(graph, {"mode": "MOM-RE3"})
 `python scripts/verify_stage3_source.py` 保存当前源测试证据，
 `python -m ihr stage3 configs/stage3/d0_validation.yaml` 运行数学核查；G0及后续开发门槛须单独审阅。
 当前源和既有E/R研究源不同，历史结果在原冻结版本或独立副本中复现，避免覆盖便捷报告路径。
+
+第四阶段先验证完整源码再分别运行两个 S0 配置；修改源码后不能续写旧研究结果。
+
+```bash
+python scripts/verify_stage4_source.py
+PYTHONPATH=src python -m ihr stage4 configs/stage4/s0_validation.yaml
+PYTHONPATH=src python -m ihr stage4 configs/stage4/s0_history.yaml
+python results/restore_results.py --manifest results/stage4/archive_manifest.json --verify-only
+```
+
+原始结果按源码/配置 hash 独立保存；历史20图协方差为描述性开发诊断。
+通过 S0 不自动启动后续研究。普通图统计API不接收潜在真值，标签只在单独评价入口使用。
 
 `python scripts/run_initial.py` 按 E0 → E1 smoke → E3 Oracle 顺序运行，仅在预注册式
 Oracle smoke 条件得到支持后继续估计背景实验。修改源码、配置或测试后需重新通过 E0；

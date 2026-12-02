@@ -34,6 +34,8 @@ def main(argv=None):
     stage3 = sub.add_parser("stage3", help="Run a source-frozen D0/D1 diagnostic configuration")
     stage3.add_argument("config", type=Path)
     stage3.add_argument("--no-resume", action="store_true")
+    stage4 = sub.add_parser("stage4", help="Run frozen Stage4 S0 mathematical or historical diagnostics only")
+    stage4.add_argument("config", type=Path)
     gate = sub.add_parser("oracle-gate", help="Assess predeclared E3 Oracle smoke screen")
     gate.add_argument("run_directory", type=Path)
     reconstruct_cmd = sub.add_parser("reconstruct", help="Reconstruct using graph and public configuration only")
@@ -62,6 +64,9 @@ def main(argv=None):
     elif args.command == "stage3":
         from .stage3_experiments import run_stage3
         print(run_stage3(args.config, args.root, resume=not args.no_resume))
+    elif args.command == "stage4":
+        from .stage4_experiments import run_stage4
+        print(run_stage4(args.config, args.root))
     elif args.command == "revision":
         from .revision_experiments import run_revision
         print(run_revision(args.config, args.root, resume=not args.no_resume))

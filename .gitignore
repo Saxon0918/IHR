@@ -19,4 +19,5 @@ runs/
 revision_runs/
 reports/revision/.manifest.lock
 stage3_runs/
+stage4_runs/
 reports/stage3/.manifest.lock

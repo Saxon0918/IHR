@@ -1,0 +1,12 @@
+{
+  "purpose": "Software workflow attribution only; not evidence of hypergraph novelty or mathematical validity",
+  "skills_used": ["get-available-resources", "scientific-critical-thinking", "matplotlib"],
+  "reference_title": "Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents",
+  "authors_as_online_metadata": ["Timothy Kassis", "Vinayak Agarwal", "Yuhuan He", "Darshil Patel", "Aubrey M. Brueckner"],
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2609.00065",
+  "doi": "https://doi.org/10.48550/arXiv.2609.00065",
+  "metadata_access_date": "2026-12-03",
+  "online_author_title_date_metadata_checked": true,
+  "fresh_hypergraph_literature_or_originality_search_performed": false
+}

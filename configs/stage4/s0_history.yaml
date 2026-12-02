@@ -1,0 +1,19 @@
+experiment: s0_history
+scope: S0-only
+seed: 2026120304
+historical_analysis: reports/stage3/analysis/86f8bd6db5d48ac3
+cohort_experiment: d1_core
+expected_graphs: 260
+expected_iid_graphs: 200
+expected_cal_graphs: 60
+absence_fractions: [0.1, 0.3]
+triangle_fractions: [0.05, 0.1, 0.2]
+rounding: half-up
+quadrature_orders: [32, 64, 128]
+primary_quadrature_order: 128
+quadrature_scaled_tolerance: 1.0e-4
+moment_scales: [7, 70, 5, 1000, 1, 1, 5, 5, 5]
+bootstrap_draws: 200
+covariance_regularization: null
+native_threads: 1
+wall_budget_seconds: 1800
