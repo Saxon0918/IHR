@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-03 Asia/Shanghai",
+  "scope": "First execution: S0 only, protocol section 32",
+  "source_sha256": "9d0b06e1688d5ecedd82658e209693c6e81194aa4258d8d549033d64e669187c",
+  "S0_status": "passed",
+  "tests": {"passed": 484, "failed": 0, "errors": 0, "skipped": 0},
+  "historical_graphs_verified": 260,
+  "new_independent_performance_graphs": 0,
+  "S1_recommendation": "Supported as a separate independent covariance and error-source study; first resolve boundary/rare-event and historical covariance uncertainty",
+  "S1_authorized_in_this_first_execution": false,
+  "S1_executed": false,
+  "S2_through_S6_status": "not_executed_and_performance_gates_not_evaluated",
+  "fitted_stage4_estimators": 0,
+  "parameter_error_improvement_demonstrated": false,
+  "null_false_positive_control_empirically_demonstrated": false,
+  "structure_recovery_improvement_demonstrated": false,
+  "automatic_expansion": false,
+  "previous_E_R_Stage3_gates_replaced": false
+}

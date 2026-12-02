@@ -65,7 +65,7 @@ def main():
             value=table.iloc[i,j];ax.text(j,i,"NA" if not np.isfinite(value) else f"{value:.2f}",ha="center",va="center",fontsize=8,
                 color="white" if np.isfinite(data[i,j]) and abs(data[i,j])>.55*bound else "black")
     fig.colorbar(im,ax=ax,label="log2(I_b / I_b(RE3)); unregularized historical covariance")
-    ax.set_title("Oracle local moment information ratios; R=20 per condition, no fits")
+    ax.set_title("Oracle local information ratios; R=20 per condition, no fits\nb=0 rows are directional boundary diagnostics, not detection accuracy",fontsize=11)
     save(fig,"information_ratios")
 
     fig,ax=plt.subplots(figsize=(10,4.8),layout="constrained");methods=methods[1:]
@@ -80,7 +80,7 @@ def main():
     ax.axhline(1,color=".4",linestyle="--");ax.set_yscale("log")
     ax.set_xticks(range(len(methods)),methods,rotation=20,ha="right");ax.set_ylabel("I_b / I_b(RE3), log scale")
     ax.set_title("Strong positive IID: 200 paired whole-graph bootstrap percentile ranges")
-    ax.legend(fontsize=8,ncol=2);ax.grid(axis="y",alpha=.2)
+    ax.legend(fontsize=8,loc="upper left",bbox_to_anchor=(1.02,1.));ax.grid(axis="y",alpha=.2)
     save(fig,"information_bootstrap")
 
     groups=[json.loads(p.read_text()) for p in (history/"group_covariance").glob("*.json")]

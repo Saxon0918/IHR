@@ -1,0 +1,27 @@
+{
+  "inputs": {
+    "stage4_runs/s0_validation/01d1080c944f/9d0b06e1688d/artifact_index.json": "f1859b0222d7dab7c52283115163fa35487b1391cd77d95e587c93d239d70353",
+    "stage4_runs/s0_history/1b3cd424bfb9/9d0b06e1688d/artifact_index.json": "922001abcc24880e530a8f44d5e4da53bacb7b895e5e5aa41222aae64cf9809c",
+    "reports/stage4/analyze_stage4.py": "53e0a9b46dbf377a0b51a5f08a908bf25fc1081242442d9c1f3dbdc822d72d86"
+  },
+  "outputs": {
+    "reports/stage4/figures/mass_tradeoff.png": "d8bcdc7f4d9168c5d8e5fe047a13570700c321e1c078a169d0cf4c71343e8c97",
+    "reports/stage4/figures/mass_tradeoff.pdf": "13c5ab69cded9ce246fe2c93c1a278a9a3ee155f3fab0fb81b1913252ce755fc",
+    "reports/stage4/figures/information_ratios.png": "5955c7103e1f6b930b9d11386b6dd2a9c26de64d80bdd164f4a760147f5ad8f6",
+    "reports/stage4/figures/information_ratios.pdf": "bb241098377ede091304ceac33ec1fd077d58369b1a51865bf302103cdd619b8",
+    "reports/stage4/figures/information_bootstrap.png": "e2361c691f0aa4ea8efb052487ef980023a66c9e9e81ad5b06ccf405fa0cad7d",
+    "reports/stage4/figures/information_bootstrap.pdf": "ceb8d2a62f2aee6e7de4ca2b62ffaebccbf243c5eedc89ea5e096f72231d0b7b",
+    "reports/stage4/figures/moment_correlation.png": "942e3e52b74bd829f18dc998bad3b863ded7841cdc3e5c59535673cb27f32a04",
+    "reports/stage4/figures/moment_correlation.pdf": "e8698389e9fc7465f2d7b278d4a427e28393c8ef86e050f9b7376e0157ced680",
+    "reports/stage4/information_summary.csv": "b7f7e1dcffa088178609d5bdbc97081aea753d43835d25c1195f044204dd94e4",
+    "reports/stage4/mass_summary.csv": "6acdcd45ee19329de763e918825d58207cc914cc6e85823309e3f0cf11abded5",
+    "reports/stage4/numerical_validation.json": "0abca2a14de05b1e0f5f90ac170508e1a7fda310006f7b5657a3ec9410a1cd0e"
+  },
+  "figures": 8,
+  "visual_inspection_completed": true,
+  "historical_graphs": 260,
+  "unit": "whole graph",
+  "bootstrap": "200 paired whole-graph historical draws; percentile ranges are descriptive, not confirmation",
+  "CAL_information_omitted_because_iid_formulas_are_not_exact": true,
+  "visual_inspection_notes": "All four exported PNGs inspected; bootstrap legend moved outside data to expose all endpoints; heatmap shows full null ratio range and labels boundary diagnostics. PDF counterparts exported from the same figures."
+}

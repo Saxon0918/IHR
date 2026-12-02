@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "purpose": "Stage4 S0-only raw evidence; no new performance graphs",
+  "archive_format": "normalized regular project-relative tar.gz files",
+  "file_index": {
+    "path": "results/stage4/file_index.jsonl.gz",
+    "sha256": "c9d0c414b898e576301c087a37e2aceb5bf8da730ff511297d6b07424a003f46",
+    "file_count": 1347
+  },
+  "archives": [
+    {
+      "path": "results/stage4/archives/stage4_runs__s0_validation__01d1080c944f__9d0b06e1688d.tar.gz",
+      "root": "stage4_runs/s0_validation/01d1080c944f/9d0b06e1688d",
+      "run_id": "stage4_runs/s0_validation/01d1080c944f/9d0b06e1688d",
+      "status": "completed",
+      "source_sha256": "9d0b06e1688d5ecedd82658e209693c6e81194aa4258d8d549033d64e669187c",
+      "file_count": 11,
+      "uncompressed_bytes": 1239767,
+      "compressed_bytes": 40949,
+      "sha256": "3d65e98242e5c31d1e43dd758603adadf84b11e4993cfdcc931dccd996700034"
+    },
+    {
+      "path": "results/stage4/archives/stage4_runs__s0_history__1b3cd424bfb9__9d0b06e1688d.tar.gz",
+      "root": "stage4_runs/s0_history/1b3cd424bfb9/9d0b06e1688d",
+      "run_id": "stage4_runs/s0_history/1b3cd424bfb9/9d0b06e1688d",
+      "status": "completed",
+      "source_sha256": "9d0b06e1688d5ecedd82658e209693c6e81194aa4258d8d549033d64e669187c",
+      "file_count": 1336,
+      "uncompressed_bytes": 36589554,
+      "compressed_bytes": 3770248,
+      "sha256": "8666f0ebfb7d3ae12c001b65971ffaf466a3c692008871eddc82b11cf685f965"
+    }
+  ],
+  "total_files": 1347,
+  "total_uncompressed_bytes": 37829321,
+  "total_compressed_bytes": 3811197,
+  "study_source_sha256": [
+    "9d0b06e1688d5ecedd82658e209693c6e81194aa4258d8d549033d64e669187c"
+  ]
+}

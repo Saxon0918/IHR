@@ -1,6 +1,7 @@
 """Read-only preflight; --apply fast-forwards the reviewed main and verifies it."""
 from pathlib import Path
 import argparse
+import gzip
 import hashlib
 import json
 import os
@@ -59,6 +60,12 @@ def main():
     if gate["S0_status"]!="passed" or gate["S1_executed"]:raise ValueError("S0-only delivery gate required")
     env={**os.environ,"PYTHONPATH":str(source/"src"),"OMP_NUM_THREADS":"1","OPENBLAS_NUM_THREADS":"1","MKL_NUM_THREADS":"1","NUMEXPR_NUM_THREADS":"1","MPLBACKEND":"Agg","MPLCONFIGDIR":str(source/".mpl")}
     subprocess.run([sys.executable,"results/restore_results.py","--manifest","results/stage4/archive_manifest.json","--verify-only"],cwd=source,env=env,check=True)
+    archive=json.loads((source/"results/stage4/archive_manifest.json").read_text())
+    with gzip.open(source/archive["file_index"]["path"],"rt") as stream:
+        entries=[json.loads(line) for line in stream]
+    for row in entries:
+        path=safe(target,row["path"])
+        if path.exists() and (not path.is_file() or sha(path)!=row["sha256"]):raise ValueError("Target raw result conflicts with reviewed archive")
     plan={"status":"preflight_passed","source_commit":args.source_commit,"target_base":BASE,"source_sha256":freeze["source_sha256"],"preserved_files":len(preserved),"apply":args.apply}
     print(json.dumps(plan),flush=True)
     if not args.apply:return
@@ -75,7 +82,7 @@ def main():
     if counts!=test["counts"]:raise ValueError("Target regression differs")
     checked([sys.executable,"-m","ihr","stage4","--help"],"installation_cli.log")
     checked([sys.executable,"-c","from pathlib import Path;import json;from ihr.stage4_experiments import stage4_version,verify_run;r=Path.cwd();m=json.loads((r/'reports/stage4/results_manifest.json').read_text());[verify_run(r/x['run_id']) for x in m['experiments']];print(stage4_version(r)['source_sha256'])"],"installation_raw_verify.log")
-    if (report/"installation_raw_verify.log").read_text().strip()!=freeze["source_sha256"]:raise ValueError("Installed source differs")
+    if (report/"installation_raw_verify.log").read_text().strip().splitlines()[-1]!=freeze["source_sha256"]:raise ValueError("Installed source differs")
     for name,digest in preserved.items():
         if sha(target/name)!=digest:raise ValueError(f"Historical evidence changed: {name}")
     out={**plan,"status":"passed","target_tests":counts,"old_tracked_files_unchanged":len(preserved),"target_head":git(target,"rev-parse","HEAD"),

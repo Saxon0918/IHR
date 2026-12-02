@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "validation_run": "stage4_runs/s0_validation/01d1080c944f/9d0b06e1688d",
+  "raw_section_hashes": {
+    "exact_probability": "184f20e0cf232b064a6d3178b361990843dc08fe087769e17d6648973e36fb4d",
+    "motifs": "c40ea7f2ab31f6224b0110ef0741c6f96e49d877964484744ad06dfd0f75310a",
+    "gaussian": "8ea22e361507821f00b400e238081bdbcec9d068c6afcdf1e3588b985948139c",
+    "kernel": "944c309194a2f2fd0e089ca06509f81707f6450b34a4b02376e2cb319c5529fa"
+  },
+  "exact_cases": 13,
+  "maximum_exact_error": 1.0705880626460385e-12,
+  "maximum_gaussian_64_128_scaled_error": 1.4621019672755864e-12,
+  "maximum_gradient_scaled_error": 1.5060314553037766e-10,
+  "exact_rank_designs": 192,
+  "new_performance_graphs": 0
+}
