@@ -1,0 +1,30 @@
+reports/stage4/s1/installation_pytest.log
+  s_34867bc35343ef::t_4d1780be715442 6
+  s_34867bc35343ef::t_0e901b7a3d409e 1-5,7-16
+reports/stage4/s1/installation_cli.log
+  s_34867bc35343ef::t_6b25e9e6194bdc 1-7
+reports/stage4/s1/installation_manifest.json
+  s_34867bc35343ef::t_1cd0554a1437f3 1-26
+reports/stage4/s1/installation_raw_verify.log
+  s_34867bc35343ef::t_1e24f7e02bbfde 1
+reports/stage4/s1/installation_restore.log
+  s_34867bc35343ef::t_ba8ccb6ef4d90d 1-7
+reports/stage4/s1/installation_tests.xml
+  s_34867bc35343ef::t_6352b39e7689ef 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "1a06e7a6bd2640249bbddd2d089c8e8d0d924397",
+  "prompts": {},
+  "sessions": {
+    "s_34867bc35343ef": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a232e4-eb58-7793-a848-4b2f15df63ef",
+        "model": "unknown"
+      },
+      "human_author": "saxon.zhu <saxon.zhu@htx-inc.com>"
+    }
+  }
+}
