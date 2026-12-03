@@ -1,0 +1,201 @@
+{
+  "status": "passed",
+  "source_commit": "afeb66d06aa0e6b2c5601bc49794d45f65756869",
+  "base_commit": "1a06e7a6bd2640249bbddd2d089c8e8d0d924397",
+  "source_sha256": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
+  "source_file_count": 191,
+  "regression_counts": {
+    "tests": 760,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "allowed_old_changes": [
+    ".gitignore",
+    "README.md",
+    "pyproject.toml",
+    "src/ihr/__init__.py",
+    "src/ihr/cli.py"
+  ],
+  "historical_tracked_files_preserved": 1965,
+  "historical_S1_raw_files_preserved": 20665,
+  "closed_S2_runs": 4,
+  "closed_failed_runs_retained": 1,
+  "closed_partial_runs_retained": 0,
+  "S2_raw_files": 1098,
+  "actual_phase_gates": [
+    {
+      "run_id": "stage4_s2_runs/s2a_validation/1f819a1a65b3/0dec63d70e04",
+      "source_sha256": "0dec63d70e04c144d722b6585af86dc1dc2e6b6d6148f136c26507d06dfbd867",
+      "status": "failed",
+      "phase_summary_status": "failed",
+      "gate_A": false,
+      "gate_B": null,
+      "per_candidate": null,
+      "gate_C": null,
+      "gate_D": null
+    },
+    {
+      "run_id": "stage4_s2_runs/s2a_validation/1f819a1a65b3/06191bc53d66",
+      "source_sha256": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
+      "status": "completed",
+      "phase_summary_status": "passed",
+      "gate_A": true,
+      "gate_B": null,
+      "per_candidate": null,
+      "gate_C": null,
+      "gate_D": null
+    },
+    {
+      "run_id": "stage4_s2_runs/s2b_geometry/980f2f68d7be/06191bc53d66",
+      "source_sha256": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
+      "status": "completed",
+      "phase_summary_status": "completed",
+      "gate_A": null,
+      "gate_B": "supported",
+      "per_candidate": {
+        "EXT3-C10": {
+          "status": "supported",
+          "pause_candidate": false,
+          "points": [
+            {
+              "point_id": "de7fc4eb6c0f3fa4e886",
+              "n": 100,
+              "b": 0.0,
+              "accessible": true,
+              "separated_numerical_root": false,
+              "population_Q64_Q128_ok": true,
+              "fit_status": "ok"
+            },
+            {
+              "point_id": "c57f88f06c52b08fd77f",
+              "n": 100,
+              "b": 1.0,
+              "accessible": true,
+              "separated_numerical_root": false,
+              "population_Q64_Q128_ok": true,
+              "fit_status": "ok"
+            },
+            {
+              "point_id": "82a0b887c36c10f075de",
+              "n": 300,
+              "b": 0.0,
+              "accessible": true,
+              "separated_numerical_root": false,
+              "population_Q64_Q128_ok": true,
+              "fit_status": "ok"
+            },
+            {
+              "point_id": "173bc7c6fdcdedfbe2c7",
+              "n": 300,
+              "b": 1.0,
+              "accessible": true,
+              "separated_numerical_root": false,
+              "population_Q64_Q128_ok": true,
+              "fit_status": "ok"
+            }
+          ],
+          "required_points": 4,
+          "defined_points": 4
+        },
+        "EXT5-C10": {
+          "status": "supported",
+          "pause_candidate": false,
+          "points": [
+            {
+              "point_id": "de7fc4eb6c0f3fa4e886",
+              "n": 100,
+              "b": 0.0,
+              "accessible": true,
+              "separated_numerical_root": false,
+              "population_Q64_Q128_ok": true,
+              "fit_status": "ok"
+            },
+            {
+              "point_id": "c57f88f06c52b08fd77f",
+              "n": 100,
+              "b": 1.0,
+              "accessible": true,
+              "separated_numerical_root": false,
+              "population_Q64_Q128_ok": true,
+              "fit_status": "ok"
+            },
+            {
+              "point_id": "82a0b887c36c10f075de",
+              "n": 300,
+              "b": 0.0,
+              "accessible": true,
+              "separated_numerical_root": false,
+              "population_Q64_Q128_ok": true,
+              "fit_status": "ok"
+            },
+            {
+              "point_id": "173bc7c6fdcdedfbe2c7",
+              "n": 300,
+              "b": 1.0,
+              "accessible": true,
+              "separated_numerical_root": false,
+              "population_Q64_Q128_ok": true,
+              "fit_status": "ok"
+            }
+          ],
+          "required_points": 4,
+          "defined_points": 4
+        }
+      },
+      "gate_C": null,
+      "gate_D": null
+    },
+    {
+      "run_id": "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66",
+      "source_sha256": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
+      "status": "completed",
+      "phase_summary_status": "completed",
+      "gate_A": null,
+      "gate_B": null,
+      "per_candidate": null,
+      "gate_C": true,
+      "gate_D": null
+    }
+  ],
+  "analysis": {
+    "status": "reviewed",
+    "manifests": [
+      {
+        "path": "reports/stage4/s2/analysis/e13e43a8ef54e61b/output_manifest.json",
+        "sha256": "39e829257fbd6f9bc2ea5abf700632e3b414b952713c5e96802743efa718515b",
+        "files": 204,
+        "figure_files": 68,
+        "visual_review_sha256": "bbb8ad81a815786b346ca02d6efbb81d10934d5a33528dc90a9779b14329a52d",
+        "figures_reviewed": 34
+      }
+    ]
+  },
+  "S2e_executed": false,
+  "S3_through_S6_executed": false,
+  "archive_manifest_sha256": "930ce7b36b9b34b5be2f7e2eec08971bfbefe7beefd91b9b190bc9457f17e142",
+  "delivery_review_sha256": "ec037c8d6f347b4b6f60ab35c03c40eee7394d24141c78006be0bb7a62123367",
+  "final_report_sha256": "3a6148212a36ffc3cf536c743b96f253f6519648603a4661d59e00de11c3a4ad",
+  "negative_results_are_valid_delivery": true,
+  "target_writes_performed": true,
+  "target_head": "afeb66d06aa0e6b2c5601bc49794d45f65756869",
+  "target_tests": {
+    "tests": 760,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "historical_tracked_unchanged": 1965,
+  "historical_S1_raw_unchanged": 20665,
+  "git_commit_or_push_performed": false,
+  "logs": {
+    "installation_cli.log": "f4f36d5138ece45331cecb54fbb47f0e2bd4c635cfbec80199ed22bb690b2299",
+    "installation_historical_file_hashes.json.gz": "48b03391762dcd16ace9ec33634633da158ce78dc2226971df2da6311fa93440",
+    "installation_main_cli.log": "bb1b7eeb2afc3afd5990a10235b9be11cc2e850140bb4829a0226ee3e55163fd",
+    "installation_preflight.json": "3800f7edbcd6b2183bb35e70a056a13fa23e71f76f9cc8ed794ede3a085d5400",
+    "installation_pytest.log": "d04096248b82a7d8881413a4c4b847d8898e479ee02e1221b66dce831b450bad",
+    "installation_raw_verify.log": "fdfa83d96804f782851846e6ba29027800a1ff3d39a5035cf322af728faaf10e",
+    "installation_restore.log": "8622e7088b8837a4be111a661384f5a91a82bc84e05d5f18962931960bd5cc45",
+    "installation_tests.xml": "a5ea43f35b569023eb66a1aaa128a467dc5402190eb8eb7c73f474dec1c41f43"
+  }
+}

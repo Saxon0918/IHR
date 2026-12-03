@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "reviewed_ready_for_target_installation",
+  "status": "complete",
   "source_sha256": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
   "report": "reports/stage4/s2/development_report.md",
   "theory_to_code": "reports/stage4/s2/theory_to_code.md",
@@ -14,7 +14,17 @@
   "raw_original_files": 1098,
   "raw_archive_parts": 4,
   "target_installation_record": "reports/stage4/s2/installation_manifest.json",
-  "target_installation_status": "pending",
-  "remote_push_status": "pending",
-  "all_results_and_failures_preserved": true
+  "target_installation_status": "passed",
+  "remote_push_status": "verified_scientific_payload",
+  "all_results_and_failures_preserved": true,
+  "target_tests": {
+    "tests": 760,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "installation_manifest_sha256": "6dddcc68cc6320ba9ba39cd169965712b2387154d64d0886dfc29bca0834af86",
+  "verified_remote_payload_commit": "afeb66d06aa0e6b2c5601bc49794d45f65756869",
+  "remote_verification_record": "reports/stage4/s2/remote_payload_verification.json",
+  "remote_verification_scope": "Scientific payload commit; the final installation-receipt commit is independently checked after push."
 }

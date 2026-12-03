@@ -1,0 +1,5 @@
+Verified stage4_s2_runs__s2a_validation__1f819a1a65b3__0dec63d70e04__part000.tar.gz: 11 files
+Verified stage4_s2_runs__s2a_validation__1f819a1a65b3__06191bc53d66__part000.tar.gz: 11 files
+Verified stage4_s2_runs__s2b_geometry__980f2f68d7be__06191bc53d66__part000.tar.gz: 334 files
+Verified stage4_s2_runs__s2c_oracle__dc1e28426d86__06191bc53d66__part000.tar.gz: 742 files
+{"status": "passed", "verified_files": 1098, "restored_files": 1098, "verify_only": false}

@@ -1,0 +1,21 @@
+{
+  "status": "verified",
+  "verified_at_UTC": "2026-12-03T17:06:01.556666+00:00",
+  "remote": "git@github.com:Saxon0918/IHR.git",
+  "ref": "refs/heads/main",
+  "local_payload_commit": "afeb66d06aa0e6b2c5601bc49794d45f65756869",
+  "remote_payload_commit": "afeb66d06aa0e6b2c5601bc49794d45f65756869",
+  "source_sha256": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
+  "installation_manifest_sha256": "6dddcc68cc6320ba9ba39cd169965712b2387154d64d0886dfc29bca0834af86",
+  "target_tests": {
+    "tests": 760,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "historical_tracked_unchanged": 1965,
+  "historical_S1_raw_unchanged": 20665,
+  "scope": "Scientific payload verified before this installation receipt is committed; the final receipt commit is verified separately after its push.",
+  "receipt_tool_sha256": "92b8717402fcf1f92d676332f47e61e10756afe8c85105669126e1d34bcce011",
+  "source_or_raw_results_modified": false
+}

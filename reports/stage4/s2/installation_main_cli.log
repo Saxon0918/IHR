@@ -1,0 +1,29 @@
+usage: ihr [-h] [--root ROOT]
+           {e0,run,revision,stage3,stage4,stage4-s1,stage4-s2,oracle-gate,reconstruct,prepare-cornell,plot,external-status}
+           ...
+
+Identifiability-aware hypergraph reconstruction research
+
+positional arguments:
+  {e0,run,revision,stage3,stage4,stage4-s1,stage4-s2,oracle-gate,reconstruct,prepare-cornell,plot,external-status}
+    e0                  Run deterministic/Monte Carlo correctness tests and
+                        appendix reproduction
+    run                 Run a versioned E1--E6 YAML experiment with resume
+    revision            Run a gated, separately versioned Phase A/B revision
+                        configuration
+    stage3              Run a source-frozen D0/D1 diagnostic configuration
+    stage4              Run frozen Stage4 S0 mathematical or historical
+                        diagnostics only
+    stage4-s1           Run source-frozen S1 information validation only
+    stage4-s2           Run gated, source-frozen S2 geometry and graph-only
+                        estimation research
+    oracle-gate         Assess predeclared E3 Oracle smoke screen
+    reconstruct         Reconstruct using graph and public configuration only
+    prepare-cornell     Filter original event records, then project
+    plot                Render actual result CSV files and analytic design
+                        regions
+    external-status     Show external author implementation availability
+
+options:
+  -h, --help            show this help message and exit
+  --root ROOT
