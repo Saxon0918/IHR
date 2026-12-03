@@ -1,0 +1,62 @@
+{
+  "F1_R0_KKT_termination.png": {
+    "pixels": [
+      3900,
+      2880
+    ],
+    "mode": "RGBA",
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "format": "PNG"
+  },
+  "F2_R0_geometry_Hessian.png": {
+    "pixels": [
+      3900,
+      2880
+    ],
+    "mode": "RGBA",
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "format": "PNG"
+  },
+  "F4_R2_quality_and_REF.png": {
+    "pixels": [
+      3900,
+      2850
+    ],
+    "mode": "RGBA",
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "format": "PNG"
+  },
+  "F3_R2_actual_polish_callbacks.png": {
+    "pixels": [
+      4500,
+      2100
+    ],
+    "mode": "RGBA",
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "format": "PNG"
+  },
+  "F5_R2_displacement_risk_bounds.png": {
+    "pixels": [
+      3900,
+      2850
+    ],
+    "mode": "RGBA",
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "format": "PNG"
+  }
+}

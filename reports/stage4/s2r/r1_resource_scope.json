@@ -1,0 +1,13 @@
+{
+  "wall_seconds_from_OS_time": 200.33,
+  "user_seconds_from_OS_time": 737.19,
+  "system_seconds_from_OS_time": 33.7,
+  "RSS": null,
+  "RSS_status": "unavailable_OS_time_sysctl_permission_denied",
+  "wrapper_exit_code": 1,
+  "python_controller_completed": true,
+  "controller_evidence": "104 completed checkpoint rows, matching source hash, final summary and artifact manifest; wrapper resource error is separate from numerical execution",
+  "per_worker_native_threads": 1,
+  "workers": 4,
+  "public_grid": "original frozen grid reused; historical generation cost stored in baseline grid; current verification/lookup within controller wall"
+}

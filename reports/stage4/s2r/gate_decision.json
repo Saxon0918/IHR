@@ -1,0 +1,123 @@
+{
+  "stage": "R2",
+  "status": "failed",
+  "numerical_gate": {
+    "B1": {
+      "planned": 60,
+      "joint_quality": 53,
+      "per_n": {
+        "100": 28,
+        "300": 25
+      },
+      "required_total": 57,
+      "required_each_n": 27,
+      "required_for_R2_gate": true,
+      "status": "failed",
+      "legal_quality": 60,
+      "kkt_quality": 53,
+      "audit_quality": 60,
+      "budget_quality": 60
+    },
+    "N1": {
+      "planned": 60,
+      "joint_quality": 58,
+      "per_n": {
+        "100": 29,
+        "300": 29
+      },
+      "required_total": 57,
+      "required_each_n": 27,
+      "required_for_R2_gate": true,
+      "status": "supported",
+      "legal_quality": 60,
+      "kkt_quality": 58,
+      "audit_quality": 60,
+      "budget_quality": 60
+    },
+    "B3": {
+      "planned": 60,
+      "joint_quality": 47,
+      "per_n": {
+        "100": 22,
+        "300": 25
+      },
+      "required_total": 57,
+      "required_each_n": 27,
+      "required_for_R2_gate": true,
+      "status": "failed",
+      "legal_quality": 60,
+      "kkt_quality": 48,
+      "audit_quality": 59,
+      "budget_quality": 60
+    },
+    "S2-ORACLE-W": {
+      "planned": 60,
+      "joint_quality": 13,
+      "per_n": {
+        "100": 11,
+        "300": 2
+      },
+      "required_total": 57,
+      "required_each_n": 27,
+      "required_for_R2_gate": true,
+      "status": "failed",
+      "legal_quality": 60,
+      "kkt_quality": 13,
+      "audit_quality": 60,
+      "budget_quality": 60
+    },
+    "RE4-I": {
+      "planned": 60,
+      "joint_quality": 52,
+      "per_n": {
+        "100": 27,
+        "300": 25
+      },
+      "required_total": 57,
+      "required_each_n": 27,
+      "required_for_R2_gate": false,
+      "status": "failed",
+      "legal_quality": 60,
+      "kkt_quality": 53,
+      "audit_quality": 60,
+      "budget_quality": 60
+    },
+    "RE4-ORACLE-W": {
+      "planned": 60,
+      "joint_quality": 33,
+      "per_n": {
+        "100": 15,
+        "300": 18
+      },
+      "required_total": 54,
+      "required_each_n": 27,
+      "required_for_R2_gate": true,
+      "status": "failed",
+      "legal_quality": 60,
+      "kkt_quality": 33,
+      "audit_quality": 60,
+      "budget_quality": 60
+    }
+  },
+  "statistical_screen": true,
+  "statistical_protection_alarms": [],
+  "same_objective_Q_worsening_alarms": 0,
+  "objective_admission_status": "supported_no_material_alarm",
+  "R3_R5_admitted": false,
+  "S2d_admitted": false,
+  "main_fits": 360,
+  "mechanism_fits": 80,
+  "historical_graphs": 60,
+  "new_graphs": 0,
+  "source_sha256": "71c4872a74fe499c9a5f5fff97d1768d485a1d7f6256b5271c23b9cdfb93c65b",
+  "config_hash": "5f5acf55d572449f4ba9eae3ce0a447d1c100d152a3ace6acce9fcbc9ff0437b",
+  "primary_path": "R-TRF",
+  "wall_seconds": 887.8798790720175,
+  "old_Gate_C_unchanged": true,
+  "R3": "not_run_R2_gate_failed",
+  "R4": "not_run_R2_gate_failed",
+  "R5": "not_run_R2_gate_failed",
+  "S2d": "not_authorized",
+  "S2e": "not_authorized",
+  "S3_S6": "not_authorized"
+}

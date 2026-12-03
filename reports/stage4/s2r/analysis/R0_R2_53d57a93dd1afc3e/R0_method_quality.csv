@@ -1,0 +1,8 @@
+KKT_failed,KKT_passed,canonical_applicable,legacy_NA,method,planned
+,,False,360,B0,360
+13,347,True,0,B1,360
+9,351,True,0,N1,360
+9,351,True,0,B3,360
+340,20,True,0,S2-ORACLE-W,360
+29,331,True,0,RE4-I,360
+266,94,True,0,RE4-ORACLE-W,360

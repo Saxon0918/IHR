@@ -1,0 +1,37 @@
+{
+  "F1_R0_KKT_termination": {
+    "caption_and_alt_text": "R0 read-only historical audit: 360 graphs, seven methods, 2520 outputs. B0's canonical KKT is N/A because its schema/coordinates differ. Panels A/B retain all 2160 applicable outputs. Panel C traces underlying selected-source optimizer stops; an internal success is not a canonical KKT pass. In D orange hatching means KKT failure and blue means pass. CDF uses actual positive residuals without clipping. No new fits or independent performance samples are shown.",
+    "files": [
+      "F1_R0_KKT_termination.png",
+      "F1_R0_KKT_termination.pdf"
+    ]
+  },
+  "F2_R0_geometry_Hessian": {
+    "caption_and_alt_text": "R0 actual saved-array geometry: panel A includes 2160 applicable fits; nonfinite spectra, if present, remain explicit in the CSV and are omitted only from log coordinates. Panels B–D use the predeclared 40-graph/240-fit Hessian subset, Q128 and relative steps 1e-4/5e-5. Panel B uses a symmetric log y-axis with linear region +/-1e-4. Black rings in B–D mark the three saved stencil-stability warnings. The sole negative Hessian minimum occurs at a warning point (O5, n100, rep2), with large step/antisymmetry sensitivity; it is not reliable evidence of negative curvature or a saddle. No local spectrum certifies region-wide convexity or a parameter-error bound, and no association establishes a causal failure mechanism. Q256 was not run.",
+    "files": [
+      "F2_R0_geometry_Hessian.png",
+      "F2_R0_geometry_Hessian.pdf"
+    ]
+  },
+  "F3_R2_actual_polish_callbacks": {
+    "caption_and_alt_text": "Actual R2 polish evaluations for rep=0 of O5/O4 at each n; these four graphs are a fixed illustrative prefix, not an error-selected sample. Points include trial and repeated fun/J callbacks and must not be read as accepted monotone iterates. Q offsets use the minimum actually evaluated point for that trace. Both y-axes are symlog with linear region +/-1e-12; dashed KKT threshold is 1e-6. Empty panels explicitly mean no polish callbacks were recorded.",
+    "files": [
+      "F3_R2_actual_polish_callbacks.png",
+      "F3_R2_actual_polish_callbacks.pdf"
+    ]
+  },
+  "F4_R2_quality_and_REF": {
+    "caption_and_alt_text": "R2 historical repair, all 60 graph units and 360 planned main outputs; legal approximate outputs are retained in statistics. A separates old/new first-order KKT from new joint quality (legal Q128, KKT, complete audit, no severe integration conflict, measured budget). B preserves all four paired transitions. C/D use the 20 predeclared O5/O4 high-budget REF fits on the first five graphs per n. Circle=REF KKT pass, x=REF KKT failure; missing references remain in the CSV. Signed symlog linear regions are +/-1e-10 for Q and +/-1e-6 for b. REF is an empirical same-objective comparison, not a global optimum or certified error bound. B0 quality schema remains N/A.",
+    "files": [
+      "F4_R2_quality_and_REF.png",
+      "F4_R2_quality_and_REF.pdf"
+    ]
+  },
+  "F5_R2_displacement_risk_bounds": {
+    "caption_and_alt_text": "R2 post-fit EVAL analysis on the same historical graphs: A relates signed numerical displacement to the old estimation error, without feeding truth into optimization. B verifies the per-graph triangle inequality on every defined pair. C/D show new-minus-old MAE/MSE as colored markers and the finite-sample deterministic +/- displacement bound as gray bars, not confidence intervals. All complete groups use planned n=30; missing-output sensitivity and conditional whole-graph bootstrap intervals are in the accompanying CSV. Symlog linear regions: A +/-1e-6, B +/-1e-8, C/D +/-1e-7. These identities need no independence or local convexity and do not imply that lower Q improves statistical error.",
+    "files": [
+      "F5_R2_displacement_risk_bounds.png",
+      "F5_R2_displacement_risk_bounds.pdf"
+    ]
+  }
+}

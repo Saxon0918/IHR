@@ -1,0 +1,12 @@
+{
+  "all_r1_fit_audit.csv": "9708cfa6181c6388b2059442afec45bff68f2f4505e517a46221c6dcd12818e8",
+  "analysis_run.log": "c237695aac5b059cbc4571d72382b314195ac555dc09086d27e567e16747718a",
+  "analyze_saved_r1.py": "bb355867998a3c41c33d290ec4c91f1dcb850ee6150ced51a4320b172471856e",
+  "independent_r1_technical_review.json": "c237695aac5b059cbc4571d72382b314195ac555dc09086d27e567e16747718a",
+  "independent_r1_technical_review.md": "721e9a17b411bd5b88e9b24555cb6837012199f8a41d360ec886b9e08bd8018a",
+  "input_manifest.json": "feef8cb97ce7e811b5b7647d1ee6e252968ad96e57e44d8581c3f50f8ce29deb",
+  "main_anchor_accessibility.csv": "bd2b0546d3d1c9da181b9719e76f59bc373f1747af76cfb58071e0d362f7ab08",
+  "main_anchor_summary.csv": "f423f6ecce416e476cdd4c293ef4d614c2b14707da82e6be04923bf6e08d1539",
+  "tie_counterexamples.json": "882eebd38b7aeff00c1642eafcf83896f52dd73ac6fc47c372dbced7c41ff045",
+  "warning_fit_diagnosis.csv": "4fb66564aad916c3e61a4a72a586024523b788784b4be73a4f726ddb0f7ed4c4"
+}

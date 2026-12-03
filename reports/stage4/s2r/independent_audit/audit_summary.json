@@ -1,0 +1,127 @@
+{
+  "status": "passed",
+  "source_sha256": "71c4872a74fe499c9a5f5fff97d1768d485a1d7f6256b5271c23b9cdfb93c65b",
+  "config_hash": "5f5acf55d572449f4ba9eae3ce0a447d1c100d152a3ace6acce9fcbc9ff0437b",
+  "run": "/private/tmp/ihr-stage4-s2r-work/stage4_s2r_runs/r2_primary/5f5acf55d572/71c4872a74fe",
+  "main_fits": 360,
+  "mechanism_fits": 80,
+  "checks": 27844,
+  "failed_checks": 0,
+  "max_absolute_errors": {
+    "saved_candidate_Q": 4.831690603168681e-12,
+    "saved_candidate_gradient": 8.672174089952023e-12,
+    "main_Q": 5.750955267558311e-14,
+    "main_gradient": 7.354117315117037e-13,
+    "main_KKT": 7.354117315117037e-13,
+    "main_observation": 0.0,
+    "selected_arrays_consistent": 0.0,
+    "original_tie_selection": 0.0,
+    "independent_dual_Q_moment": 0.0,
+    "independent_dual_Q_gradient": 7.807088309164101e-13,
+    "EVAL_b_error": 0.0,
+    "mechanism_Q": 1.2573275753879898e-14,
+    "mechanism_KKT": 1.8240964294591322e-13,
+    "mechanism_EVAL_b_error": 0.0,
+    "mechanism_caps": 0.0,
+    "old_point_initialization_only": 0.0,
+    "REF_first_public_start": 0.0,
+    "MAE_independent": 0.0,
+    "MSE_independent": 0.0,
+    "missing_box_difference_bounds": 0.0,
+    "paired_MAE_difference": 0.0,
+    "paired_MSE_difference": 0.0,
+    "paired_MAE_CI": 0.0,
+    "paired_MSE_CI": 0.0,
+    "equation18_identity": 3.502459676079196e-16,
+    "saved_delta_b": 0.0,
+    "paired_MAE_ratio": 0.0
+  },
+  "counts": {
+    "B1": {
+      "joint_quality": 53,
+      "per_n": {
+        "100": 28,
+        "300": 25
+      },
+      "KKT_passed": 53,
+      "audit_complete": 60,
+      "budget_passed": 60
+    },
+    "N1": {
+      "joint_quality": 58,
+      "per_n": {
+        "100": 29,
+        "300": 29
+      },
+      "KKT_passed": 58,
+      "audit_complete": 60,
+      "budget_passed": 60
+    },
+    "B3": {
+      "joint_quality": 47,
+      "per_n": {
+        "100": 22,
+        "300": 25
+      },
+      "KKT_passed": 48,
+      "audit_complete": 59,
+      "budget_passed": 60
+    },
+    "S2-ORACLE-W": {
+      "joint_quality": 13,
+      "per_n": {
+        "100": 11,
+        "300": 2
+      },
+      "KKT_passed": 13,
+      "audit_complete": 60,
+      "budget_passed": 60
+    },
+    "RE4-I": {
+      "joint_quality": 52,
+      "per_n": {
+        "100": 27,
+        "300": 25
+      },
+      "KKT_passed": 53,
+      "audit_complete": 60,
+      "budget_passed": 60
+    },
+    "RE4-ORACLE-W": {
+      "joint_quality": 33,
+      "per_n": {
+        "100": 15,
+        "300": 18
+      },
+      "KKT_passed": 33,
+      "audit_complete": 60,
+      "budget_passed": 60
+    }
+  },
+  "R2_admission_reproduced": false,
+  "R2_status": "failed",
+  "objective_worsening_alerts": 0,
+  "selected_failed_despite_tied_pass": 87,
+  "failed_selected_with_passing_evaluated_tie_outside_pool": 12,
+  "mechanism_KKT_counts": {
+    "alternate_path": 9,
+    "old_point_fixed": 18,
+    "old_point_remaining": 18,
+    "REF": 19
+  },
+  "REF_more_than_rounding_lower_Q_than_main": 0,
+  "alternate_actual_algorithms": {
+    "R-HYBRID": 20
+  },
+  "alternate_fits_entering_GN_or_projected_fallback": 6,
+  "pure_GN_independent_algorithm_comparison": "not_run_alternate_is_TRF_plus_conditional_GN_projection",
+  "independent_Q64_population_calls": 360,
+  "new_optimization_calls": 0,
+  "new_simulated_graphs": 0,
+  "independent_population_cost_scope": "separate_postfit_audit_not_deployment_budget",
+  "wall_seconds": 11.39729482398252,
+  "no_global_optimum_certificate": true,
+  "historical_conditional_fixed_CAL_CI": true,
+  "input_artifact_manifest_sha256": "6ce8286dcbf1b842de95f782dc8e6bd2925adb1a7dd4d8eb65679c6880e62c7e",
+  "audit_script_sha256": "0a398c000dddef8aa16523cf84d479339bd56a0c5afe1457610a03090e7754bb"
+}

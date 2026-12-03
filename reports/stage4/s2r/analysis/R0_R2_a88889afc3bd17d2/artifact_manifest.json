@@ -1,0 +1,48 @@
+{
+  "analysis_source_sha256": "46471b4bade40bb1e2d22481127e33bb1957ad719ed6ce1ab72be25d0dcdbabc",
+  "R0_inputs": {
+    "r0_cause_matrix.csv": "3b4b177e85ba7ab634e258d317153f76553cb08957b52aa7668ba23e6213a923",
+    "r0_summary.json": "bcadaad26e4c8f74e69344490d90ad22b6265982dec294408daa45caee17aaac",
+    "r0_hessian_diagnostics.json": "95cdda21489290c1bc91e59929c208de333327d1b293744dbe495c4a950467b8"
+  },
+  "R2_artifact_manifest_sha256": "6ce8286dcbf1b842de95f782dc8e6bd2925adb1a7dd4d8eb65679c6880e62c7e",
+  "output_files": {
+    "F1_R0_KKT_termination.pdf": "f6e2bccdee8149d6c224fc6c9e3bc80e45f62d2986c0076391cab19fd7dbc396",
+    "F1_R0_KKT_termination.png": "9be5b2fadf57761453af92b7b1e17f1a391814c9695eb1e06551d5f55c20c34a",
+    "F2_R0_geometry_Hessian.pdf": "24542d4956f3324457b6f6ad3cae08734e660e6f23b021554a6a66c599bce32e",
+    "F2_R0_geometry_Hessian.png": "42cb384dbc1ad4f9a8108102f223a9b9770d7d133840274901045cef2e0ccd2e",
+    "F3_R2_actual_polish_callbacks.pdf": "8eafb0df3e37d40b9ef80531b789b006642b8b93213820b38de77efdc46d7861",
+    "F3_R2_actual_polish_callbacks.png": "39868b9f93b59a1bb6aee8b79ecb9fb4f70ec2a5cfc375010c3fb2042339a2e1",
+    "F4_R2_quality_and_REF.pdf": "cd0c44669402eeb095bdea73b2a069cfabf3f84d2b9edff0efba614f73f892e2",
+    "F4_R2_quality_and_REF.png": "6ecabebfb07f863e9bde75dbb996b311779989155d1923b90102385654168275",
+    "F5_R2_displacement_risk_bounds.pdf": "2286d22cc8abffeead4dcd0a79779efef6b5f8dc85e35ea84512dbf93fbb2961",
+    "F5_R2_displacement_risk_bounds.png": "9b47377f816feefc3d95727babd5ebe13bffe87c5dc81c940d4c818c155cd0a4",
+    "R0_Hessian_predeclared_240_fits.csv": "ac29d5402a1227319d1876ace0b2cb62c7e1756694df04f87c343f4b57b4a240",
+    "R0_geometry_all_records.csv": "9cc3e11a51d024f737c4cc27737400d296268f54d99bf8c597d44e7bc9f7766a",
+    "R0_method_quality.csv": "c12157c87b67c8197dc19c1bfb339bed07f3aece58ac3c5044604910167d7248",
+    "R0_optimizer_termination.csv": "fd365157d480f26c3972c8cba201bc8f2cfad2266bb4aba519158e3e6e7ce1e8",
+    "R2_F3_actual_callback_trace.csv": "1a9ec744d47c29e1a2e9c0fb77af6a7107d953a65045e942dd4da1960fb017b5",
+    "R2_KKT_transitions.csv": "bf49121df16e3d7a072b82c43ff8a359772ab18eb7d36b1467d3ee308f45551c",
+    "R2_independent_displacement_all_defined.csv": "65b6861ab22ae4b5fa28f06ff388aba3dbe125cca1ff52902fd14a68915d8e55",
+    "R2_independent_full_denominator_risk.csv": "91b54f853350bbd589602714e3427ba5d0a2cbfa833eec1c8b91d221417fade4",
+    "R2_independent_paired_bootstrap_and_bounds.csv": "d66c4b2f38f4167b4b911e4b4ba75419f340ff590ea2f0ce860c4977a50a6af7",
+    "R2_independent_quality_all_360_planned.csv": "898a2bca6e24a6b62da43c8cb13afd11f12c4d6c0ce760f0c00e0b3df9ae5933",
+    "R2_main_records_all_360_planned.csv": "9c8056dbfaca7f4cec2504def3d80decea16b84e13d7a1d8f3d94df13e14279c",
+    "R2_predeclared_REF_differences.csv": "f52c3414922c6fcfc25ba0d93f19e3bd3df92757925ebac0c401961717357ccf",
+    "R2_verified_checkpoint_hashes.json": "23277f27e1254fa140b40fe9b4fd93c72d81b5204d69730ac779a60b4f6ab577",
+    "README.md": "859b332c6a2269fd8b014b30819f4e7f322d87f09403b1d421e8b76d09524121",
+    "analysis_source.py": "46471b4bade40bb1e2d22481127e33bb1957ad719ed6ce1ab72be25d0dcdbabc",
+    "export_metadata.json": "c6b3f2ec38a3abe1a5da0d70b9a62097f72d04038a49f0f9321b1f19cca92bb6",
+    "figure_captions_and_alt_text.json": "9e2f8e9d24dd0f31e4f40ba5257a8ad83a1c1147805efabde38bd87f3bd75f30",
+    "independent_analysis_validation.json": "89da0e745bb7c871c199f05aedf65c559512a9c1591688a94a60208f2c31935e"
+  },
+  "environment": {
+    "Python": "3.11.7",
+    "NumPy": "1.26.4",
+    "Matplotlib": "3.8.0"
+  },
+  "source_script": "/private/tmp/ihr-stage4-s2r-work/reports/stage4/s2r/analysis/generate_analysis.py",
+  "source_script_sha256": "46471b4bade40bb1e2d22481127e33bb1957ad719ed6ce1ab72be25d0dcdbabc",
+  "output_directory": "/private/tmp/ihr-stage4-s2r-work/reports/stage4/s2r/analysis/R0_R2_a88889afc3bd17d2",
+  "same_input_does_not_guarantee_byte_identical_PDF_metadata": true
+}

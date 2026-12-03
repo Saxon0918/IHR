@@ -226,6 +226,16 @@ MCEM 固定由观测图估计的分区；工程停止不代表全局收敛，plu
 
 ## Git中的完整实验结果
 
+S2r 已完成 R0、R1 和固定60张历史主图的R2，详见
+[S2r开发报告](reports/stage4/s2r/development_report.md)。862项回归、321项原数学检查通过；
+360次主拟合、80次机制对照完整保留。R2数值门槛失败，R3–R5及S2d未执行；
+历史统计风险优势保留不等于数值准入，原S2证据与Gate C保持不变。
+
+```bash
+python results/restore_results.py --manifest results/stage4/s2r/archive_manifest.json --verify-only
+python results/restore_results.py --manifest results/stage4/s2r/archive_manifest.json
+```
+
 原始运行记录以每run无损tar.gz保存在[results](results/README.md)，附逐文件SHA256索引，
 避免单个JSON超过GitHub限制。克隆后先执行 `python results/restore_results.py --verify-only`
 核对归档，再执行 `python results/restore_results.py` 恢复原`runs/`与`data/processed/`路径。

@@ -1,0 +1,16 @@
+{
+  "F1_R0_KKT_termination": {
+    "caption_and_alt_text": "R0 read-only historical audit: 360 graphs, seven methods, 2520 outputs. B0's canonical KKT is N/A because its schema/coordinates differ. Panels A/B retain all 2160 applicable outputs. Panel C traces underlying selected-source optimizer stops; an internal success is not a canonical KKT pass. In D orange hatching means KKT failure and blue means pass. CDF uses actual positive residuals without clipping. No new fits or independent performance samples are shown.",
+    "files": [
+      "F1_R0_KKT_termination.png",
+      "F1_R0_KKT_termination.pdf"
+    ]
+  },
+  "F2_R0_geometry_Hessian": {
+    "caption_and_alt_text": "R0 actual saved-array geometry: panel A includes 2160 applicable fits; nonfinite spectra, if present, remain explicit in the CSV and are omitted only from log coordinates. Panels B–D use the predeclared 40-graph/240-fit Hessian subset, Q128 and relative steps 1e-4/5e-5. Panel B uses a symmetric log y-axis with linear region +/-1e-4. Black rings in B–D mark the three saved stencil-stability warnings. The sole negative Hessian minimum occurs at a warning point (O5, n100, rep2), with large step/antisymmetry sensitivity; it is not reliable evidence of negative curvature or a saddle. No local spectrum certifies region-wide convexity or a parameter-error bound, and no association establishes a causal failure mechanism. Q256 was not run.",
+    "files": [
+      "F2_R0_geometry_Hessian.png",
+      "F2_R0_geometry_Hessian.pdf"
+    ]
+  }
+}

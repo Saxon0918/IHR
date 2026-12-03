@@ -1,0 +1,66 @@
+{
+  "B1": {
+    "planned": 60,
+    "reconstructed_candidate_pools": 60,
+    "selected_KKT_failed": 7,
+    "selected_failed_despite_passed_tie": 7,
+    "polish_stop_counts": {
+      "already_kkt": 11,
+      "trf_canonical_kkt": 11
+    }
+  },
+  "N1": {
+    "planned": 60,
+    "reconstructed_candidate_pools": 60,
+    "selected_KKT_failed": 2,
+    "selected_failed_despite_passed_tie": 2,
+    "polish_stop_counts": {
+      "already_kkt": 3,
+      "trf_canonical_kkt": 3
+    }
+  },
+  "B3": {
+    "planned": 60,
+    "reconstructed_candidate_pools": 60,
+    "selected_KKT_failed": 12,
+    "selected_failed_despite_passed_tie": 12,
+    "polish_stop_counts": {
+      "already_kkt": 8,
+      "trf_canonical_kkt": 22
+    }
+  },
+  "S2-ORACLE-W": {
+    "planned": 60,
+    "reconstructed_candidate_pools": 60,
+    "selected_KKT_failed": 47,
+    "selected_failed_despite_passed_tie": 32,
+    "polish_stop_counts": {
+      "trf_canonical_kkt": 50,
+      "already_kkt": 6,
+      "trf_canonical_candidate_found_lower_objective_trial_retained": 21,
+      "trf_stopped_without_kkt": 16,
+      "budget_exhausted": 1
+    }
+  },
+  "RE4-I": {
+    "planned": 60,
+    "reconstructed_candidate_pools": 60,
+    "selected_KKT_failed": 7,
+    "selected_failed_despite_passed_tie": 7,
+    "polish_stop_counts": {
+      "already_kkt": 10,
+      "trf_canonical_kkt": 25
+    }
+  },
+  "RE4-ORACLE-W": {
+    "planned": 60,
+    "reconstructed_candidate_pools": 60,
+    "selected_KKT_failed": 27,
+    "selected_failed_despite_passed_tie": 27,
+    "polish_stop_counts": {
+      "trf_canonical_kkt": 44,
+      "already_kkt": 24,
+      "trf_canonical_candidate_found_lower_objective_trial_retained": 1
+    }
+  }
+}

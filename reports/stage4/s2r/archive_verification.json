@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "verified_original_files": 564,
+  "restored_original_files": 564,
+  "restore_validation_destination": "/private/tmp/ihr-s2r-restore-validation",
+  "archive_manifest_sha256": "fbc486ad2bd11ef11838c1f9573f1e482988cdc53824dbcd2e8ce46e44ff14e8",
+  "compressed_bytes": 11652157,
+  "all_members_size_and_SHA256_checked": true,
+  "historical_archives_unchanged": true
+}

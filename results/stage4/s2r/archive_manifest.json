@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "purpose": "All actual closed S2r raw runs; quality failures retained; no later stages fabricated",
+  "file_index": {
+    "path": "results/stage4/s2r/file_index.jsonl.gz",
+    "sha256": "7ffc4d2e7faf7504fbd0713d389bc177482ba561c35dd3a132d949636d43804b",
+    "file_count": 564
+  },
+  "archives": [
+    {
+      "path": "results/stage4/s2r/archives/stage4_s2r_runs__part000.tar.gz",
+      "file_count": 564,
+      "compressed_bytes": 11652157,
+      "sha256": "fe597bed4bc8cf7987f35605f17f89350cc8c2aaf8ea6337f8a387d80f656d38",
+      "uncompressed_bytes": 12139319
+    }
+  ],
+  "total_files": 564,
+  "total_uncompressed_bytes": 12139319,
+  "total_compressed_bytes": 11652157,
+  "part_limit_bytes_exclusive": 50331648,
+  "packager_sha256": "6b8ced56727c576a199ee7db1413ca37b73369d0221e854b374656e66e73e7af",
+  "restore_command": "python results/restore_results.py --manifest results/stage4/s2r/archive_manifest.json",
+  "historical_results_modified": false
+}

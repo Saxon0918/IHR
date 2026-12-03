@@ -1,0 +1,1136 @@
+[
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/0032a1114a58e795.json.gz",
+    "point": {
+      "a": 6.3,
+      "b": 2.3,
+      "n": 300,
+      "v": 3.61
+    },
+    "moment_set": "RE3",
+    "path": "R-TRF",
+    "weight_kind": "identity",
+    "selected": {
+      "theta": [
+        -0.9137644192664841,
+        3.6099987844463977,
+        2.2999992483262153
+      ],
+      "Q": 4.582577371310863e-14,
+      "gradient": [
+        -2.469707268710917e-06,
+        -1.933292196955559e-06,
+        -2.8365070252052814e-07
+      ],
+      "kkt": 2.469707268693e-06,
+      "passed": false,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 5.293955920339377e-23,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 2.0784358696346316e-07,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        -0.9137654199342957,
+        3.609999999894771,
+        2.299999999918447
+      ],
+      "Q": 7.118690940135511e-23,
+      "gradient": [
+        -4.7895520124274746e-12,
+        -4.9275430662109834e-12,
+        -7.36610407052131e-13
+      ],
+      "kkt": 4.927613872496295e-12,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 1.1754943508222875e-38,
+      "longdouble_gradient_difference": 8.077935669463161e-28,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 6.18831969794493e-12,
+      "source": "Q128_TRF_canonical_stop"
+    },
+    "selected_center_distance": 3.2995539642054696,
+    "passing_center_distance": 3.2995556127795167,
+    "norm_of_parameter_shift": 1.2154483735038468e-06,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  },
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/00d9d039a9c28121.json.gz",
+    "point": {
+      "a": 2.0,
+      "b": 0.0,
+      "n": 100,
+      "v": 0.0
+    },
+    "moment_set": "RE3",
+    "path": "R-HYBRID",
+    "weight_kind": "identity",
+    "selected": {
+      "theta": [
+        0.7135120368947385,
+        0.0,
+        4.057344083202928e-05
+      ],
+      "Q": 6.584718832457356e-11,
+      "gradient": [
+        1.7673014448676317e-10,
+        4.492805273226985e-07,
+        3.2460190612469918e-06
+      ],
+      "kkt": 3.246019061246995e-06,
+      "passed": false,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 1.2924697071141057e-26,
+      "longdouble_gradient_difference": 5.293955920339377e-23,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 8.0239817983066e-06,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        0.7135560521911612,
+        0.0,
+        0.0
+      ],
+      "Q": 7.119000882549291e-30,
+      "gradient": [
+        1.6115885271771471e-15,
+        1.662109451915264e-15,
+        1.7477956885561366e-15
+      ],
+      "kkt": 1.6653345369377348e-15,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 1.401298464324817e-45,
+      "longdouble_gradient_difference": 0.0,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 2.4742113120217773e-15,
+      "source": "quadrature_audit"
+    },
+    "selected_center_distance": 1.326295161341943,
+    "passing_center_distance": 1.3263341357360277,
+    "norm_of_parameter_shift": 4.4015296422728056e-05,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  },
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/03e0b252428578b3.json.gz",
+    "point": {
+      "a": 2.0,
+      "b": 0.0,
+      "n": 300,
+      "v": 0.0
+    },
+    "moment_set": "RE3",
+    "path": "R-HYBRID",
+    "weight_kind": "identity",
+    "selected": {
+      "theta": [
+        0.6998201652709427,
+        0.0,
+        3.6578578155586165e-05
+      ],
+      "Q": 5.424161126950141e-11,
+      "gradient": [
+        1.3391592024461459e-10,
+        2.0745809277361734e-07,
+        2.9658991131473163e-06
+      ],
+      "kkt": 2.9658991131473138e-06,
+      "passed": false,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 6.462348535570529e-27,
+      "longdouble_gradient_difference": 4.235164736271502e-22,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 7.299873823754868e-06,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        0.6998586151479645,
+        0.0,
+        0.0
+      ],
+      "Q": 9.420502039233424e-29,
+      "gradient": [
+        5.9327996787568386e-15,
+        6.26239874096988e-15,
+        6.2371221497385315e-15
+      ],
+      "kkt": 5.88418203051333e-15,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 1.1210387714598537e-44,
+      "longdouble_gradient_difference": 7.888609052210118e-31,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 9.008666828386984e-15,
+      "source": "quadrature_audit"
+    },
+    "selected_center_distance": 1.3189813063420142,
+    "passing_center_distance": 1.3190155727650932,
+    "norm_of_parameter_shift": 3.8449877021839995e-05,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  },
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/0e82772894a5c9a2.json.gz",
+    "point": {
+      "a": 9.0,
+      "b": 4.0,
+      "n": 100,
+      "v": 6.25
+    },
+    "moment_set": "EXT5-C10",
+    "path": "R-TRF",
+    "weight_kind": "identity",
+    "selected": {
+      "theta": [
+        -0.6968247782118158,
+        6.2499710860632325,
+        3.999994240500809
+      ],
+      "Q": 1.1172499067628903e-13,
+      "gradient": [
+        5.970552058346148e-06,
+        2.339399453245304e-06,
+        1.0561681955638718e-06
+      ],
+      "kkt": 5.970552058309764e-06,
+      "passed": false,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 8.470329472543003e-22,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 8.470329472543003e-22,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 3.2220359571510924e-07,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        -0.6968371633078059,
+        6.249999999300976,
+        3.9999999998659836
+      ],
+      "Q": 4.137163593085608e-24,
+      "gradient": [
+        2.2635146191825747e-13,
+        7.79654775438695e-14,
+        3.4319144999271366e-14
+      ],
+      "kkt": 2.2637447472106942e-13,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 5.048709793414476e-29,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 2.524354896707238e-29,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 1.3521961328422094e-12,
+      "source": "Q128_TRF_canonical_stop"
+    },
+    "selected_center_distance": 6.348048586736615,
+    "passing_center_distance": 6.348077033550318,
+    "norm_of_parameter_shift": 2.8913237743566356e-05,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  },
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/0f71f04103fe061d.json.gz",
+    "point": {
+      "a": 2.0,
+      "b": 0.0,
+      "n": 300,
+      "v": 0.0
+    },
+    "moment_set": "RE3",
+    "path": "R-TRF",
+    "weight_kind": "identity",
+    "selected": {
+      "theta": [
+        0.6998201652709427,
+        0.0,
+        3.6578578155586165e-05
+      ],
+      "Q": 5.424161126950141e-11,
+      "gradient": [
+        1.3391592024461459e-10,
+        2.0745809277361734e-07,
+        2.9658991131473163e-06
+      ],
+      "kkt": 2.9658991131473138e-06,
+      "passed": false,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 6.462348535570529e-27,
+      "longdouble_gradient_difference": 4.235164736271502e-22,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 7.299873823754868e-06,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        0.6998586151479645,
+        0.0,
+        0.0
+      ],
+      "Q": 9.420502039233424e-29,
+      "gradient": [
+        5.9327996787568386e-15,
+        6.26239874096988e-15,
+        6.2371221497385315e-15
+      ],
+      "kkt": 5.88418203051333e-15,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 1.1210387714598537e-44,
+      "longdouble_gradient_difference": 7.888609052210118e-31,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 9.008666828386984e-15,
+      "source": "quadrature_audit"
+    },
+    "selected_center_distance": 1.3189813063420142,
+    "passing_center_distance": 1.3190155727650932,
+    "norm_of_parameter_shift": 3.8449877021839995e-05,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  },
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/1016912f0e38942e.json.gz",
+    "point": {
+      "a": 2.0,
+      "b": 0.0,
+      "n": 100,
+      "v": 0.0
+    },
+    "moment_set": "EXT5-C10",
+    "path": "R-TRF",
+    "weight_kind": "identity",
+    "selected": {
+      "theta": [
+        0.7135385321990371,
+        0.0,
+        1.850871846549051e-05
+      ],
+      "Q": 1.822209617294266e-11,
+      "gradient": [
+        6.924775613927252e-11,
+        3.1186859739547687e-07,
+        1.9690939921989906e-06
+      ],
+      "kkt": 1.9690939921989906e-06,
+      "passed": false,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 1.7073524830977337e-23,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 3.7205236778345418e-06,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        0.7135560521911527,
+        0.0,
+        0.0
+      ],
+      "Q": 1.619212826718427e-32,
+      "gradient": [
+        7.152948846017086e-17,
+        6.909719526923856e-17,
+        7.589694120553748e-17
+      ],
+      "kkt": 1.1102230246251565e-16,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 1.232595164407831e-32,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 1.2688263138573217e-16,
+      "source": "quadrature_audit"
+    },
+    "selected_center_distance": 1.326317732881855,
+    "passing_center_distance": 1.326334135736023,
+    "norm_of_parameter_shift": 1.850871846549051e-05,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  },
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/2ca2b1250d2f41d5.json.gz",
+    "point": {
+      "a": 2.0,
+      "b": 0.0,
+      "n": 300,
+      "v": 0.0
+    },
+    "moment_set": "EXT5-C10",
+    "path": "R-TRF",
+    "weight_kind": "identity",
+    "selected": {
+      "theta": [
+        0.6998370545549489,
+        0.0,
+        2.323038126461535e-05
+      ],
+      "Q": 2.8717505239144678e-11,
+      "gradient": [
+        1.0739078092799215e-10,
+        2.002899651600511e-07,
+        2.4725088347308947e-06
+      ],
+      "kkt": 2.472508834730894e-06,
+      "passed": false,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 2.6469779601696886e-23,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 2.6469779601696886e-23,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 4.658726065648322e-06,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        0.6998586151479333,
+        0.0,
+        0.0
+      ],
+      "Q": 1.8772532748904218e-31,
+      "gradient": [
+        3.998116515485582e-16,
+        3.258195816079709e-16,
+        3.690894649445854e-16
+      ],
+      "kkt": 4.440892098500626e-16,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 4.930380657631324e-32,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 0.0,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 3.3306690738754696e-16,
+      "source": "quadrature_audit"
+    },
+    "selected_center_distance": 1.318995327166299,
+    "passing_center_distance": 1.3190155727650765,
+    "norm_of_parameter_shift": 2.323038126461535e-05,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  },
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/2d155295f1c0a5f4.json.gz",
+    "point": {
+      "a": 5.0,
+      "b": 1.0,
+      "n": 100,
+      "v": 2.25
+    },
+    "moment_set": "EXT3-C10",
+    "path": "R-HYBRID",
+    "weight_kind": "identity",
+    "selected": {
+      "theta": [
+        0.035530770928357554,
+        2.2495890967966297,
+        0.9999194946161479
+      ],
+      "Q": 2.4637442295495958e-11,
+      "gradient": [
+        -1.2500663825813108e-06,
+        -8.433463757736027e-07,
+        -6.962005731812635e-07
+      ],
+      "kkt": 1.2500663825812386e-06,
+      "passed": false,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 1.0587911840678754e-22,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 3.537799369734973e-06,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        0.03524814851533713,
+        2.2500000000970006,
+        1.0000000000230793
+      ],
+      "Q": 1.3406343790255127e-24,
+      "gradient": [
+        4.98048444108681e-14,
+        5.1838241418381214e-14,
+        4.813595513769684e-14
+      ],
+      "kkt": 5.1958437552457326e-14,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 1.8367099231598242e-40,
+      "longdouble_gradient_difference": 1.8932661725304283e-29,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 9.781397913855016e-13,
+      "source": "quadrature_audit"
+    },
+    "selected_center_distance": 1.346348709515126,
+    "passing_center_distance": 1.3467525504855522,
+    "norm_of_parameter_shift": 0.00041090330037096834,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  },
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/45ed1154d8fba241.json.gz",
+    "point": {
+      "a": 9.0,
+      "b": 4.0,
+      "n": 100,
+      "v": 6.25
+    },
+    "moment_set": "RE3",
+    "path": "R-TRF",
+    "weight_kind": "identity",
+    "selected": {
+      "theta": [
+        -0.696832244894032,
+        6.24998884718804,
+        3.9999970986883127
+      ],
+      "Q": 1.2454023684637747e-13,
+      "gradient": [
+        6.4637904581308045e-06,
+        2.5194448448194514e-06,
+        1.1875847763461168e-06
+      ],
+      "kkt": 6.463790458099972e-06,
+      "passed": false,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 0.0,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 3.150649604322098e-07,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        -0.6968371635749455,
+        6.249999999930152,
+        3.999999999982204
+      ],
+      "Q": 4.693284333214271e-25,
+      "gradient": [
+        1.8261977874134009e-13,
+        5.920957543312868e-14,
+        2.7804699299784068e-14
+      ],
+      "kkt": 1.8263168755083825e-13,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 1.7670484276950664e-28,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 5.856902264765397e-13,
+      "source": "Q128_TRF_canonical_stop"
+    },
+    "selected_center_distance": 6.348065671048896,
+    "passing_center_distance": 6.348077034164063,
+    "norm_of_parameter_shift": 1.115274211205275e-05,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  },
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/496920711c1163a9.json.gz",
+    "point": {
+      "a": 2.0,
+      "b": 0.0,
+      "n": 300,
+      "v": 0.0
+    },
+    "moment_set": "EXT5-C10",
+    "path": "R-HYBRID",
+    "weight_kind": "identity",
+    "selected": {
+      "theta": [
+        0.6998370545549489,
+        0.0,
+        2.323038126461535e-05
+      ],
+      "Q": 2.8717505239144678e-11,
+      "gradient": [
+        1.0739078092799215e-10,
+        2.002899651600511e-07,
+        2.4725088347308947e-06
+      ],
+      "kkt": 2.472508834730894e-06,
+      "passed": false,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 2.6469779601696886e-23,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 2.6469779601696886e-23,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 4.658726065648322e-06,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        0.6998586151479333,
+        0.0,
+        0.0
+      ],
+      "Q": 1.8772532748904218e-31,
+      "gradient": [
+        3.998116515485582e-16,
+        3.258195816079709e-16,
+        3.690894649445854e-16
+      ],
+      "kkt": 4.440892098500626e-16,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 4.930380657631324e-32,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 0.0,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 3.3306690738754696e-16,
+      "source": "quadrature_audit"
+    },
+    "selected_center_distance": 1.318995327166299,
+    "passing_center_distance": 1.3190155727650765,
+    "norm_of_parameter_shift": 2.323038126461535e-05,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  },
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/5263d6c1c4493b16.json.gz",
+    "point": {
+      "a": 5.0,
+      "b": 1.0,
+      "n": 300,
+      "v": 2.25
+    },
+    "moment_set": "EXT5-C10",
+    "path": "R-HYBRID",
+    "weight_kind": "frozen_CAL_Oracle",
+    "selected": {
+      "theta": [
+        -0.29468225683100885,
+        2.2499999994784856,
+        0.9999999998586151
+      ],
+      "Q": 3.0271665919052303e-18,
+      "gradient": [
+        4.645984624507372e-09,
+        -5.513480014365135e-09,
+        -1.0123410624984344e-08
+      ],
+      "kkt": 1.0123410554285783e-08,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 6.452008777913616e-23,
+      "longdouble_Q_difference": 4.622231866529366e-33,
+      "longdouble_gradient_difference": 1.0918784085699965e-22,
+      "factor_Q_difference": 8.474091755303838e-33,
+      "factor_gradient_difference": 1.7205356741102976e-22,
+      "scaled_residual_inf": 4.928118357838685e-10,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        -0.29468225692155275,
+        2.2499999995511653,
+        1.0
+      ],
+      "Q": 1.901413328815392e-18,
+      "gradient": [
+        4.647325010918861e-09,
+        -5.513963804627156e-09,
+        5.809570062336811e-09
+      ],
+      "kkt": 5.809570047254908e-09,
+      "passed": true,
+      "stored_Q_error": 3.0814879110195774e-33,
+      "stored_gradient_error": 1.9852334701272664e-23,
+      "longdouble_Q_difference": 1.1555579666323415e-33,
+      "longdouble_gradient_difference": 4.1359030627651384e-24,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 7.610061635487855e-23,
+      "scaled_residual_inf": 4.73279726520559e-10,
+      "source": "quadrature_audit"
+    },
+    "selected_center_distance": 1.3781645877927085,
+    "passing_center_distance": 1.378164587929284,
+    "norm_of_parameter_shift": 1.4138490378456936e-10,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  },
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/535c21bb904344b2.json.gz",
+    "point": {
+      "a": 6.3,
+      "b": 2.3,
+      "n": 300,
+      "v": 3.61
+    },
+    "moment_set": "RE3",
+    "path": "R-HYBRID",
+    "weight_kind": "identity",
+    "selected": {
+      "theta": [
+        -0.9137644192664841,
+        3.6099987844463977,
+        2.2999992483262153
+      ],
+      "Q": 4.582577371310863e-14,
+      "gradient": [
+        -2.469707268710917e-06,
+        -1.933292196955559e-06,
+        -2.8365070252052814e-07
+      ],
+      "kkt": 2.469707268693e-06,
+      "passed": false,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 5.293955920339377e-23,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 2.0784358696346316e-07,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        -0.9137654199342957,
+        3.609999999894771,
+        2.299999999918447
+      ],
+      "Q": 7.118690940135511e-23,
+      "gradient": [
+        -4.7895520124274746e-12,
+        -4.9275430662109834e-12,
+        -7.36610407052131e-13
+      ],
+      "kkt": 4.927613872496295e-12,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 1.1754943508222875e-38,
+      "longdouble_gradient_difference": 8.077935669463161e-28,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 6.18831969794493e-12,
+      "source": "Q128_TRF_canonical_stop"
+    },
+    "selected_center_distance": 3.2995539642054696,
+    "passing_center_distance": 3.2995556127795167,
+    "norm_of_parameter_shift": 1.2154483735038468e-06,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  },
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/5a850d33ea35ca9c.json.gz",
+    "point": {
+      "a": 5.0,
+      "b": 1.0,
+      "n": 100,
+      "v": 2.25
+    },
+    "moment_set": "EXT3-C10",
+    "path": "R-TRF",
+    "weight_kind": "identity",
+    "selected": {
+      "theta": [
+        0.035530770928357554,
+        2.2495890967966297,
+        0.9999194946161479
+      ],
+      "Q": 2.4637442295495958e-11,
+      "gradient": [
+        -1.2500663825813108e-06,
+        -8.433463757736027e-07,
+        -6.962005731812635e-07
+      ],
+      "kkt": 1.2500663825812386e-06,
+      "passed": false,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 1.0587911840678754e-22,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 3.537799369734973e-06,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        0.03524814851533713,
+        2.2500000000970006,
+        1.0000000000230793
+      ],
+      "Q": 1.3406343790255127e-24,
+      "gradient": [
+        4.98048444108681e-14,
+        5.1838241418381214e-14,
+        4.813595513769684e-14
+      ],
+      "kkt": 5.1958437552457326e-14,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 1.8367099231598242e-40,
+      "longdouble_gradient_difference": 1.8932661725304283e-29,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 9.781397913855016e-13,
+      "source": "quadrature_audit"
+    },
+    "selected_center_distance": 1.346348709515126,
+    "passing_center_distance": 1.3467525504855522,
+    "norm_of_parameter_shift": 0.00041090330037096834,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  },
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/740e16c240dad99e.json.gz",
+    "point": {
+      "a": 9.0,
+      "b": 4.0,
+      "n": 100,
+      "v": 6.25
+    },
+    "moment_set": "RE3",
+    "path": "R-HYBRID",
+    "weight_kind": "identity",
+    "selected": {
+      "theta": [
+        -0.696832244894032,
+        6.24998884718804,
+        3.9999970986883127
+      ],
+      "Q": 1.2454023684637747e-13,
+      "gradient": [
+        6.4637904581308045e-06,
+        2.5194448448194514e-06,
+        1.1875847763461168e-06
+      ],
+      "kkt": 6.463790458099972e-06,
+      "passed": false,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 0.0,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 3.150649604322098e-07,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        -0.6968371635749455,
+        6.249999999930152,
+        3.999999999982204
+      ],
+      "Q": 4.693284333214271e-25,
+      "gradient": [
+        1.8261977874134009e-13,
+        5.920957543312868e-14,
+        2.7804699299784068e-14
+      ],
+      "kkt": 1.8263168755083825e-13,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 1.7670484276950664e-28,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 5.856902264765397e-13,
+      "source": "Q128_TRF_canonical_stop"
+    },
+    "selected_center_distance": 6.348065671048896,
+    "passing_center_distance": 6.348077034164063,
+    "norm_of_parameter_shift": 1.115274211205275e-05,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  },
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/7ab99648a115a6f4.json.gz",
+    "point": {
+      "a": 5.0,
+      "b": 1.0,
+      "n": 300,
+      "v": 2.25
+    },
+    "moment_set": "EXT5-C10",
+    "path": "R-TRF",
+    "weight_kind": "frozen_CAL_Oracle",
+    "selected": {
+      "theta": [
+        -0.29468225683100885,
+        2.2499999994784856,
+        0.9999999998586151
+      ],
+      "Q": 3.0271665919052303e-18,
+      "gradient": [
+        4.645984624507372e-09,
+        -5.513480014365135e-09,
+        -1.0123410624984344e-08
+      ],
+      "kkt": 1.0123410554285783e-08,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 6.452008777913616e-23,
+      "longdouble_Q_difference": 4.622231866529366e-33,
+      "longdouble_gradient_difference": 1.0918784085699965e-22,
+      "factor_Q_difference": 8.474091755303838e-33,
+      "factor_gradient_difference": 1.7205356741102976e-22,
+      "scaled_residual_inf": 4.928118357838685e-10,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        -0.29468225692155275,
+        2.2499999995511653,
+        1.0
+      ],
+      "Q": 1.901413328815392e-18,
+      "gradient": [
+        4.647325010918861e-09,
+        -5.513963804627156e-09,
+        5.809570062336811e-09
+      ],
+      "kkt": 5.809570047254908e-09,
+      "passed": true,
+      "stored_Q_error": 3.0814879110195774e-33,
+      "stored_gradient_error": 1.9852334701272664e-23,
+      "longdouble_Q_difference": 1.1555579666323415e-33,
+      "longdouble_gradient_difference": 4.1359030627651384e-24,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 7.610061635487855e-23,
+      "scaled_residual_inf": 4.73279726520559e-10,
+      "source": "quadrature_audit"
+    },
+    "selected_center_distance": 1.3781645877927085,
+    "passing_center_distance": 1.378164587929284,
+    "norm_of_parameter_shift": 1.4138490378456936e-10,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  },
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/8b0c83392e2e21ae.json.gz",
+    "point": {
+      "a": 2.0,
+      "b": 0.0,
+      "n": 100,
+      "v": 0.0
+    },
+    "moment_set": "EXT5-C10",
+    "path": "R-HYBRID",
+    "weight_kind": "identity",
+    "selected": {
+      "theta": [
+        0.7135385321990371,
+        0.0,
+        1.850871846549051e-05
+      ],
+      "Q": 1.822209617294266e-11,
+      "gradient": [
+        6.924775613927252e-11,
+        3.1186859739547687e-07,
+        1.9690939921989906e-06
+      ],
+      "kkt": 1.9690939921989906e-06,
+      "passed": false,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 1.7073524830977337e-23,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 3.7205236778345418e-06,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        0.7135560521911527,
+        0.0,
+        0.0
+      ],
+      "Q": 1.619212826718427e-32,
+      "gradient": [
+        7.152948846017086e-17,
+        6.909719526923856e-17,
+        7.589694120553748e-17
+      ],
+      "kkt": 1.1102230246251565e-16,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 1.232595164407831e-32,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 1.2688263138573217e-16,
+      "source": "quadrature_audit"
+    },
+    "selected_center_distance": 1.326317732881855,
+    "passing_center_distance": 1.326334135736023,
+    "norm_of_parameter_shift": 1.850871846549051e-05,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  },
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/d864b9cae1f5150b.json.gz",
+    "point": {
+      "a": 2.0,
+      "b": 0.0,
+      "n": 100,
+      "v": 0.0
+    },
+    "moment_set": "RE3",
+    "path": "R-TRF",
+    "weight_kind": "identity",
+    "selected": {
+      "theta": [
+        0.7135120368947385,
+        0.0,
+        4.057344083202928e-05
+      ],
+      "Q": 6.584718832457356e-11,
+      "gradient": [
+        1.7673014448676317e-10,
+        4.492805273226985e-07,
+        3.2460190612469918e-06
+      ],
+      "kkt": 3.246019061246995e-06,
+      "passed": false,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 1.2924697071141057e-26,
+      "longdouble_gradient_difference": 5.293955920339377e-23,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 8.0239817983066e-06,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        0.7135560521911612,
+        0.0,
+        0.0
+      ],
+      "Q": 7.119000882549291e-30,
+      "gradient": [
+        1.6115885271771471e-15,
+        1.662109451915264e-15,
+        1.7477956885561366e-15
+      ],
+      "kkt": 1.6653345369377348e-15,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 0.0,
+      "longdouble_Q_difference": 1.401298464324817e-45,
+      "longdouble_gradient_difference": 0.0,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 2.4742113120217773e-15,
+      "source": "quadrature_audit"
+    },
+    "selected_center_distance": 1.326295161341943,
+    "passing_center_distance": 1.3263341357360277,
+    "norm_of_parameter_shift": 4.4015296422728056e-05,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  },
+  {
+    "checkpoint": "stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe/targets/fd5416cb6a762867.json.gz",
+    "point": {
+      "a": 9.0,
+      "b": 4.0,
+      "n": 100,
+      "v": 6.25
+    },
+    "moment_set": "EXT5-C10",
+    "path": "R-HYBRID",
+    "weight_kind": "identity",
+    "selected": {
+      "theta": [
+        -0.6968247782118158,
+        6.2499710860632325,
+        3.999994240500809
+      ],
+      "Q": 1.1172499067628903e-13,
+      "gradient": [
+        5.970552058346148e-06,
+        2.339399453245304e-06,
+        1.0561681955638718e-06
+      ],
+      "kkt": 5.970552058309764e-06,
+      "passed": false,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 8.470329472543003e-22,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 8.470329472543003e-22,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 3.2220359571510924e-07,
+      "source": "final_canonical_audit"
+    },
+    "best_tied_KKT_pass": {
+      "theta": [
+        -0.6968371633078059,
+        6.249999999300976,
+        3.9999999998659836
+      ],
+      "Q": 4.137163593085608e-24,
+      "gradient": [
+        2.2635146191825747e-13,
+        7.79654775438695e-14,
+        3.4319144999271366e-14
+      ],
+      "kkt": 2.2637447472106942e-13,
+      "passed": true,
+      "stored_Q_error": 0.0,
+      "stored_gradient_error": 5.048709793414476e-29,
+      "longdouble_Q_difference": 0.0,
+      "longdouble_gradient_difference": 2.524354896707238e-29,
+      "factor_Q_difference": 0.0,
+      "factor_gradient_difference": 0.0,
+      "scaled_residual_inf": 1.3521961328422094e-12,
+      "source": "Q128_TRF_canonical_stop"
+    },
+    "selected_center_distance": 6.348048586736615,
+    "passing_center_distance": 6.348077033550318,
+    "norm_of_parameter_shift": 2.8913237743566356e-05,
+    "original_tie_tolerance": 1e-10,
+    "explanation": "Saved public center rule selects larger-Q failed candidate within absolute objective tie; alternatives are diagnostic only, not substituted."
+  }
+]

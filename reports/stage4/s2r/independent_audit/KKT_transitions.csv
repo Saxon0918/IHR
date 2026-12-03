@@ -1,0 +1,13 @@
+method,n,old_fail_new_fail,old_fail_new_pass,old_pass_new_fail,old_pass_new_pass,planned,selected_fail_with_tied_pass
+B1,100,0,1,2,27,30,2
+N1,100,0,1,1,28,30,1
+B3,100,0,2,7,21,30,7
+S2-ORACLE-W,100,19,4,0,7,30,12
+RE4-I,100,2,2,1,25,30,3
+RE4-ORACLE-W,100,15,0,0,15,30,15
+B1,300,0,0,5,25,30,5
+N1,300,0,0,1,29,30,1
+B3,300,0,1,5,24,30,5
+S2-ORACLE-W,300,28,1,0,1,30,20
+RE4-I,300,1,5,3,21,30,4
+RE4-ORACLE-W,300,11,1,1,17,30,12

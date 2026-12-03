@@ -1,0 +1,18 @@
+{
+  "source_script_sha256": "0b4415417f8e4c6f52ddbe33ae7627cb1984ea0c89af796872ed94287362191c",
+  "input_artifact_manifest_sha256": "6ce8286dcbf1b842de95f782dc8e6bd2925adb1a7dd4d8eb65679c6880e62c7e",
+  "files": {
+    "r2_parameter_risk.csv": "d5a63ea83dbd13cf6ece9b5bc05e6f962637a145721100c7a87e0be5a294d51c",
+    "r2_strong_positive_near_zero.csv": "625b72408919c8343e326cf3422a1a0be5a082c7e1e5fd784de7272b9aaddfc7",
+    "candidate_rows.json.gz": "fe6f2a840abe3f575fb3c6ec81cf839095c346e442d8ae967556ded942d8951a",
+    "polish_trace.json.gz": "03deebf3e1251d572d478ad892a1c3933b854e78db385e664eade362446bbd5a",
+    "budget_rows.json.gz": "a0235c30e8b7ea9161a6633141dc03539dc2efaf85092ecf0c415003b2a912f7",
+    "r2_resource_summary.csv": "3e18212e8e300e4750f637f5f1967934c3fa06777a1f19d8c50e39fa778f7d47"
+  },
+  "main_fits": 360,
+  "candidate_rows": 8357,
+  "polish_trace_rows": 4498,
+  "postfit_only": true,
+  "new_optimization_calls": 0,
+  "new_simulated_graphs": 0
+}

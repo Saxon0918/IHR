@@ -1,0 +1,32 @@
+{
+  "analysis_source_sha256": "46471b4bade40bb1e2d22481127e33bb1957ad719ed6ce1ab72be25d0dcdbabc",
+  "R0_inputs": {
+    "r0_cause_matrix.csv": "3b4b177e85ba7ab634e258d317153f76553cb08957b52aa7668ba23e6213a923",
+    "r0_summary.json": "bcadaad26e4c8f74e69344490d90ad22b6265982dec294408daa45caee17aaac",
+    "r0_hessian_diagnostics.json": "95cdda21489290c1bc91e59929c208de333327d1b293744dbe495c4a950467b8"
+  },
+  "output_files": {
+    "F1_R0_KKT_termination.pdf": "00ec2235b9837d0bba85b576d8b6d5681d4faeebbea05d42fbe7b947b85c6eaf",
+    "F1_R0_KKT_termination.png": "9be5b2fadf57761453af92b7b1e17f1a391814c9695eb1e06551d5f55c20c34a",
+    "F2_R0_geometry_Hessian.pdf": "1349048c477911a647a5af8c09b7482a53351cdac108c6b5f28cea45692d5e09",
+    "F2_R0_geometry_Hessian.png": "42cb384dbc1ad4f9a8108102f223a9b9770d7d133840274901045cef2e0ccd2e",
+    "R0_Hessian_predeclared_240_fits.csv": "ac29d5402a1227319d1876ace0b2cb62c7e1756694df04f87c343f4b57b4a240",
+    "R0_geometry_all_records.csv": "9cc3e11a51d024f737c4cc27737400d296268f54d99bf8c597d44e7bc9f7766a",
+    "R0_method_quality.csv": "c12157c87b67c8197dc19c1bfb339bed07f3aece58ac3c5044604910167d7248",
+    "R0_optimizer_termination.csv": "fd365157d480f26c3972c8cba201bc8f2cfad2266bb4aba519158e3e6e7ce1e8",
+    "README.md": "859b332c6a2269fd8b014b30819f4e7f322d87f09403b1d421e8b76d09524121",
+    "analysis_source.py": "46471b4bade40bb1e2d22481127e33bb1957ad719ed6ce1ab72be25d0dcdbabc",
+    "export_metadata.json": "feca58b74b5d175d1f3a6bb262e003e9e2bee529807a44833c675d648675cec0",
+    "figure_captions_and_alt_text.json": "19f7fbacf973ac26d26fda40d810c5c88aa1026148bcafaaee7d9093a215292a",
+    "independent_analysis_validation.json": "6520c8a13810fbdcc95312e02dc70c49dc92160eeaf7abff4bf85eb8095525bc"
+  },
+  "environment": {
+    "Python": "3.11.7",
+    "NumPy": "1.26.4",
+    "Matplotlib": "3.8.0"
+  },
+  "source_script": "/private/tmp/ihr-stage4-s2r-work/reports/stage4/s2r/analysis/generate_analysis.py",
+  "source_script_sha256": "46471b4bade40bb1e2d22481127e33bb1957ad719ed6ce1ab72be25d0dcdbabc",
+  "output_directory": "/private/tmp/ihr-stage4-s2r-work/reports/stage4/s2r/analysis/R0_3cd4a89099dc3558",
+  "same_input_does_not_guarantee_byte_identical_PDF_metadata": true
+}

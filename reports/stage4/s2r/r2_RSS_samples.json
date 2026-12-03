@@ -1,0 +1,83 @@
+{
+  "measurement_scope": "Two post-launch ps snapshots of the R2 controller and its direct children; current RSS only, not lifetime peak, not full process tree, not additive physical memory",
+  "rss_unit": "KiB",
+  "sampling_complete_run": false,
+  "earlier_psutil_process_inventory": "permission_denied; excluded",
+  "layout_validation": "Appended PID equals first PID; RSS read from penultimate column of PID/RSS/COMM appended format",
+  "samples": [
+    {
+      "sampleUTC": "2026-12-03T19:44:49.400Z",
+      "controllerPID": "56316",
+      "parse_status": "verified_appended_PID_RSS_COMM",
+      "rows": [
+        {
+          "pid": 56316,
+          "rssKiB": 63052,
+          "process": "/opt/anaconda3/bin/python"
+        },
+        {
+          "pid": 56372,
+          "rssKiB": 11568,
+          "process": "/opt/anaconda3/bin/python"
+        },
+        {
+          "pid": 60625,
+          "rssKiB": 79304,
+          "process": "/opt/anaconda3/bin/python"
+        },
+        {
+          "pid": 60626,
+          "rssKiB": 76956,
+          "process": "/opt/anaconda3/bin/python"
+        },
+        {
+          "pid": 60627,
+          "rssKiB": 76060,
+          "process": "/opt/anaconda3/bin/python"
+        },
+        {
+          "pid": 60628,
+          "rssKiB": 76828,
+          "process": "/opt/anaconda3/bin/python"
+        }
+      ]
+    },
+    {
+      "sampleUTC": "2026-12-03T19:50:48.872Z",
+      "controllerPID": "56316",
+      "parse_status": "verified_appended_PID_RSS_COMM",
+      "rows": [
+        {
+          "pid": 56316,
+          "rssKiB": 36260,
+          "process": "/opt/anaconda3/bin/python"
+        },
+        {
+          "pid": 56372,
+          "rssKiB": 5760,
+          "process": "/opt/anaconda3/bin/python"
+        },
+        {
+          "pid": 60625,
+          "rssKiB": 90524,
+          "process": "/opt/anaconda3/bin/python"
+        },
+        {
+          "pid": 60626,
+          "rssKiB": 90600,
+          "process": "/opt/anaconda3/bin/python"
+        },
+        {
+          "pid": 60627,
+          "rssKiB": 90488,
+          "process": "/opt/anaconda3/bin/python"
+        },
+        {
+          "pid": 60628,
+          "rssKiB": 91168,
+          "process": "/opt/anaconda3/bin/python"
+        }
+      ]
+    }
+  ]
+}

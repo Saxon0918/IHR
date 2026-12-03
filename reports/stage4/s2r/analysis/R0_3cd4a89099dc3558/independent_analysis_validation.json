@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "R0_rows": 2520,
+  "R0_graphs": 360,
+  "R0_canonical_applicable": 2160,
+  "R0_Hessian_fits": 240,
+  "R0_Hessian_graphs": 40,
+  "R0_Hessian_warnings": 3,
+  "R0_negative_Hessian_minima": 1,
+  "R0_negative_Hessian_minima_without_stability_warning": 0,
+  "R0_nonfinite_condition_records": 0,
+  "R0_KKT_counts_independently_agree": true,
+  "new_fits_generated_by_analysis": 0,
+  "R3_R4_R5_figures": "not_generated_no_executed_data",
+  "numerical_source_modified": false
+}

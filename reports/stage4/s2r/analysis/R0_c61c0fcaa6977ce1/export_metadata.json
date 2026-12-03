@@ -1,0 +1,26 @@
+{
+  "F1_R0_KKT_termination.png": {
+    "pixels": [
+      3900,
+      2880
+    ],
+    "mode": "RGBA",
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "format": "PNG"
+  },
+  "F2_R0_geometry_Hessian.png": {
+    "pixels": [
+      3900,
+      2880
+    ],
+    "mode": "RGBA",
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "format": "PNG"
+  }
+}

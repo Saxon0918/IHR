@@ -1,0 +1,18 @@
+{
+  "stage": "R1",
+  "status": "supported_for_limited_R2_main_validation",
+  "source_sha256": "71c4872a74fe499c9a5f5fff97d1768d485a1d7f6256b5271c23b9cdfb93c65b",
+  "implementation_commit": "52ee74f878f460283db64f46b5a9134dfc29985a",
+  "primary_path": "R-TRF",
+  "full_regression": 862,
+  "full_mathematical_checks": 321,
+  "technical_fits": 104,
+  "technical_point_count": 16,
+  "technical_warning_fits": 18,
+  "all_technical_outputs_legal": true,
+  "scope": "core algebra/software/isolation passed; stress-point KKT/audit failures retained; no universal numerical reliability claim",
+  "new_performance_graphs": 0,
+  "R2_admitted": true,
+  "R3_R5_admitted": false,
+  "S2d_admitted": false
+}

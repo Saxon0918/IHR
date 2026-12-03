@@ -1,0 +1,183 @@
+{
+  "status": "independent_saved_array_and_selection_audit_passed_with_retained_numerical_warnings",
+  "source_sha256": "71c4872a74fe499c9a5f5fff97d1768d485a1d7f6256b5271c23b9cdfb93c65b",
+  "technical_fits": 104,
+  "public_points": 16,
+  "statistical_sample_size": 0,
+  "new_optimizations": 0,
+  "new_integrations": 0,
+  "new_simulations": 0,
+  "hash_verification": "all files in closed R1 artifact_manifest matched",
+  "by_path": {
+    "R-TRF": {
+      "planned": 52,
+      "legal": 52,
+      "KKT_pass": 44,
+      "audit_complete": 51,
+      "budget_pass": 52,
+      "joint_pass": 43,
+      "warning": 9
+    },
+    "R-HYBRID": {
+      "planned": 52,
+      "legal": 52,
+      "KKT_pass": 44,
+      "audit_complete": 51,
+      "budget_pass": 52,
+      "joint_pass": 43,
+      "warning": 9
+    }
+  },
+  "warning_mechanisms": {
+    "warning_fits": 18,
+    "unique_warning_target_method_weight_combinations": 9,
+    "KKT_failed": 16,
+    "audit_incomplete_with_KKT_pass": 2,
+    "failed_selected_with_tied_pass": 16,
+    "all_warning_fits_total_budget_pass": true,
+    "samepoint_Q64_Q128_classification_flips": 4,
+    "warning_polish_stops": {
+      "trf_canonical_kkt": 20,
+      "already_kkt": 10
+    },
+    "selected_failed_underlying_stops": {
+      "0": 6,
+      "1": 10
+    },
+    "severe_integration_conflicts": 0,
+    "cause_counts": {
+      "original_objective_tie_center_selects_failed_candidate": 16,
+      "Q64_Q128_classification_sensitive_at_selected_point": 4,
+      "fixed_audit_phase_time_limit_with_overall_capacity_unused": 2
+    },
+    "failed_selected_source_counts": {
+      "public_multistart_1": 2,
+      "v_lower_face": 8,
+      "public_multistart_0": 4,
+      "public_multistart_2": 2
+    },
+    "largest_warning_selected_Q": 6.584718832457356e-11,
+    "maximum_failed_selected_to_best_tied_pass_b_displacement": 8.050540693138597e-05,
+    "maximum_failed_selected_to_best_tied_pass_parameter_displacement_inf": 0.00041090330037096834,
+    "every_failed_selected_had_passing_polish_result": true
+  },
+  "main_anchor_summary": [
+    {
+      "path": "R-TRF",
+      "moment_set": "RE3",
+      "weight_kind": "identity",
+      "planned": 4,
+      "selected_parameter_accessible": 4,
+      "discovered_candidate_accessible": 4,
+      "discovered_accessible_KKT_pass": 4,
+      "selected_KKT_pass": 4,
+      "selected_joint_pass": 4,
+      "maximum_selected_distance_inf": 1.5765122583499824e-06
+    },
+    {
+      "path": "R-TRF",
+      "moment_set": "EXT3-C10",
+      "weight_kind": "identity",
+      "planned": 4,
+      "selected_parameter_accessible": 3,
+      "discovered_candidate_accessible": 4,
+      "discovered_accessible_KKT_pass": 4,
+      "selected_KKT_pass": 3,
+      "selected_joint_pass": 3,
+      "maximum_selected_distance_inf": 0.0004109032033703386
+    },
+    {
+      "path": "R-TRF",
+      "moment_set": "EXT5-C10",
+      "weight_kind": "identity",
+      "planned": 4,
+      "selected_parameter_accessible": 4,
+      "discovered_candidate_accessible": 4,
+      "discovered_accessible_KKT_pass": 4,
+      "selected_KKT_pass": 4,
+      "selected_joint_pass": 4,
+      "maximum_selected_distance_inf": 3.2287369577943537e-06
+    },
+    {
+      "path": "R-TRF",
+      "moment_set": "EXT5-C10",
+      "weight_kind": "frozen_CAL_Oracle",
+      "planned": 4,
+      "selected_parameter_accessible": 4,
+      "discovered_candidate_accessible": 4,
+      "discovered_accessible_KKT_pass": 4,
+      "selected_KKT_pass": 4,
+      "selected_joint_pass": 3,
+      "maximum_selected_distance_inf": 5.215143872305816e-10
+    },
+    {
+      "path": "R-HYBRID",
+      "moment_set": "RE3",
+      "weight_kind": "identity",
+      "planned": 4,
+      "selected_parameter_accessible": 4,
+      "discovered_candidate_accessible": 4,
+      "discovered_accessible_KKT_pass": 4,
+      "selected_KKT_pass": 4,
+      "selected_joint_pass": 4,
+      "maximum_selected_distance_inf": 1.5765122583499824e-06
+    },
+    {
+      "path": "R-HYBRID",
+      "moment_set": "EXT3-C10",
+      "weight_kind": "identity",
+      "planned": 4,
+      "selected_parameter_accessible": 3,
+      "discovered_candidate_accessible": 4,
+      "discovered_accessible_KKT_pass": 4,
+      "selected_KKT_pass": 3,
+      "selected_joint_pass": 3,
+      "maximum_selected_distance_inf": 0.0004109032033703386
+    },
+    {
+      "path": "R-HYBRID",
+      "moment_set": "EXT5-C10",
+      "weight_kind": "identity",
+      "planned": 4,
+      "selected_parameter_accessible": 4,
+      "discovered_candidate_accessible": 4,
+      "discovered_accessible_KKT_pass": 4,
+      "selected_KKT_pass": 4,
+      "selected_joint_pass": 4,
+      "maximum_selected_distance_inf": 3.2287369577943537e-06
+    },
+    {
+      "path": "R-HYBRID",
+      "moment_set": "EXT5-C10",
+      "weight_kind": "frozen_CAL_Oracle",
+      "planned": 4,
+      "selected_parameter_accessible": 4,
+      "discovered_candidate_accessible": 4,
+      "discovered_accessible_KKT_pass": 4,
+      "selected_KKT_pass": 4,
+      "selected_joint_pass": 3,
+      "maximum_selected_distance_inf": 5.215143872305816e-10
+    }
+  ],
+  "original_access_rule": {
+    "parameter_tolerances_c_v_b": [
+      0.0001,
+      0.0001,
+      1e-05
+    ],
+    "scaled_moment_tolerance": 1e-05,
+    "Q": 128
+  },
+  "maximum_saved_Q_recompute_error": 1.925929944387236e-34,
+  "maximum_saved_gradient_recompute_error": 8.470329472543003e-22,
+  "maximum_factor_gradient_difference": 3.5361971186641933e-22,
+  "maximum_longdouble_gradient_difference": 1.164670302474663e-21,
+  "scope": "R1 supports software/core mathematics and limited R2 validation; it does not establish universal KKT/audit reliability, global identification, or statistical superiority.",
+  "limitations": [
+    "No optimization/integration was rerun.",
+    "Main anchor reference coordinates come from original saved S2b points; non-anchor full-coordinate distances reuse the frozen post-fit labels and are not independently recomputed by integration.",
+    "Q64/Q128 differences are finite order comparisons, not certified infinite-order errors.",
+    "Passing tied candidates are retained diagnostics and never substituted into primary estimates.",
+    "These noiseless numerical targets are not independent performance graphs."
+  ]
+}

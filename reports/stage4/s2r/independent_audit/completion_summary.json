@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "checks": 15365,
+  "failed": 0,
+  "main_fits": 360,
+  "audits_complete": 359,
+  "population_calls": 0,
+  "optimization_calls": 0,
+  "new_simulated_graphs": 0,
+  "source_sha256": "71c4872a74fe499c9a5f5fff97d1768d485a1d7f6256b5271c23b9cdfb93c65b",
+  "max_absolute_errors": {
+    "each_audit_moment_delta": 0.0,
+    "each_audit_gradient_delta": 9.558576152812748e-12
+  },
+  "audit_script_sha256": "6b823fa8c3b0fef478262948eb609f7a4c28e9bfb1b3ceb9b6b2e593a805b5db",
+  "preserved_R2_manifest_sha256": "6ce8286dcbf1b842de95f782dc8e6bd2925adb1a7dd4d8eb65679c6880e62c7e"
+}

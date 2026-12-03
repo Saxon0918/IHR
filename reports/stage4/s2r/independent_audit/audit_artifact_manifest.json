@@ -1,0 +1,18 @@
+{
+  "KKT_transitions.csv": "ba967b5af8288192327acbb8c640e7cf09cf06e62635ab00d3d496b444cd9cad",
+  "audit_completion.py": "6b823fa8c3b0fef478262948eb609f7a4c28e9bfb1b3ceb9b6b2e593a805b5db",
+  "audit_r2.py": "0a398c000dddef8aa16523cf84d479339bd56a0c5afe1457610a03090e7754bb",
+  "audit_report.md": "5ca3d8e6d0b0ecb7b0f52a0d986b7b0c54a83d4f0549250b5d8338cdbae55e93",
+  "audit_summary.json": "3e7aaba0897e3d3f162d797009176163baa46d6f2aa7423046b25196f82a3c6e",
+  "checks.csv": "79df905d2c16644b21945567c673d5768288a413bad33686c36198971db93c3d",
+  "completion_checks.csv": "9d0c40fdba432b766349773567d885e21c7e760ccad581552d3e8333bc2a2707",
+  "completion_coverage.csv": "b8e8a32825b55e8ca2c19e0e8c497aab0cb3752c1c1ab73e804741986df8c7fb",
+  "completion_failed_checks.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "completion_summary.json": "87ba4be55c3fd186a8a0c6dfd5fe12e891495cf762411930206445efa42d5cde",
+  "failed_checks.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "main_fit_audit.csv": "ec93eb2680b4923828c669cb27acc44bf8c5d1e27e5c092eefecf95f2dd8ae86",
+  "mechanism_fit_audit.csv": "4e7762401b20b7c4fc188c6ffd075c6901e9a1a9269fd1f20e463f1d2d8e8b8c",
+  "mechanism_scope_notes.md": "8027c0543ae08eb65360214b604da740b5b00246ed40908ecc7d28ff91375fcc",
+  "numerical_mechanism_summary.json": "efc8058062f304c17c4966b740dfcb2543997fec8d2d400f821c346bdb44ca77",
+  "objective_alerts.csv": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+}

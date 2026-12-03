@@ -1,0 +1,9 @@
+discovered_accessible_KKT_pass,discovered_candidate_accessible,maximum_selected_distance_inf,moment_set,path,planned,selected_KKT_pass,selected_joint_pass,selected_parameter_accessible,weight_kind
+4,4,1.5765122583499824e-06,RE3,R-TRF,4,4,4,4,identity
+4,4,0.0004109032033703386,EXT3-C10,R-TRF,4,3,3,3,identity
+4,4,3.2287369577943537e-06,EXT5-C10,R-TRF,4,4,4,4,identity
+4,4,5.215143872305816e-10,EXT5-C10,R-TRF,4,4,3,4,frozen_CAL_Oracle
+4,4,1.5765122583499824e-06,RE3,R-HYBRID,4,4,4,4,identity
+4,4,0.0004109032033703386,EXT3-C10,R-HYBRID,4,3,3,3,identity
+4,4,3.2287369577943537e-06,EXT5-C10,R-HYBRID,4,4,4,4,identity
+4,4,5.215143872305816e-10,EXT5-C10,R-HYBRID,4,4,3,4,frozen_CAL_Oracle

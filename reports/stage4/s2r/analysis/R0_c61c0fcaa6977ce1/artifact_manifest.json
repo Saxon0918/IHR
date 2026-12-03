@@ -1,0 +1,31 @@
+{
+  "analysis_source_sha256": "a7d063bafcd6d4b8780d9cac2318e98a6c5bc526660d0c53f3971d67d47a0e54",
+  "R0_inputs": {
+    "r0_cause_matrix.csv": "3b4b177e85ba7ab634e258d317153f76553cb08957b52aa7668ba23e6213a923",
+    "r0_summary.json": "bcadaad26e4c8f74e69344490d90ad22b6265982dec294408daa45caee17aaac",
+    "r0_hessian_diagnostics.json": "95cdda21489290c1bc91e59929c208de333327d1b293744dbe495c4a950467b8"
+  },
+  "output_files": {
+    "F1_R0_KKT_termination.pdf": "49a0c152367e0d66cef98dc235e8622192b7efbe944103d50582c5f1625c3c08",
+    "F1_R0_KKT_termination.png": "9be5b2fadf57761453af92b7b1e17f1a391814c9695eb1e06551d5f55c20c34a",
+    "F2_R0_geometry_Hessian.pdf": "384f23d2b16359ae47dafa8718475455e2001f56f441fe59e52e318020366d7e",
+    "F2_R0_geometry_Hessian.png": "15efc3f2ae6dbb03f68abffb2cd4985924b27340d07477d78a8261dd1857f4c0",
+    "R0_Hessian_predeclared_240_fits.csv": "e3eea7ac82d078e659882aef1ae48a3ad0fac82194de3aac5b6e6839525cb0f6",
+    "R0_geometry_all_records.csv": "2da4c3a7a9e2d44b0418ed6ff7d23f93d844250c4d86d23fdd35df5356bd7b79",
+    "R0_method_quality.csv": "c12157c87b67c8197dc19c1bfb339bed07f3aece58ac3c5044604910167d7248",
+    "R0_optimizer_termination.csv": "fd365157d480f26c3972c8cba201bc8f2cfad2266bb4aba519158e3e6e7ce1e8",
+    "README.md": "859b332c6a2269fd8b014b30819f4e7f322d87f09403b1d421e8b76d09524121",
+    "export_metadata.json": "feca58b74b5d175d1f3a6bb262e003e9e2bee529807a44833c675d648675cec0",
+    "figure_captions_and_alt_text.json": "2ef428252bff7c2f0170c913c1bb9a21014297bbaca0b6d739ea62c552ce3cfa",
+    "independent_analysis_validation.json": "b413548aa80cfbf0c121bfd9ce6f3dcc82f11f923c6bd5fff4618d94a552acff"
+  },
+  "environment": {
+    "Python": "3.11.7",
+    "NumPy": "1.26.4",
+    "Matplotlib": "3.8.0"
+  },
+  "source_script": "/private/tmp/ihr-stage4-s2r-work/reports/stage4/s2r/analysis/generate_analysis.py",
+  "source_script_sha256": "a7d063bafcd6d4b8780d9cac2318e98a6c5bc526660d0c53f3971d67d47a0e54",
+  "output_directory": "/private/tmp/ihr-stage4-s2r-work/reports/stage4/s2r/analysis/R0_c61c0fcaa6977ce1",
+  "same_input_does_not_guarantee_byte_identical_PDF_metadata": true
+}

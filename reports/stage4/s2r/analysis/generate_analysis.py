@@ -7,6 +7,7 @@ Writes only below reports/stage4/s2r/analysis; imports no numerical solver code.
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import csv
 import gzip
 import hashlib
@@ -138,6 +139,8 @@ def make_r0(root, output, captions):
                     "tau": row["tau"], "true_b_EVAL_only": row["true_b_EVAL_only"], "replicate": row["replicate"],
                     "canonical_KKT": number(row, "canonical_KKT"), "J_condition": condition(row, "J_spectrum"),
                     "B_condition": condition(row, "B_spectrum"), "B_free_condition": condition(row, "B_free_spectrum"),
+                    "J_condition_nonfinite": not np.isfinite(condition(row, "J_spectrum")),
+                    "B_condition_nonfinite": not np.isfinite(condition(row, "B_spectrum")),
                     "GN_min_eigenvalue": min(gn) if gn else None, "full_Hessian_min_eigenvalue": min(full) if full else None,
                     "residual_curvature_relative": number(row, "residual_curvature_relative"),
                     "Hessian_step_sensitivity_relative": number(row, "Hessian_step_sensitivity"),
@@ -163,7 +166,8 @@ def make_r0(root, output, captions):
         ax.text(i, 366, "N/A" if row["KKT_passed"] is None else f'{row["KKT_passed"]}/360', ha="center", fontsize=9)
     ax.set(xticks=x, xticklabels=labels, ylabel="Historical fits (planned per method = 360)", ylim=(0, 400), title="A  Independent canonical KKT recomputation")
     ax.tick_params(axis="x", labelrotation=20)
-    ax.legend(fontsize=8, loc="upper right")
+    ax.legend(fontsize=8, loc="lower center", bbox_to_anchor=(.5, 1.02), ncol=3)
+    ax.set_title("A  Independent canonical KKT recomputation", pad=38)
     ax = axes[0, 1]
     for method in METHODS:
         values = np.sort([number(r, "canonical_KKT") / TOL for r in raw if r["method"] == method])
@@ -184,7 +188,8 @@ def make_r0(root, output, captions):
         ax.bar(np.arange(6), values, bottom=bottom, label=stop_labels[stop], color=color, hatch="xx" if stop is None else None)
         bottom += values
     ax.set(xticks=np.arange(6), xticklabels=[LABELS[m] for m in METHODS], ylim=(0, 400), ylabel="Historical fits", title="C  Underlying selected-source termination")
-    ax.legend(fontsize=8, ncol=3, loc="upper center")
+    ax.legend(fontsize=8, ncol=3, loc="lower center", bbox_to_anchor=(.5, 1.02))
+    ax.set_title("C  Underlying selected-source termination", pad=38)
     ax = axes[1, 1]
     diagnostic = []
     for row in raw:
@@ -230,14 +235,20 @@ def make_r0(root, output, captions):
     axes[1, 0].set(xscale="log", yscale="log", xlabel="Relative residual curvature term (log)", ylabel="Canonical KKT residual / 1e-6 (log)", title="C  Association does not identify a cause")
     axes[1, 1].set(xscale="log", yscale="log", xlabel="Hessian step sensitivity, relative (log)", ylabel="Raw antisymmetry, relative (log)", title="D  Feasible FD stencil stability")
     warnings = [r for r in hessian if r["Hessian_quality_warning"]]
+    axes[0, 1].scatter([r["GN_min_eigenvalue"] for r in warnings], [r["full_Hessian_min_eigenvalue"] for r in warnings],
+                       facecolors="none", edgecolors="black", s=110, linewidths=1.2)
+    axes[1, 0].scatter([r["residual_curvature_relative"] for r in warnings], [r["canonical_KKT"] / TOL for r in warnings],
+                       facecolors="none", edgecolors="black", s=110, linewidths=1.2)
     axes[1, 1].scatter([r["Hessian_step_sensitivity_relative"] for r in warnings], [r["Hessian_antisymmetry_relative"] for r in warnings],
                        facecolors="none", edgecolors="black", s=110, linewidths=1.2, label="Saved stability warning")
     axes[1, 1].legend(fontsize=8)
     fig.suptitle("F2  Whitening, residual curvature and finite-difference stability", fontsize=15)
-    caption = "R0 actual saved-array geometry: panel A includes 2160 applicable fits; nonfinite spectra, if present, remain explicit in the CSV and are omitted only from log coordinates. Panels B–D use the predeclared 40-graph/240-fit Hessian subset, Q128 and relative steps 1e-4/5e-5. Panel B uses a symmetric log y-axis with linear region +/-1e-4. Black rings mark the three saved stencil-stability warnings. No local spectrum certifies region-wide convexity or a parameter-error bound, and no association establishes a causal failure mechanism. Q256 was not run."
+    caption = "R0 actual saved-array geometry: panel A includes 2160 applicable fits; nonfinite spectra, if present, remain explicit in the CSV and are omitted only from log coordinates. Panels B–D use the predeclared 40-graph/240-fit Hessian subset, Q128 and relative steps 1e-4/5e-5. Panel B uses a symmetric log y-axis with linear region +/-1e-4. Black rings in B–D mark the three saved stencil-stability warnings. The sole negative Hessian minimum occurs at a warning point (O5, n100, rep2), with large step/antisymmetry sensitivity; it is not reliable evidence of negative curvature or a saddle. No local spectrum certifies region-wide convexity or a parameter-error bound, and no association establishes a causal failure mechanism. Q256 was not run."
     export(fig, output, "F2_R0_geometry_Hessian", captions, caption)
     return {"R0_rows": len(raw), "R0_graphs": 360, "R0_canonical_applicable": 2160,
             "R0_Hessian_fits": 240, "R0_Hessian_graphs": 40, "R0_Hessian_warnings": len(warnings),
+            "R0_negative_Hessian_minima": sum(r["full_Hessian_min_eigenvalue"] < 0 for r in hessian),
+            "R0_negative_Hessian_minima_without_stability_warning": sum(r["full_Hessian_min_eigenvalue"] < 0 and not r["Hessian_quality_warning"] for r in hessian),
             "R0_nonfinite_condition_records": sum(not np.isfinite(r["J_condition"]) or not np.isfinite(r["B_condition"]) for r in geometry_table),
             "R0_KKT_counts_independently_agree": True, "new_fits_generated_by_analysis": 0}
 
@@ -283,6 +294,11 @@ def validate_r2(directory, data, mechanism, oldmap, inputs):
     # Independent equations, rather than importing the solver or its checks.
     checkpoints, fit_objects, identities, qualities = {}, {}, [], []
     maxq, maxg, maxk = 0., 0., 0.
+    inputmap = {source["graph_hash"]: original for source, original in inputs}
+    moment_indices = {"RE3": [0, 1, 2], "RE4": [0, 1, 2, 3],
+                      "EXT3-C10": [0, 4, 7], "EXT5-C10": [0, 4, 5, 2, 7]}
+    canonical_scales = np.array([7., 70., 5., 1000., 1., 1., 5., 5., 5.])
+    old_q128_confirmed = 0
     lower, upper = np.array([-8., 0., 0.]), np.array([5., 6.25, 4.])
     for row in data:
         key = (row["graph_hash"], row["method"])
@@ -295,10 +311,29 @@ def validate_r2(directory, data, mechanism, oldmap, inputs):
             raise ValueError("Main checkpoint differs from saved output row")
         payload = read(path)
         fit = payload["fit"]
+        original = inputmap[row["graph_hash"]]
+        oldfit = original["fits"][row["method"]]
+        if payload["source_sha256"] != row["source_sha256"] or payload["weight_hash"] != row["weight_hash"]:
+            raise ValueError("New checkpoint source/weight lineage differs from output table")
+        if fit.get("weight") is not None:
+            if not np.array_equal(fit["weight"], oldfit["weight"]) or fit["moment_set"] != oldfit["moment_set"]:
+                raise ValueError("Old/new fixed numerical target changed")
+            ix = moment_indices[fit["moment_set"]]
+            if not np.array_equal(fit["moment_scales"], canonical_scales[ix]) or not np.array_equal(fit["observed_moments"], np.asarray(original["observed_moments_recomputed_from_G"])[ix]):
+                raise ValueError("Old/new moment indices, scales or observed moments changed")
+        old_candidates = [candidate for candidate in oldfit["candidates"] if candidate["Q"] == 128 and np.array_equal(candidate["theta"], oldfit["theta"])]
+        if not old_candidates or old_candidates[0]["objective"] != oldfit["objective"]:
+            raise ValueError("Old Q128 same-point target was not confirmed")
+        old_q128_confirmed += 1
         checkpoints[str(path)] = row["checkpoint_sha256"]
         fit_objects[key] = fit
         theta = np.asarray(fit["theta"], dtype=float) if fit.get("theta") is not None else None
-        legal = bool(theta is not None and theta.shape == (3,) and np.all(np.isfinite(theta)) and np.all(theta >= lower) and np.all(theta <= upper))
+        estimate = fit.get("estimate") or {}
+        estimate_values = [estimate.get(k) for k in ("c", "v", "b")]
+        defined = all(value is not None and np.isfinite(value) for value in estimate_values)
+        legal = bool(defined and theta is not None and theta.shape == (3,) and np.all(np.isfinite(theta))
+                     and np.all(theta >= lower) and np.all(theta <= upper)
+                     and np.allclose(theta, estimate_values, rtol=0., atol=1e-12))
         kkt = False
         if legal and fit.get("scaled_residual") is not None and fit.get("population_jacobian") is not None:
             r = np.asarray(fit["scaled_residual"], float)
@@ -349,7 +384,9 @@ def validate_r2(directory, data, mechanism, oldmap, inputs):
         checkpoints[str(path)] = row["checkpoint_sha256"]
     return qualities, identities, fit_objects, checkpoints, {"canonical_Q_max_abs_recompute_error": maxq,
             "canonical_gradient_max_abs_recompute_error": maxg, "canonical_KKT_max_abs_recompute_error": maxk,
-            "main_checkpoints_recomputed": len(fit_objects), "mechanism_records": len(mechanism)}
+            "main_checkpoints_recomputed": len(fit_objects), "mechanism_records": len(mechanism),
+            "old_final_Q128_same_point_objective_confirmed": old_q128_confirmed,
+            "old_new_weights_moments_scales_observations_unchanged": True}
 
 
 def make_r2(root, directory, output, captions):
@@ -361,6 +398,49 @@ def make_r2(root, directory, output, captions):
     write_csv(output / "R2_independent_displacement_all_defined.csv", identities)
     write_csv(output / "R2_main_records_all_360_planned.csv", data)
     write_json(output / "R2_verified_checkpoint_hashes.json", checkpoints)
+    # Reconstruct the frozen final rule. A passed tied point does not authorize
+    # replacing the actual published selected output.
+    tie_rows, stop_rows, tie_summary = [], [], {}
+    center = np.array([0., 1., .5])  # original frozen public tie_center
+    for row in data:
+        fit = fits.get((row["graph_hash"], row["method"]), {})
+        pool = [r for r in fit.get("candidates", []) if r.get("Q") == 128]
+        if not pool:
+            continue
+        minimum = min(r["objective"] for r in pool)
+        tied = [r for r in pool if r["objective"] <= minimum + 1e-10]
+        selected = min(tied, key=lambda r: (np.linalg.norm(np.asarray(r["theta"]) - center), tuple(r["theta"])))
+        if not np.array_equal(selected["theta"], fit["theta"]):
+            raise ValueError("Independent original-center tie selection differs")
+        passed = []
+        for candidate in tied:
+            theta, gradient = np.asarray(candidate["theta"]), np.asarray(candidate["gradient_full"])
+            mapping = theta - np.clip(theta - gradient, [-8., 0., 0.], [5., 6.25, 4.])
+            if np.max(abs(mapping)) <= TOL:
+                passed.append(candidate)
+        exists = bool(passed)
+        failure_despite_pass = not qmap[row["graph_hash"], row["method"]]["kkt_quality"] and exists
+        if exists != fit.get("tied_KKT_pass_exists") or failure_despite_pass != fit.get("chosen_failed_despite_tied_pass"):
+            raise ValueError("Independent passed-tie diagnostic differs")
+        tie_rows.append({"graph_hash": row["graph_hash"], "method": row["method"], "n": row["n"], "replicate": row["replicate"],
+                         "Q128_pool_count": len(pool), "tie_count": len(tied), "tie_tolerance": 1e-10,
+                         "tie_center": center, "selected_theta": fit["theta"], "selected_KKT_pass": qmap[row["graph_hash"], row["method"]]["kkt_quality"],
+                         "passed_tie_exists": exists, "selected_failed_despite_passed_tie": failure_despite_pass,
+                         "selected_Q_minus_pool_min": fit["objective"] - minimum,
+                         "same_Q128_W_all_candidates": True, "published_output_replaced_by_analysis": False})
+        for i, polish in enumerate(fit.get("polish_runs", [])):
+            stop_rows.append({"graph_hash": row["graph_hash"], "method": row["method"], "n": row["n"],
+                              "replicate": row["replicate"], "polish_run_index": i, "stop_reason": polish["stop_reason"],
+                              "final_selected_KKT_pass": qmap[row["graph_hash"], row["method"]]["kkt_quality"]})
+    for method in METHODS:
+        group = [r for r in tie_rows if r["method"] == method]
+        tie_summary[method] = {"planned": 60, "reconstructed_candidate_pools": len(group),
+                              "selected_KKT_failed": sum(not r["selected_KKT_pass"] for r in group),
+                              "selected_failed_despite_passed_tie": sum(r["selected_failed_despite_passed_tie"] for r in group),
+                              "polish_stop_counts": dict(Counter(r["stop_reason"] for r in stop_rows if r["method"] == method))}
+    write_csv(output / "R2_independent_tie_selection_all_360.csv", tie_rows)
+    write_csv(output / "R2_polish_stop_rows.csv", stop_rows)
+    write_json(output / "R2_tie_and_polish_mechanism_summary.json", tie_summary)
     bootstrap = read(directory / "paired_bootstrap.json.gz")
     published = read(directory / "paired_comparisons.json.gz")
     risk, compare, maxci = [], [], 0.
@@ -389,7 +469,8 @@ def make_r2(root, directory, output, captions):
             new = np.array([nmap[h, method]["b_hat"] - b0 for h in hashes])
             prior = np.array([oldmap[h, method]["b_hat"] - b0 for h in hashes])
             db = new - prior
-            for comparison, base in (("new_minus_old_same_method", prior), ("repaired_vs_repaired_B1", np.array([nmap[h, "B1"].get("b_hat", np.nan) - b0 for h in hashes])),
+            b1 = np.array([nmap[h, "B1"]["b_hat"] - b0 if nmap[h, "B1"].get("legal_output") and nmap[h, "B1"].get("b_hat") is not None else np.nan for h in hashes])
+            for comparison, base in (("new_minus_old_same_method", prior), ("repaired_vs_repaired_B1", b1),
                                      ("repaired_vs_historical_B0", np.array([oldmap[h, "B0"]["b_hat"] - b0 for h in hashes]))):
                 if comparison == "repaired_vs_repaired_B1" and method == "B1":
                     continue
@@ -428,7 +509,7 @@ def make_r2(root, directory, output, captions):
     selected = [r for r in data if r["method"] in ("S2-ORACLE-W", "RE4-ORACLE-W") and r["replicate"] == 0]
     selected.sort(key=lambda r: (r["n"], r["method"]))
     for column, row in enumerate(selected):
-        fit = fits[row["graph_hash"], row["method"]]
+        fit = fits.get((row["graph_hash"], row["method"]), {})
         traces = [t for t in fit.get("polish_trace", []) if t.get("algorithm") == "population_evaluation"]
         if not traces:
             for ax in axes[:, column]:
@@ -444,16 +525,21 @@ def make_r2(root, directory, output, captions):
                                    "callback_index": i, "objective": t["objective"], "canonical_KKT": norm,
                                    "source": t.get("source"), "scope": "all_evaluated_callbacks_not_accepted_steps"})
             axes[0, column].scatter(np.arange(len(traces)), qvalues - min(qvalues), s=15, color=COLORS[row["method"]], marker=MARKERS[row["method"]])
-            axes[0, column].set_yscale("symlog", linthresh=1e-12)
+            if max(qvalues) - min(qvalues) < 1e-12:
+                axes[0, column].set_yscale("linear")
+                axes[0, column].ticklabel_format(axis="y", style="sci", scilimits=(0, 0), useMathText=True)
+            else:
+                axes[0, column].set_yscale("symlog", linthresh=1e-12)
+            axes[0, column].set_ylim(bottom=0.)
             axes[1, column].scatter(np.arange(len(traces)), kvalues, s=15, color=COLORS[row["method"]], marker=MARKERS[row["method"]])
             axes[1, column].set_yscale("symlog", linthresh=1e-12)
             axes[1, column].axhline(TOL, color="black", linestyle=":")
         axes[0, column].set_title(f'{LABELS[row["method"]]}, n={row["n"]}, rep=0')
-        axes[0, column].set_ylabel("Q128 - minimum evaluated Q (symlog)")
+        axes[0, column].set_ylabel("Q128 - minimum evaluated Q")
         axes[1, column].set(xlabel="Recorded polish callback index", ylabel="Canonical KKT residual (symlog)")
     fig.suptitle("F3  Actual polish callbacks on predeclared first graphs", fontsize=15)
     export(fig, output, "F3_R2_actual_polish_callbacks", captions,
-           "Actual R2 polish evaluations for rep=0 of O5/O4 at each n; these four graphs are a fixed illustrative prefix, not an error-selected sample. Points include trial and repeated fun/J callbacks and must not be read as accepted monotone iterates. Q offsets use the minimum actually evaluated point for that trace. Both y-axes are symlog with linear region +/-1e-12; dashed KKT threshold is 1e-6. Empty panels explicitly mean no polish callbacks were recorded.")
+           "Actual R2 polish evaluations for rep=0 of O5/O4 at each n; these four graphs are a fixed illustrative prefix, not an error-selected sample. Points include trial and repeated fun/J callbacks and must not be read as accepted monotone iterates. Q offsets use the minimum actually evaluated point for that trace. Q-offset axes are linear when the full range lies below 1e-12 and otherwise symlog with linear region +/-1e-12; KKT axes are symlog with the same linear region and dashed threshold 1e-6. Empty panels explicitly mean no polish callbacks were recorded. Displaying a passed callback does not replace the frozen final candidate-selection output.")
     write_csv(output / "R2_F3_actual_callback_trace.csv", trace_rows)
     # F4: full-denominator quality and the 20 predeclared same-target REF comparisons.
     fig, axes = plt.subplots(2, 2, figsize=(13, 9.5), layout="constrained")
@@ -476,7 +562,8 @@ def make_r2(root, directory, output, captions):
         axes[0, 1].bar(xticks, values, bottom=bottom, label=f'{"pass" if oldstate else "fail"} -> {"pass" if newstate else "fail"}', color=color, hatch=hatch)
         bottom += values
     axes[0, 1].set(xticks=xticks, xticklabels=[LABELS[m] for m in METHODS], ylim=(0, 65), ylabel="Fits / planned 60", title="B  Same-graph KKT transitions")
-    axes[0, 1].legend(fontsize=8, ncol=2)
+    axes[0, 1].legend(fontsize=8, ncol=2, loc="lower center", bbox_to_anchor=(.5, 1.02))
+    axes[0, 1].set_title("B  Same-graph KKT transitions", pad=38)
     references = []
     for row in mechanism:
         if row["kind"] != "REF":
@@ -499,13 +586,14 @@ def make_r2(root, directory, output, captions):
     for ax, label in ((axes[1, 0], "Q128(new) - Q128(REF)"), (axes[1, 1], "b(new) - b(REF)")):
         ax.axhline(0., color="#777777", linestyle=":")
         ax.set(xticks=np.arange(4), xticklabels=[f'{LABELS[m]}\nn={n}' for n, m in groups], ylabel=label, yscale="symlog")
-    axes[1, 0].set_yscale("symlog", linthresh=1e-10)
+    axes[1, 0].set_yscale("linear")
+    axes[1, 0].ticklabel_format(axis="y", style="sci", scilimits=(0, 0), useMathText=True)
     axes[1, 1].set_yscale("symlog", linthresh=1e-6)
     axes[1, 0].set_title("C  Same-W/Q128 empirical REF gap (20 planned)")
     axes[1, 1].set_title("D  Parameter displacement; REF is not a bound")
     fig.suptitle("F4  Historical repair quality and independent numerical references", fontsize=15)
     export(fig, output, "F4_R2_quality_and_REF", captions,
-           "R2 historical repair, all 60 graph units and 360 planned main outputs; legal approximate outputs are retained in statistics. A separates old/new first-order KKT from new joint quality (legal Q128, KKT, complete audit, no severe integration conflict, measured budget). B preserves all four paired transitions. C/D use the 20 predeclared O5/O4 high-budget REF fits on the first five graphs per n. Circle=REF KKT pass, x=REF KKT failure; missing references remain in the CSV. Signed symlog linear regions are +/-1e-10 for Q and +/-1e-6 for b. REF is an empirical same-objective comparison, not a global optimum or certified error bound. B0 quality schema remains N/A.")
+           "R2 historical repair, all 60 graph units and 360 planned main outputs; legal approximate outputs are retained in statistics. A separates old/new first-order KKT from new joint quality (legal Q128, KKT, complete audit, no severe integration conflict, measured budget). B preserves all four paired transitions. C/D use the 20 predeclared O5/O4 high-budget REF fits on the first five graphs per n. Circle=REF KKT pass, x=REF KKT failure; missing references remain in the CSV. Q gaps use a linear scientific scale; the signed b axis uses symlog with linear region +/-1e-6. REF is an empirical same-objective comparison, not a global optimum or certified error bound. B0 quality schema remains N/A.")
     write_csv(output / "R2_KKT_transitions.csv", transitions)
     write_csv(output / "R2_predeclared_REF_differences.csv", references)
     # F5: deterministic displacement controls, separate from conditional bootstrap inference.
@@ -526,15 +614,19 @@ def make_r2(root, directory, output, captions):
     axes[0, 1].set_xscale("symlog", linthresh=1e-8)
     axes[0, 1].set_yscale("symlog", linthresh=1e-8)
     axes[0, 1].legend(fontsize=8)
-    aggregate = [r for r in compare if r["comparison"] == "new_minus_old_same_method"]
-    aggregate.sort(key=lambda r: (r["n"], METHODS.index(r["method"])))
+    aggregate = {(r["n"], r["method"]): r for r in compare if r["comparison"] == "new_minus_old_same_method"}
+    planned_groups = [(n, method) for n in (100, 300) for method in METHODS]
     for ax, loss in ((axes[1, 0], "MAE"), (axes[1, 1], "MSE")):
-        for i, r in enumerate(aggregate):
+        for i, group in enumerate(planned_groups):
+            r = aggregate.get(group)
+            if r is None:
+                ax.text(i, 0., "N/A", rotation=90, ha="center", va="bottom", fontsize=8)
+                continue
             bound = r[loss + "_displacement_bound"]
             ax.plot([i, i], [-bound, bound], color="#BBBBBB", linewidth=5, solid_capstyle="butt")
             ax.scatter(i, r[loss + "_difference"], color=COLORS[r["method"]], marker=MARKERS[r["method"]], s=35, zorder=3)
         ax.axhline(0., color="black", linestyle=":")
-        ax.set(xticks=np.arange(len(aggregate)), xticklabels=[f'{LABELS[r["method"]]}\n{r["n"]}' for r in aggregate],
+        ax.set(xticks=np.arange(len(planned_groups)), xticklabels=[f'{LABELS[method]}\n{n}' for n, method in planned_groups],
                ylabel=f"New - old {loss}", title=f'{"C" if loss == "MAE" else "D"}  {loss} change and equation 19 bounds')
         ax.set_yscale("symlog", linthresh=1e-7)
         ax.tick_params(axis="x", labelsize=8)
@@ -544,6 +636,8 @@ def make_r2(root, directory, output, captions):
     return {**audit, "R2_planned_graphs": 60, "R2_planned_main_fits": 360, "R2_explicit_records_missing": missing,
             "R2_full_planned_denominators_preserved": True, "R2_reference_planned": len(references),
             "R2_same_indices_bootstrap_max_difference": maxci, "R2_checkpoint_hashes_verified": len(checkpoints),
+            "R2_independent_original_tie_rule_reconstructed": len(tie_rows),
+            "R2_selected_failed_despite_passed_tie": {method: tie_summary[method]["selected_failed_despite_passed_tie"] for method in METHODS},
             "R2_closed_artifacts_verified": len(checked), "R2_figures_scope": "historical_same_graph_repair_not_independent_performance_confirmation"}
 
 
@@ -562,6 +656,8 @@ def main():
     runhash = hashlib.sha256(json.dumps(identity, sort_keys=True).encode()).hexdigest()[:16]
     output = base / "analysis" / (("R0_R2_" if args.r2_run else "R0_") + runhash)
     output.mkdir(parents=True, exist_ok=False)
+    # Preserve this exact script even if a later plotting revision is made.
+    (output / "analysis_source.py").write_bytes(Path(__file__).read_bytes())
     captions = {}
     with plt.rc_context({"font.family": "DejaVu Sans", "font.size": 10, "axes.titlesize": 11,
                          "axes.spines.top": False, "axes.spines.right": False,
@@ -590,6 +686,9 @@ def main():
                 "environment": {"Python": platform.python_version(), "NumPy": np.__version__, "Matplotlib": matplotlib.__version__},
                 "source_script": str(Path(__file__).resolve()), "source_script_sha256": source_hash,
                 "output_directory": str(output), "same_input_does_not_guarantee_byte_identical_PDF_metadata": True})
+    write_json(base / "analysis/latest_analysis.json", {"output_directory": str(output),
+        "artifact_manifest_sha256": sha(output / "artifact_manifest.json"),
+        "analysis_source_sha256": source_hash, "includes_closed_R2": bool(args.r2_run)})
     print(output)
 
 

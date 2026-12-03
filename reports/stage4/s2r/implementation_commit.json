@@ -1,0 +1,7 @@
+{
+  "implementation_commit": "52ee74f878f460283db64f46b5a9134dfc29985a",
+  "numerical_source_sha256": "71c4872a74fe499c9a5f5fff97d1768d485a1d7f6256b5271c23b9cdfb93c65b",
+  "source_freeze_sha256": "e3095b9a7342fac3018183ae5f732e27b836af5fa2ac9675ed2f7d0888dfeb75",
+  "phase": "before_any_R2_execution",
+  "baseline_commit": "fd0092c729a4bcbf7139e2ba618902ae90bda382"
+}
