@@ -1,0 +1,27 @@
+{
+  "files": {
+    "data/processed/contact-high-school-w00-n100/graph.json": "561d6eb5041636fd7515da2a867a87ceb4263396a2a76dcf373febfd6cec09f3",
+    "data/processed/contact-high-school-w00-n100/preprocessing.json": "0d6d113d820b1ac46962c4d0b5ded1bccf3f83dd4fae89a39f2085c2288703d1",
+    "data/processed/contact-high-school-w00-n100/truth.json": "10724f3a17e7ed0c708d5240dcd5403be85f029d800f57e9e8113ac9ef30dab3",
+    "data/processed/contact-high-school-w01-n100/graph.json": "ba6e39cb02786c8178cee29a21951dd3b1758a0fd9fc8d0b694e7353987181f7",
+    "data/processed/contact-high-school-w01-n100/preprocessing.json": "834a2bf1a27868f180b87c7fa96b61b20ef789714d18e8c33c2a5d7776b11328",
+    "data/processed/contact-high-school-w01-n100/truth.json": "dd09912d84a818760e8eaa381fa44d9e17852bedc9ed072d1963a3bac75e6869",
+    "data/processed/contact-primary-school-w00-n100/graph.json": "d6cba07f70b7fd30f5dfc48270564e5518af68b9e4e8f40d21d4f560c16e7179",
+    "data/processed/contact-primary-school-w00-n100/preprocessing.json": "931d0618ead839fca320a834cbfd51628a202d5b4fcdcb24390704e2472f8c1d",
+    "data/processed/contact-primary-school-w00-n100/truth.json": "62694a0a27883558fc800f44a6c739cf05b69b836dfd08e263daf6c7dd4d3420",
+    "data/processed/contact-primary-school-w01-n100/graph.json": "68001fbb90cf475c399c0d08acf59c6b0e140c2631a4fca02e5b767c95fc5b4a",
+    "data/processed/contact-primary-school-w01-n100/preprocessing.json": "5f8c699696c15e8b4292d5e66a01156cb22eced97534a5108ef3d7f18bf8af2c",
+    "data/processed/contact-primary-school-w01-n100/truth.json": "8ecc260e500cb6e6ac3d73b02f8558d6d94646594ae1c51813b966606d471b34",
+    "data/processed/email-Eu-w00-n100/graph.json": "eb2cab7d40d6deec2be2e1d60b37651599ef9e14487d99c902871e06405ad01f",
+    "data/processed/email-Eu-w00-n100/preprocessing.json": "1f5f4448d3a8030d4c5373877eab167aaa620bd6ffcce686559f862dce14a67d",
+    "data/processed/email-Eu-w00-n100/truth.json": "ee793b788a3d575e20c9d0eb115ecd7b79481cd99046801413014d7eef0e4730",
+    "data/processed/email-Eu-w01-n100/graph.json": "e837b3a36e6a137999ebf9e70cd229d7322f5e84b8fcfe1f4310998ead31bea3",
+    "data/processed/email-Eu-w01-n100/preprocessing.json": "bde7834598bfa2be5896f17e145f412d1b6ae137565211511bbf3421bc98f8a7",
+    "data/processed/email-Eu-w01-n100/truth.json": "8b54bf07fcd03dabdc5181fede00f67973ce183f6ab7f4f773dad10b38cd244e",
+    "data/processed/real_continuation_manifest.json": "8a61664aa857828cad984b6f19db2f761aa0f40061861ceb6e2d0fd8e09d6065"
+  },
+  "bytes_copied_from_existing_project": 158903,
+  "purpose": "restore existing optional historical test fixtures; no new S2 graphs or new real-data experiments",
+  "previous_attempt": "744 passed,1 skipped because clean clone lacked ignored processed fixture",
+  "source_files_changed": false
+}

@@ -1,0 +1,33 @@
+{
+  "status": "failed",
+  "source_sha256": "0dec63d70e04c144d722b6585af86dc1dc2e6b6d6148f136c26507d06dfbd867",
+  "tested_code_commit": "ec9541a45abd4c1a063257839993b6b4fdd50520",
+  "counts": {
+    "tests": 745,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1
+  },
+  "pytest_log_sha256": "8cfc135419584079154331869d055806f4ada64f9445dfee12ed18404f46326b",
+  "junit_sha256": "4410b8c105f683899cc7591f27310b5b453368d7fc2f05eec184105c74ebbc85",
+  "environment": {
+    "python": "3.11.7 (main, Dec 15 2023, 12:09:04) [Clang 14.0.6 ]",
+    "platform": "Darwin",
+    "machine": "x86_64",
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.11.4",
+      "networkx": "3.1",
+      "pandas": "2.1.4",
+      "matplotlib": "3.8.0",
+      "PyYAML": "6.0.1",
+      "scikit-learn": "1.2.2",
+      "psutil": "5.9.0",
+      "pytest": "8.3.5",
+      "threadpoolctl": "2.2.0",
+      "numba": "0.59.0"
+    },
+    "recorded_at": "2026-12-03T12:54:45.516429+00:00"
+  },
+  "immutable_attempt": "reports/stage4/s2/regression_attempts/0dec63d70e04/20261203T125342858521Z"
+}
