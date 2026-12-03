@@ -1,0 +1,1 @@
+Initial development evidence. The first clean-clone regression had one optional real-data fixture skip; the existing 25 fixture files were then restored read-only from the canonical checkout. The next 858-pass regression overlapped legitimate pre-freeze source fixes and was rejected by the source receipt. Neither is used as final R1 admission. No R2 had run.

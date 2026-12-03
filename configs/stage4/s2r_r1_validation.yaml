@@ -1,0 +1,18 @@
+experiment: s2r_r1_validation
+seed: 20261204091
+native_threads: 1
+workers: 4
+paths: [R-TRF, R-HYBRID]
+technical_points_per_n:
+  - [5.0, 2.25, 0.0]
+  - [5.0, 2.25, 1.0]
+  - [2.0, 0.0, 0.0]
+  - [9.0, 0.25, 4.0]
+  - [2.0, 6.25, 0.1]
+  - [9.0, 6.25, 4.0]
+  - [3.7, 0.81, 0.6]
+  - [6.3, 3.61, 2.3]
+moment_sets: [RE3, EXT3-C10, EXT5-C10]
+oracle_main_points: true
+public_solver_config:
+  seed: 20261204091

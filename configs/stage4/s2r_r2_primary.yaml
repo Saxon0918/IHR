@@ -1,0 +1,21 @@
+experiment: s2r_r2_primary
+seed: 20261204092
+native_threads: 1
+workers: 4
+first_evaluation_graphs: 30
+smoke_prefix: 5
+methods: [B1, N1, B3, S2-ORACLE-W, RE4-I, RE4-ORACLE-W]
+mechanism_prefix: 5
+bootstrap_draws: 2000
+primary_path_from_r1_freeze: true
+reference:
+  route: public-multistart-L-BFGS-B
+  time_limit: 120.0
+  max_population_calls: 1000
+old_point_polish:
+  fixed_time_limit: 8.0
+  fixed_call_limit: 75
+  also_remaining_original_budget: true
+q256_diagnostics: not_run_resource_limited
+public_solver_config:
+  seed: 20261204091

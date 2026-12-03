@@ -1,0 +1,97 @@
+{
+  "baseline_source": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
+  "baseline_summary_sha256": "938fae286fe944b04e57b6a3d63e2ee91856a401e9cec6301c7632042960bc80",
+  "status": "preserved_verified",
+  "per_candidate": {
+    "EXT3-C10": {
+      "status": "supported",
+      "pause_candidate": false,
+      "points": [
+        {
+          "point_id": "de7fc4eb6c0f3fa4e886",
+          "n": 100,
+          "b": 0.0,
+          "accessible": true,
+          "separated_numerical_root": false,
+          "population_Q64_Q128_ok": true,
+          "fit_status": "ok"
+        },
+        {
+          "point_id": "c57f88f06c52b08fd77f",
+          "n": 100,
+          "b": 1.0,
+          "accessible": true,
+          "separated_numerical_root": false,
+          "population_Q64_Q128_ok": true,
+          "fit_status": "ok"
+        },
+        {
+          "point_id": "82a0b887c36c10f075de",
+          "n": 300,
+          "b": 0.0,
+          "accessible": true,
+          "separated_numerical_root": false,
+          "population_Q64_Q128_ok": true,
+          "fit_status": "ok"
+        },
+        {
+          "point_id": "173bc7c6fdcdedfbe2c7",
+          "n": 300,
+          "b": 1.0,
+          "accessible": true,
+          "separated_numerical_root": false,
+          "population_Q64_Q128_ok": true,
+          "fit_status": "ok"
+        }
+      ],
+      "required_points": 4,
+      "defined_points": 4
+    },
+    "EXT5-C10": {
+      "status": "supported",
+      "pause_candidate": false,
+      "points": [
+        {
+          "point_id": "de7fc4eb6c0f3fa4e886",
+          "n": 100,
+          "b": 0.0,
+          "accessible": true,
+          "separated_numerical_root": false,
+          "population_Q64_Q128_ok": true,
+          "fit_status": "ok"
+        },
+        {
+          "point_id": "c57f88f06c52b08fd77f",
+          "n": 100,
+          "b": 1.0,
+          "accessible": true,
+          "separated_numerical_root": false,
+          "population_Q64_Q128_ok": true,
+          "fit_status": "ok"
+        },
+        {
+          "point_id": "82a0b887c36c10f075de",
+          "n": 300,
+          "b": 0.0,
+          "accessible": true,
+          "separated_numerical_root": false,
+          "population_Q64_Q128_ok": true,
+          "fit_status": "ok"
+        },
+        {
+          "point_id": "173bc7c6fdcdedfbe2c7",
+          "n": 300,
+          "b": 1.0,
+          "accessible": true,
+          "separated_numerical_root": false,
+          "population_Q64_Q128_ok": true,
+          "fit_status": "ok"
+        }
+      ],
+      "required_points": 4,
+      "defined_points": 4
+    }
+  },
+  "scope": "original finite S2b accessibility evidence; current R1 noiseless targets separately rerun",
+  "global_identification_certified": false
+}

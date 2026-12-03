@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "source_sha256": "71c4872a74fe499c9a5f5fff97d1768d485a1d7f6256b5271c23b9cdfb93c65b",
+  "counts": {
+    "tests": 862,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "returncode": 0,
+  "pytest_log_sha256": "1500ae2a123e9f3f991e836c906120c49cb56c202334e4e5c0c7364bc4fe9acf",
+  "junit_sha256": "d3383dd4f2ed1de2a4ace9d5adb4cadafa29caa5c817d64d4bc29b51df51e86d"
+}

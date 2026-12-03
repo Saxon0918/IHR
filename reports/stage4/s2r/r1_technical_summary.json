@@ -1,0 +1,27 @@
+{
+  "source_sha256": "71c4872a74fe499c9a5f5fff97d1768d485a1d7f6256b5271c23b9cdfb93c65b",
+  "directory": "/private/tmp/ihr-stage4-s2r-work/stage4_s2r_runs/r1_technical/51009ea17303/71c4872a74fe",
+  "scores": {
+    "R-TRF": {
+      "planned": 52,
+      "joint_passes": 43,
+      "kkt_passes": 44,
+      "illegal": 0,
+      "median_objective": 2.384510571976071e-15,
+      "median_calls": 144.0
+    },
+    "R-HYBRID": {
+      "planned": 52,
+      "joint_passes": 43,
+      "kkt_passes": 44,
+      "illegal": 0,
+      "median_objective": 2.384510571976071e-15,
+      "median_calls": 144.0
+    }
+  },
+  "primary_path": "R-TRF",
+  "selection_rule": "preregistered_numerical_lexicographic",
+  "parameter_risk_used_for_selection": false,
+  "technical_targets": 16,
+  "new_performance_graphs": 0
+}

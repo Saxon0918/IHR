@@ -1,0 +1,172 @@
+{
+  "stage": "R0",
+  "status": "passed_read_only_evidence_audit",
+  "baseline_commit": "fd0092c729a4bcbf7139e2ba618902ae90bda382",
+  "baseline_numerical_source_sha256": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
+  "historical_graphs": 360,
+  "primary_outputs": 2520,
+  "saved_array_canonical_recomputations": 2160,
+  "B0_new_schema_NA": 360,
+  "methods": {
+    "B0": {
+      "planned": 360,
+      "legal": 360,
+      "canonical_KKT_passed": null,
+      "canonical_KKT_applicable": false,
+      "source_statuses": {
+        "None": 360
+      }
+    },
+    "B1": {
+      "planned": 360,
+      "legal": 360,
+      "canonical_KKT_passed": 347,
+      "canonical_KKT_applicable": true,
+      "source_statuses": {
+        "2": 22,
+        "1": 283,
+        "0": 46,
+        "3": 9
+      }
+    },
+    "N1": {
+      "planned": 360,
+      "legal": 360,
+      "canonical_KKT_passed": 351,
+      "canonical_KKT_applicable": true,
+      "source_statuses": {
+        "1": 231,
+        "0": 91,
+        "None": 38
+      }
+    },
+    "B3": {
+      "planned": 360,
+      "legal": 360,
+      "canonical_KKT_passed": 351,
+      "canonical_KKT_applicable": true,
+      "source_statuses": {
+        "2": 40,
+        "1": 228,
+        "3": 17,
+        "0": 74,
+        "4": 1
+      }
+    },
+    "S2-ORACLE-W": {
+      "planned": 360,
+      "legal": 360,
+      "canonical_KKT_passed": 20,
+      "canonical_KKT_applicable": true,
+      "source_statuses": {
+        "2": 318,
+        "0": 30,
+        "3": 11,
+        "4": 1
+      }
+    },
+    "RE4-I": {
+      "planned": 360,
+      "legal": 360,
+      "canonical_KKT_passed": 331,
+      "canonical_KKT_applicable": true,
+      "source_statuses": {
+        "2": 100,
+        "3": 23,
+        "1": 154,
+        "0": 83
+      }
+    },
+    "RE4-ORACLE-W": {
+      "planned": 360,
+      "legal": 360,
+      "canonical_KKT_passed": 94,
+      "canonical_KKT_applicable": true,
+      "source_statuses": {
+        "2": 307,
+        "3": 21,
+        "0": 25,
+        "4": 4,
+        "1": 3
+      }
+    }
+  },
+  "cause_tag_counts": {
+    "unresolved": 1494,
+    "termination_mismatch": 666,
+    "budget_fragmented": 539,
+    "curvature_sensitive": 30,
+    "integration_sensitive": 4
+  },
+  "cause_tags_are_evidence_not_causal_identification": true,
+  "canonical_Q_max_absolute_saved_difference": 0.0,
+  "canonical_gradient_max_saved_difference": 0.0,
+  "canonical_KKT_max_saved_difference": 0.0,
+  "CAL_seed_count": 6000,
+  "original_EVAL_seed_count": 2400,
+  "CAL_EVAL_seed_overlap": 0,
+  "CAL_EVAL_graph_hash_overlap": 0,
+  "indexed_C_artifacts_verified": 740,
+  "old_numerical_source_files_verified": 64,
+  "old_evidence_preservation": {
+    "reports/stage4/s2/gate_decision.json": "9edbc32cb9ce32b03f8acbe15fabe0ec9f68fd09b0afad33b4bd5f35fe3f7585",
+    "reports/stage4/s2/source_freeze.json": "0d57bf3ec844effbaa452f5b7ffb2eb5bd6d70906fcd5e62331369df776443b5",
+    "results/stage4/s2/archive_manifest.json": "930ce7b36b9b34b5be2f7e2eec08971bfbefe7beefd91b9b190bc9457f17e142",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/artifact_index.json": "7143ad1d9eb9c3dc2bb62dbfac98b3718d394898c3348d37bfdaffd43af2d8ff",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/run_manifest.json": "d26c733a95303838085b0eec2041da21dcc9f8ee25a942575ed151279da77f66"
+  },
+  "new_simulated_graphs": 0,
+  "optimization_calls": 0,
+  "Hessian_predeclared_graphs": 40,
+  "Hessian_predeclared_methods": [
+    "B1",
+    "N1",
+    "B3",
+    "S2-ORACLE-W",
+    "RE4-I",
+    "RE4-ORACLE-W"
+  ],
+  "Hessian_completed_fits": 240,
+  "Hessian_population_calls": 3021,
+  "Hessian_population_calls_scope": "cumulative_saved_diagnostics_including_resumed_checkpoints",
+  "Hessian_graphs_executed_current_run": 0,
+  "Hessian_graphs_resumed_current_run": 40,
+  "Hessian_saved_worker_wall_seconds": 483.0288546149677,
+  "Hessian_saved_worker_wall_is_sum_not_parallel_controller_wall": true,
+  "Hessian_step_or_antisymmetry_sensitive_fits": 3,
+  "Hessian_order": 128,
+  "Hessian_steps": [
+    0.0001,
+    5e-05
+  ],
+  "Hessian_status": "complete",
+  "Q256_status": "not_run_optional_resource_scope",
+  "Hessian_does_not_certify_neighborhood_convexity": true,
+  "feasibility_historical_graphs": 240,
+  "feasibility_violations": 33,
+  "feasibility_counts": {
+    "('100', '0.0', '0.0', 'infeasible')": 14,
+    "('100', '0.0', '0.0', 'ok')": 6,
+    "('100', '0.0', '1.0', 'ok')": 18,
+    "('100', '0.0', '1.0', 'infeasible')": 2,
+    "('100', '0.5', '0.0', 'ok')": 20,
+    "('100', '0.5', '1.0', 'ok')": 20,
+    "('100', '1.5', '0.0', 'ok')": 20,
+    "('100', '1.5', '1.0', 'ok')": 20,
+    "('300', '0.0', '0.0', 'infeasible')": 17,
+    "('300', '0.0', '0.0', 'ok')": 3,
+    "('300', '0.0', '1.0', 'ok')": 20,
+    "('300', '0.5', '0.0', 'ok')": 20,
+    "('300', '0.5', '1.0', 'ok')": 20,
+    "('300', '1.5', '0.0', 'ok')": 20,
+    "('300', '1.5', '1.0', 'ok')": 20
+  },
+  "native_threads_per_worker": 1,
+  "workers": 2,
+  "wall_seconds": 46.882292041002074,
+  "numerical_error_bounds": "not_certified",
+  "global_certified": false,
+  "risk_scope": "historical_outputs_EVAL_only_conditional_on_frozen_CAL",
+  "paired_risk_comparisons_reproduced": 72,
+  "bootstrap_draws_per_scenario": 2000
+}

@@ -1,0 +1,30 @@
+{
+  "environment": {
+    "python": "3.11.7 (main, Dec 15 2023, 12:09:04) [Clang 14.0.6 ]",
+    "platform": "Darwin",
+    "machine": "x86_64",
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.11.4",
+      "networkx": "3.1",
+      "pandas": "2.1.4",
+      "matplotlib": "3.8.0",
+      "PyYAML": "6.0.1",
+      "scikit-learn": "1.2.2",
+      "psutil": "5.9.0",
+      "pytest": "8.3.5",
+      "threadpoolctl": "2.2.0",
+      "numba": "0.59.0"
+    },
+    "recorded_at": "2026-12-03T19:31:52.635198+00:00"
+  },
+  "scipy_version": "1.11.4",
+  "least_squares_source_file": "/opt/anaconda3/lib/python3.11/site-packages/scipy/optimize/_lsq/least_squares.py",
+  "installed_doc_excerpts": {
+    "ftol": "    ftol : float or None, optional\n        Tolerance for termination by the change of the cost function. Default\n        is 1e-8. The optimization process is stopped when ``dF < ftol * F``,\n        and there was an adequate agreement between a local quadratic model and\n        the true model in the last step.\n\n        If None and 'method' is not 'lm', the termination by this condition is\n        disabled. If 'method' is 'lm', this tolerance must be higher than\n        machine epsilon.\n    xtol : float or None, optional\n        Tolerance for termination by the change of the independent variables.\n        Default is 1e-8. The exact condition depends on the `method` used:\n\n            * For 'trf' and 'dogbox' : ``norm(dx) < xtol * (xtol + norm(x))``.\n            * For 'lm' : ``Delta < xtol * norm(xs)``, where ``Delta`` is\n              a trust-region radius and ``xs`` is the value of ``x``\n              scaled according to `x_scale` parameter (see below).\n\n        If None and 'method' is not 'lm', the termination by this condition is\n        disabled. If 'method' is 'lm', this tolerance must be higher than\n        machine epsilon.\n    gtol : float or None, optional\n        Tolerance for termination by the norm of the gradient. Default is 1e-8.\n        The exact condition depends on ",
+    "xtol": "    xtol : float or None, optional\n        Tolerance for termination by the change of the independent variables.\n        Default is 1e-8. The exact condition depends on the `method` used:\n\n            * For 'trf' and 'dogbox' : ``norm(dx) < xtol * (xtol + norm(x))``.\n            * For 'lm' : ``Delta < xtol * norm(xs)``, where ``Delta`` is\n              a trust-region radius and ``xs`` is the value of ``x``\n              scaled according to `x_scale` parameter (see below).\n\n        If None and 'method' is not 'lm', the termination by this condition is\n        disabled. If 'method' is 'lm', this tolerance must be higher than\n        machine epsilon.\n    gtol : float or None, optional\n        Tolerance for termination by the norm of the gradient. Default is 1e-8.\n        The exact condition depends on a `method` used:\n\n            * For 'trf' : ``norm(g_scaled, ord=np.inf) < gtol``, where\n              ``g_scaled`` is the value of the gradient scaled to account for\n              the presence of the bounds [STIR]_.\n            * For 'dogbox' : ``norm(g_free, ord=np.inf) < gtol``, where\n              ``g_free`` is the gradient with respect to the variables which\n              are not in the optimal state on the boundary.\n            * For 'lm' : the maximum absolute value of the cosin",
+    "gtol": "    gtol : float or None, optional\n        Tolerance for termination by the norm of the gradient. Default is 1e-8.\n        The exact condition depends on a `method` used:\n\n            * For 'trf' : ``norm(g_scaled, ord=np.inf) < gtol``, where\n              ``g_scaled`` is the value of the gradient scaled to account for\n              the presence of the bounds [STIR]_.\n            * For 'dogbox' : ``norm(g_free, ord=np.inf) < gtol``, where\n              ``g_free`` is the gradient with respect to the variables which\n              are not in the optimal state on the boundary.\n            * For 'lm' : the maximum absolute value of the cosine of angles\n              between columns of the Jacobian and the residual vector is less\n              than `gtol`, or the residual vector is zero.\n\n        If None and 'method' is not 'lm', the termination by this condition is\n        disabled. If 'method' is 'lm', this tolerance must be higher than\n        machine epsilon.\n    x_scale : array_like or 'jac', optional\n        Characteristic scale of each variable. Setting `x_scale` is equivalent\n        to reformulating the problem in scaled variables ``xs = x / x_scale``.\n        An alternative view is that the size of a trust region along jth\n        dimension is proportional to ``x_scale[j]``. "
+  },
+  "source": "installed runtime docstrings; TRF cost is half residual sum of squares",
+  "R1_GN_global_convergence_proof": false
+}
