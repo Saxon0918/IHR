@@ -1,0 +1,7 @@
+Verified stage4_s1_runs__s1a_validation__297eb453a531__50226171b08d__part000.tar.gz: 9 files
+Verified stage4_s1_runs__s1b_covariance__f5e9629f8ff9__50226171b08d__part000.tar.gz: 4963 files
+Verified stage4_s1_runs__s1b_covariance__f5e9629f8ff9__50226171b08d__part001.tar.gz: 6391 files
+Verified stage4_s1_runs__s1c_holdout__d380c8de15bd__50226171b08d__part000.tar.gz: 25 files
+Verified stage4_s1_runs__s1d_boundary__c1adcead894a__50226171b08d__part000.tar.gz: 8306 files
+Verified stage4_s1_runs__s1e_error_sources__f85218b03a4c__50226171b08d__part000.tar.gz: 971 files
+{"status": "passed", "verified_files": 20665, "restored_files": 20665, "verify_only": false}

@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "source_commit": "c71712ca8c4d8b83661d21136f9504467c6d3e61",
+  "base": "153f57c4f598a8fd2764d5a821a38b858adc1ec8",
+  "source_sha256": "93ba6852df9b80d0800b29c034538cfc0b92596b951c0657cad37a363261a18a",
+  "preserved_files": 1603,
+  "raw_files": 20665,
+  "analysis_files": 281,
+  "reviewed_figures": 64,
+  "apply": true,
+  "target_tests": {
+    "tests": 569,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "historical_files_unchanged": 1603,
+  "target_head": "c71712ca8c4d8b83661d21136f9504467c6d3e61",
+  "logs": {
+    "installation_raw_verify.log": "9b15d9eae3ed3f1b991439b642b5996c598d525f70f8652d2330b5177cb77d70",
+    "installation_cli.log": "df43577f9903a770f5738f5eb08e59a6f011ef078958f3e0cca2c59ba7357b97",
+    "installation_tests.xml": "263c2b6b98ba3eaabbff5935d4cac377aa6ce010b4ec5427895915bc56e5452b",
+    "installation_pytest.log": "f3387a8a2288db06c0c59fb689f7cf8280e6698031bb11d04694f36110d1af24",
+    "installation_restore.log": "b39f95c0b74d8ae4ebb98482a067dce9456516e06983fdec7124f50441b0f131"
+  }
+}
