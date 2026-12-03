@@ -1,0 +1,1 @@
+F2 Inversion statuses — warning rows are retained. deterministic geometry. 12 saved source rows. Panels show:  versus Planned deterministic inversions. Missing and failed records are retained in the accompanying CSV. Counts include every planned inversion status. Counts are deterministic tasks, not independent graph replications.

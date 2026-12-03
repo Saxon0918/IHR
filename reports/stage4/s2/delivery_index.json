@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_ready_for_target_installation",
+  "source_sha256": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
+  "report": "reports/stage4/s2/development_report.md",
+  "theory_to_code": "reports/stage4/s2/theory_to_code.md",
+  "gate_decision": "reports/stage4/s2/gate_decision.json",
+  "source_tests": "reports/stage4/s2/source_tests.json",
+  "analysis": "reports/stage4/s2/analysis/e13e43a8ef54e61b",
+  "figures": 34,
+  "CSV_tables": 65,
+  "analysis_output_manifest_sha256": "39e829257fbd6f9bc2ea5abf700632e3b414b952713c5e96802743efa718515b",
+  "raw_archive_manifest": "results/stage4/s2/archive_manifest.json",
+  "raw_original_files": 1098,
+  "raw_archive_parts": 4,
+  "target_installation_record": "reports/stage4/s2/installation_manifest.json",
+  "target_installation_status": "pending",
+  "remote_push_status": "pending",
+  "all_results_and_failures_preserved": true
+}

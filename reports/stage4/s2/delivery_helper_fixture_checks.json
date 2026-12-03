@@ -1,0 +1,147 @@
+{
+  "checks": [
+    {
+      "check": "existing_archive_preflight_reads_valid_members_and_retains_failed_partial",
+      "result": {
+        "archive_manifest": "/private/tmp/ihr-s2-helper-fixtures-xv5441yq/good/results/stage4/s2/archive_manifest.json",
+        "archive_members_verified_without_restoring": true,
+        "archive_part_bytes_verified": true,
+        "closed_runs": 3,
+        "registry_sha256": "e158d92ff894f044552c1c9b33088df34783a966052c8d43361db6f33ef88483",
+        "status": "preflight_passed"
+      },
+      "status": "passed"
+    },
+    {
+      "check": "preflight_preserves_every_raw_file_byte",
+      "result": {
+        "raw_files": 12,
+        "unchanged": true
+      },
+      "status": "passed"
+    },
+    {
+      "check": "installer_reads_and_hashes_valid_gzip_tar_members",
+      "result": {
+        "files": 12
+      },
+      "status": "passed"
+    },
+    {
+      "check": "existing_archive_preflight_rejects_missing_part",
+      "rejection": "[Errno 2] No such file or directory: '/private/tmp/ihr-s2-helper-fixtures-xv5441yq/missing_part/results/stage4/s2/archives/fixture.tar.gz'",
+      "rejection_type": "FileNotFoundError",
+      "status": "passed"
+    },
+    {
+      "check": "existing_archive_preflight_rejects_part_tamper",
+      "rejection": "Compressed archive checksum/size changed",
+      "rejection_type": "ValueError",
+      "status": "passed"
+    },
+    {
+      "check": "installer_rejects_false_recorded_tar_length",
+      "rejection": "Actual tar stream size differs from the archive manifest",
+      "rejection_type": "ValueError",
+      "status": "passed"
+    },
+    {
+      "check": "archive_preflight_rejects_false_recorded_tar_length",
+      "rejection": "Actual tar stream size differs from the archive manifest",
+      "rejection_type": "ValueError",
+      "status": "passed"
+    },
+    {
+      "check": "installer_rejects_exclusive_48MiB_declaration",
+      "rejection": "S2 archive violates the <48MiB part contract",
+      "rejection_type": "ValueError",
+      "status": "passed"
+    },
+    {
+      "check": "archive_preflight_rejects_exclusive_48MiB_declaration",
+      "rejection": "S2 archive violates the <48MiB part contract",
+      "rejection_type": "ValueError",
+      "status": "passed"
+    },
+    {
+      "check": "installer_independently_rejects_actual_48MiB_stream_with_false_small_record",
+      "rejection": "Actual S2 tar stream violates the <48MiB part contract",
+      "rejection_type": "ValueError",
+      "status": "passed"
+    },
+    {
+      "check": "archive_preflight_independently_rejects_actual_48MiB_stream",
+      "rejection": "Actual S2 tar stream violates the <48MiB part contract",
+      "rejection_type": "ValueError",
+      "status": "passed"
+    },
+    {
+      "check": "installer_rejects_member_tamper_after_outer_hash_is_updated",
+      "rejection": "Archived original checksum changed",
+      "rejection_type": "ValueError",
+      "status": "passed"
+    },
+    {
+      "check": "existing_preflight_checks_member_content_not_only_part_hash",
+      "rejection": "Command '['/opt/anaconda3/bin/python', '/private/tmp/ihr-s2-helper-fixtures-xv5441yq/inner_content_tamper/results/restore_results.py', '--manifest', 'results/stage4/s2/archive_manifest.json', '--verify-only']' returned non-zero exit status 1.",
+      "rejection_type": "CalledProcessError",
+      "status": "passed"
+    },
+    {
+      "check": "installer_rejects_indexed_parent_escape_member",
+      "rejection": "Unsafe delivery path: ../escape.txt",
+      "rejection_type": "ValueError",
+      "status": "passed"
+    },
+    {
+      "check": "no_parent_escape_file_was_created",
+      "result": {
+        "exists": false
+      },
+      "status": "passed"
+    },
+    {
+      "check": "apply_rejects_target_branch_change_before_fetch_with_no_mutation",
+      "rejection": "Source and target must still be on main before installation",
+      "rejection_type": "ValueError",
+      "status": "passed"
+    },
+    {
+      "check": "branch_rejection_calls_no_subprocess",
+      "result": {
+        "subprocess_calls": 0
+      },
+      "status": "passed"
+    },
+    {
+      "check": "apply_rejects_target_branch_change_during_fetch_before_merge",
+      "rejection": "Source and target must still be on main before ff-only merge",
+      "rejection_type": "ValueError",
+      "status": "passed"
+    },
+    {
+      "check": "only_mocked_local_fetch_precedes_second_branch_rejection",
+      "result": {
+        "merge_attempted": false,
+        "mocked_subprocesses": 1
+      },
+      "status": "passed"
+    }
+  ],
+  "failed": 0,
+  "fixture_script_sha256": "7254b66f8a2cafe82032046c0ce3c4e01d9a6cab830c9647a1279a0bf7ba3aef",
+  "passed": 19,
+  "real_installation_executed": false,
+  "real_restore_executed": false,
+  "real_study_archive_executed": false,
+  "real_target_writes": false,
+  "reviewed_helpers": {
+    "reports/stage4/s2/archive_s2.py": "5bb2e452e8afe10dc8a7371006e53d33945430176af519321c0b5111fa95deec",
+    "reports/stage4/s2/install_s2.py": "9856a4e775943039bb96516823140f34ffac711597ac7cb90d2e56758786cf52"
+  },
+  "schema": "IHR-S2-delivery-helper-fixture-checks-v1",
+  "scope": "Synthetic existing-archive preflight, stream/member tamper/path/size rejection and mocked branch guards only",
+  "simulations_or_fits": 0,
+  "status": "passed",
+  "temporary_fixtures_removed": true
+}

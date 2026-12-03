@@ -1,0 +1,13 @@
+count,method,n,status
+27,RE3,100,kkt_not_satisfied
+5,EXT3-C10,100,kkt_not_satisfied
+28,EXT5-C10,100,kkt_not_satisfied
+121,RE3,100,ok
+143,EXT3-C10,100,ok
+120,EXT5-C10,100,ok
+27,RE3,300,kkt_not_satisfied
+3,EXT3-C10,300,kkt_not_satisfied
+26,EXT5-C10,300,kkt_not_satisfied
+121,RE3,300,ok
+145,EXT3-C10,300,ok
+122,EXT5-C10,300,ok

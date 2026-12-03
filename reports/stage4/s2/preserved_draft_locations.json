@@ -1,0 +1,23 @@
+{
+  "drafts": [
+    {
+      "original_relative_path": "reports/stage4/s2/analysis/5452d05a912601ac",
+      "preserved_at": "/private/tmp/ihr-s2-preserved-analysis-drafts/5452d05a912601ac",
+      "analysis_manifest_sha256": "810254c26e787e872c749b062c8dde8bd24040068ed0a359a1b038be6156d223",
+      "status": "early_unreviewed_A_preview"
+    },
+    {
+      "original_relative_path": "reports/stage4/s2/analysis/630c667d67d660ad",
+      "preserved_at": "/private/tmp/ihr-s2-preserved-analysis-drafts/630c667d67d660ad",
+      "analysis_manifest_sha256": "9d834c645b05131489953ead5bf28162b6c81991f612036db3c0f4a25d1badd5",
+      "status": "early_unreviewed_A_preview"
+    },
+    {
+      "original_relative_path": "reports/stage4/s2/analysis/776d8b1b31aa2f82",
+      "preserved_at": "/private/tmp/ihr-s2-preserved-analysis-drafts/776d8b1b31aa2f82",
+      "analysis_manifest_sha256": "f99479d6fa9664e3cd0b476cc055c37057ea75a9fc5b7a9703ff4ec38ce8e123",
+      "status": "draft_preview"
+    }
+  ],
+  "research_raw_modified": false
+}

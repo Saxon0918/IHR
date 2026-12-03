@@ -1,0 +1,1600 @@
+{
+  "source_sha256": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
+  "script_sha256": "19530af7a800b40bf545e43be09d9ed38ef487f125dc92e917ce2a86a627949d",
+  "input_sha256": {
+    "reports/stage4/s2/results_manifest.json": "42653c9c2896716e98f86938a6caa6d5e59b6b67c00bd63dc07799dc6f03f6ae",
+    "stage4_s2_runs/s2a_validation/1f819a1a65b3/0dec63d70e04/run_manifest.json": "f27736f13f655ec86bcccce6ecfab61f32d7bcc651c31cf6b4d07a7348e4eeb8",
+    "stage4_s2_runs/s2a_validation/1f819a1a65b3/0dec63d70e04/artifact_index.json": "002042ea7b0bb1ea7223dc4b1459491adb648f2539a962db6289301b3774993d",
+    "stage4_s2_runs/s2a_validation/1f819a1a65b3/06191bc53d66/run_manifest.json": "9d44156d7476444c81c0413704aa5f9a0ea1dfcef620a14812b8a05cd282a57f",
+    "stage4_s2_runs/s2a_validation/1f819a1a65b3/06191bc53d66/artifact_index.json": "a8b9a9b797580b185b1af58375317afbe1eba4deba41ef234aa2aea1c6883434",
+    "stage4_s2_runs/s2b_geometry/980f2f68d7be/06191bc53d66/run_manifest.json": "78affdb97bc655fc1c0dcb6b8b22db8e4e854917b9dc0ee8ded22cdebd07b31a",
+    "stage4_s2_runs/s2b_geometry/980f2f68d7be/06191bc53d66/artifact_index.json": "02457aa35d00cfba410ae243b23b72f112889fb03a4c11dc0d7f297129c30625",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/run_manifest.json": "d26c733a95303838085b0eec2041da21dcc9f8ee25a942575ed151279da77f66",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/artifact_index.json": "7143ad1d9eb9c3dc2bb62dbfac98b3718d394898c3348d37bfdaffd43af2d8ff",
+    "reports/stage4/s2/source_freeze.json": "0d57bf3ec844effbaa452f5b7ffb2eb5bd6d70906fcd5e62331369df776443b5",
+    "stage4_s2_runs/s2a_validation/1f819a1a65b3/0dec63d70e04/summary.json": "4a9e706102677a8f6f2f23d1378c6042d1f0e74c2dd3b480dd26b78889ffdf39",
+    "stage4_s2_runs/s2a_validation/1f819a1a65b3/06191bc53d66/summary.json": "42026e03da2302cdf950bcbae9b1389688802e200449958c99990e74ed1110d6",
+    "stage4_s2_runs/s2b_geometry/980f2f68d7be/06191bc53d66/geometry_grid.csv": "2148602485366d824f5c32f517decc3408e1f0300e27190eccb601c7f9da89e1",
+    "stage4_s2_runs/s2b_geometry/980f2f68d7be/06191bc53d66/population_inversion.csv": "c718b01fb0cfbe05e944957661748aee9fa55f63eac324f66a1c1ddc43d49f00",
+    "stage4_s2_runs/s2b_geometry/980f2f68d7be/06191bc53d66/near_collisions.csv": "57e69a8a89e160aae4f1cbe0abc099abafcac15233b9c1b670ab77dfebdd45de",
+    "stage4_s2_runs/s2b_geometry/980f2f68d7be/06191bc53d66/historical_feasibility.csv": "0998cdd1d5931726e5dea7946ac3567239d9fee95b7587dad2761f852daf8483",
+    "stage4_s2_runs/s2b_geometry/980f2f68d7be/06191bc53d66/profile_branches.json.gz": "97cba39c532ff8831032ab97b779feabf201ebadbd8d592edc572c7ddab50667",
+    "stage4_s2_runs/s2b_geometry/980f2f68d7be/06191bc53d66/geometry_summary.json": "938fae286fe944b04e57b6a3d63e2ee91856a401e9cec6301c7632042960bc80",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/oracle_fit_rows.csv": "e845439a533b9785a8c4576803287a891fcba79478ad58ad4a05181cce5b4692",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/oracle_extra_diagnostic_rows.csv": "dd255f04f51e41d62d31c2e2cf9c875964b46e43381d406052295fadd541c899",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/oracle_risk_summary.json.gz": "11c86e1cb77b59828b62b8306b36d96a1cce1354813b80ca98a35d8a840b7982",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/oracle_paired_risk.csv": "1592cb8e7c078603f1a683ab509ecfa2c3b843061807cc70d0e6b9705a2c91b0",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/oracle_summary.json": "2f08ad20a63dfb6d1d821dda87ace8cc96678324a0b8904bf6ac7d62f62a5428",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/oracle_checkpoint_index.json": "5752821eeaf19f51da785965e770b36e6e1d08d5cc6e42c79d405bbfd134e672",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/oracle_paired_bootstrap.json.gz": "32032498f7790325f99ed3da26b2eec87528f6beb6bd8d4ec7958b6c1221a382",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00002.json.gz": "64d117a93a90c03b3a544ff83390a3cb2ac5cba0af970b94b1a61dabc3b28e84",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00001.json.gz": "10044ca841a2c7fe1f5e0b2ab9d5ee7e057f10d4f44a36617f50d1311059bce1",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00003.json.gz": "3132dd1c8146f96999db4ced6d7a2e3e51feaf7e33e0c0bf8a0778b7a7fc6570",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00000.json.gz": "32020819e31e0433818edb1f046c4d095383ac3d54f9cf5584f79325f2ae5b40",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00005.json.gz": "edd5f458a9547c222a4a0904349109b2e42f2f8cdb68be614139d4b0d489dc8e",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00004.json.gz": "26ffa45297a7ab02899af07ee456987f1454c4509ff4b96c915ffeeaf804ad04",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00007.json.gz": "8291e8789777d2225a78a66c541bcb5ac9cee803cf26603099e0700a6929f05b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00006.json.gz": "1420b75ca9d929d371c5157a1fe438f504c1b494761c398e38d70fc91632cda6",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00008.json.gz": "dd3218092a1f7ddad817b5bb97c15a7369b99b0e1b1f4330a4ad0775e10359bb",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00011.json.gz": "2e768713f39e1c7fb5d1fd183ad26554fa85b9069a5e7ae901ba3cba506c7e56",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00009.json.gz": "2c9302fd531585231de4537f66b596157c08fdbc5db5d25b9795002ea47b4797",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00010.json.gz": "b20400f749f4431fd10eac94005d063eac85fb8316e373d1c6616fe9e16b698f",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00012.json.gz": "836de7ca70226b2362fb580b79782da0bd7e1f62bf3738b2c8680ba88ac6635d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00013.json.gz": "8ea8be43e51b6a5d61389ec8a61ff7d39b5b771ddd52e1cf594a1eb8bbf994f4",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00014.json.gz": "3c05741a1af01e7a5e0674cf51046c2762063eb2a909fca12f5b9c04fdd62c65",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00015.json.gz": "5fbc8b2b7aa4f1a36ca93fc1b3236e2b6e83d7a74d49ec401f1403f56515fdd2",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00016.json.gz": "6c68de9cf90a923c32d79c2d4f9cfcdbb0447152919f7e9225bed886f55de8e3",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00017.json.gz": "33f2f3206f7f5fc9f30bef86e79aa13a44e86d8515b19903270d797fd41a6f19",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00018.json.gz": "915d5929be22d81d4228ef1d9db8d7f519938c8bbbdea2314f9a31713d1cf3f3",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00019.json.gz": "0ee46d637a941689d955121d26f0664e01f59fc41fee9e7f6894cf247e5e8026",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00020.json.gz": "7df9a411a161a68aedaaccdae088069d2aba82b1546f8d52a909c4b7794b4272",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00021.json.gz": "64baa219beab7de6491e754fbb7bd70290e0ffa00e72ddd5a3c2cb4abbda2d0b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00022.json.gz": "28a82776b2ec6e68a3eb1aef5ab435908433e65def79a229f1d82af79cb86701",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00023.json.gz": "aaaf348870277cb70e419ece4958cba584fa650789a7149b2ac202671709f481",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00026.json.gz": "e4d725547971e5aad2065c652052777e391d674756f1c468e4fa363c480a75ce",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00024.json.gz": "79d844d061cd75b7e49af31c427e464c4eef2becb68f83f9db5c9750030e0ea5",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00025.json.gz": "6847d2b9f959f67a13cfad7588a083387f7319209304923ab7d7616d6e104d56",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00027.json.gz": "113a0a241e70db80a0c80977478ae67fda5685dd2fcc0cfb592951f5cec1f56c",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00028.json.gz": "cf1e2bc009aa47ec36b566158569ed16288acb020e00d72eafbe91563c0650a1",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/a293cf526fee7278/00029.json.gz": "6518e0b1219422d9ed933ab44a4e46d8157fcfd6a5da1be3f017702526c4ea07",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00000.json.gz": "7f97954307fc61340e7c74679813adfbd48ad533088f6f82ae8a652ed3f5347e",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00001.json.gz": "a9bdd5b48009e080194386f147f829ac188a9d7c7d0fc925725d8974b915df0a",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00002.json.gz": "229347a7a336881040466f3eda5f816291d046b7ea28793b1d090104d8bdc00e",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00003.json.gz": "b1187a53ba0d3f7eb6f3436fccba750972f02ece72cb35474a675438bb9cb96b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00004.json.gz": "555afb63002b84a00b278f245b1a566722b8dae078acf203b1da21c992127c75",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00005.json.gz": "df82b27f19a467ea87e1993398121c37138b18bc7082e9388b57e82182af9e90",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00006.json.gz": "d29f704577d6ca0f66becb927ac58c0558d1526391b912bab937490f20d4db47",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00008.json.gz": "5ea10dd55b80db73dbaf1775cfd170e0e0203ca2c96d091d952db906b56525cd",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00007.json.gz": "cb32bd2dc5b8cf4b41c0ee12d6c1d1cfa55ad8b25ce83d3ccad1d2bbd043835c",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00009.json.gz": "88d566bab76a503fb7d2494bafd1c963706525659c33250068897bd604790af8",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00010.json.gz": "50718096c7b6850a7c0a1d74df41237f206075eb539c1b857146ecb67c0b634d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00011.json.gz": "3d9b2bbf2b80e13cec585aa74fc9761aa858482e4cbb697ffd9625b01357ba6c",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00012.json.gz": "c5dfb97cea659ce733d51226e438f3a72c240c8eb08945e532d940960d43365c",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00013.json.gz": "228664e3524c324f3768fba4800e4bbecc9693215280b6acca040871291e7f1c",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00014.json.gz": "01b4f47be2f109d406da1c613a56d85dee11447c1207e03e0805cf013659ba27",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00015.json.gz": "e30b3b48104e0d66e4f4b1f67bdeec62bd6585ef06d334c97f1f3c0038510bdd",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00016.json.gz": "a906f95a070d57c20b72a879f4e90f404f4a6dc89048bd70529e6539f9362c4a",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00017.json.gz": "7cc2ccf0840553bc361c2d8f9a92bfbe08066d35598e6cb219463b52051f33dd",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00018.json.gz": "2568556c5da5024f31145ad07d6dc90561375091dbede4a52411707d82a91485",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00019.json.gz": "c5be23fdae672729438b6085470bbb9db4a496ac78c6e7d35205be7cb351b53b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00020.json.gz": "b14ae5b2f155af7e2899a08385fe1456dee78fc03d26d58a9c4e62e340446a32",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00021.json.gz": "b35a8dd335679a73733ff4e689d6ad93fe1ab72d4747d76464a17380f9202518",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00022.json.gz": "57793e61b89dc6ba91382adee60e428e6dd62b4ad813aaa3634212be371a043d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00024.json.gz": "99dd796789b8de37fc513792caf91c4934f663483c0eec29d8c98f3e7f8211f9",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00023.json.gz": "1e6640f960db4c696957d177d71d0aab4e452c501544e1c90adb2178c0738a86",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00025.json.gz": "63cb4e0d3e3e3cd94319eec65ea9d519044c188dd8df64a6b9b8b795f1913a42",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00026.json.gz": "11ad5d28d1c9c280049acd9378f62b09b64b264509ec1ee42d5acdabb3648545",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00028.json.gz": "0730dc54789eaeed01f9d0fa0f6e4b1ad4861cbde7bef9d5e1149cf5172c2791",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00027.json.gz": "35461a8fa5f8c81a028f5d00c116201ca1c4dfbacc3e9e2fdb749a833032e86e",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/c772fd2cf16bf16d/00029.json.gz": "d3a1a316d9081a32b4fd7f986e86adbd5d9b0f68c443f3b294dbaa79d4b02690",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00000.json.gz": "dbbf054c5cfa290fa08cb8f8c2437d0da6055df2b8500013946525b2f7acb053",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00001.json.gz": "cacf05844e75b81fd2e4db1c4fc8771ebd81db562a258ca41c319d10bafb731b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00002.json.gz": "3bb89d19c1a634e1edbc861f29201258d39467016e32442dee6f9551dcbec54d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00003.json.gz": "05cd79e0bd419d4dc03e475023dbfea2166a64e0589518d037c855636004068b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00005.json.gz": "03343e20b71e151459b4f9460176dca6a8b5378d0e295630a8795ac1875490f5",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00006.json.gz": "1d1f7fa0ec81af4fe9c31af54aeca68914f8916a2036114e0fe49586494f1bd7",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00004.json.gz": "44627c6f4e8bb727080f323793e37af0c514bf52370f408ddf18b4672bf11397",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00007.json.gz": "12de72eb24ca246da5107a63804462004d19c6e1e19f4efcc1855b02ef2f8228",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00010.json.gz": "7c1dd5c8752aa99c17e507fd7a591374027768122c0487034fd199f2bd39707d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00008.json.gz": "59b17a8a3d8bd808e52f68de67aa31c5e398acf6ce9fda7e8930e48469923619",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00009.json.gz": "fb4ab4440fbad85e1326ddb875b90a17ecd9915ff3a25def850c4266e61b899a",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00011.json.gz": "6b9b55e0c1ba5a0885cc70b9da75152b600fe422966c785770b289b5e2ba57cc",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00014.json.gz": "c544112b08fa32b10544f0a1e923618daeddf637995de4db856ae81bcf469dad",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00013.json.gz": "cfd97a72feb7ca9a8199abdf0eec05b04c04a7b18489d4b5ad36b878933d8e5a",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00012.json.gz": "feb5d1d048eb97bd15bab07dbaaebca41b24d923a56d918903f9792a4e9efc05",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00015.json.gz": "8165a88d9599f07747f42cdc6ea56860a68d600f2989b099015bc51c67023cbc",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00016.json.gz": "42bc9b2d8edc7ad2fc1454456609eba50235a99dedd393b8896d494c8cacb413",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00018.json.gz": "ab9a292bd0365e812fe2a0f8520d83a5f4ae8b2a42245587ca08c69449d1b337",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00017.json.gz": "8a5819f606d599017c74a005a0fd66a2a8c39f318718714a5348e31e2a7cc3d2",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00019.json.gz": "8b01e494dff31122b9fc6e852f67afcdf8d6735461cdfe54f17aae08fecd6e60",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00021.json.gz": "1ceaac466184c5979e71e917172bc1742303e8245ef543b879c37d85b9222fa3",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00020.json.gz": "420586c7e220f67d2622abe7071b23fecd601c9a8debaf7721a04e3109bf2207",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00022.json.gz": "2f5cfefdb3c6c1c69f77639bb9a53dfb0de03dbf6f229bcb34ef8adae4babeaa",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00023.json.gz": "6a5e2dafd2170392dce62096d12dd30aaccc32b21d6c5fa670f159c153b2bb70",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00024.json.gz": "49d3e9f70b1625b24e433faf52db8f96589e2081398bbff1e25d7f429fab2a15",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00025.json.gz": "ecebd435c5a8f131cd6dcbe4292003dda810c5d59ed74b0dce7d13d2ce7c5f9a",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00026.json.gz": "73dc004aa5a83bbeb1daba9628b22efb59880533e6d1f96e0e7461dd243e8fa4",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00027.json.gz": "4d9f089aa455dbd16dfb7bff6b4f7ac055d5e32bcba6c624c1b05b480e4941f7",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00028.json.gz": "818ac2f0b7e863cebdf02886b9eb2f8c963ad69235a97b442479acbcbf8c6257",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00000.json.gz": "aa984e0762179cc02192b3c1b9f37ad8942dea5498f4828cae265b0fdb87020d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/40fe20fb469fce6f/00029.json.gz": "b1f9470021aa23a696c9c305f7c3610e892e067110b173a01509e412621d3964",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00002.json.gz": "dcb9beea1e71a8ba310be8ca3844075f5f4b1bd7ae878b3c953bc2ab4ddae3b1",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00001.json.gz": "9ddc5cb22de4b32b1eb0448d5648045ddfc9d0d125b81f0824da3a81406e564d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00003.json.gz": "5570fa914c2669223c499ccd395882640bcdce62579086264ebe1205432918d3",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00004.json.gz": "36766b22377484ec3da7b4708fdfebe36ce41f0d2808c7ca73a45b81f535b571",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00005.json.gz": "bb69b6bdae5f66640e58e79a6296e3a80a0d86fd8e2c605e1834514880cb9adf",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00006.json.gz": "d279ec7fc13c24097c6f811177d1798455b81a87e69c14e9b26bc23f135b71ec",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00007.json.gz": "ffb57cd2f7b1dfaddc773feb54dd0614711b2be2ffa745567500a4095bfe4748",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00008.json.gz": "e8efe1db45ff7f80cb6cf68ffcc4272b67bf366c6c00b59e11eb0be9ad6cd852",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00009.json.gz": "fd7743352748643e380064a038c79a87f4581f049aa92171325845b764c409fe",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00010.json.gz": "b8f44011d92a6df43187cef5d9399a70723e8f2d510c0efca4ff1b632ee66e56",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00011.json.gz": "c6234cfd0f15486181e0353531003034165f9bf4be8d402bbddd2963a528be68",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00012.json.gz": "e6b92fe7f7320a18d71d1e640daa5dfb99db1b3cdc91e82aa33a01b917c0084c",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00014.json.gz": "edf1bba6aa87a50223e05a8c2336820fd1c6e6df3585b3b3502161f75971c7b0",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00013.json.gz": "dd168c52aab6e7dad36040e0e4b90ca80bfbb0a4f2ce03dc712ed4d29d1c29e6",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00015.json.gz": "48bf8ad23bfe255c66bd3a092b9e094991837af2a8de344dbd988fc5c8ec3840",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00016.json.gz": "2e39c450fa8d96ac8269d9ca268b43424230e0279961839893666f1444264c45",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00017.json.gz": "a3871a5b0301e757028431b730715583b4bd80a5d7db8074742687340953370c",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00018.json.gz": "9a9e58596dad944bc6ae88de4e544577668027202be8a0d7be4b8943eeb38fa7",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00019.json.gz": "a4c35413fc58281571425409450f10df0f3a0bf8d442743b2e832bebe5887e80",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00020.json.gz": "7a25098c578aa0ece5c3eb26d40670035d02accb7dade4b1a0c41c20b06c78bd",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00021.json.gz": "bb66e571fa6a4df6fa873c6f7bdbcba66ff38f7e33d8ef839dd843378f4c6584",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00022.json.gz": "4aa870559bd6a5441dc19acb6378e7c101e4120077d7a0c5374001a54e09fc1d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00023.json.gz": "dd1a15a719df6beacf6433eee76b4cd28326621e80d720a4c9eb4cb7d12cf5ba",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00024.json.gz": "7440cc35d9b0270befcc77f646ce620e0a7126d77da76f136672371bb0c125be",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00026.json.gz": "b122dd64fb8126afa3276548b988cfdb6f0ef57af72390d795f849237428412f",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00025.json.gz": "d666a6655500f76fbac8c87fb0d4c945c04f6bbf195713d8c9045a6ce155851c",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00027.json.gz": "de7fbf83f5456cc24f9ca5c768ea21e417d17c01ead4d6b6b3a094fc102f1ea5",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00028.json.gz": "07829597f05f4cacf7898e79112babc7091e9ea31e0cfee4e12a49afeb429c60",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/9f6839dfc02c2fce/00029.json.gz": "d2f253f376624b819ce84cc28f10babccdedce7e61671900bcad52510ac9c05b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00000.json.gz": "45ce6b95833ede0d1fd4465442e1f1adae431502bc3eb30bcc270549b0f07e2a",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00001.json.gz": "934f09cbb6ce80fbe7897629372ea1785169419169e366af0b9c97289c09e92c",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00002.json.gz": "74e4620bf2640d94ba61b9c8377c70fa2470395521c90911aa383ac77ae5fea2",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00003.json.gz": "7f610438303ec699f2057abfa238c5081c0d1f56f90304b90d6aeb3b7376ed50",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00004.json.gz": "2c11da3210ffe7e05ea9deb79f270822c63a1960ecda764eaa5a045805e9a6dc",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00005.json.gz": "e9437c4d0fc77bb5429b9b58e42746fb4a0b8c81535149a3e1089ef25b4c3818",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00007.json.gz": "b935c8b2702087d9ec71aafd9879b3a8cb000e8d53ce3249cf565b09626caf6f",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00006.json.gz": "bdbc7b15a2362c4800dae5b12191ef3edf0084303cb43654bacc8b75a94d55e2",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00009.json.gz": "dba27cd7e308411f83564900e6791d81ea6e529a9755d85b9722865e66845761",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00008.json.gz": "22fb40639139da8c6bbcf49785eabeb5829a732046ea90ff3e964af92099747d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00011.json.gz": "de4112b4f107582b44ac74b81da613f4187f093c7c402b76881ae8845006b1c9",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00010.json.gz": "71ba1370c03dd52114f2d4c82cda60e13b77b5cd97c139a3644c3e3b9b1c503c",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00012.json.gz": "746cf24fabd808518e16b55d075eae04606a8d9076845ae599e9eee9093446d6",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00013.json.gz": "b8caaacf5ccf6dff39d65e859e3273f39b21e394f3818efd81a56fdc38c284d2",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00014.json.gz": "22416fe0fd1cb91272b361086e7cf7d1056cf02cc5b6457d49e5cf6dd41ebe58",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00015.json.gz": "720e17a85aee9b1a314811e5580ab2c2659976b9c7ce5974e0a8f78befcf8b72",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00017.json.gz": "bc3085ae9f1fd3d58ddbcdb7535068cc74eff23625bbb5bab6e8c5ab1e261f94",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00016.json.gz": "b1c8d91249cbe9f9ae5ed7e007b972693b1bbf12c2fa623fd11b91c4099510ce",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00018.json.gz": "3a716c2c63671955b4e8319266c960e18ff4061bffc412a51bf326b2458e8c8f",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00019.json.gz": "c5f50a388933cf91a62c6691fa8417f873422d7b1241185b401576db38e014fb",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00020.json.gz": "f4bfe3064aa0456c4993abc9b0d90d35bd6650e4bf5aa375541a5f1b81466721",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00021.json.gz": "bce970281b54ae1ef4e422a9347f860b4cc7f2dac5ce85e45981688a9841c2ca",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00022.json.gz": "89cc692fec70421e5f9d2f21fdc5f1c3ef14c15d582ac78dd9f5d900989d6754",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00023.json.gz": "8ce3f5a076c5489c8a58bce9ae9ef113f5e88eb096e37e88486cf9458c1f08f2",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00025.json.gz": "0bc7a5a36a86ec397fd8d8749e781835da2b5008055bdf4a6b059b44cc86592d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00024.json.gz": "f8e88b6c81a705a386aea3ff616333aaca716cb4d6f8c09c2477c7400fcba586",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00026.json.gz": "b45b0bb7756acf259c588c9c7af263a4d68d5565838523fe4fc5fdea108d7962",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00027.json.gz": "cc0fdbb9b4896bda5bd64b16a331e19705f10c96dcf138b52c43bdf44290df29",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00029.json.gz": "c3c00b813be3c7a025535eb0c8a06bfb75ea5370b840c8b236d970b77a684895",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/b79f3174ac9eecd6/00028.json.gz": "0889cf1474d352e7a19b48a53b224a1c91718536646537d61fd55c4eb869145d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00001.json.gz": "5ca2bad7f675dda7e79f6c1cedd51cd73fc36dc0fbb4fc044b64eb92a15769fb",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00000.json.gz": "fc3049af6370bf2027eb2627ee3bf61dc802f68c5a65887f34f47553d90055b7",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00002.json.gz": "2affb238e4ed49ce0097dff02bedd163f6184652bbcfeb931f6fa16b9f00ea44",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00003.json.gz": "f78116b71f73310bb830bde7ffec9e8db9e65f76f11be1061c9033c2160b4a58",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00004.json.gz": "bfc756d3286a3866b02217c1d450e130cc4629b7b5ee94844cf275161f5c98d0",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00005.json.gz": "2869f767d7b740dbb7fec36646f124dd396b394746cf775ca0079914c46bb4db",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00006.json.gz": "b282334e147f8545b273d6ee5b6cbe352a8a962bc91ed9898eff631681a81800",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00007.json.gz": "3c3d84acb1f4ec0acdd55559e2c74e594e8a7f1ec3dc1e5ed27bd6bcde0433f5",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00009.json.gz": "b81ad7a3a6f228d240406f7a2819da418275daae6da9ac8a8ff69eea976e86e4",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00008.json.gz": "5f231ec6c4570ed8a1c5b70784fdfb8005406ccb6049f99a4ce91c66791ded0f",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00010.json.gz": "4bf0c4754462042f627a594cdf1abfb4d32aab95acdd1ba9663175607a07819d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00011.json.gz": "3192658cc239be497997fee1ff284c27a15506333a38ed862d1affca8e28ab36",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00012.json.gz": "7be24a7e3d98d70b100e25ddbdc32f126bfddb0adce6b1419a217298c96808f2",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00013.json.gz": "f1290a9ca37d26bd1339537fa36c46fa8971f7ab0ae0e82609d766b9fe320876",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00014.json.gz": "8909b8a80a382de9ad1e46c0a7de63a3aac7844991043beca3ebaa03960744ee",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00015.json.gz": "ed9bfb0f290c5ccc202b453cad3c537d33ed421b3be34b6e1acd7d16d5efab6a",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00016.json.gz": "2407f57f624590034fd0ec2b7bc957e69d38e163b0497dfcc8ab11758ad774c0",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00017.json.gz": "ef03f3a0b2368bfc51d81baf7243716fcfed0e48c3b7fe6b50e815a4baf90544",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00018.json.gz": "315ca66082ccc060f3f44a6ab8d16968b992e290079eb3cd0893cbb6fd1f8f93",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00019.json.gz": "91ff298a328e3b921a87c673c704b1f637baefb1de3c698bcde74615aefcb4cb",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00020.json.gz": "5e0472410647f87df4b11ce5f6450bfd99ccbf0d61c2dcecbb047dcec6656091",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00021.json.gz": "8dcb8bffca4b6e41a62a277b8a17bde3dc2f0401eb66e4e6c07c806777dea0af",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00022.json.gz": "dc1dd1c71f6ef2258df140bced5216b4e427f3de3ea74156070955c835e0ebf9",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00023.json.gz": "286715b56af6323fd320d2040f83a512de46ba2836381e92b7226282f29a5f71",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00024.json.gz": "ef9c0da1b6ea868011a1ee55424bf55277acf091fdcb23d6ff4aac14e28144df",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00025.json.gz": "35ab475efc32eeb3b752765ecc747adebd3b7def36f76a5b0c753f675d022891",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00026.json.gz": "23aff5a144c5e138ff918d957be654b153df0df6f72932dbd4e62488d354c724",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00027.json.gz": "5fc9f9c8059533a6faf2befbf6f548d3e27fb638c35afbcbfdad6f7e88a8b18a",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00028.json.gz": "8b4466c76c2d3fbfec6e97887a540adc21ef1f9be83436d6e63c01fa3536c612",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/e216103c6bef788c/00029.json.gz": "f3f3b0f5ffe22ec2743158242a574b761cc6b17c11faef4bffca070b1f4eadae",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00002.json.gz": "062f43146436d62e809a9afeaa1dfba8fff001b49958479152deef44df8de371",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00003.json.gz": "4f32cfc92d2794be2e5b0f184f5acc47fdaaf33938c9febd284c36eb184ef140",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00000.json.gz": "2152a60fa01999e6c677a2fa555a37f7a06e5631d226b66542db0d2e2a341f2e",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00001.json.gz": "8eac9fa4120676a981dcbefa77c48792032dc7daa63a7c61a56bbcd9af8894d4",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00004.json.gz": "0253839327e9281d0f3052f2ade7edbdb31c1d588aeacc2f5317fcf60f24b2f2",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00005.json.gz": "ba504ef0e965d28701e210fa5de848db09fbe9626c4311a501cc9bac71c1ad6f",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00006.json.gz": "9d27b66c03e828b38a01ccbf40021a654424b7c5c9e3c88d1b013b5640f87e8a",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00007.json.gz": "add2d934354aea10a5a8d4180aa1c1c4cdcc4306522aae2be3c426b20de88577",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00009.json.gz": "58f27f2a825167819c5154d623d2857a10ab3889a7a9cc97283afacb3e3432e4",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00008.json.gz": "e9be6fb9d4ced3404eb681b48a105e07c7dea7ad9e7ffe96ddc4a08fc967a189",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00011.json.gz": "d6d7525fc89cf7f6a855441b6eb31bdb79a365111c62eecae91e2e9694a44cba",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00010.json.gz": "8c8fb1d28d58a0d3d3e87467b973c6cce17df0661a4ed66e9f10c977938e9a21",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00012.json.gz": "f5820e1e0f11a1318215082ebe8f1c76048d8cff6e959b5dc3c01924a2a692d5",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00013.json.gz": "f0c4da87ffb208a9743bdac6c3a385f488c392c1ea76c1909c23da6e53ead527",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00014.json.gz": "4b68f0f73263883ac5b235333188d33c126a5bb672c478e7f58a8099bd4927a4",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00015.json.gz": "4e6a56f1dc5885be25ceb0c600597ffe172fccebbf304f0338dbfcfc723beed2",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00016.json.gz": "2c248ffdc9a7a3b8de8d8051d1bb24b771da9584ae483eb126e48b26115b05ac",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00018.json.gz": "c20fd4bfe186792021cd5108ddd3619d532a26f8269ad7007a791adc342127eb",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00017.json.gz": "cea77fdd2197e38bd1154cbafa6d07e4b1e245e2f542d1e47cf0c91e7551d72f",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00019.json.gz": "f2b1ac589b1c95d33c7ff89bd1d96b75c0b937de8dc4c2723842ec537f3c99e2",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00020.json.gz": "c7db59f2ce020e0eb95173b33151c14882477ea61d4f39f0efb077ece22ea07d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00021.json.gz": "27e541ed127c143238c15b5abc2fe0d2066426bdd17600f7f87dac94acf4577a",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00022.json.gz": "c59af69827cc97b915a45ec49f71138468f2bbd2608aa5711251aa937cc2a350",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00023.json.gz": "95763228c6a595ffaa1a6f9090bb3226d67310a36c84bee6793bb176751e3b3a",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00024.json.gz": "76160339f3d2a2b94cba9df498907e7a7e0197d3ee82aff8754ff8bd9b8562b4",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00026.json.gz": "559f1642d08ba097c0deb5c08f7baa28bdeadd51da9462da9e13a4778e845882",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00025.json.gz": "325b958d87c50c642d3da630ae048479447170d7873cc08af137554b9a778bf9",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00027.json.gz": "07645772663063c2fa8e179944487349252f5e9d6c7be79947319819cb12edbc",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00028.json.gz": "37931bb31ed4e582b44a17570fe36d838845a0888f8d5b1f4a1968e81e6d03ec",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8545f2a89fa2ee28/00029.json.gz": "b486ee623611711fdbb1c6c606c362300119f7095908891c13f7321e3152cbf3",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00000.json.gz": "b0ca06d8bea6ecf4c44165dbed65f22e06a64db73bfc4ae28390f310828ea9b6",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00001.json.gz": "3002db4d58eea1f8e6f894b7555158510fc7c8bb5adcc9e0140b4a753dacb91b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00002.json.gz": "14ea298668cd8ebc1ca2fad74a3e1144c68b37639ee3c57db2bfe4d1d242a402",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00003.json.gz": "66b4b4d41a6abb529b922606129b85fffdd5d78904de7002c67268bbcaa32d88",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00004.json.gz": "be161523fe981c890b959400c2e706c4200b04b0e577608ce0135c823f746050",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00005.json.gz": "9e80803dca94c73297b020ea87871e3b57736a076cd52045565544bd642f55ce",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00006.json.gz": "49a4f3f37cdf302b983f43009f13c2dacf6698c138c03e88c94f0efa26664d7b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00007.json.gz": "ec71c231e77bc77f0b9b1c9e0cbc3c2e90f15aaa2cf09376b50a77fd7676a24b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00008.json.gz": "d82ce2904e079199f18e571567f96f3527d6caff800868954d1e2ec2188efcc7",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00009.json.gz": "f3fd59800cdf39ec087d9d61f585af635c614789b8471ae9e7ade59e365e4e04",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00010.json.gz": "616a31b769e2508515bd7a7c0a716ea3a2b89ee6b5efb1c7b9ad6f35dd16fb4a",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00011.json.gz": "f7e82c7f78e6a361d930f28bb084ff0303fd51a7c434940f20e74fa9ee0085d8",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00012.json.gz": "5f5e7b9208166f843cb659b22455a2bd1a0fe1e884b6e1402d6bc9e7094abdb1",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00013.json.gz": "1d858e8613897f6d7294e68cf570e9e819914e265a4772487535023c33e4b4cd",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00014.json.gz": "1ae88204bb9f40500917f729b79f0183890603e67e2007844d2a98d8977434c5",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00015.json.gz": "f4f54aeadeded24e1451308d82954a3f13cbeb476ab35ada64c8656e141cd9b4",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00016.json.gz": "8c5e300c2b04ecff014d2120b89e39a9ec09ff006856171ff2b429a7494cb08b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00017.json.gz": "7a394a798129fc06bd2961cfa061bba425292e0dad69f979a872cab4fb94f1b4",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00018.json.gz": "0edca4806fc73bffb9e3edaa2687ce8a1f7ced0342dd67685bc1993e296d934b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00019.json.gz": "e3fe6333c11a2c693eb4b0da837c3d0c5a1befa8a78725c0f418a56bbc8bbd20",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00020.json.gz": "7a53f8b0485cb049a69e60718461c424df1abf358c6acb6dc7794a989c3d2517",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00021.json.gz": "8e2ec5170a5bd12c1495c32df94864c44e898335398e9e2d0ea6b4cdf885884d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00022.json.gz": "b034ffe74d5277e7b83af59e3e01ab9b95f13a1ce8d0684ace02cc008a930926",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00024.json.gz": "7e2688af7ab307bbb6cbd48f9b0363bfa4fe8231ec993ff88af79415a4d31667",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00023.json.gz": "be2564c16e79c26bc8f12e27a7b05c49e2a2b32e0f288b39a868dbe12437069c",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00025.json.gz": "4673dcd35ae03574b62e5362650c451b10032f0ff4587cacd50c4f045ac2139f",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00026.json.gz": "22b290c30433bd4f9e928c1bec427d06a5fa5fc9619fe6ee2370358625a16c29",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00028.json.gz": "76e217abd14b4004f5fce2a3eb7016802912a3dedeb7022dc651acf0c9fbe367",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00027.json.gz": "515e1cc12040e061b31dc76214174266e0be1cfc3d7217c6d77b0fa87bc4940f",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/8ce075afcbced1a2/00029.json.gz": "c657cf925eda73c43a22b4ee752c37b4c1ca914c84f49df454decef64b60f2ce",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00002.json.gz": "477b1284ab25d010f8e1bebd22b18e560aff929f546de9e3fb9ef86e74b9fe8c",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00001.json.gz": "69ca7196577d75afdf42732105994cca22fdc303f06165520c0452d5cc72082d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00000.json.gz": "d7db91a8a02f77e0b1dcf9835b98015dcb2704138987af9e3700fd85c8a99720",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00003.json.gz": "beb64c1cd2d861307ab5b409d2d04abec05b16354adc6eb6de7a0e98a496f5d0",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00005.json.gz": "0766359452b9de9e75750fbdaf929c73e188bb4ef31b1fa370df235d2243605f",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00004.json.gz": "2a6a12cfe3194ade518d18546604635516b9c54913fea983717b3114c96a964e",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00006.json.gz": "fe42cd5b9c4650e6477aef589ca205554cdeec8736eb68736458b27bdd9ef67b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00007.json.gz": "eaee7095ab249a745adaed01c1233b443e90099b0e9490b8bf49f6dcbca1bfc3",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00008.json.gz": "56dd1c5c44572424cea80f3436dbed3bfa5c796e68b1c9fb3793902da6f2dda8",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00009.json.gz": "d3d66d77c6f519c13092e7e3c6e924c0250b1d9f3fa7f23ef9247143e03fb4f1",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00010.json.gz": "c5546415b6f062a84eeab60d777b5e5f1c87a53b289dc61025a4b61b5591ed6a",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00011.json.gz": "2a6049c58b4cf440eb453e095ee4edbea8af7ecbfae96240ff5ef9016da64bdd",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00013.json.gz": "b3c7494d7f31e1f0defbd2b509dafeeea8f6b233181d058d0c66dbfa78fcae2b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00014.json.gz": "4df8035a06f29a807f3097974e82ed7823793993fbba872737e42f497030410b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00012.json.gz": "90c4d52b4ae53caa01601b9db86e12e9d807626c2c20691482f42c9bbb2a68b2",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00015.json.gz": "76e4476f2d5f8a367399e20c20e10b1332cd71b32f29f052c18e53ee44c53e0b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00016.json.gz": "62528257f928e50b00b9f81919230f649b95a78735ecb26e4f4088d37c5e64a0",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00018.json.gz": "b5438f1813f20ec2333085c68e3bc4513db267fa472ed2fe93073257adc7e9ec",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00017.json.gz": "a58efdc71edff2642822f9cb3391fa5decbcaff485234e4f695fa683846aaa17",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00019.json.gz": "ed08a1f3910974d0b1481c09d2b1c2ec7de966e44c1b0250f7f7ca1827c55d6d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00020.json.gz": "441f758b77c771da49cf02f18d60f2f9c448006a1285b4392347c19e94d3b5d8",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00021.json.gz": "088f6f01143b124d378e43c2c153204c36704359cc51797f5b567dbb9e3217b1",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00022.json.gz": "dbd5f12b4a691a951b30563f06520291dd3be743e7b39e58ccd5aa846f0f3fd4",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00023.json.gz": "c55649829d7a275eccb08ed9e092787b0a577b76b63a0403cc6800b3edf9e733",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00025.json.gz": "435d181da374cbfc058186ee901fe3a17b5d2ff61ea223648a19849e227a36e2",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00024.json.gz": "83749689ea10d3a8962b5044901e1dae01e8b69880af3b3859472d1755b35f92",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00026.json.gz": "2ed81d7c9aa7474874fcaa653522e37479c54c5039065213ab8f4a425234afc9",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00027.json.gz": "4c1c565878fdb25a1f50749697a23d3fa130b176765813ec0ca44f5ff76f00a7",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00028.json.gz": "a9066c69f95e2ab5decd06ada40295d413ac6fde6246b5be63106466d3e01cc7",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/7b6f6638abd9f7cc/00029.json.gz": "0109850c08fac91f8af0cbb2d3a83d85196f9f2943b808efc235febc55aebb91",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00000.json.gz": "551fc99aa9a5cb4c034034425ab5d5e1b29981c180b5d0ae4460cd906f6b0156",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00001.json.gz": "0acabef0ddf67648ebb78f44523d99e0b64dfebbe240b354e4dbdb00900aa4ea",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00002.json.gz": "dbd658a8ac05ab266c32810def482fdf6d4f46c2dd3e1786dc6e4e678d9f4266",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00003.json.gz": "96677c2b938e64d2c399371ef5ccb29a285985eb3122700612addef6d7483192",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00005.json.gz": "fd3fec755ecf93d57ceb7cdecf6023a8be4db387f7da4c694f8c0287ec5037fb",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00004.json.gz": "8f368a50ab04fb353b8e462965b1cc370660903d82e83d810b32be985a0d115d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00006.json.gz": "1728f5ba8bc53b63162b31fd86a9a18ad0bd08a3206f7d5ed114d2f7a473086e",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00007.json.gz": "22eb222885149187ee40eef5e9261e096e3d4e02f8d78a19f24333035012a3ea",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00008.json.gz": "5091e1d1a0ebf34aa2083ba071e0777efb5970780040bfd656300721c39d15ac",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00009.json.gz": "c2ee98c46399a6df830b8bfa0a4ead2a1c9edacc46833584f86ecc0209ee759e",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00010.json.gz": "fa490f34df91f6562916b824a3db98b1a4744a3e137d6e641f9f15f21636c7f7",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00011.json.gz": "0f4b4858c8486adcfd397db4ab470e1bff9e4b1c8d7258cbdaefdb2b4307e3e9",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00012.json.gz": "51373c43712e899df3bb49692520b838b9f8fd5e8f2a5c2b07c09d3a831147ce",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00013.json.gz": "4afd7bced5abfcebd5ed6f97dc1b0dfc16ce57c701a65ca1209fd08da05caf3b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00014.json.gz": "9a15097c83a1f819e5232faf6adbbf52e7143e04593ff77d758cea763373970e",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00015.json.gz": "c24bd1ff86357c918c1e086ce0e754880cbcfad0d01917f376ab4b93fc3e8d82",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00016.json.gz": "d02894600a3944dbf517a8a4b808c351528e83c78b5a419f6de362c77cff126a",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00017.json.gz": "c4c128fd7bf9149da693682df5aae861d4c3b7ea8d66d86f721431686079ecc6",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00018.json.gz": "2e326e9e6f91bdcb0013c56e634201da51dee102fd7e7825d4507cbb084364dd",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00019.json.gz": "24349d6e4b9e1a87070d12a68b24a9d13ab0ae51dd6f9d063362917d115788e4",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00020.json.gz": "6bf0482b9d047d269633a598b836ea3a6aa9d6c9a2ef45f1a30e8bae9014c734",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00021.json.gz": "0de26c40a88270a9eacbfc7e51d788246551edf90654387628f48823fedf3b99",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00022.json.gz": "189fab0d30114d697996bbc9f0eb54099e17c6b65cd61a661b3cbde79dbb9a14",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00023.json.gz": "526bc3337b0c7af0cfc4399445d3118eb0af83aa2351177daa565db86eca2e47",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00024.json.gz": "7f4fc9e8956ab6ae06f4927c9a812dcca3748d0f8bd1f9a84c476b7ff957a769",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00025.json.gz": "67559efbbb437704b0635cc704781e5ac3f7f6702a127ce405882b0c7571bb4a",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00026.json.gz": "04e7388fb3522079888d62e232b665b5f379a83383ce4dbe4c7b9fce183e51cb",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00027.json.gz": "e787822afaefb0120c47e8fbbdd54ef7813e88415866026c4c5915d46cdc47c7",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00028.json.gz": "86492dfc1fb86772e6916bab8439335e26d3e497b91781ece58a694448b796eb",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/597ec2866849f7d1/00029.json.gz": "7c3dc83c85c6123d83e7b54a3da473e0d3755dcb8817270bcc64cd8767685682",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00001.json.gz": "d50ac02441cfaf3907bb65d1c9319fc7e179ea9165e84b524aa322c714d165be",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00000.json.gz": "dbe589b158e81a1c6a631c98f7aacd86056f6f139dff0c97ca23f49bc84e4aaf",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00002.json.gz": "24046e758595e6fdec3cf7d8e281939cfd4f7101adc1fcd0d00a10388369385a",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00003.json.gz": "3894b3bc50d644186c178e988f706696a27e2590aec3634bcc1d72bad8120c02",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00004.json.gz": "8c9068574af9b2b61fdf8707c9a2c9b396a6cb8d9467c1194a9c517a6395046b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00005.json.gz": "dd519da9a381c12590a7a01878157279883aa01d66b7fec805ebb76c31c2486d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00006.json.gz": "8da1aef2d39b5914abcd26036a23b50ecb56733f008d7ebe988d9be439a73e9b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00007.json.gz": "a3e217f7346c2cd3c969d40d476e0198e62266eb1d9fba56bbb4d95a979507aa",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00008.json.gz": "3c3e7133f08dfe9c9dcdd4d231ca52dcfc5ca754da8e1292d6b0c02aa2409c48",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00009.json.gz": "9a86b393251a7e2fea483cd43bdf9e134fc7ac418b70e84dc8f315e6b299d909",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00010.json.gz": "ee6b5ad3818a8bf5c741c933da96e6443ed577fda85e184cf21c784e03406c86",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00011.json.gz": "5e90da5973c2e53417dbacd5511709de76f6279b9d6ceeacad7156a0045f40a5",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00012.json.gz": "38ca7378d679333fd8566f1e3ef2a08c292ab1eb1eaa1b2a52138c64ce8cac12",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00013.json.gz": "f61c49293c6a7b1b5012085e86dfdf38dec7416f85e1e7868e9ba9515e52c7a1",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00014.json.gz": "94bfb2d841adf0e927fea930aa6a9a47bdd7d9f30217b257d1a0cabcf208c407",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00015.json.gz": "199fcd296a6feee9c1c174506d367a1de03cf0cc19d487e5d733ae67ec6a1df0",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00016.json.gz": "bccb68a8d7c94149dd9a3dea24c486ef66b197ad78590f8243353a36d15b5bf7",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00017.json.gz": "48a35fb635df06b53def58214c87adc564197b0342dd441b2763cba0d1a4835e",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00018.json.gz": "66f9bab53d3f56d8320bd6cde545077ad9c71cb6e6d2f56ead8f4cdfef77ad1f",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00019.json.gz": "5602d6adf26d7e2d41553a2b2ff038c3bff2513410fe476c5bf99b9fed726e07",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00020.json.gz": "81adb9e870c2a108a1371033bca261ba519511ab30d2e9cc67f6099e810b52aa",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00021.json.gz": "8a4e596492ae9379c38a366715a43e5b44e9d9ed4a5ffc35f124b19b74869a74",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00022.json.gz": "c9c48781481bd85db34d6647628b4d2cb478e7235b89a2e4510ddb908ba5debd",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00023.json.gz": "38d0383f51588cf1d78967ab89804f2305efc68601fd6446f9fa49eea3ac903d",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00024.json.gz": "fb887bc81d6463718d0d456700201599574c3f12575b75e19cdeb29b89fad26b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00025.json.gz": "41977cc939e10f8ab900e7227ce5b8a46b99ea468569610bac78f0e7ff634ca0",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00026.json.gz": "80210c4430722437dc6fd89a2efad18e40f1bd15749c6250ed4aef894756ecc8",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00027.json.gz": "20ce35c556cecff877820d4f5df6f717bea6a1ecbf55fb9093a601bdd0c63462",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00028.json.gz": "69709ff24adaf98ef767f25aef7ff58aa6e051a185f3e613662f1e391edf92e7",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/397f67e4b4534d80/00029.json.gz": "259717430e665905f7d9d35986ee0d6dcd7b5a0387a193276d5dd7a1b8a9d0c2",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00000.json.gz": "5c6ca3908816fd37edaa7b0bbcd065ef06f97f86ca60663792160c1f68bfb47f",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00001.json.gz": "d9ed63ed6fca96b990c54496b85064951d685d0d6176977a0ec1164a628effff",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00002.json.gz": "f5709eeb904c32765955592b1411f2842d1a63f80af1cd339d710f99f3b24f18",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00003.json.gz": "bf1f28229b333224dcaea83b301371ec5f5ece382688dfabeabf4511783de67a",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00004.json.gz": "0c21e38048b3781a57fd8aeff4231121e60b530d12549be612d20d30af8abf49",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00006.json.gz": "dfd191941dbd7f00f99f2f3ed8e2b119e61432e64711ec0352d39b0161808c4b",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00005.json.gz": "6603247f48068af77a7d63dfb324559e04453c8447afa0c6aa8b45d00e423621",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00007.json.gz": "3e428d6d49ad50dd877fed0a571f54274a8cf9f594c97fef258a86825b967828",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00008.json.gz": "1e900b4cd5b064ed95b2608f4ca8f73a7c7bcc1837993caed0e1d31f6c7e9526",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00010.json.gz": "568ee0c85a326574dd2dcddc3322a37b52e0d78952c6c114fae92eaf6153ff49",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00009.json.gz": "17c939452b13133dab40980b1ca50c285f1910a9d208fc41dec8ab504f203aea",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00012.json.gz": "4ae03a6a6f88dcd7a214da397fa46b7900bd696bd7bdfbc871edcc928f111f56",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00011.json.gz": "a54b5538c4c93254d769a6bfc9456c0daf16eb66c4e6765a031191c97b8701f8",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00014.json.gz": "3459999cf519777cd04d26ceb1c1aa0bfb09265b1383c8be23024636ac9b7ade",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00013.json.gz": "37e6baeeaa464b5c8ea79cac323fcccc95c45f3597e270998b8595aa744007d2",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00015.json.gz": "6e42376c8cb9dacd3ac4a2513a484fbb27e196c727fb966cb46258a5822f5708",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00016.json.gz": "5699962fb66d7a8361721664404e645c9116bc6592cb2088370be808e9f3eac0",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00017.json.gz": "1b01f1cba626de6ad89c2b14200d984ce15868b3fa2e0421df79037c642b5958",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00018.json.gz": "70f8c45108fdf9281d17c2cfb418fc8c1dfc8e0d9c353248811f24144df21195",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00019.json.gz": "761f7cd0beebfec0339b20696e04f45ddda3ba34665c05b2a8899c28e165566c",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00020.json.gz": "9bbf99405943d31b2440248cf4db9d8c5921adf308154eceb9a64cfd6d032288",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00021.json.gz": "7f281d7fb830fe61a8f172e9ccc68d9754a99b54b34cf6fc1c10a9b2c61c778f",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00022.json.gz": "efd54df9a178636131be1ea63038bb3a2fc4b2350a5f7ac1b8fa2aa192b17168",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00023.json.gz": "bcad212444095afbbe955afb4fafc625cc2bbe570a7f0a60b13149219e169c97",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00024.json.gz": "408ea3865effa58115a41fad59a3556580c3174734e5bb75ca8bbfb0c60d6b6e",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00025.json.gz": "ba176b6becf22b31b8fe423ef4b673fe3bab5a6db44083c03e2f5fb0143d3b1f",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00026.json.gz": "db47b92ae0e591f0f7ed616723737d170a003082c095db48b90d37d9d3d123c2",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00027.json.gz": "1770f4c0a38e8758504954aff6f35979577741e2a9dbc12f340dfb0e041929e2",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00028.json.gz": "1bdf8f8b599a9f6992b6badcfe0296d934aade1f4592c3da939011af09ab70c2",
+    "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66/graphs/fa355aa7b0d6f638/00029.json.gz": "5a3357cfa8925b5269ed7397b5af4ff34fa066c4c79c0b23ab3f0a82001cb3e8"
+  },
+  "figures": [
+    {
+      "id": "F8_validation_history",
+      "scope": "deterministic validation",
+      "source_rows": 570,
+      "files": [
+        {
+          "path": "F8_validation_history.csv",
+          "sha256": "ae009facc30152d2a7c24492f0644d13b37f0625e6da7fd91dc3cc2844fe9c6f"
+        },
+        {
+          "path": "F8_validation_history.png",
+          "sha256": "f0a148ee7325b0a5f6f723f243f68c58f28b3c7c518334d11f6dc9bc208570f1"
+        },
+        {
+          "path": "F8_validation_history.pdf",
+          "sha256": "5e92ea82348d21828bbc91d0b9e6c7435cebd16e2ab55f5db59a029f482e2db3"
+        },
+        {
+          "path": "F8_validation_history.caption.md",
+          "sha256": "026ba081848fa2618bfc6cd483c48a65d6303776e91f7a683f8e23e95191f36d"
+        },
+        {
+          "path": "F8_validation_history.alt.txt",
+          "sha256": "9022a8a369c9a3196130e04e2c52c4bed0037afeefccc446d34a2936b95ba114"
+        }
+      ],
+      "caption": "Each marker is the maximum of all defined saved checks in a section; the full checks and failures remain in CSV. X markers denote at least one failed comparison. Different source hashes are separate formal attempts, not repeat performance samples. Zero errors remain visible on a symlog scale. Timing is recorded section wall time, not total project cost.",
+      "alt_text": "F8 Formal numerical validation history \u2014 failed attempts retained. deterministic validation. 570 saved source rows. Panels show:  versus Largest saved mixed-error / tolerance ratio;  versus Saved section wall seconds. Missing and failed records are retained in the accompanying CSV. Each marker is the maximum of all defined saved checks in a section; the full checks and failures remain in CSV. X markers denote at least one failed comparison. Different source hashes are separate formal attempts, not repeat performance samples. Zero errors remain visible on a symlog scale. Timing is recorded section wall time, not total project cost.",
+      "png_dpi": 300,
+      "size_inches": [
+        15.0,
+        5.5
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F1_parameter_moment_map_n100",
+      "scope": "deterministic geometry",
+      "source_rows": 144,
+      "files": [
+        {
+          "path": "F1_parameter_moment_map_n100.csv",
+          "sha256": "e5b605e57d4aebbe86bb40c509a823c2343eb6099337d4dd6325c1923976a028"
+        },
+        {
+          "path": "F1_parameter_moment_map_n100.png",
+          "sha256": "5182bea77c3407c7ed3218ac1a89a65fe5412a8686e80f5cd644792e3212b030"
+        },
+        {
+          "path": "F1_parameter_moment_map_n100.pdf",
+          "sha256": "a62e7f68eda20f048f9503e7e065645766d762893fc0d464bd86f4a141be7345"
+        },
+        {
+          "path": "F1_parameter_moment_map_n100.caption.md",
+          "sha256": "b33cf6fe36fde3b8418b5ee1075f2cc5c49d38d1ca317a98f3fc6145655de03c"
+        },
+        {
+          "path": "F1_parameter_moment_map_n100.alt.txt",
+          "sha256": "852d6cc0eda53d2b6987e31340652abbc605944ffd4e1a25fdce599cf587be17"
+        }
+      ],
+      "caption": "The saved Q128 population values cover all three prescribed background means and all six heterogeneity levels. Lines connect only adjacent available grid b values; missing population values create gaps. Positive values use logarithmic axes; any exact zero is retained on a symlog axis with linear threshold 1e-7. A10/C10 are named by the protocol's n-specific marks. These are population maps, not random-graph observations.",
+      "alt_text": "F1 Population parameter-to-moment map \u2014 n=100; Q128. deterministic geometry. 144 saved source rows. Panels show: Population b versus Projected mean mu; Population b versus Absence A10; Population b versus Weighted triangle C10. Missing and failed records are retained in the accompanying CSV. The saved Q128 population values cover all three prescribed background means and all six heterogeneity levels. Lines connect only adjacent available grid b values; missing population values create gaps. Positive values use logarithmic axes; any exact zero is retained on a symlog axis with linear threshold 1e-7. A10/C10 are named by the protocol's n-specific marks. These are population maps, not random-graph observations.",
+      "png_dpi": 300,
+      "size_inches": [
+        15.0,
+        11.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F1_parameter_moment_map_n300",
+      "scope": "deterministic geometry",
+      "source_rows": 144,
+      "files": [
+        {
+          "path": "F1_parameter_moment_map_n300.csv",
+          "sha256": "a5883ecb833c1a1924868e26ef4031641d66848b48dbccabaf6c2313a67875b3"
+        },
+        {
+          "path": "F1_parameter_moment_map_n300.png",
+          "sha256": "6d5bbf36e54bfb45e88fe7e554211a54a69b44931ff96a9d22a0266feb9ba15e"
+        },
+        {
+          "path": "F1_parameter_moment_map_n300.pdf",
+          "sha256": "c7ac7d53fc8b485366a188ce7e66ae463bfebbe0021b65a7c1e879079eee6fad"
+        },
+        {
+          "path": "F1_parameter_moment_map_n300.caption.md",
+          "sha256": "2e21eaa178397f946c825f9fe1ccf285781c49cd906e7229091e1e3ca5b936a0"
+        },
+        {
+          "path": "F1_parameter_moment_map_n300.alt.txt",
+          "sha256": "ff4eefe98d683dbf5990d25d2ad586699746f0af073d6f8c374b937667d10a8c"
+        }
+      ],
+      "caption": "The saved Q128 population values cover all three prescribed background means and all six heterogeneity levels. Lines connect only adjacent available grid b values; missing population values create gaps. Positive values use logarithmic axes; any exact zero is retained on a symlog axis with linear threshold 1e-7. A10/C10 are named by the protocol's n-specific marks. These are population maps, not random-graph observations.",
+      "alt_text": "F1 Population parameter-to-moment map \u2014 n=300; Q128. deterministic geometry. 144 saved source rows. Panels show: Population b versus Projected mean mu; Population b versus Absence A10; Population b versus Weighted triangle C10. Missing and failed records are retained in the accompanying CSV. The saved Q128 population values cover all three prescribed background means and all six heterogeneity levels. Lines connect only adjacent available grid b values; missing population values create gaps. Positive values use logarithmic axes; any exact zero is retained on a symlog axis with linear threshold 1e-7. A10/C10 are named by the protocol's n-specific marks. These are population maps, not random-graph observations.",
+      "png_dpi": 300,
+      "size_inches": [
+        15.0,
+        11.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F1_spectrum_n100",
+      "scope": "deterministic geometry",
+      "source_rows": 144,
+      "files": [
+        {
+          "path": "F1_spectrum_n100.csv",
+          "sha256": "e5b605e57d4aebbe86bb40c509a823c2343eb6099337d4dd6325c1923976a028"
+        },
+        {
+          "path": "F1_spectrum_n100.png",
+          "sha256": "7c2b4bd74a85e7f9945e100b81073a3245995c21b686cae9382192aa2b7283dd"
+        },
+        {
+          "path": "F1_spectrum_n100.pdf",
+          "sha256": "07ce2ab7b5fb055a51378e53169f8b1cae1f9ce8770040f4cd55d3fe0e253d74"
+        },
+        {
+          "path": "F1_spectrum_n100.caption.md",
+          "sha256": "9058580b555767b851d11c73930170adea88ecff1cbeda95ffb173c863bc5275"
+        },
+        {
+          "path": "F1_spectrum_n100.alt.txt",
+          "sha256": "3d7fa03f700c124194c20e6e5bcac5acbffc3c4fb010a0b1e3e15357f8ecc4e7"
+        }
+      ],
+      "caption": "All grid backgrounds and strengths are included. Singular values use the fixed nine-moment scales and unit c,v,b parameter scales at Q128; they are not covariance-whitened Fisher information. Missing population results create gaps. The b axis is symlog with linear threshold 0.03; singular values use log unless an exact zero requires symlog with threshold 1e-9. No negative singular value is invented by axis margins. Finite grid evidence does not certify global identification.",
+      "alt_text": "F1 Fixed-scale Jacobian spectrum \u2014 n=100; deterministic population grid. deterministic geometry. 144 saved source rows. Panels show: True population b versus Smallest singular value of scaled J. Missing and failed records are retained in the accompanying CSV. All grid backgrounds and strengths are included. Singular values use the fixed nine-moment scales and unit c,v,b parameter scales at Q128; they are not covariance-whitened Fisher information. Missing population results create gaps. The b axis is symlog with linear threshold 0.03; singular values use log unless an exact zero requires symlog with threshold 1e-9. No negative singular value is invented by axis margins. Finite grid evidence does not certify global identification.",
+      "png_dpi": 300,
+      "size_inches": [
+        15.0,
+        7.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F1_spectrum_n300",
+      "scope": "deterministic geometry",
+      "source_rows": 144,
+      "files": [
+        {
+          "path": "F1_spectrum_n300.csv",
+          "sha256": "a5883ecb833c1a1924868e26ef4031641d66848b48dbccabaf6c2313a67875b3"
+        },
+        {
+          "path": "F1_spectrum_n300.png",
+          "sha256": "3721e352341982bb3c2ce5305671d2dd4b00a715fb098f97e84f1258e956049c"
+        },
+        {
+          "path": "F1_spectrum_n300.pdf",
+          "sha256": "a2b373a7146ca784546aed91309df57b4a020be2c998794b85d06b982fc832e0"
+        },
+        {
+          "path": "F1_spectrum_n300.caption.md",
+          "sha256": "e84a7a87554f01e5028327a4a7c4786dae7e67625d7dae50fc1715d1f313e762"
+        },
+        {
+          "path": "F1_spectrum_n300.alt.txt",
+          "sha256": "a4e5a86e857539967322adf1d8dbc1fadd587bfe30ac25276df219a5e70a8f50"
+        }
+      ],
+      "caption": "All grid backgrounds and strengths are included. Singular values use the fixed nine-moment scales and unit c,v,b parameter scales at Q128; they are not covariance-whitened Fisher information. Missing population results create gaps. The b axis is symlog with linear threshold 0.03; singular values use log unless an exact zero requires symlog with threshold 1e-9. No negative singular value is invented by axis margins. Finite grid evidence does not certify global identification.",
+      "alt_text": "F1 Fixed-scale Jacobian spectrum \u2014 n=300; deterministic population grid. deterministic geometry. 144 saved source rows. Panels show: True population b versus Smallest singular value of scaled J. Missing and failed records are retained in the accompanying CSV. All grid backgrounds and strengths are included. Singular values use the fixed nine-moment scales and unit c,v,b parameter scales at Q128; they are not covariance-whitened Fisher information. Missing population results create gaps. The b axis is symlog with linear threshold 0.03; singular values use log unless an exact zero requires symlog with threshold 1e-9. No negative singular value is invented by axis margins. Finite grid evidence does not certify global identification.",
+      "png_dpi": 300,
+      "size_inches": [
+        15.0,
+        7.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F2_population_inversion",
+      "scope": "deterministic geometry",
+      "source_rows": 888,
+      "files": [
+        {
+          "path": "F2_population_inversion.csv",
+          "sha256": "5178dfa7e5d748dabe17c0749a55d4451c8332f1a2e35c1ab39fa9a6d5eb0401"
+        },
+        {
+          "path": "F2_population_inversion.png",
+          "sha256": "c1cd3a481a4f9223b8078637b637c7561c6763d33602b1893e8eb3015db0d560"
+        },
+        {
+          "path": "F2_population_inversion.pdf",
+          "sha256": "e76c090212d725ce52806466754cc5512484dcb684403ffc605b46b7e6f11d50"
+        },
+        {
+          "path": "F2_population_inversion.caption.md",
+          "sha256": "923d75a1c63acbbcf38a5af9851ae753faa37bbe3bd8781585d7b5e9d949965d"
+        },
+        {
+          "path": "F2_population_inversion.alt.txt",
+          "sha256": "7dcaac9e96f3e28f0fb243dcddc2618eee2c5576e29182f3adaaa3a620599f1d"
+        }
+      ],
+      "caption": "The observations are deterministic Q128 population moments, not random graphs. Returned estimates and their errors are shown separately from the gate's discovered-candidate accessibility. All grid and predeclared off-grid inversion rows, failures and warnings remain in CSV; finite counts are labelled. X marks finite numerical returns classified as illegal. The dotted error scale is the declared b-access tolerance, not a confidence boundary.",
+      "alt_text": "F2 Population inversion error \u2014 every method and node scale. deterministic geometry. 888 saved source rows. Panels show: Target population b versus Returned |b_hat \u2212 b|;  versus Population tau. Missing and failed records are retained in the accompanying CSV. The observations are deterministic Q128 population moments, not random graphs. Returned estimates and their errors are shown separately from the gate's discovered-candidate accessibility. All grid and predeclared off-grid inversion rows, failures and warnings remain in CSV; finite counts are labelled. X marks finite numerical returns classified as illegal. The dotted error scale is the declared b-access tolerance, not a confidence boundary.",
+      "png_dpi": 300,
+      "size_inches": [
+        16.0,
+        9.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F2_inversion_statuses",
+      "scope": "deterministic geometry",
+      "source_rows": 12,
+      "files": [
+        {
+          "path": "F2_inversion_statuses.csv",
+          "sha256": "7003ff96710b582a9a959297f911887303b898f129b45771ae118b0f120be2f2"
+        },
+        {
+          "path": "F2_inversion_statuses.png",
+          "sha256": "20927a8dfff8099ffa21b9504e93ee877ded379e4eaf38b018cfcf293d063a1a"
+        },
+        {
+          "path": "F2_inversion_statuses.pdf",
+          "sha256": "0532a0388b59da83c25222b95fd03f044a42bc05ce93c6fb94d82a6dfba61447"
+        },
+        {
+          "path": "F2_inversion_statuses.caption.md",
+          "sha256": "c0a7f6b3df0d57c1a4ba780f74f97d4f51d6e0df0adfdcad24a8f50e724ce2cd"
+        },
+        {
+          "path": "F2_inversion_statuses.alt.txt",
+          "sha256": "cae60760c8240e71706929d69c8280a1e925781cb35166f4f986f7844f412d4d"
+        }
+      ],
+      "caption": "Counts include every planned inversion status. Counts are deterministic tasks, not independent graph replications.",
+      "alt_text": "F2 Inversion statuses \u2014 warning rows are retained. deterministic geometry. 12 saved source rows. Panels show:  versus Planned deterministic inversions. Missing and failed records are retained in the accompanying CSV. Counts include every planned inversion status. Counts are deterministic tasks, not independent graph replications.",
+      "png_dpi": 300,
+      "size_inches": [
+        14.0,
+        5.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F1_near_collisions",
+      "scope": "deterministic geometry",
+      "source_rows": 54,
+      "files": [
+        {
+          "path": "F1_near_collisions.csv",
+          "sha256": "c5d741ab99bc4de0a49cde2640b929f6fe3febf21c09a10131e819ff4cb6b770"
+        },
+        {
+          "path": "F1_near_collisions.png",
+          "sha256": "eee3322fced065c78f37715da889617af7f729954926e28555202e05c93599bf"
+        },
+        {
+          "path": "F1_near_collisions.pdf",
+          "sha256": "2fe82180b0f895ba7b071cab1bed42845f1a75878787fe7793f114c88a218a07"
+        },
+        {
+          "path": "F1_near_collisions.caption.md",
+          "sha256": "dbad6d3e490118249f3c8cdfe841c2180ae35aa11ffd88f436df63685ca7da33"
+        },
+        {
+          "path": "F1_near_collisions.alt.txt",
+          "sha256": "81fdd51b3967e54345e077cedeabdbf2e785364129a2a81395b489f2b4d7266f"
+        }
+      ],
+      "caption": "The top three finite-grid pairs selected by Q64 distance for each n, moment set and declared b-separation are re-evaluated at Q128. This is not a continuous global minimum or evidence of equality of graph distributions. Pairs repeated across b-separation thresholds are displayed once within each n/moment-set panel; every threshold/rank row and missing-search state remains in CSV. Point IDs label the categorical x positions, with no data-label overlap. W0 is the same fixed-scale identity metric.",
+      "alt_text": "F1 Finite near-collision pairs \u2014 Q64 shortlist re-evaluated at Q128. deterministic geometry. 54 saved source rows. Panels show: Point-ID pair (full IDs in CSV) versus Fixed-scale Euclidean moment distance. Missing and failed records are retained in the accompanying CSV. The top three finite-grid pairs selected by Q64 distance for each n, moment set and declared b-separation are re-evaluated at Q128. This is not a continuous global minimum or evidence of equality of graph distributions. Pairs repeated across b-separation thresholds are displayed once within each n/moment-set panel; every threshold/rank row and missing-search state remains in CSV. Point IDs label the categorical x positions, with no data-label overlap. W0 is the same fixed-scale identity metric.",
+      "png_dpi": 300,
+      "size_inches": [
+        18.0,
+        9.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F2_population_parameter_boundary",
+      "scope": "deterministic geometry",
+      "source_rows": 2664,
+      "files": [
+        {
+          "path": "F2_population_parameter_boundary.csv",
+          "sha256": "732e6a074bf9fd6e500d716a6e8e15766ce48742ecb4117e27d952a4491f8d3d"
+        },
+        {
+          "path": "F2_population_parameter_boundary.png",
+          "sha256": "4f51bc7a602a470451403c46bee5ef864f1c49b224f8c11f778e4bc606e8db13"
+        },
+        {
+          "path": "F2_population_parameter_boundary.pdf",
+          "sha256": "34fa02d63642217caaa486955a32a61efb0ac286908730e703c156893a0d7c5a"
+        },
+        {
+          "path": "F2_population_parameter_boundary.caption.md",
+          "sha256": "cdbfd5fdecd610131dfa9f3c35e2f90728d954cf05e525aa35bdb29faa19576c"
+        },
+        {
+          "path": "F2_population_parameter_boundary.alt.txt",
+          "sha256": "4d5273b0d1dccdc6b7deeb0fcd1b12ab8d9b37efdc39c01d3846639af0c4ab71"
+        }
+      ],
+      "caption": "Signed coordinate errors are reported for every saved numerical return; legal_output remains an explicit table field. Square markers denote target parameters on the frozen public-box faces c\u2208{-8,5}, v\u2208{0,6.25}, b\u2208{0,4}. No random-graph uncertainty is attached to these deterministic inversions. Box-corner population tasks did not plan inversions and are retained in geometry_all_population.csv. Failed and absent returns remain in the denominator.",
+      "alt_text": "F2 Population inversion signed errors and public faces. deterministic geometry. 2664 saved source rows. Panels show: Target population c versus Returned c \u2212 target; Target population v versus Returned v \u2212 target; Target population b versus Returned b \u2212 target. Missing and failed records are retained in the accompanying CSV. Signed coordinate errors are reported for every saved numerical return; legal_output remains an explicit table field. Square markers denote target parameters on the frozen public-box faces c\u2208{-8,5}, v\u2208{0,6.25}, b\u2208{0,4}. No random-graph uncertainty is attached to these deterministic inversions. Box-corner population tasks did not plan inversions and are retained in geometry_all_population.csv. Failed and absent returns remain in the denominator.",
+      "png_dpi": 300,
+      "size_inches": [
+        17.0,
+        8.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F2_historical_feasibility",
+      "scope": "historical S1 reuse / geometry diagnostic",
+      "source_rows": 240,
+      "files": [
+        {
+          "path": "F2_historical_feasibility.csv",
+          "sha256": "2d9e0642b18c51d4017ff140423fcfbf95f85420ee5b5ea61d87b60ab1858c8b"
+        },
+        {
+          "path": "F2_historical_feasibility.png",
+          "sha256": "44da8cf8d0abd0bbee1cc4ce708e23b65be0e530848fecbf3b45b9da813af772"
+        },
+        {
+          "path": "F2_historical_feasibility.pdf",
+          "sha256": "75ff81b157810add8a6ebc88bfea55589e7c6558e783f13b15f0f227260c1567"
+        },
+        {
+          "path": "F2_historical_feasibility.caption.md",
+          "sha256": "ff5b131bc800f59cd78b1783db17c83e920f5d186e94f4fb644dc61b2667dc14"
+        },
+        {
+          "path": "F2_historical_feasibility.alt.txt",
+          "sha256": "052d3a271eafe4ee8d6e101b2a03ab171f3d076c2528ff2033ca5f2725bd349c"
+        }
+      ],
+      "caption": "The first20 already-generated graphs per historical S1 scene are reused as diagnostics. Each graph contributes once to its scene. Violations are retained, with no graph exclusion or significance interpretation. Intervals in the right panel are the full observed range of finite necessary b upper bounds around their median, not confidence intervals; undefined bound states remain in CSV. These graphs are reused later by historical Oracle diagnostics.",
+      "alt_text": "F2 Historical S1 necessary feasibility and finite-graph bounds. historical S1 reuse / geometry diagnostic. 240 saved source rows. Panels show: n / tau / b evaluation label versus Necessary-condition violation fraction; n / tau / b evaluation label versus Exact mean/absence b upper bound; median and range. Missing and failed records are retained in the accompanying CSV. The first20 already-generated graphs per historical S1 scene are reused as diagnostics. Each graph contributes once to its scene. Violations are retained, with no graph exclusion or significance interpretation. Intervals in the right panel are the full observed range of finite necessary b upper bounds around their median, not confidence intervals; undefined bound states remain in CSV. These graphs are reused later by historical Oracle diagnostics.",
+      "png_dpi": 300,
+      "size_inches": [
+        14.0,
+        5.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F1_profile_n100_tau0p0",
+      "scope": "deterministic geometry",
+      "source_rows": 16,
+      "files": [
+        {
+          "path": "F1_profile_n100_tau0p0.csv",
+          "sha256": "7a4ec6c46e1118d4b31b319d3934fe087430ed788e431f635de3f693806a665d"
+        },
+        {
+          "path": "F1_profile_n100_tau0p0.png",
+          "sha256": "a6bc9f345761c14908465873dff8bbced102916a24fe6b9f037a1c10269a62bd"
+        },
+        {
+          "path": "F1_profile_n100_tau0p0.pdf",
+          "sha256": "0e4f98d0e07692e4d7994a1051f275fc51931ce2e82414d85c53dd7d2f7351c4"
+        },
+        {
+          "path": "F1_profile_n100_tau0p0.caption.md",
+          "sha256": "b9f986ec48064a7218600162388824340d2e23a1f68e12d847189ee254609f68"
+        },
+        {
+          "path": "F1_profile_n100_tau0p0.alt.txt",
+          "sha256": "d18b00a54224bba37e1084b0b1b52b60e59fde63e03e9d62e6c149fb058371c2"
+        }
+      ],
+      "caption": "These are discovered finite branch samples at the declared search quadrature, with the target supplied by population moments. Different branch ids are kept separate. Lines connect saved finite samples within a branch; they do not assert continuous feasibility between samples or certify the full parameter domain. Missing/unfinished branches are not filled or converted to a feasible hull. The derivative can be negative or undefined; zero lines are retained. Branch search and near-optimal b spans are sensitivity diagnostics, not confidence intervals or global injectivity proofs.",
+      "alt_text": "F1 EXT3 exact-mean/A branch search \u2014 n=100, tau=0. deterministic geometry. 16 saved source rows. Panels show: Profile b versus Branch v; Profile b versus C10 \u2212 target C10; Profile b versus dC10/db at fixed mu,A. Missing and failed records are retained in the accompanying CSV. These are discovered finite branch samples at the declared search quadrature, with the target supplied by population moments. Different branch ids are kept separate. Lines connect saved finite samples within a branch; they do not assert continuous feasibility between samples or certify the full parameter domain. Missing/unfinished branches are not filled or converted to a feasible hull. The derivative can be negative or undefined; zero lines are retained. Branch search and near-optimal b spans are sensitivity diagnostics, not confidence intervals or global injectivity proofs.",
+      "png_dpi": 300,
+      "size_inches": [
+        16.4,
+        10.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F1_profile_n100_tau0p5",
+      "scope": "deterministic geometry",
+      "source_rows": 21,
+      "files": [
+        {
+          "path": "F1_profile_n100_tau0p5.csv",
+          "sha256": "c0bc206e29a14321e3c40e8e2d5607e06c10b6930a887e9fb354cd1888319fd6"
+        },
+        {
+          "path": "F1_profile_n100_tau0p5.png",
+          "sha256": "a5f2793d328bc44fc261f809b4bccf6481eb69cbdd987467c4741d8e0cd275cc"
+        },
+        {
+          "path": "F1_profile_n100_tau0p5.pdf",
+          "sha256": "8176fc05f1046898724f2b3b0f462e537873730dcc743dae55918bc9f4401da8"
+        },
+        {
+          "path": "F1_profile_n100_tau0p5.caption.md",
+          "sha256": "5e9e0843d5d74056590b0251eaf1e25b07d2b90480e68a3a07899deca52c9c75"
+        },
+        {
+          "path": "F1_profile_n100_tau0p5.alt.txt",
+          "sha256": "947a34a834ef1900327ed116a653ff9e5a8042ad265ad3a9696ee5724b4d5f4a"
+        }
+      ],
+      "caption": "These are discovered finite branch samples at the declared search quadrature, with the target supplied by population moments. Different branch ids are kept separate. Lines connect saved finite samples within a branch; they do not assert continuous feasibility between samples or certify the full parameter domain. Missing/unfinished branches are not filled or converted to a feasible hull. The derivative can be negative or undefined; zero lines are retained. Branch search and near-optimal b spans are sensitivity diagnostics, not confidence intervals or global injectivity proofs.",
+      "alt_text": "F1 EXT3 exact-mean/A branch search \u2014 n=100, tau=0.5. deterministic geometry. 21 saved source rows. Panels show: Profile b versus Branch v; Profile b versus C10 \u2212 target C10; Profile b versus dC10/db at fixed mu,A. Missing and failed records are retained in the accompanying CSV. These are discovered finite branch samples at the declared search quadrature, with the target supplied by population moments. Different branch ids are kept separate. Lines connect saved finite samples within a branch; they do not assert continuous feasibility between samples or certify the full parameter domain. Missing/unfinished branches are not filled or converted to a feasible hull. The derivative can be negative or undefined; zero lines are retained. Branch search and near-optimal b spans are sensitivity diagnostics, not confidence intervals or global injectivity proofs.",
+      "png_dpi": 300,
+      "size_inches": [
+        16.4,
+        10.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F1_profile_n100_tau1p5",
+      "scope": "deterministic geometry",
+      "source_rows": 15,
+      "files": [
+        {
+          "path": "F1_profile_n100_tau1p5.csv",
+          "sha256": "dd86266168c00a28af1ac75209233a4dc81fb2881ceed20510369ed6ae7f468b"
+        },
+        {
+          "path": "F1_profile_n100_tau1p5.png",
+          "sha256": "e460da6646b5b4b1891d0a903a4f94bfdc5e82f0f0c73668cdd38dc205d4574d"
+        },
+        {
+          "path": "F1_profile_n100_tau1p5.pdf",
+          "sha256": "6671f22b6155892fa50c67b7251e017b6c117dae21725d5f07e708f8156d4894"
+        },
+        {
+          "path": "F1_profile_n100_tau1p5.caption.md",
+          "sha256": "85d3c96d3b2f25a83b954adbf3816d225812cf9b65da9776e448097bde30c732"
+        },
+        {
+          "path": "F1_profile_n100_tau1p5.alt.txt",
+          "sha256": "3a9e88d8022933dd55418ca95368bb324fd3c806ca55f85e4e3ff0a226400eac"
+        }
+      ],
+      "caption": "These are discovered finite branch samples at the declared search quadrature, with the target supplied by population moments. Different branch ids are kept separate. Lines connect saved finite samples within a branch; they do not assert continuous feasibility between samples or certify the full parameter domain. Missing/unfinished branches are not filled or converted to a feasible hull. The derivative can be negative or undefined; zero lines are retained. Branch search and near-optimal b spans are sensitivity diagnostics, not confidence intervals or global injectivity proofs.",
+      "alt_text": "F1 EXT3 exact-mean/A branch search \u2014 n=100, tau=1.5. deterministic geometry. 15 saved source rows. Panels show: Profile b versus Branch v; Profile b versus C10 \u2212 target C10; Profile b versus dC10/db at fixed mu,A. Missing and failed records are retained in the accompanying CSV. These are discovered finite branch samples at the declared search quadrature, with the target supplied by population moments. Different branch ids are kept separate. Lines connect saved finite samples within a branch; they do not assert continuous feasibility between samples or certify the full parameter domain. Missing/unfinished branches are not filled or converted to a feasible hull. The derivative can be negative or undefined; zero lines are retained. Branch search and near-optimal b spans are sensitivity diagnostics, not confidence intervals or global injectivity proofs.",
+      "png_dpi": 300,
+      "size_inches": [
+        16.4,
+        10.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F1_profile_n300_tau0p0",
+      "scope": "deterministic geometry",
+      "source_rows": 14,
+      "files": [
+        {
+          "path": "F1_profile_n300_tau0p0.csv",
+          "sha256": "23df938b641edd6581a6ac281271e154f96f275eb5b310b1e32422b43120e54d"
+        },
+        {
+          "path": "F1_profile_n300_tau0p0.png",
+          "sha256": "d7962da10979fa3cd8328f0f51e97dee5ac7deb7623370161300b6f4b2826a03"
+        },
+        {
+          "path": "F1_profile_n300_tau0p0.pdf",
+          "sha256": "cf839e3adb15a2fdd3cb5144a07b135668010eab84bbf7322574386269cc2c30"
+        },
+        {
+          "path": "F1_profile_n300_tau0p0.caption.md",
+          "sha256": "7f4b303841c6b2f28e7cabeee89111383fd5ea29bedbd7eb57b3f521455efe53"
+        },
+        {
+          "path": "F1_profile_n300_tau0p0.alt.txt",
+          "sha256": "de6e31f949e897c74f5bdaef9869a3e566e12c396e334c016444085c144bb11e"
+        }
+      ],
+      "caption": "These are discovered finite branch samples at the declared search quadrature, with the target supplied by population moments. Different branch ids are kept separate. Lines connect saved finite samples within a branch; they do not assert continuous feasibility between samples or certify the full parameter domain. Missing/unfinished branches are not filled or converted to a feasible hull. The derivative can be negative or undefined; zero lines are retained. Branch search and near-optimal b spans are sensitivity diagnostics, not confidence intervals or global injectivity proofs.",
+      "alt_text": "F1 EXT3 exact-mean/A branch search \u2014 n=300, tau=0. deterministic geometry. 14 saved source rows. Panels show: Profile b versus Branch v; Profile b versus C10 \u2212 target C10; Profile b versus dC10/db at fixed mu,A. Missing and failed records are retained in the accompanying CSV. These are discovered finite branch samples at the declared search quadrature, with the target supplied by population moments. Different branch ids are kept separate. Lines connect saved finite samples within a branch; they do not assert continuous feasibility between samples or certify the full parameter domain. Missing/unfinished branches are not filled or converted to a feasible hull. The derivative can be negative or undefined; zero lines are retained. Branch search and near-optimal b spans are sensitivity diagnostics, not confidence intervals or global injectivity proofs.",
+      "png_dpi": 300,
+      "size_inches": [
+        16.4,
+        10.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F1_profile_n300_tau0p5",
+      "scope": "deterministic geometry",
+      "source_rows": 21,
+      "files": [
+        {
+          "path": "F1_profile_n300_tau0p5.csv",
+          "sha256": "0fa802ed75f2637195be1d5c7d33e5bc72e9fd8be41e98073e0f7673f1eca0dc"
+        },
+        {
+          "path": "F1_profile_n300_tau0p5.png",
+          "sha256": "d515797d0a37b53718a856fee2db229f79e5c7235179b8ba445c40904614aae3"
+        },
+        {
+          "path": "F1_profile_n300_tau0p5.pdf",
+          "sha256": "8733ab5ca35b6a673ce8858c7779dee88f120913d770a1988c3c55c191f6b843"
+        },
+        {
+          "path": "F1_profile_n300_tau0p5.caption.md",
+          "sha256": "01cef2b57b572513974365553c0ee3fbc650c99143575d0dab00deb10560c4a4"
+        },
+        {
+          "path": "F1_profile_n300_tau0p5.alt.txt",
+          "sha256": "1bea1e864b9042e706093df358971bb89119c119ca3a7cf4442fefe87f9a64a1"
+        }
+      ],
+      "caption": "These are discovered finite branch samples at the declared search quadrature, with the target supplied by population moments. Different branch ids are kept separate. Lines connect saved finite samples within a branch; they do not assert continuous feasibility between samples or certify the full parameter domain. Missing/unfinished branches are not filled or converted to a feasible hull. The derivative can be negative or undefined; zero lines are retained. Branch search and near-optimal b spans are sensitivity diagnostics, not confidence intervals or global injectivity proofs.",
+      "alt_text": "F1 EXT3 exact-mean/A branch search \u2014 n=300, tau=0.5. deterministic geometry. 21 saved source rows. Panels show: Profile b versus Branch v; Profile b versus C10 \u2212 target C10; Profile b versus dC10/db at fixed mu,A. Missing and failed records are retained in the accompanying CSV. These are discovered finite branch samples at the declared search quadrature, with the target supplied by population moments. Different branch ids are kept separate. Lines connect saved finite samples within a branch; they do not assert continuous feasibility between samples or certify the full parameter domain. Missing/unfinished branches are not filled or converted to a feasible hull. The derivative can be negative or undefined; zero lines are retained. Branch search and near-optimal b spans are sensitivity diagnostics, not confidence intervals or global injectivity proofs.",
+      "png_dpi": 300,
+      "size_inches": [
+        16.4,
+        10.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F1_profile_n300_tau1p5",
+      "scope": "deterministic geometry",
+      "source_rows": 15,
+      "files": [
+        {
+          "path": "F1_profile_n300_tau1p5.csv",
+          "sha256": "54d497c7799247992ddfaab2781bb246fe0216ff1e40808ec7ce82a3affde0e8"
+        },
+        {
+          "path": "F1_profile_n300_tau1p5.png",
+          "sha256": "e9e2c7d3d20f9831812f07dd6273481480789a5e5bb6bf3b276598d92df33e75"
+        },
+        {
+          "path": "F1_profile_n300_tau1p5.pdf",
+          "sha256": "c35f22dafba6ddf54a3c6796482f4c803869b64fa04a5c826c7b118b3753489f"
+        },
+        {
+          "path": "F1_profile_n300_tau1p5.caption.md",
+          "sha256": "1b45e052a7e8f756c38687892b5efc2699d2ebd0d7ae51ea294adc6e6531ca80"
+        },
+        {
+          "path": "F1_profile_n300_tau1p5.alt.txt",
+          "sha256": "d36f73deb5618a9b5040f690e7ff075304f084689c2b790434f94fd7b40106a7"
+        }
+      ],
+      "caption": "These are discovered finite branch samples at the declared search quadrature, with the target supplied by population moments. Different branch ids are kept separate. Lines connect saved finite samples within a branch; they do not assert continuous feasibility between samples or certify the full parameter domain. Missing/unfinished branches are not filled or converted to a feasible hull. The derivative can be negative or undefined; zero lines are retained. Branch search and near-optimal b spans are sensitivity diagnostics, not confidence intervals or global injectivity proofs.",
+      "alt_text": "F1 EXT3 exact-mean/A branch search \u2014 n=300, tau=1.5. deterministic geometry. 15 saved source rows. Panels show: Profile b versus Branch v; Profile b versus C10 \u2212 target C10; Profile b versus dC10/db at fixed mu,A. Missing and failed records are retained in the accompanying CSV. These are discovered finite branch samples at the declared search quadrature, with the target supplied by population moments. Different branch ids are kept separate. Lines connect saved finite samples within a branch; they do not assert continuous feasibility between samples or certify the full parameter domain. Missing/unfinished branches are not filled or converted to a feasible hull. The derivative can be negative or undefined; zero lines are retained. Branch search and near-optimal b spans are sensitivity diagnostics, not confidence intervals or global injectivity proofs.",
+      "png_dpi": 300,
+      "size_inches": [
+        16.4,
+        10.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F1_fixed_background_C10",
+      "scope": "deterministic geometry",
+      "source_rows": 984,
+      "files": [
+        {
+          "path": "F1_fixed_background_C10.csv",
+          "sha256": "fd9a870de1b0602cedd0fe9745b3a6e977674a57b0c4651e250dfa7de8a277d7"
+        },
+        {
+          "path": "F1_fixed_background_C10.png",
+          "sha256": "e647ed498e6939e0b2349fcde588cf11af0ab65ab5617d8434e89e471d8edfb5"
+        },
+        {
+          "path": "F1_fixed_background_C10.pdf",
+          "sha256": "b7f6d9c4461a7558062d3ec1d7fcd3067cb98f6e94fa6d257e906a73109475d6"
+        },
+        {
+          "path": "F1_fixed_background_C10.caption.md",
+          "sha256": "3427de3479ab0898d77b08e12ae9b876b16ccd38ed28806fb3d471c882f851cf"
+        },
+        {
+          "path": "F1_fixed_background_C10.alt.txt",
+          "sha256": "c6c2211b61d3768ec4174966cab430fea18dd7223b604442338bda186e8c3848"
+        }
+      ],
+      "caption": "The finite-model total weighted triangle moment and its true-mass component are different quantities. Dashed lines describe true mass only, whose peak need not coincide with a total-moment turning point. All saved scans are exported. Identical fixed-background scans repeated for different target-b profiles are displayed once using the first predetermined target; this is a display deduplication, not new independent evidence.",
+      "alt_text": "F1 C10 fixed-background response \u2014 total and true mass are distinct. deterministic geometry. 984 saved source rows. Panels show: Population b versus C10; Population b versus Partial derivative at fixed background. Missing and failed records are retained in the accompanying CSV. The finite-model total weighted triangle moment and its true-mass component are different quantities. Dashed lines describe true mass only, whose peak need not coincide with a total-moment turning point. All saved scans are exported. Identical fixed-background scans repeated for different target-b profiles are displayed once using the first predetermined target; this is a display deduplication, not new independent evidence.",
+      "png_dpi": 300,
+      "size_inches": [
+        13.0,
+        8.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F5_s2c_oracle_absolute_risk_n100",
+      "scope": "historical S1 EVAL reuse / Oracle mechanism",
+      "source_rows": 42,
+      "files": [
+        {
+          "path": "F5_s2c_oracle_absolute_risk_n100.csv",
+          "sha256": "3c9f517130e70ffb308e02bb3d7b03a1494645f697bbfca98523571b2b6cb967"
+        },
+        {
+          "path": "F5_s2c_oracle_absolute_risk_n100.png",
+          "sha256": "6507d8d16bfd00d22e0f83df2fa171efbdb2f8be254ad6499a994c7e7102c5b3"
+        },
+        {
+          "path": "F5_s2c_oracle_absolute_risk_n100.pdf",
+          "sha256": "a92c5e458b714d33a8c5758af9f8e4ce723ef74ad7eb6542304c183147e48a8b"
+        },
+        {
+          "path": "F5_s2c_oracle_absolute_risk_n100.caption.md",
+          "sha256": "eb48bd76d8df7abe5cf493140e62974db616c424be3c41c83c38c2946fc3ef23"
+        },
+        {
+          "path": "F5_s2c_oracle_absolute_risk_n100.alt.txt",
+          "sha256": "fa481e6c7896c1838f3a6471be17ccae5be40182a7e89febb223d58ad09e803e"
+        }
+      ],
+      "caption": "All planned whole graphs remain in each denominator. Complete here means finite legal numerical returns, not successful KKT validation; returns with saved KKT failures remain in the risks. Complete methods have point estimates and exploratory 95% archived-resample intervals. When any output is missing, a thick segment is the public-b-range lower/upper loss sensitivity and a thin segment covers its archived-resample endpoint intervals; no complete-case superiority claim is made. RMSE bounds use sqrt(mean(lower/upper squared loss)) separately. Intervals reuse the runner's archived whole-graph indices; no new random draws, fitting or weight selection occur. Historical Oracle reuse and DEV are distinct from separately authorized EVAL2 confirmation.",
+      "alt_text": "F5 Whole-pipeline b risk \u2014 n=100; historical S1 EVAL reuse / Oracle mechanism. historical S1 EVAL reuse / Oracle mechanism. 42 saved source rows. Panels show: tau / true b versus b MAE; tau / true b versus b RMSE. Missing and failed records are retained in the accompanying CSV. All planned whole graphs remain in each denominator. Complete here means finite legal numerical returns, not successful KKT validation; returns with saved KKT failures remain in the risks. Complete methods have point estimates and exploratory 95% archived-resample intervals. When any output is missing, a thick segment is the public-b-range lower/upper loss sensitivity and a thin segment covers its archived-resample endpoint intervals; no complete-case superiority claim is made. RMSE bounds use sqrt(mean(lower/upper squared loss)) separately. Intervals reuse the runner's archived whole-graph indices; no new random draws, fitting or weight selection occur. Historical Oracle reuse and DEV are distinct from separately authorized EVAL2 confirmation.",
+      "png_dpi": 300,
+      "size_inches": [
+        17.0,
+        6.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F5_s2c_oracle_absolute_risk_n300",
+      "scope": "historical S1 EVAL reuse / Oracle mechanism",
+      "source_rows": 42,
+      "files": [
+        {
+          "path": "F5_s2c_oracle_absolute_risk_n300.csv",
+          "sha256": "24379fe335b581aa46c1a4c39c779eb0e831429d6bc33b4db7f198a94fd1dcd1"
+        },
+        {
+          "path": "F5_s2c_oracle_absolute_risk_n300.png",
+          "sha256": "44396cf8f7d6d8f7337d35164b015978f5475c6fb91a990e4dfaf4ab800b2a85"
+        },
+        {
+          "path": "F5_s2c_oracle_absolute_risk_n300.pdf",
+          "sha256": "9cb2b6d45e8e7776a4501fbc1f4cdcd964e22a108fd8e7c6f76d38defda3e0dc"
+        },
+        {
+          "path": "F5_s2c_oracle_absolute_risk_n300.caption.md",
+          "sha256": "d6b28cf8981627c4ce9e5443bda104a23f2c44182bfc3b31cfecd70e3b7a7269"
+        },
+        {
+          "path": "F5_s2c_oracle_absolute_risk_n300.alt.txt",
+          "sha256": "0f3faefdc2bedf48c96bb40c6e70c51a2d34bfa10027bd4382beac797dd7ce77"
+        }
+      ],
+      "caption": "All planned whole graphs remain in each denominator. Complete here means finite legal numerical returns, not successful KKT validation; returns with saved KKT failures remain in the risks. Complete methods have point estimates and exploratory 95% archived-resample intervals. When any output is missing, a thick segment is the public-b-range lower/upper loss sensitivity and a thin segment covers its archived-resample endpoint intervals; no complete-case superiority claim is made. RMSE bounds use sqrt(mean(lower/upper squared loss)) separately. Intervals reuse the runner's archived whole-graph indices; no new random draws, fitting or weight selection occur. Historical Oracle reuse and DEV are distinct from separately authorized EVAL2 confirmation.",
+      "alt_text": "F5 Whole-pipeline b risk \u2014 n=300; historical S1 EVAL reuse / Oracle mechanism. historical S1 EVAL reuse / Oracle mechanism. 42 saved source rows. Panels show: tau / true b versus b MAE; tau / true b versus b RMSE. Missing and failed records are retained in the accompanying CSV. All planned whole graphs remain in each denominator. Complete here means finite legal numerical returns, not successful KKT validation; returns with saved KKT failures remain in the risks. Complete methods have point estimates and exploratory 95% archived-resample intervals. When any output is missing, a thick segment is the public-b-range lower/upper loss sensitivity and a thin segment covers its archived-resample endpoint intervals; no complete-case superiority claim is made. RMSE bounds use sqrt(mean(lower/upper squared loss)) separately. Intervals reuse the runner's archived whole-graph indices; no new random draws, fitting or weight selection occur. Historical Oracle reuse and DEV are distinct from separately authorized EVAL2 confirmation.",
+      "png_dpi": 300,
+      "size_inches": [
+        17.0,
+        6.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F5_s2c_oracle_coverage_fallback",
+      "scope": "historical S1 EVAL reuse / Oracle mechanism",
+      "source_rows": 84,
+      "files": [
+        {
+          "path": "F5_s2c_oracle_coverage_fallback.csv",
+          "sha256": "edd156954567587dc8856d50bc27854d1577943ca0165ad2610e9343115bed7d"
+        },
+        {
+          "path": "F5_s2c_oracle_coverage_fallback.png",
+          "sha256": "a3e47ac972a3a031f4c118d59b3b3d494e140e3e37fc80e318e051b2c5848cba"
+        },
+        {
+          "path": "F5_s2c_oracle_coverage_fallback.pdf",
+          "sha256": "71faaf25d17be081e9d7c88dc7498378623783e2a749c0d69908e982e2552a8c"
+        },
+        {
+          "path": "F5_s2c_oracle_coverage_fallback.caption.md",
+          "sha256": "815a571e62a12f293706279a327f4bfed3ffe1ce5856e44fdd3e04c15c01bbfc"
+        },
+        {
+          "path": "F5_s2c_oracle_coverage_fallback.alt.txt",
+          "sha256": "5277bfe0aade78c16e7069bd0a4019986e8202cfd775a9d426e5291840e6a58c"
+        }
+      ],
+      "caption": "Every method is evaluated on its own full planned set of graph units, with one row per graph/method. Methods share the same graph units and are paired, not independent replications. B3 in DEV reuses the actual N2 pilot without a new fit or new graph. Fallback is the runner's recorded transition, and legal_without_recorded_fallback is distinct from solver-quality success. All status counts and paused candidates remain in CSV.",
+      "alt_text": "F5 Output coverage and recorded fallback \u2014 historical S1 EVAL reuse / Oracle mechanism. historical S1 EVAL reuse / Oracle mechanism. 84 saved source rows. Panels show:  versus Fraction of planned graph outputs. Missing and failed records are retained in the accompanying CSV. Every method is evaluated on its own full planned set of graph units, with one row per graph/method. Methods share the same graph units and are paired, not independent replications. B3 in DEV reuses the actual N2 pilot without a new fit or new graph. Fallback is the runner's recorded transition, and legal_without_recorded_fallback is distinct from solver-quality success. All status counts and paused candidates remain in CSV.",
+      "png_dpi": 300,
+      "size_inches": [
+        18.0,
+        10.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F5_s2c_oracle_saved_fit_statuses",
+      "scope": "historical S1 EVAL reuse / Oracle mechanism",
+      "source_rows": 252,
+      "files": [
+        {
+          "path": "F5_s2c_oracle_saved_fit_statuses.csv",
+          "sha256": "81b61dda45dd3c3881d4a0c3f9a88043ec85d31261d2707de2afaa696df85f66"
+        },
+        {
+          "path": "F5_s2c_oracle_saved_fit_statuses.png",
+          "sha256": "f13c5fe6ad5d43b536c56884b17c4188c6384c3adcf6b6e3d16d3bc29cfeedbb"
+        },
+        {
+          "path": "F5_s2c_oracle_saved_fit_statuses.pdf",
+          "sha256": "cb2737b60754b114ad026d734a9031ebe450afb5bf4fab6dddfe2257a4676e24"
+        },
+        {
+          "path": "F5_s2c_oracle_saved_fit_statuses.caption.md",
+          "sha256": "2b8961b017384f84bba8dcbe69a2d1b66f1ecfa8307a8ce9e10efdf8533e6960"
+        },
+        {
+          "path": "F5_s2c_oracle_saved_fit_statuses.alt.txt",
+          "sha256": "2f3351fb175a359244f5d9e712de202a7b66e6b0c8e74ae7d15f520f606fac9e"
+        }
+      ],
+      "caption": "Each cell reports the count and full planned denominator for exactly the saved fit_status; no status is discarded or relabelled as success. The common colour scale is a fraction from zero to one. Finite legal returns can still have kkt_not_satisfied or weakly_identified statuses, and those returns remain in the full-pipeline risks and distributions. Each method shares graph units with the other methods; these counts are not additional independent graphs.",
+      "alt_text": "F5 Saved numerical fit statuses \u2014 historical S1 EVAL reuse / Oracle mechanism. historical S1 EVAL reuse / Oracle mechanism. 252 saved source rows. Panels show: tau / true b versus ;  versus Fraction of all planned graph outputs in saved status. Missing and failed records are retained in the accompanying CSV. Each cell reports the count and full planned denominator for exactly the saved fit_status; no status is discarded or relabelled as success. The common colour scale is a fraction from zero to one. Finite legal returns can still have kkt_not_satisfied or weakly_identified statuses, and those returns remain in the full-pipeline risks and distributions. Each method shares graph units with the other methods; these counts are not additional independent graphs.",
+      "png_dpi": 300,
+      "size_inches": [
+        15.0,
+        8.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F5_s2c_oracle_S2_ORACLE_W_paired_MAE",
+      "scope": "historical S1 EVAL reuse / Oracle mechanism",
+      "source_rows": 12,
+      "files": [
+        {
+          "path": "F5_s2c_oracle_S2_ORACLE_W_paired_MAE.csv",
+          "sha256": "2f0ce137839dc37dc74b541bd4cb759e9ff6c4f785c2a0f476fd9c6beba8e34b"
+        },
+        {
+          "path": "F5_s2c_oracle_S2_ORACLE_W_paired_MAE.png",
+          "sha256": "9f9e9ac526e1ee864ae648b02e883d85eb09af66480387a2c4e297b379f11085"
+        },
+        {
+          "path": "F5_s2c_oracle_S2_ORACLE_W_paired_MAE.pdf",
+          "sha256": "ae1c54e4cb8b150665c91df04fdbd02731fd84bbe72409dfe8045c8c8d203eb1"
+        },
+        {
+          "path": "F5_s2c_oracle_S2_ORACLE_W_paired_MAE.caption.md",
+          "sha256": "51e5b6fb636918b28b0bfa492a52038c91537786e564b113477d5381ebd802c3"
+        },
+        {
+          "path": "F5_s2c_oracle_S2_ORACLE_W_paired_MAE.alt.txt",
+          "sha256": "9b0bf5e02a2b59ec28ac8bc98bb0925f9c4849f228341c7f17df29b691ae02a5"
+        }
+      ],
+      "caption": "MAE intervals are read from the saved whole-graph paired bootstrap; RMSE intervals deterministically transform the same archived indices, with no new resamples, refits or graph units. These are 95% exploratory intervals for this phase, not the planned 97.5% EVAL2 primary confirmation. When outputs are missing, orange segments and interval endpoints retain the saved public-range best/worst loss sensitivity. Missing ratio denominators remain undefined, with counts in the table. A sensitivity range is not itself a confidence interval.",
+      "alt_text": "F5 EXT5 Oracle-W vs B1 \u2014 historical S1 EVAL reuse / Oracle mechanism. historical S1 EVAL reuse / Oracle mechanism. 12 saved source rows. Panels show: Paired MAE difference; new \u2212 B1 versus ; Paired MAE ratio; new / B1 versus ; Paired RMSE difference; new \u2212 B1 versus . Missing and failed records are retained in the accompanying CSV. MAE intervals are read from the saved whole-graph paired bootstrap; RMSE intervals deterministically transform the same archived indices, with no new resamples, refits or graph units. These are 95% exploratory intervals for this phase, not the planned 97.5% EVAL2 primary confirmation. When outputs are missing, orange segments and interval endpoints retain the saved public-range best/worst loss sensitivity. Missing ratio denominators remain undefined, with counts in the table. A sensitivity range is not itself a confidence interval.",
+      "png_dpi": 300,
+      "size_inches": [
+        19.0,
+        5.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F6_s2c_oracle_b_ECDF_n100",
+      "scope": "historical S1 EVAL reuse / Oracle mechanism",
+      "source_rows": 1260,
+      "files": [
+        {
+          "path": "F6_s2c_oracle_b_ECDF_n100.csv",
+          "sha256": "36299f000e36bfc5e1110b85a428074f1d3cfdc38e9b7c503924a13a48e4e484"
+        },
+        {
+          "path": "F6_s2c_oracle_b_ECDF_n100.png",
+          "sha256": "c5f289f8019de5fdc07c41f75822b9e5fffcc8d75653846fcc2477b5bdf39913"
+        },
+        {
+          "path": "F6_s2c_oracle_b_ECDF_n100.pdf",
+          "sha256": "96ffc5e29ae504bd088346466b6d3a98888d133d6bd6d252fca62dfbe83bf3ac"
+        },
+        {
+          "path": "F6_s2c_oracle_b_ECDF_n100.caption.md",
+          "sha256": "15cbb67c2bf01341f2cca4438230e65dcb444194bac6e129b084cfdef0f30096"
+        },
+        {
+          "path": "F6_s2c_oracle_b_ECDF_n100.alt.txt",
+          "sha256": "fec82d7ba5041f76eabec14ba965c7358394f95a877761db759f685388a5f3af"
+        }
+      ],
+      "caption": "Every available condition is shown. ECDFs use only defined numerical outputs, with planned/undefined counts retained in quality CSV and full loss sensitivity retained in risk tables. Exact zeros are not replaced by numerical floors. A threshold or positive estimate is an estimation diagnostic, not a Type-I error or detection-power result. Positive-generation graphs with N3=0 remain in the original samples.",
+      "alt_text": "F6 b estimate ECDF \u2014 n=100; historical S1 EVAL reuse / Oracle mechanism. historical S1 EVAL reuse / Oracle mechanism. 1260 saved source rows. Panels show: Estimated b; exact zeros retained versus ECDF on defined outputs. Missing and failed records are retained in the accompanying CSV. Every available condition is shown. ECDFs use only defined numerical outputs, with planned/undefined counts retained in quality CSV and full loss sensitivity retained in risk tables. Exact zeros are not replaced by numerical floors. A threshold or positive estimate is an estimation diagnostic, not a Type-I error or detection-power result. Positive-generation graphs with N3=0 remain in the original samples.",
+      "png_dpi": 300,
+      "size_inches": [
+        16.0,
+        7.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F6_s2c_oracle_b_ECDF_n300",
+      "scope": "historical S1 EVAL reuse / Oracle mechanism",
+      "source_rows": 1260,
+      "files": [
+        {
+          "path": "F6_s2c_oracle_b_ECDF_n300.csv",
+          "sha256": "6520429b475ae85fda2c1e72f795d24b9910c8765a425ee10082a9683eb66c70"
+        },
+        {
+          "path": "F6_s2c_oracle_b_ECDF_n300.png",
+          "sha256": "62b9878fecc878775c04f9ab12a79f9a6f8ee2df2a491915b45530cfb8d21542"
+        },
+        {
+          "path": "F6_s2c_oracle_b_ECDF_n300.pdf",
+          "sha256": "34c04558d2746143cafa11adb4ddca2a7fd5a282df655e3e204b91b2fdb59d2e"
+        },
+        {
+          "path": "F6_s2c_oracle_b_ECDF_n300.caption.md",
+          "sha256": "328c4553134dad049ac7d222cf9f9ab455d70877dbeac3f2c03e9d6c293400b6"
+        },
+        {
+          "path": "F6_s2c_oracle_b_ECDF_n300.alt.txt",
+          "sha256": "844b9513231c96aa8e9fd39c5fac33363f41e4bb7494175acc26352299c6a1fd"
+        }
+      ],
+      "caption": "Every available condition is shown. ECDFs use only defined numerical outputs, with planned/undefined counts retained in quality CSV and full loss sensitivity retained in risk tables. Exact zeros are not replaced by numerical floors. A threshold or positive estimate is an estimation diagnostic, not a Type-I error or detection-power result. Positive-generation graphs with N3=0 remain in the original samples.",
+      "alt_text": "F6 b estimate ECDF \u2014 n=300; historical S1 EVAL reuse / Oracle mechanism. historical S1 EVAL reuse / Oracle mechanism. 1260 saved source rows. Panels show: Estimated b; exact zeros retained versus ECDF on defined outputs. Missing and failed records are retained in the accompanying CSV. Every available condition is shown. ECDFs use only defined numerical outputs, with planned/undefined counts retained in quality CSV and full loss sensitivity retained in risk tables. Exact zeros are not replaced by numerical floors. A threshold or positive estimate is an estimation diagnostic, not a Type-I error or detection-power result. Positive-generation graphs with N3=0 remain in the original samples.",
+      "png_dpi": 300,
+      "size_inches": [
+        16.0,
+        7.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F6_s2c_oracle_zero_rates_bias",
+      "scope": "historical S1 EVAL reuse / Oracle mechanism",
+      "source_rows": 84,
+      "files": [
+        {
+          "path": "F6_s2c_oracle_zero_rates_bias.csv",
+          "sha256": "5d92fc3ef1798b91b9b3d55b6829eeace28bf6bcd61b7ba8821d5614c4c0b182"
+        },
+        {
+          "path": "F6_s2c_oracle_zero_rates_bias.png",
+          "sha256": "9c235aedb06693eda4ed98650877b5c81ebe057efc0222824633614efe8dc542"
+        },
+        {
+          "path": "F6_s2c_oracle_zero_rates_bias.pdf",
+          "sha256": "41e733d09f1e986a4076e146bd19aa031a942226acd3efd40a6158903732d638"
+        },
+        {
+          "path": "F6_s2c_oracle_zero_rates_bias.caption.md",
+          "sha256": "9a50efe51c68b76b494504698fa08eafd6b228b4212def4deb0c2586d9607deb"
+        },
+        {
+          "path": "F6_s2c_oracle_zero_rates_bias.alt.txt",
+          "sha256": "2e2e6098c0b3c015a74f259b7b7606c7c82026e5771e99dd71dd608a8761ecb8"
+        }
+      ],
+      "caption": "All observed conditions are retained, including null, low-positive and other planned strengths. Rate endpoints assign missing outputs to neither/all qualifying outcomes, keeping the full planned denominator. These sensitivity bounds are not confidence intervals or detection tests. Bias is explicitly a defined-output descriptive statistic. Exact zeros, near-zero counts, undefined outputs and generated N3=0 graphs remain separately recorded in CSV.",
+      "alt_text": "F6 Zero/positive estimate rates and b bias \u2014 historical S1 EVAL reuse / Oracle mechanism. historical S1 EVAL reuse / Oracle mechanism. 84 saved source rows. Panels show: tau / true b versus P(b_hat \u2264 1e-8), missing-output bounds; tau / true b versus P(b_hat > 0.1), missing-output bounds; tau / true b versus b bias on defined subset. Missing and failed records are retained in the accompanying CSV. All observed conditions are retained, including null, low-positive and other planned strengths. Rate endpoints assign missing outputs to neither/all qualifying outcomes, keeping the full planned denominator. These sensitivity bounds are not confidence intervals or detection tests. Bias is explicitly a defined-output descriptive statistic. Exact zeros, near-zero counts, undefined outputs and generated N3=0 graphs remain separately recorded in CSV.",
+      "png_dpi": 300,
+      "size_inches": [
+        18.0,
+        8.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F7_s2c_oracle_background_errors",
+      "scope": "historical S1 EVAL reuse / Oracle mechanism",
+      "source_rows": 504,
+      "files": [
+        {
+          "path": "F7_s2c_oracle_background_errors.csv",
+          "sha256": "2c738faa5d93f3eadbc31f860d5f9124e9e3ee8b294d7ab7cc0577cbf11343ec"
+        },
+        {
+          "path": "F7_s2c_oracle_background_errors.png",
+          "sha256": "ee4fb5561280949796687f9947e803f781e96bef9fa5e5073cd943f050eae343"
+        },
+        {
+          "path": "F7_s2c_oracle_background_errors.pdf",
+          "sha256": "446e67a61124e3b942d0765b1667668630d2a4b1f9b1ebcca08d8483e3a4f0be"
+        },
+        {
+          "path": "F7_s2c_oracle_background_errors.caption.md",
+          "sha256": "84b20e0da12bf33cbce683176f4648a56a12da8e0eae9e8619c36a973cc3f2f7"
+        },
+        {
+          "path": "F7_s2c_oracle_background_errors.alt.txt",
+          "sha256": "b77be6398419b01ff3ea2f4042b767971d40b59b6348e732b5924a17288636ed"
+        }
+      ],
+      "caption": "All available scene/method parameter metrics are read from the saved summaries. Error extents, only where supplied, are \u00b11 empirical whole-graph MCSE and are not confidence intervals. Negative supplied SEM values would be retained and flagged with a red X, never converted by absolute value. Closure-unidentified parameters and failed outputs remain undefined, with their denominators in CSV.",
+      "alt_text": "F7 Background-parameter errors \u2014 historical S1 EVAL reuse / Oracle mechanism. historical S1 EVAL reuse / Oracle mechanism. 504 saved source rows. Panels show: tau / true b versus MAE on defined outputs. Missing and failed records are retained in the accompanying CSV. All available scene/method parameter metrics are read from the saved summaries. Error extents, only where supplied, are \u00b11 empirical whole-graph MCSE and are not confidence intervals. Negative supplied SEM values would be retained and flagged with a red X, never converted by absolute value. Closure-unidentified parameters and failed outputs remain undefined, with their denominators in CSV.",
+      "png_dpi": 300,
+      "size_inches": [
+        19.0,
+        9.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F7_s2c_oracle_residuals_sensitivity",
+      "scope": "historical S1 EVAL reuse / Oracle mechanism",
+      "source_rows": 2520,
+      "files": [
+        {
+          "path": "F7_s2c_oracle_residuals_sensitivity.csv",
+          "sha256": "0d23ca7ab723ae3c7b2982d51e38d6520fff879b7b3423eab317891e2ad48874"
+        },
+        {
+          "path": "F7_s2c_oracle_residuals_sensitivity.png",
+          "sha256": "a77612db1478c1a83ed6847664d0c222ccaef5054f65f98cb8b2e4324e232582"
+        },
+        {
+          "path": "F7_s2c_oracle_residuals_sensitivity.pdf",
+          "sha256": "0093d4a15dd013a6957e41d087eb1e9f3e5d16826ea5cf55d21ee3861647c534"
+        },
+        {
+          "path": "F7_s2c_oracle_residuals_sensitivity.caption.md",
+          "sha256": "fbd3ce811c793bcdaf87af0ed5c908e9e352c07543d3760a36779ceddaeef565"
+        },
+        {
+          "path": "F7_s2c_oracle_residuals_sensitivity.alt.txt",
+          "sha256": "0a593057a1bb4024bac32eca203b5e0a822e55c03a676938258e115d98d20590"
+        }
+      ],
+      "caption": "Residuals are taken only from a saved candidate exactly matching the returned theta; no population moment or objective is re-evaluated. Each method uses its own declared moment order, which remains in the table. Objectives with different W are not compared. Near-optimal b spans cover saved evaluated candidates only. They are numerical sensitivity ranges, not confidence intervals, a continuous feasible hull or a global optimum certificate. Undefined residuals/spans and all fit statuses remain in CSV.",
+      "alt_text": "F7 Saved returned-candidate residuals \u2014 historical S1 EVAL reuse / Oracle mechanism. historical S1 EVAL reuse / Oracle mechanism. 2520 saved source rows. Panels show: Moment index within the method's declared set versus Saved (observed \u2212 fitted) / public moment scale;  versus Evaluated near-optimal b-span width; median and range. Missing and failed records are retained in the accompanying CSV. Residuals are taken only from a saved candidate exactly matching the returned theta; no population moment or objective is re-evaluated. Each method uses its own declared moment order, which remains in the table. Objectives with different W are not compared. Near-optimal b spans cover saved evaluated candidates only. They are numerical sensitivity ranges, not confidence intervals, a continuous feasible hull or a global optimum certificate. Undefined residuals/spans and all fit statuses remain in CSV.",
+      "png_dpi": 300,
+      "size_inches": [
+        15.0,
+        6.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F3_historical_Oracle_risk_n100",
+      "scope": "historical S1 EVAL reuse / Oracle mechanism",
+      "source_rows": 1260,
+      "files": [
+        {
+          "path": "F3_historical_Oracle_risk_n100.csv",
+          "sha256": "2188817ce7c126bfe6f215e4aad984c2c1d30c814d8756196eb3a9e3375cfe06"
+        },
+        {
+          "path": "F3_historical_Oracle_risk_n100.png",
+          "sha256": "1391e08ba45c8724ec62bb7eac0eb1a3010bbfde2c54a8b0c7d3a7f22b792429"
+        },
+        {
+          "path": "F3_historical_Oracle_risk_n100.pdf",
+          "sha256": "e5377cfda80e163cacb90ab6a2720e956023066a2caa2686e29c32048e375f81"
+        },
+        {
+          "path": "F3_historical_Oracle_risk_n100.caption.md",
+          "sha256": "f8a785f2845a3fc674031f2e169454c9df5b265711dcaa66caebefca11cf65fd"
+        },
+        {
+          "path": "F3_historical_Oracle_risk_n100.alt.txt",
+          "sha256": "f5bb2eb8459785f428877c2bc8454588f4fb5a3463577c91669bfdd2115237d8"
+        }
+      ],
+      "caption": "All twelve historical conditions are included across the two node-scale figures. Linear and QP calculations use each method's declared fixed weight at true parameters; the translated parameter box and tangent cone are distinct. Within each method, the four risk bars use the same subset where all four diagnostics are defined; labels show matched/planned n. Different methods may still have different matched subsets. CSV keeps every undefined/rank-failed record and numerical returns with KKT warnings. These are descriptive diagnostics of saved numerical returns, not certified optimal risk; whole-pipeline status counts and missing-output risk sensitivity appear in F5.",
+      "alt_text": "F3 Historical Oracle mechanism \u2014 n=100; defined-subset diagnostics. historical S1 EVAL reuse / Oracle mechanism. 1260 saved source rows. Panels show:  versus Mean squared b error on defined diagnostic subset. Missing and failed records are retained in the accompanying CSV. All twelve historical conditions are included across the two node-scale figures. Linear and QP calculations use each method's declared fixed weight at true parameters; the translated parameter box and tangent cone are distinct. Within each method, the four risk bars use the same subset where all four diagnostics are defined; labels show matched/planned n. Different methods may still have different matched subsets. CSV keeps every undefined/rank-failed record and numerical returns with KKT warnings. These are descriptive diagnostics of saved numerical returns, not certified optimal risk; whole-pipeline status counts and missing-output risk sensitivity appear in F5.",
+      "png_dpi": 300,
+      "size_inches": [
+        17.0,
+        9.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F3_historical_Oracle_signed_terms_n100",
+      "scope": "historical S1 EVAL reuse / Oracle mechanism",
+      "source_rows": 1260,
+      "files": [
+        {
+          "path": "F3_historical_Oracle_signed_terms_n100.csv",
+          "sha256": "2188817ce7c126bfe6f215e4aad984c2c1d30c814d8756196eb3a9e3375cfe06"
+        },
+        {
+          "path": "F3_historical_Oracle_signed_terms_n100.png",
+          "sha256": "65e0608ccc66da6fe966e606ef9c29cad5ba40278569393621500d6c9a6cc62e"
+        },
+        {
+          "path": "F3_historical_Oracle_signed_terms_n100.pdf",
+          "sha256": "be6f37d4ce0f403ed56f113f869132652fd8ca18179a5b3d805cf92d44733064"
+        },
+        {
+          "path": "F3_historical_Oracle_signed_terms_n100.caption.md",
+          "sha256": "3f74e3c492dedc5e537c04bf8b099f3cc3a2507c27dc44de14d84b94a6e86c95"
+        },
+        {
+          "path": "F3_historical_Oracle_signed_terms_n100.alt.txt",
+          "sha256": "b83d8449fcd298ae05ba7eef494d4ce3182252eaad18415fa1721ec1641493d9"
+        }
+      ],
+      "caption": "The three squared components and all three signed cross terms use the same algebraically defined subset. Their signed sum recovers that subset's nonlinear b MSE. Negative cross terms remain below zero; this is an exact algebraic accounting, not an independent additive variance decomposition. No SEM or confidence interval is invented for these means.",
+      "alt_text": "F3 Exact signed b-error terms \u2014 n=100; historical Oracle. historical S1 EVAL reuse / Oracle mechanism. 1260 saved source rows. Panels show:  versus Signed mean algebraic b-error terms. Missing and failed records are retained in the accompanying CSV. The three squared components and all three signed cross terms use the same algebraically defined subset. Their signed sum recovers that subset's nonlinear b MSE. Negative cross terms remain below zero; this is an exact algebraic accounting, not an independent additive variance decomposition. No SEM or confidence interval is invented for these means.",
+      "png_dpi": 300,
+      "size_inches": [
+        17.0,
+        9.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F3_historical_Oracle_risk_n300",
+      "scope": "historical S1 EVAL reuse / Oracle mechanism",
+      "source_rows": 1260,
+      "files": [
+        {
+          "path": "F3_historical_Oracle_risk_n300.csv",
+          "sha256": "5bf5dab57516f71f97f33da3e7a2ae4da92b8081a7c02e69337171c27343d831"
+        },
+        {
+          "path": "F3_historical_Oracle_risk_n300.png",
+          "sha256": "65edcd8e66b5989272c2166becd682292e00df7b9e9062579566fda9439bb4ab"
+        },
+        {
+          "path": "F3_historical_Oracle_risk_n300.pdf",
+          "sha256": "0f44d1956163d79d48d8d39238aa0100433a9ff507386dfc6e8e82d86472d160"
+        },
+        {
+          "path": "F3_historical_Oracle_risk_n300.caption.md",
+          "sha256": "ceef97d176d78e883eb4d8f3fc257457fc6f601ec66347cd3c02aa9b84272ccd"
+        },
+        {
+          "path": "F3_historical_Oracle_risk_n300.alt.txt",
+          "sha256": "2897464346c4d3f9d322788fc623332eab165c7c1e2e3a6754b8617a3527b04c"
+        }
+      ],
+      "caption": "All twelve historical conditions are included across the two node-scale figures. Linear and QP calculations use each method's declared fixed weight at true parameters; the translated parameter box and tangent cone are distinct. Within each method, the four risk bars use the same subset where all four diagnostics are defined; labels show matched/planned n. Different methods may still have different matched subsets. CSV keeps every undefined/rank-failed record and numerical returns with KKT warnings. These are descriptive diagnostics of saved numerical returns, not certified optimal risk; whole-pipeline status counts and missing-output risk sensitivity appear in F5.",
+      "alt_text": "F3 Historical Oracle mechanism \u2014 n=300; defined-subset diagnostics. historical S1 EVAL reuse / Oracle mechanism. 1260 saved source rows. Panels show:  versus Mean squared b error on defined diagnostic subset. Missing and failed records are retained in the accompanying CSV. All twelve historical conditions are included across the two node-scale figures. Linear and QP calculations use each method's declared fixed weight at true parameters; the translated parameter box and tangent cone are distinct. Within each method, the four risk bars use the same subset where all four diagnostics are defined; labels show matched/planned n. Different methods may still have different matched subsets. CSV keeps every undefined/rank-failed record and numerical returns with KKT warnings. These are descriptive diagnostics of saved numerical returns, not certified optimal risk; whole-pipeline status counts and missing-output risk sensitivity appear in F5.",
+      "png_dpi": 300,
+      "size_inches": [
+        17.0,
+        9.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F3_historical_Oracle_signed_terms_n300",
+      "scope": "historical S1 EVAL reuse / Oracle mechanism",
+      "source_rows": 1260,
+      "files": [
+        {
+          "path": "F3_historical_Oracle_signed_terms_n300.csv",
+          "sha256": "5bf5dab57516f71f97f33da3e7a2ae4da92b8081a7c02e69337171c27343d831"
+        },
+        {
+          "path": "F3_historical_Oracle_signed_terms_n300.png",
+          "sha256": "7a29c2c66001879c8d2ff8cfb78e0bed2615357fdeabe70cf10f78782f7eb329"
+        },
+        {
+          "path": "F3_historical_Oracle_signed_terms_n300.pdf",
+          "sha256": "a8f8ab765dc5bbb901d4ae961a10ae730b7ac2e857569e6447903beaa1b2220e"
+        },
+        {
+          "path": "F3_historical_Oracle_signed_terms_n300.caption.md",
+          "sha256": "fc0611ec1f5ccfb5b3e252a11f62e30a75f55d90e110124ac7b7fe8e5e7f6f9a"
+        },
+        {
+          "path": "F3_historical_Oracle_signed_terms_n300.alt.txt",
+          "sha256": "1c94805c451bd2c53e8c123f61ed3f891a50c315e1cba1e59d25eeaa39b40d43"
+        }
+      ],
+      "caption": "The three squared components and all three signed cross terms use the same algebraically defined subset. Their signed sum recovers that subset's nonlinear b MSE. Negative cross terms remain below zero; this is an exact algebraic accounting, not an independent additive variance decomposition. No SEM or confidence interval is invented for these means.",
+      "alt_text": "F3 Exact signed b-error terms \u2014 n=300; historical Oracle. historical S1 EVAL reuse / Oracle mechanism. 1260 saved source rows. Panels show:  versus Signed mean algebraic b-error terms. Missing and failed records are retained in the accompanying CSV. The three squared components and all three signed cross terms use the same algebraically defined subset. Their signed sum recovers that subset's nonlinear b MSE. Negative cross terms remain below zero; this is an exact algebraic accounting, not an independent additive variance decomposition. No SEM or confidence interval is invented for these means.",
+      "png_dpi": 300,
+      "size_inches": [
+        17.0,
+        9.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F8_s2c_oracle_fit_resources",
+      "scope": "historical S1 EVAL reuse / Oracle mechanism",
+      "source_rows": 2520,
+      "files": [
+        {
+          "path": "F8_s2c_oracle_fit_resources.csv",
+          "sha256": "37c4487f4c54fa8705eb86ca0c906d276e5e46929b3f4b8fb6c11779754b50af"
+        },
+        {
+          "path": "F8_s2c_oracle_fit_resources.png",
+          "sha256": "2d0589fe37dc1aca691a6c1bc928a8e0233c09c66c54df724a02bd17d5e69386"
+        },
+        {
+          "path": "F8_s2c_oracle_fit_resources.pdf",
+          "sha256": "4caa954a4fb300b8b5d0d02af3e4bc7aba49f2729d729fd2d5c21422119e8748"
+        },
+        {
+          "path": "F8_s2c_oracle_fit_resources.caption.md",
+          "sha256": "b1dade7b7ff52c31dfdc3f22160218fd001be612be42669942c2be5134f1d991"
+        },
+        {
+          "path": "F8_s2c_oracle_fit_resources.alt.txt",
+          "sha256": "c63b49bee176129bd87f3c7c00e3b55918420cab7627d7d5c2d78b6265c5aca3"
+        }
+      ],
+      "caption": "Point markers are medians and line segments are full observed ranges, not confidence intervals. All statuses and missing counters remain in CSV. Per-fit wall time excludes separately charged one-time public-grid/bank and controller costs; complete phase totals remain in run metadata. Historical Oracle and DEV have separate figures and are never interpreted as independent graph replications.",
+      "alt_text": "F8 Recorded fit costs \u2014 historical S1 EVAL reuse / Oracle mechanism. historical S1 EVAL reuse / Oracle mechanism. 2520 saved source rows. Panels show:  versus Saved per-fit wall seconds; median and full range;  versus Saved population calls; median and full range. Missing and failed records are retained in the accompanying CSV. Point markers are medians and line segments are full observed ranges, not confidence intervals. All statuses and missing counters remain in CSV. Per-fit wall time excludes separately charged one-time public-grid/bank and controller costs; complete phase totals remain in run metadata. Historical Oracle and DEV have separate figures and are never interpreted as independent graph replications.",
+      "png_dpi": 300,
+      "size_inches": [
+        14.0,
+        5.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F8_s2c_oracle_candidate_quadrature",
+      "scope": "historical S1 EVAL reuse / Oracle mechanism",
+      "source_rows": 12875,
+      "files": [
+        {
+          "path": "F8_s2c_oracle_candidate_quadrature.csv",
+          "sha256": "820ad8925a8a56d506931e0c6a3920d6a1e026cdf223cca6e67b0a10110d0fde"
+        },
+        {
+          "path": "F8_s2c_oracle_candidate_quadrature.png",
+          "sha256": "1d791160f0487ffb6ecff10643777327eeff728a9bed2f1fe67b73c73822e79f"
+        },
+        {
+          "path": "F8_s2c_oracle_candidate_quadrature.pdf",
+          "sha256": "09fdc1fa7c52e95931dfddee7ae8f337b006830b113bb41d879b4762a319d4aa"
+        },
+        {
+          "path": "F8_s2c_oracle_candidate_quadrature.caption.md",
+          "sha256": "7fe476b439d26f00fa9aeeaef6f07f7d68313be67c186b84ee366ba67a2fa887"
+        },
+        {
+          "path": "F8_s2c_oracle_candidate_quadrature.alt.txt",
+          "sha256": "56a66a27de7c7db0eb5da411348a37280965e5423b155f4a79d61c8808fb0a83"
+        }
+      ],
+      "caption": "Every saved audit row is retained, including polish triggers and budget/rank warnings in its linked fit. Objective values are compared only across quadrature orders for the same candidate and fixed W, not across changing weights. The plot does not rerun optimization or certify globality.",
+      "alt_text": "F8 Saved candidate integration audit \u2014 historical S1 EVAL reuse / Oracle mechanism. historical S1 EVAL reuse / Oracle mechanism. 12875 saved source rows. Panels show: Saved scaled moment difference versus Saved scaled gradient difference; Main-order fixed objective versus Audit-order same fixed objective. Missing and failed records are retained in the accompanying CSV. Every saved audit row is retained, including polish triggers and budget/rank warnings in its linked fit. Objective values are compared only across quadrature orders for the same candidate and fixed W, not across changing weights. The plot does not rerun optimization or certify globality.",
+      "png_dpi": 300,
+      "size_inches": [
+        14.0,
+        5.0
+      ],
+      "manual_visual_review": "pending"
+    },
+    {
+      "id": "F8_geometry_resources",
+      "scope": "deterministic geometry resources",
+      "source_rows": 312,
+      "files": [
+        {
+          "path": "F8_geometry_resources.csv",
+          "sha256": "99000dc1aeeaa686d5f11821ae52d4f6263bcdce081db728f5f5f66e2c6f3358"
+        },
+        {
+          "path": "F8_geometry_resources.png",
+          "sha256": "3de5c583db18375069578b229fbd2d48f011b1a270d85b2a87c888e150e3feee"
+        },
+        {
+          "path": "F8_geometry_resources.pdf",
+          "sha256": "d79ac9046517ea2589c3414d60263b97fada62cc278f7b36525559cac4bc8a66"
+        },
+        {
+          "path": "F8_geometry_resources.caption.md",
+          "sha256": "b880ad4bb6bb7b563b05871625921e587f552ee26210448c07456f0d3c76b674"
+        },
+        {
+          "path": "F8_geometry_resources.alt.txt",
+          "sha256": "140b30b1ed92fd4444178735c880d49494c885da2c476aead55804553818b726"
+        }
+      ],
+      "caption": "Each point is a saved deterministic point task, not an independent generated graph. Peak RSS is the worker's lifetime maximum and excludes children; it is not the incremental memory of one point. Initialization/controller/near-collision processing costs are separately recorded in geometry_summary.json and closed run metadata.",
+      "alt_text": "F8 Deterministic geometry task resources \u2014 no random graph units. deterministic geometry resources. 312 saved source rows. Panels show: Population b versus Point-task wall seconds; Population b versus Worker-lifetime peak RSS (MiB). Missing and failed records are retained in the accompanying CSV. Each point is a saved deterministic point task, not an independent generated graph. Peak RSS is the worker's lifetime maximum and excludes children; it is not the incremental memory of one point. Initialization/controller/near-collision processing costs are separately recorded in geometry_summary.json and closed run metadata.",
+      "png_dpi": 300,
+      "size_inches": [
+        13.0,
+        5.0
+      ],
+      "manual_visual_review": "pending"
+    }
+  ],
+  "skipped_figures": [
+    {
+      "figure": "F8_bank_sample_size_and_spacing_sensitivity",
+      "reason": "DEV has no closed source in selected scope; no sensitivity result exists"
+    }
+  ],
+  "manual_visual_review": {
+    "status": "pending",
+    "reviewed_figures": [],
+    "review_notes": [],
+    "checks": [
+      "external legends readable and uncropped",
+      "all signed values retain extent",
+      "scope and denominators explicit",
+      "undefined states linked to CSV"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "status": "reviewed",
+  "source_sha256": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
+  "archive_manifest_sha256": "930ce7b36b9b34b5be2f7e2eec08971bfbefe7beefd91b9b190bc9457f17e142",
+  "report_sha256": "3a6148212a36ffc3cf536c743b96f253f6519648603a4661d59e00de11c3a4ad",
+  "analysis_output_manifest_sha256": {
+    "reports/stage4/s2/analysis/e13e43a8ef54e61b/output_manifest.json": "39e829257fbd6f9bc2ea5abf700632e3b414b952713c5e96802743efa718515b"
+  },
+  "visual_review_sha256": "bbb8ad81a815786b346ca02d6efbb81d10934d5a33528dc90a9779b14329a52d",
+  "gate_decision_sha256": "9edbc32cb9ce32b03f8acbe15fabe0ec9f68fd09b0afad33b4bd5f35fe3f7585",
+  "expert_admission_sha256": "cb280fbba18d59ae8be58c08ce9ffec34d3e0c96167847fdc5a2dffd4f0e9a66",
+  "integrity_audits": {
+    "corrected_A_independent_audit.json": "f403ea31fead6e73db906ef77be000c9ac6330a11d076d8f09d4f88ebed2a7ac",
+    "B_closed_independent_audit.json": "db9c56ba7c1742a866ba8455104e9d9cad2ffa44297c4baa303e4f5390f9b55b",
+    "C_closed_independent_audit.json": "ff74a3957911682e0a3314816aeb6ebc569b03b5c80927d66156f1a6bfec4b44",
+    "C_mechanisms_independent_audit.json": "4aca2332e70e63c45ad6afebee467acee9b46976a157ae3b8bd8651f87be7bc7",
+    "C_independent_expert_review_recommendation.json": "b38f24ceeb961007464ba45813d84bbd7158d93b32750f9f82a5edf0c9f37226"
+  },
+  "actual_scope": "S2a-c complete; S2d not admitted; no DEV/bank/EVAL2/S3-S6",
+  "negative_or_quality_limited_results_are_valid_delivery": true
+}

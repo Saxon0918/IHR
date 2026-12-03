@@ -1,0 +1,8 @@
+{
+  "scope": "Read-only check of saved restricted fits, no refitting",
+  "checked_fits": 80,
+  "planned_fits": 80,
+  "maximum_c_v_coordinate_error": 0.0,
+  "issues": [],
+  "audit_status": "passed"
+}

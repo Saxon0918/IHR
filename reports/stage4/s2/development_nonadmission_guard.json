@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "current_D_entry_rejected": true,
+  "reason": "No matching reviewed S2d admission",
+  "new_run_directories": 0,
+  "new_DEV_or_bank_graphs": 0,
+  "research_source_modified": false
+}

@@ -1,0 +1,341 @@
+{
+  "archive_restore_install_executed": false,
+  "checks": [
+    {
+      "actual": "accepted",
+      "check": "complete_ABC_and_old_failed_A_with_all_inputs_and_all_figures",
+      "expected": "accept",
+      "result": {
+        "manifests": [
+          {
+            "figure_files": 4,
+            "figures_reviewed": 2,
+            "files": 12,
+            "path": "reports/stage4/s2/analysis/final_fixture/output_manifest.json",
+            "sha256": "b6992f52108c010cd6d3d22bb8e45e3f83efec7a8db5c8deb08dc334262f94a5",
+            "visual_review_sha256": "c1703af5c65fe0160f4680b73079389f10083101a275dce97d8b01772bf84956"
+          }
+        ],
+        "status": "reviewed"
+      },
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "missing_output_source",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final analysis must bind the current source and every closed current-source phase",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "wrong_output_source",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final analysis must bind the current source and every closed current-source phase",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "missing_current_C_selection",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final analysis must bind the current source and every closed current-source phase",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "stale_closed_registry_binding",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final analysis must bind the current source and every closed current-source phase",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "draft_output_manifest",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final analysis must bind the current source and every closed current-source phase",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "draft_analysis_manifest",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final figure provenance is draft, incomplete, or bound to another source",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "missing_analysis_source",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final figure provenance is draft, incomplete, or bound to another source",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "missing_figure_source",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final figure provenance is draft, incomplete, or bound to another source",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "missing_registry_input",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final analysis omitted a closed-run manifest/index or used a stale registry",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "missing_current_C_index_input",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final analysis omitted a closed-run manifest/index or used a stale registry",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "missing_historical_failed_A_manifest_input",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final analysis omitted a closed-run manifest/index or used a stale registry",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "stale_declared_data_input_hash",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final analysis input changed: stage4_s2_runs/s2c_oracle/fixture3/666666666666/summary.json",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "analysis_visual_status_pending",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Analysis and figure manifests need complete visual-review status",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "figure_visual_status_pending",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Analysis and figure manifests need complete visual-review status",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "mismatched_figure_ids",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Analysis and figure-manifest figure IDs disagree or repeat",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "duplicate_figure_ids",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Analysis and figure-manifest figure IDs disagree or repeat",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "missing_visual_review_ids",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final analysis has no completed visual review",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "partial_visual_review_ids",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final analysis has no completed visual review",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "duplicate_visual_review_ids",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final analysis has no completed visual review",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "wrong_visual_review_count",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final analysis has no completed visual review",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "missing_visual_manifest_binding",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Visual review is bound to a different output manifest",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "stale_visual_manifest_binding",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Visual review is bound to a different output manifest",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "missing_delivery_manifest_mapping",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Delivery review must bind every final output manifest exactly",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "wrong_delivery_manifest_binding",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Delivery review analysis digest changed",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "unindexed_output_file",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final analysis contains missing or unindexed output files",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "changed_output_bytes",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final analysis output changed: F1_fixture.png",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "indexed_inventory_but_missing_required_alt",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "A final figure is missing its image, PDF, data, caption or alt text",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "parent_escape_input_even_with_correct_hash",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Unsafe delivery path: ../input_outside.txt",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "parent_escape_output_inventory",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Final analysis contains missing or unindexed output files",
+      "status": "passed"
+    },
+    {
+      "actual": "rejected",
+      "check": "symlink_output_escaping_analysis_root",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Delivery path escapes root: F1_fixture.png",
+      "status": "passed"
+    },
+    {
+      "actual": "accepted",
+      "check": "entire_analysis_directory_symlink_escaping_source",
+      "expected": "reject",
+      "result": {
+        "manifests": [
+          {
+            "figure_files": 4,
+            "figures_reviewed": 2,
+            "files": 12,
+            "path": "reports/stage4/s2/analysis/final_fixture/output_manifest.json",
+            "sha256": "b6992f52108c010cd6d3d22bb8e45e3f83efec7a8db5c8deb08dc334262f94a5",
+            "visual_review_sha256": "c1703af5c65fe0160f4680b73079389f10083101a275dce97d8b01772bf84956"
+          }
+        ],
+        "status": "reviewed"
+      },
+      "status": "failed"
+    },
+    {
+      "actual": "accepted",
+      "check": "indexed_image_omitted_from_figure_ids_and_visual_review",
+      "expected": "reject",
+      "result": {
+        "manifests": [
+          {
+            "figure_files": 5,
+            "figures_reviewed": 2,
+            "files": 13,
+            "path": "reports/stage4/s2/analysis/final_fixture/output_manifest.json",
+            "sha256": "1c88cb72a195ffd7af32992697cb92a0e033afe9395c89eac801ddc7b7b4950c",
+            "visual_review_sha256": "ec4e3255853bb14321cfa637a6bccd042f5cbdf4500bcc39b8537ec304733828"
+          }
+        ],
+        "status": "reviewed"
+      },
+      "status": "failed"
+    },
+    {
+      "actual": "accepted",
+      "check": "duplicate_output_inventory_rows",
+      "expected": "reject",
+      "result": {
+        "manifests": [
+          {
+            "figure_files": 4,
+            "figures_reviewed": 2,
+            "files": 12,
+            "path": "reports/stage4/s2/analysis/final_fixture/output_manifest.json",
+            "sha256": "9acab5a89e57b2b3b711eac8eab648e58f0ad1cd16d66ddf049bce2835d637e2",
+            "visual_review_sha256": "0fed49900bff0e43d125859eb600506b52d57f0c46f6652eea17fef8dcd00032"
+          }
+        ],
+        "status": "reviewed"
+      },
+      "status": "failed"
+    },
+    {
+      "actual": "rejected",
+      "check": "multiple_final_output_manifests",
+      "exception": "ValueError",
+      "expected": "reject",
+      "reason": "Exactly one final analysis is required; keep draft previews outside the delivered analysis directory",
+      "status": "passed"
+    }
+  ],
+  "failed": 3,
+  "fits_or_simulations": 0,
+  "helper_sha256": "9856a4e775943039bb96516823140f34ffac711597ac7cb90d2e56758786cf52",
+  "passed": 32,
+  "real_study_files_modified": false,
+  "real_target_writes": false,
+  "schema": "IHR-S2-delivery-analysis-guard-checks-v1",
+  "scope": "Independent synthetic provenance/hash/inventory/visual-review and path-rejection guard checks; no visual-quality assessment",
+  "script_sha256": "b73214416b0ca9e80559d7d332bb86190f7e467ffb8a2ce206662209725c1cb9",
+  "status": "failed",
+  "temporary_fixtures_removed": true,
+  "verify_analysis_function_sha256": "ecbf623b8068e4055a258d664f007782633a91faaa6e22e257b0bbb46adc7e35"
+}

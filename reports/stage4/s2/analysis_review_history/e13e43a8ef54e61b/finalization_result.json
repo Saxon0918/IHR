@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "analysis": {
+    "status": "reviewed",
+    "manifests": [
+      {
+        "path": "reports/stage4/s2/analysis/e13e43a8ef54e61b/output_manifest.json",
+        "sha256": "39e829257fbd6f9bc2ea5abf700632e3b414b952713c5e96802743efa718515b",
+        "files": 204,
+        "figure_files": 68,
+        "visual_review_sha256": "bbb8ad81a815786b346ca02d6efbb81d10934d5a33528dc90a9779b14329a52d",
+        "figures_reviewed": 34
+      }
+    ]
+  },
+  "review_notes_sha256": "7a680b066c2fe15bfe54e9032d6f77f5c68222e8d6ce15a78eb66a00162caf2a",
+  "finalizer_sha256": "be4c00d581853428fdd9821bc26661e3464193bf6ef5e8f8491e99db6e467857",
+  "raw_runs_modified": false,
+  "numerical_figures_or_tables_modified": false
+}

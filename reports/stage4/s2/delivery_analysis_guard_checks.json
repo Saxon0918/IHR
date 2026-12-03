@@ -1,0 +1,8 @@
+{
+  "attempt": "reports/stage4/s2/delivery_analysis_guard_attempts/20261203T142514606510Z_35345fc05999.json",
+  "attempt_sha256": "049ab0e35072738c2f17af14a0fd5a15c1a78f3af61284d16f5023e002211234",
+  "failed": 0,
+  "passed": 37,
+  "status": "passed",
+  "verify_analysis_function_sha256": "35345fc05999f616bd5d8eab111685862ae572d3872fe67ef92e391798598132"
+}

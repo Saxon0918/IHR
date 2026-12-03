@@ -1,0 +1,224 @@
+{
+  "scope": "complete n100 strong-positive scene interim read-only audit; does not close C or authorize D",
+  "source_sha256": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
+  "scenario": {
+    "a_n": 5.0,
+    "alpha": -4.559871701550044,
+    "b": 1.0,
+    "id": "40fe20fb469fce6f",
+    "lambda3": 33.333333333333336,
+    "n": 100,
+    "tau": 1.5
+  },
+  "closed_replicates": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "fixed_bootstrap_seed": 14046303710631926447,
+  "rows": [
+    {
+      "method": "B0",
+      "planned": 30,
+      "legal": 30,
+      "mae": 0.4034311723597682,
+      "mse": 0.2890770415164721,
+      "kkt_ok": 0,
+      "Q128_audit_complete": 0,
+      "gradient_quantiles_min_median_p90_max": null
+    },
+    {
+      "method": "B1",
+      "planned": 30,
+      "legal": 30,
+      "mae": 0.40343077224727825,
+      "mse": 0.2890767669981102,
+      "kkt_ok": 29,
+      "Q128_audit_complete": 30,
+      "gradient_quantiles_min_median_p90_max": [
+        1.0769163338864018e-14,
+        8.683154195665566e-11,
+        1.0265953698240814e-08,
+        1.0345561701208261e-06
+      ]
+    },
+    {
+      "method": "N1",
+      "planned": 30,
+      "legal": 30,
+      "mae": 0.22568858423675311,
+      "mse": 0.07681020011228139,
+      "kkt_ok": 29,
+      "Q128_audit_complete": 30,
+      "gradient_quantiles_min_median_p90_max": [
+        3.0953017926549364e-13,
+        1.6817630621446256e-10,
+        1.7779792238492594e-07,
+        1.3874493852150671e-06
+      ]
+    },
+    {
+      "method": "B3",
+      "planned": 30,
+      "legal": 30,
+      "mae": 0.24914496798023056,
+      "mse": 0.09102433910916262,
+      "kkt_ok": 28,
+      "Q128_audit_complete": 30,
+      "gradient_quantiles_min_median_p90_max": [
+        6.507017147328042e-13,
+        3.4534486381687657e-10,
+        4.431614998703933e-07,
+        0.01839736103104861
+      ]
+    },
+    {
+      "method": "S2-ORACLE-W",
+      "planned": 30,
+      "legal": 30,
+      "mae": 0.2176201837631408,
+      "mse": 0.07045037661720101,
+      "kkt_ok": 7,
+      "Q128_audit_complete": 30,
+      "gradient_quantiles_min_median_p90_max": [
+        1.7837934240816367e-08,
+        2.8389553918373167e-05,
+        0.00013085449349228286,
+        0.0023435092866552765
+      ]
+    },
+    {
+      "method": "RE4-I",
+      "planned": 30,
+      "legal": 30,
+      "mae": 0.8426625180387416,
+      "mse": 0.9654894847256554,
+      "kkt_ok": 26,
+      "Q128_audit_complete": 30,
+      "gradient_quantiles_min_median_p90_max": [
+        2.0064172545630754e-11,
+        2.4922269692417842e-08,
+        3.132200051647606e-06,
+        1.1889234104556223e-05
+      ]
+    },
+    {
+      "method": "RE4-ORACLE-W",
+      "planned": 30,
+      "legal": 30,
+      "mae": 0.2493059015822804,
+      "mse": 0.12265043966584319,
+      "kkt_ok": 15,
+      "Q128_audit_complete": 30,
+      "gradient_quantiles_min_median_p90_max": [
+        1.4099978740134134e-08,
+        1.382595654964014e-06,
+        6.494846740623402e-06,
+        2.4567608424064247e-05
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "method": "B0",
+      "MAE_ratio_upper": 1.000000991774841,
+      "paired_MAE_difference_interval": [
+        1.4093170753552246e-09,
+        1.167877928260989e-06
+      ],
+      "paired_MAE_ratio_interval": [
+        1.000000003667423,
+        1.0000033982183918
+      ]
+    },
+    {
+      "method": "N1",
+      "MAE_ratio_upper": 0.5594233255425045,
+      "paired_MAE_difference_interval": [
+        -0.2980065867394413,
+        -0.0648645846039921
+      ],
+      "paired_MAE_ratio_interval": [
+        0.4126075710685515,
+        0.7893605117410213
+      ]
+    },
+    {
+      "method": "B3",
+      "MAE_ratio_upper": 0.6175656026246803,
+      "paired_MAE_difference_interval": [
+        -0.2801975211875565,
+        -0.03894213088184291
+      ],
+      "paired_MAE_ratio_interval": [
+        0.4424605189224813,
+        0.8731389227318224
+      ]
+    },
+    {
+      "method": "S2-ORACLE-W",
+      "MAE_ratio_upper": 0.5394238584005511,
+      "paired_MAE_difference_interval": [
+        -0.2990567637033744,
+        -0.07455618254566215
+      ],
+      "paired_MAE_ratio_interval": [
+        0.39812131019283375,
+        0.748458559051517
+      ]
+    },
+    {
+      "method": "RE4-I",
+      "MAE_ratio_upper": 2.088741305837328,
+      "paired_MAE_difference_interval": [
+        0.31812526112534123,
+        0.5512416909876893
+      ],
+      "paired_MAE_ratio_interval": [
+        1.7360774768615388,
+        2.6210026575295635
+      ]
+    },
+    {
+      "method": "RE4-ORACLE-W",
+      "MAE_ratio_upper": 0.6179645151844569,
+      "paired_MAE_difference_interval": [
+        -0.24332520118001605,
+        -0.07529291225719263
+      ],
+      "paired_MAE_ratio_interval": [
+        0.4717935700228422,
+        0.772084868714093
+      ]
+    }
+  ],
+  "all_statuses_included": true,
+  "formal_C_still_running": true
+}

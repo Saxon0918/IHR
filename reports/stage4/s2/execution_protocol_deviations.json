@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "scope": "S2 execution disclosure; does not amend frozen numerical source or preregistration",
+  "source_sha256": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
+  "deviations": [
+    {
+      "id": "C-P1-static-order",
+      "preregistered_text": "Four strong-heterogeneity scenes precede the two uniform-positive scenes in P1.",
+      "implemented_order": "The frozen controller sorts P1 by n, tau, b, replicate. Within each n, the uniform-positive scene precedes strong null and strong positive.",
+      "source_location": "src/ihr/stage4_s2_oracle.py:487",
+      "identified_during": "P1 execution, before complete strong-positive comparisons or Gate C evaluation",
+      "decision": "Continue the same source and full fixed graph plan. Do not reorder, restart, change per-method budgets, exclude graphs, or use observed losses to alter execution.",
+      "reason": "The set and prefix of planned graphs, methods, starts, weights and numerical quotas are unchanged. Changing the frozen source during the study would create a new experiment rather than correct the record.",
+      "remaining_risk": "Wall-clock interruption could affect methods differently by order. Every planned graph remains a denominator; resource omissions and numerical quality are reported. Gate C requires the complete planned 360 historical graphs and has not been evaluated by this disclosure.",
+      "performance_based_selection": false,
+      "source_or_config_changed": false,
+      "global_or_independent_validation_claim": false
+    }
+  ]
+}

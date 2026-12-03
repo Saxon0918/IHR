@@ -1,0 +1,6 @@
+closed_run_present,phase,reason,run_id,scope,status
+,s2a_validation,,stage4_s2_runs/s2a_validation/1f819a1a65b3/06191bc53d66,deterministic validation,completed
+,s2b_geometry,,stage4_s2_runs/s2b_geometry/980f2f68d7be/06191bc53d66,deterministic geometry / historical S1 diagnostic,completed
+,s2c_oracle,,stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66,historical S1 EVAL reuse / Oracle mechanism,completed
+False,s2d_development,,,DEV exploratory graph-only development,excluded_by_explicit_analysis_scope
+False,s2e_holdout,No DEV or Oracle result is substituted for EVAL2,,"EVAL2 independent internal validation, only if separately authorized",not_rendered_without_separate_EVAL2_analysis_authorization

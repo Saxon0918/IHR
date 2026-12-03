@@ -1,0 +1,21 @@
+{
+  "status": "reviewed_caption_qualification",
+  "figure": "F5_s2c_oracle_saved_fit_statuses",
+  "before_sha256": {
+    "analysis_manifest.json": "9f9ecf9a65db4ca592809c3352b5bda2d3bf6e9316d0fbf7bf3ebcf78d97acf0",
+    "figure_manifest.json": "d8831e289239ff3402596289c1c91c8bd6f23387300c7bb81371e8d99f5b8614",
+    "F5_s2c_oracle_saved_fit_statuses.caption.md": "2b8961b017384f84bba8dcbe69a2d1b66f1ecfa8307a8ce9e10efdf8533e6960",
+    "F5_s2c_oracle_saved_fit_statuses.alt.txt": "2f3351fb175a359244f5d9e712de202a7b66e6b0c8e74ae7d15f520f606fac9e"
+  },
+  "after_sha256": {
+    "analysis_manifest.json": "08e5fbde6539479f3d5bca3035baca7a7ddf7316ad0c50161cf6609e3575ad87",
+    "figure_manifest.json": "eb54ccffb4b5238c40629fb04cb2df6b260cc8fb0c70bc19852a59b271ef9b12",
+    "F5_s2c_oracle_saved_fit_statuses.caption.md": "36245716e41c109e6bf4921523cdc58333da58e73bda4ef724c5473f12c4209a",
+    "F5_s2c_oracle_saved_fit_statuses.alt.txt": "ebc32d30fbc76f7db25afbc49ab146e99cad8e1b032c145082dc8a0edb8c530d"
+  },
+  "exact_addition": "B0 uses the unchanged historical status schema. Its zero count of the saved label kkt_not_satisfied does not mean that it passed the new independent KKT diagnostic; new-format B0 KKT and Q128 pass counts are unavailable and must be reported as N/A.",
+  "PNG_PDF_CSV_modified": false,
+  "original_generation_script_sha256": "19530af7a800b40bf545e43be09d9ed38ef487f125dc92e917ce2a86a627949d",
+  "amendment_by": "root after full visual review",
+  "plotter_additional_review": "plotter turn ended with provider payload error; root independently viewed all8 contact sheets and5 full-resolution figures"
+}

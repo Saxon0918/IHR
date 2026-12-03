@@ -1,0 +1,2963 @@
+{
+  "schema": "IHR-S2-C-independent-mechanism-audit-v1",
+  "run_directory": "/private/tmp/ihr-stage4-s2-work/stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66",
+  "raw_graphs": 360,
+  "extra_fits": 90,
+  "closed_summary_sha256": "2f08ad20a63dfb6d1d821dda87ace8cc96678324a0b8904bf6ac7d62f62a5428",
+  "status_counts": {
+    "linear_ok": 2160,
+    "QP_ok": 4320,
+    "extra_RESTRICTED-EXT5-C10-I|ok": 20,
+    "extra_RESTRICTED-EXT5-C10-ORACLE-W|kkt_not_satisfied": 19,
+    "extra_RESTRICTED-RE3-I|ok": 20,
+    "extra_RESTRICTED-RE3-ORACLE-W|kkt_not_satisfied": 12,
+    "extra_S2-ORACLE-START|kkt_not_satisfied": 8,
+    "extra_S2-ORACLE-START|ok": 2,
+    "extra_RESTRICTED-EXT5-C10-ORACLE-W|ok": 1,
+    "extra_RESTRICTED-RE3-ORACLE-W|ok": 8
+  },
+  "maximum_errors": {
+    "QP_projected_gradient": 5.684341886080801e-13
+  },
+  "local_linear_and_QP": [
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.313525728405881,
+        "b": 0.0,
+        "id": "397f67e4b4534d80",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 0.5
+      },
+      "name": "EXT3-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.0017727344124889672,
+          "MAE": 0.030793221775160428,
+          "MSE": 0.001509613969707504
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.014510243681335628,
+          "MAE": 0.014510243681335628,
+          "MSE": 0.0007197407331857865
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.014510243681335628,
+          "MAE": 0.014510243681335628,
+          "MSE": 0.0007197407331857865
+        }
+      },
+      "conditional_CAL_b_variance": 0.0014505917630602066,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.313525728405881,
+        "b": 0.0,
+        "id": "397f67e4b4534d80",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 0.5
+      },
+      "name": "EXT5-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.016950950072542343,
+          "MAE": 0.04738787804121206,
+          "MSE": 0.003496351285103753
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.015218463984334851,
+          "MAE": 0.015218463984334851,
+          "MSE": 0.0008807689322059934
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.015218463984334851,
+          "MAE": 0.015218463984334851,
+          "MSE": 0.0008807689322059934
+        }
+      },
+      "conditional_CAL_b_variance": 0.0041812566046752035,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.313525728405881,
+        "b": 0.0,
+        "id": "397f67e4b4534d80",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 0.5
+      },
+      "name": "EXT5-C10|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.0004706448128272265,
+          "MAE": 0.028847069498452223,
+          "MSE": 0.0013279562890948728
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.014658857155639728,
+          "MAE": 0.014658857155639728,
+          "MSE": 0.0006957614117719525
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.014658857155639728,
+          "MAE": 0.014658857155639728,
+          "MSE": 0.0006957614117719525
+        }
+      },
+      "conditional_CAL_b_variance": 0.0013411167375206958,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.313525728405881,
+        "b": 0.0,
+        "id": "397f67e4b4534d80",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 0.5
+      },
+      "name": "RE3|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.013580244377328006,
+          "MAE": 0.0520476515209852,
+          "MSE": 0.004224362649812374
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.019233703571828593,
+          "MAE": 0.019233703571828593,
+          "MSE": 0.0012029199516545464
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.019233703571828593,
+          "MAE": 0.019233703571828593,
+          "MSE": 0.0012029199516545464
+        }
+      },
+      "conditional_CAL_b_variance": 0.004199052771324623,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.313525728405881,
+        "b": 0.0,
+        "id": "397f67e4b4534d80",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 0.5
+      },
+      "name": "RE4|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.010384432230508257,
+          "MAE": 0.05427462738185341,
+          "MSE": 0.004467208152629447
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.021945097575672614,
+          "MAE": 0.021945097575672614,
+          "MSE": 0.0014072818986129673
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.021945097575672614,
+          "MAE": 0.021945097575672614,
+          "MSE": 0.0014072818986129673
+        }
+      },
+      "conditional_CAL_b_variance": 0.004410702770534258,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.313525728405881,
+        "b": 0.0,
+        "id": "397f67e4b4534d80",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 0.5
+      },
+      "name": "RE4|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.013264566587696137,
+          "MAE": 0.052147389482057036,
+          "MSE": 0.00423379072583542
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.019441411447180458,
+          "MAE": 0.019441411447180458,
+          "MSE": 0.001219343308351355
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.019441411447180458,
+          "MAE": 0.019441411447180458,
+          "MSE": 0.001219343308351355
+        }
+      },
+      "conditional_CAL_b_variance": 0.004196479238369353,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.559871701550044,
+        "b": 1.0,
+        "id": "40fe20fb469fce6f",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 1.5
+      },
+      "name": "EXT3-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.0729970112575465,
+          "MAE": 0.20829775658810953,
+          "MSE": 0.06305910325921593
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.07299701125754342,
+          "MAE": 0.20829775658811414,
+          "MSE": 0.06305910325921804
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.07299701125754342,
+          "MAE": 0.20829775658811414,
+          "MSE": 0.06305910325921804
+        }
+      },
+      "conditional_CAL_b_variance": 0.06190905975311538,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.559871701550044,
+        "b": 1.0,
+        "id": "40fe20fb469fce6f",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 1.5
+      },
+      "name": "EXT5-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.06877555980836579,
+          "MAE": 0.26131462792025506,
+          "MSE": 0.09529677035981532
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.06877555980835298,
+          "MAE": 0.26131462792032206,
+          "MSE": 0.09529677035986414
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.06877555980835298,
+          "MAE": 0.26131462792032206,
+          "MSE": 0.09529677035986414
+        }
+      },
+      "conditional_CAL_b_variance": 0.08263271707135475,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.559871701550044,
+        "b": 1.0,
+        "id": "40fe20fb469fce6f",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 1.5
+      },
+      "name": "EXT5-C10|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.07262162262067702,
+          "MAE": 0.21399437590701992,
+          "MSE": 0.06465075250331213
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.07262162262067699,
+          "MAE": 0.21399437590702,
+          "MSE": 0.06465075250331213
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.07262162262067699,
+          "MAE": 0.21399437590702,
+          "MSE": 0.06465075250331213
+        }
+      },
+      "conditional_CAL_b_variance": 0.061203572035123915,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.559871701550044,
+        "b": 1.0,
+        "id": "40fe20fb469fce6f",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 1.5
+      },
+      "name": "RE3|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.012683136886531887,
+          "MAE": 0.5474676685631543,
+          "MSE": 0.6628804740494336
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.0897994170695226,
+          "MAE": 0.44498511460688533,
+          "MSE": 0.2966318283974557
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": -0.012683136886549148,
+          "MAE": 0.547467668562957,
+          "MSE": 0.6628804740490659
+        }
+      },
+      "conditional_CAL_b_variance": 0.5463620147987898,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.559871701550044,
+        "b": 1.0,
+        "id": "40fe20fb469fce6f",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 1.5
+      },
+      "name": "RE4|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.2165516013432877,
+          "MAE": 1.5138923825850283,
+          "MSE": 6.857717320710595
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.38130995881266344,
+          "MAE": 0.8883003047428825,
+          "MSE": 1.1738918229951443
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": -0.2165516013432299,
+          "MAE": 1.513892382584667,
+          "MSE": 6.857717320707552
+        }
+      },
+      "conditional_CAL_b_variance": 5.936104710850147,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.559871701550044,
+        "b": 1.0,
+        "id": "40fe20fb469fce6f",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 1.5
+      },
+      "name": "RE4|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.06275777459225088,
+          "MAE": 0.26002759245289747,
+          "MSE": 0.11538846599993904
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.06275777459225133,
+          "MAE": 0.2600275924528982,
+          "MSE": 0.11538846599993935
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.06275777459225133,
+          "MAE": 0.2600275924528982,
+          "MSE": 0.11538846599993935
+        }
+      },
+      "conditional_CAL_b_variance": 0.12222216457287512,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.074141854904582,
+        "b": 0.0,
+        "id": "597ec2866849f7d1",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 0.0
+      },
+      "name": "EXT3-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.01906676084182023,
+          "MAE": 0.03689897455712533,
+          "MSE": 0.002371247320305162
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.008175957698540402,
+          "MAE": 0.008175957698540402,
+          "MSE": 0.00039329095519158904
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.008175957698540402,
+          "MAE": 0.008175957698540402,
+          "MSE": 0.00039329095519158904
+        }
+      },
+      "conditional_CAL_b_variance": 0.002510090346210867,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.074141854904582,
+        "b": 0.0,
+        "id": "597ec2866849f7d1",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 0.0
+      },
+      "name": "EXT5-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.01578588288968231,
+          "MAE": 0.0325631376847721,
+          "MSE": 0.0017942643633852323
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.004727988252214956,
+          "MAE": 0.004727988252214956,
+          "MSE": 9.055771006439404e-05
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.004727988252214956,
+          "MAE": 0.004727988252214956,
+          "MSE": 9.055771006439404e-05
+        }
+      },
+      "conditional_CAL_b_variance": 0.002187012085386268,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.074141854904582,
+        "b": 0.0,
+        "id": "597ec2866849f7d1",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 0.0
+      },
+      "name": "EXT5-C10|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.015018954205265696,
+          "MAE": 0.032752762728180645,
+          "MSE": 0.0017898330179865172
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.006049497127178209,
+          "MAE": 0.006049497127178209,
+          "MSE": 0.00013306520938241
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.006049497127178209,
+          "MAE": 0.006049497127178209,
+          "MSE": 0.00013306520938241
+        }
+      },
+      "conditional_CAL_b_variance": 0.0021672932579034163,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.074141854904582,
+        "b": 0.0,
+        "id": "597ec2866849f7d1",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 0.0
+      },
+      "name": "RE3|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.014968105535517874,
+          "MAE": 0.032665682125812834,
+          "MSE": 0.0017819370069937803
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.006114738646652356,
+          "MAE": 0.006114738646652356,
+          "MSE": 0.00012959411148577728
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.006114738646652356,
+          "MAE": 0.006114738646652356,
+          "MSE": 0.00012959411148577728
+        }
+      },
+      "conditional_CAL_b_variance": 0.0021679473869502,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.074141854904582,
+        "b": 0.0,
+        "id": "597ec2866849f7d1",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 0.0
+      },
+      "name": "RE4|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.01484664347285791,
+          "MAE": 0.03270104616056383,
+          "MSE": 0.0017905618375855536
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.0058722342720785616,
+          "MAE": 0.0058722342720785616,
+          "MSE": 0.00013154281010059737
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.0058722342720785616,
+          "MAE": 0.0058722342720785616,
+          "MSE": 0.00013154281010059737
+        }
+      },
+      "conditional_CAL_b_variance": 0.0021678133885675937,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.074141854904582,
+        "b": 0.0,
+        "id": "597ec2866849f7d1",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 0.0
+      },
+      "name": "RE4|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.014903839323274886,
+          "MAE": 0.032683208342538926,
+          "MSE": 0.0017859564495628108
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.005945706454874179,
+          "MAE": 0.005945706454874179,
+          "MSE": 0.000129413135054403
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.005945706454874179,
+          "MAE": 0.005945706454874179,
+          "MSE": 0.000129413135054403
+        }
+      },
+      "conditional_CAL_b_variance": 0.0021673029466772772,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -3.152935833978269,
+        "b": 1.0,
+        "id": "7b6f6638abd9f7cc",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 0.5
+      },
+      "name": "EXT3-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.032589809474452856,
+          "MAE": 0.23198640443062976,
+          "MSE": 0.07875753270306671
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.032589809474451684,
+          "MAE": 0.23198640443062288,
+          "MSE": 0.07875753270306164
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.032589809474451684,
+          "MAE": 0.23198640443062288,
+          "MSE": 0.07875753270306164
+        }
+      },
+      "conditional_CAL_b_variance": 0.09175913568517145,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -3.152935833978269,
+        "b": 1.0,
+        "id": "7b6f6638abd9f7cc",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 0.5
+      },
+      "name": "EXT5-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.04164057114715683,
+          "MAE": 0.2581290969107892,
+          "MSE": 0.10442805298340149
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.041640571147156184,
+          "MAE": 0.2581290969107845,
+          "MSE": 0.1044280529833977
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.041640571147156184,
+          "MAE": 0.2581290969107845,
+          "MSE": 0.1044280529833977
+        }
+      },
+      "conditional_CAL_b_variance": 0.10511212249610653,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -3.152935833978269,
+        "b": 1.0,
+        "id": "7b6f6638abd9f7cc",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 0.5
+      },
+      "name": "EXT5-C10|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.025964332225115908,
+          "MAE": 0.22499227611022157,
+          "MSE": 0.07543141252170808
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.025964332225115856,
+          "MAE": 0.22499227611022157,
+          "MSE": 0.0754314125217081
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.025964332225115856,
+          "MAE": 0.22499227611022157,
+          "MSE": 0.0754314125217081
+        }
+      },
+      "conditional_CAL_b_variance": 0.0897730402831779,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -3.152935833978269,
+        "b": 1.0,
+        "id": "7b6f6638abd9f7cc",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 0.5
+      },
+      "name": "RE3|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.015487617855214695,
+          "MAE": 0.24085050739608527,
+          "MSE": 0.09314650476420769
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.015487617855213893,
+          "MAE": 0.24085050739609587,
+          "MSE": 0.09314650476421478
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.015487617855213893,
+          "MAE": 0.24085050739609587,
+          "MSE": 0.09314650476421478
+        }
+      },
+      "conditional_CAL_b_variance": 0.11476330019983925,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -3.152935833978269,
+        "b": 1.0,
+        "id": "7b6f6638abd9f7cc",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 0.5
+      },
+      "name": "RE4|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.0104096909514352,
+          "MAE": 0.24522383172043352,
+          "MSE": 0.08978815442252377
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.010409690951434918,
+          "MAE": 0.24522383172043527,
+          "MSE": 0.08978815442252473
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.010409690951434918,
+          "MAE": 0.24522383172043527,
+          "MSE": 0.08978815442252473
+        }
+      },
+      "conditional_CAL_b_variance": 0.12187790636005007,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -3.152935833978269,
+        "b": 1.0,
+        "id": "7b6f6638abd9f7cc",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 0.5
+      },
+      "name": "RE4|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.015403809347694253,
+          "MAE": 0.24062551760218204,
+          "MSE": 0.09298845423907884
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.015403809347694064,
+          "MAE": 0.24062551760218184,
+          "MSE": 0.09298845423907867
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.015403809347694064,
+          "MAE": 0.24062551760218184,
+          "MSE": 0.09298845423907867
+        }
+      },
+      "conditional_CAL_b_variance": 0.114761296042879,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -2.9338568698359873,
+        "b": 0.0,
+        "id": "8545f2a89fa2ee28",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 0.0
+      },
+      "name": "EXT3-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.03626265781996995,
+          "MAE": 0.12875585474259213,
+          "MSE": 0.028733530692468295
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.0434573036535036,
+          "MAE": 0.0434573036535036,
+          "MSE": 0.008208584513234246
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.0434573036535036,
+          "MAE": 0.0434573036535036,
+          "MSE": 0.008208584513234246
+        }
+      },
+      "conditional_CAL_b_variance": 0.02339416598601244,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -2.9338568698359873,
+        "b": 0.0,
+        "id": "8545f2a89fa2ee28",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 0.0
+      },
+      "name": "EXT5-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.04626902167307544,
+          "MAE": 0.12716866475096672,
+          "MSE": 0.025610653957093592
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.027030424181642164,
+          "MAE": 0.027030424181642164,
+          "MSE": 0.0036917307981302336
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.027030424181642164,
+          "MAE": 0.027030424181642164,
+          "MSE": 0.0036917307981302336
+        }
+      },
+      "conditional_CAL_b_variance": 0.019173915519416843,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -2.9338568698359873,
+        "b": 0.0,
+        "id": "8545f2a89fa2ee28",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 0.0
+      },
+      "name": "EXT5-C10|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.045118102379232514,
+          "MAE": 0.1271882181148802,
+          "MSE": 0.024838631033760716
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.03168796253057772,
+          "MAE": 0.03168796253057772,
+          "MSE": 0.004439045140065688
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.03168796253057772,
+          "MAE": 0.03168796253057772,
+          "MSE": 0.004439045140065688
+        }
+      },
+      "conditional_CAL_b_variance": 0.018214643778301176,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -2.9338568698359873,
+        "b": 0.0,
+        "id": "8545f2a89fa2ee28",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 0.0
+      },
+      "name": "RE3|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.044412236450496884,
+          "MAE": 0.12595233353880958,
+          "MSE": 0.024919539670080204
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.031088362323267553,
+          "MAE": 0.031088362323267553,
+          "MSE": 0.004397637299329974
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.031088362323267553,
+          "MAE": 0.031088362323267553,
+          "MSE": 0.004397637299329974
+        }
+      },
+      "conditional_CAL_b_variance": 0.01829300667167242,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -2.9338568698359873,
+        "b": 0.0,
+        "id": "8545f2a89fa2ee28",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 0.0
+      },
+      "name": "RE4|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.0425109796158557,
+          "MAE": 0.12565124163959587,
+          "MSE": 0.02487389691544193
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.031951318410638876,
+          "MAE": 0.031951318410638876,
+          "MSE": 0.00456042745755585
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.031951318410638876,
+          "MAE": 0.031951318410638876,
+          "MSE": 0.00456042745755585
+        }
+      },
+      "conditional_CAL_b_variance": 0.018216966418978523,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -2.9338568698359873,
+        "b": 0.0,
+        "id": "8545f2a89fa2ee28",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 0.0
+      },
+      "name": "RE4|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.0425544085345731,
+          "MAE": 0.1256411717250323,
+          "MSE": 0.02487355308463286
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.03249979228909305,
+          "MAE": 0.03249979228909305,
+          "MSE": 0.0046400272497560124
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.03249979228909305,
+          "MAE": 0.03249979228909305,
+          "MSE": 0.0046400272497560124
+        }
+      },
+      "conditional_CAL_b_variance": 0.0182169248443862,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -3.152935833978269,
+        "b": 0.0,
+        "id": "8ce075afcbced1a2",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 0.5
+      },
+      "name": "EXT3-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.04108259025350449,
+          "MAE": 0.08970779530698095,
+          "MSE": 0.015284590819363465
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.06539519278024401,
+          "MAE": 0.06539519278024401,
+          "MSE": 0.011763667893423613
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.06539519278024401,
+          "MAE": 0.06539519278024401,
+          "MSE": 0.011763667893423613
+        }
+      },
+      "conditional_CAL_b_variance": 0.015551576994099165,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -3.152935833978269,
+        "b": 0.0,
+        "id": "8ce075afcbced1a2",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 0.5
+      },
+      "name": "EXT5-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.03904579141723472,
+          "MAE": 0.12385095853902629,
+          "MSE": 0.02420783351743868
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.08144837497813057,
+          "MAE": 0.08144837497813057,
+          "MSE": 0.017849752881721713
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.08144837497813057,
+          "MAE": 0.08144837497813057,
+          "MSE": 0.017849752881721713
+        }
+      },
+      "conditional_CAL_b_variance": 0.028517089609330734,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -3.152935833978269,
+        "b": 0.0,
+        "id": "8ce075afcbced1a2",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 0.5
+      },
+      "name": "EXT5-C10|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.03742872317885093,
+          "MAE": 0.09325911056133794,
+          "MSE": 0.016147054945917273
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.06534391687009442,
+          "MAE": 0.06534391687009442,
+          "MSE": 0.012683530988058219
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.06534391687009442,
+          "MAE": 0.06534391687009442,
+          "MSE": 0.012683530988058219
+        }
+      },
+      "conditional_CAL_b_variance": 0.014291207854530473,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -3.152935833978269,
+        "b": 0.0,
+        "id": "8ce075afcbced1a2",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 0.5
+      },
+      "name": "RE3|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.048934766444373584,
+          "MAE": 0.13560777755359274,
+          "MSE": 0.030670198818901918
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.0922712719989817,
+          "MAE": 0.0922712719989817,
+          "MSE": 0.02280423394313393
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.0922712719989817,
+          "MAE": 0.0922712719989817,
+          "MSE": 0.02280423394313393
+        }
+      },
+      "conditional_CAL_b_variance": 0.04291505940907376,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -3.152935833978269,
+        "b": 0.0,
+        "id": "8ce075afcbced1a2",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 0.5
+      },
+      "name": "RE4|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.05649340250894342,
+          "MAE": 0.133354373426184,
+          "MSE": 0.02955126563734948
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.09492388796756333,
+          "MAE": 0.09492388796756333,
+          "MSE": 0.022032726059614663
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.09492388796756333,
+          "MAE": 0.09492388796756333,
+          "MSE": 0.022032726059614663
+        }
+      },
+      "conditional_CAL_b_variance": 0.04351477165690209,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -3.152935833978269,
+        "b": 0.0,
+        "id": "8ce075afcbced1a2",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 0.5
+      },
+      "name": "RE4|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.05211966934572607,
+          "MAE": 0.13375298621949244,
+          "MSE": 0.029818219654745782
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.09293632778260937,
+          "MAE": 0.09293632778260937,
+          "MSE": 0.022201719924812083
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.09293632778260937,
+          "MAE": 0.09293632778260937,
+          "MSE": 0.022201719924812083
+        }
+      },
+      "conditional_CAL_b_variance": 0.04223808535437941,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.074141854904582,
+        "b": 1.0,
+        "id": "9f6839dfc02c2fce",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 0.0
+      },
+      "name": "EXT3-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.001030488710592345,
+          "MAE": 0.0991139982493867,
+          "MSE": 0.017144539609906858
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": -0.00871474881423496,
+          "MAE": 0.10032160663195065,
+          "MSE": 0.016929937874294667
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": -0.00871474881423496,
+          "MAE": 0.10032160663195065,
+          "MSE": 0.016929937874294667
+        }
+      },
+      "conditional_CAL_b_variance": 0.022535611387416523,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.074141854904582,
+        "b": 1.0,
+        "id": "9f6839dfc02c2fce",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 0.0
+      },
+      "name": "EXT5-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.015396706531678399,
+          "MAE": 0.11229694549014138,
+          "MSE": 0.020319145001754992
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": -0.024041634921377324,
+          "MAE": 0.1150058389073312,
+          "MSE": 0.021131559901427153
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": -0.024041634921377324,
+          "MAE": 0.1150058389073312,
+          "MSE": 0.021131559901427153
+        }
+      },
+      "conditional_CAL_b_variance": 0.014655003871426868,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.074141854904582,
+        "b": 1.0,
+        "id": "9f6839dfc02c2fce",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 0.0
+      },
+      "name": "EXT5-C10|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.016241119721508823,
+          "MAE": 0.11495376233379602,
+          "MSE": 0.02105311485988796
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": -0.021690113598483905,
+          "MAE": 0.11457589253005536,
+          "MSE": 0.020930166944398903
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": -0.021690113598483905,
+          "MAE": 0.11457589253005536,
+          "MSE": 0.020930166944398903
+        }
+      },
+      "conditional_CAL_b_variance": 0.014531192370127732,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.074141854904582,
+        "b": 1.0,
+        "id": "9f6839dfc02c2fce",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 0.0
+      },
+      "name": "RE3|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.013725568980798769,
+          "MAE": 0.11197913562833423,
+          "MSE": 0.019749321258129112
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": -0.02048603519430784,
+          "MAE": 0.11366337688190965,
+          "MSE": 0.02030826506914261
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": -0.02048603519430784,
+          "MAE": 0.11366337688190965,
+          "MSE": 0.02030826506914261
+        }
+      },
+      "conditional_CAL_b_variance": 0.014672358449287269,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.074141854904582,
+        "b": 1.0,
+        "id": "9f6839dfc02c2fce",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 0.0
+      },
+      "name": "RE4|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.013078390578634087,
+          "MAE": 0.11189640890761163,
+          "MSE": 0.019426610572512874
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": -0.02097139025522754,
+          "MAE": 0.11343248298284409,
+          "MSE": 0.019979454598228082
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": -0.02097139025522754,
+          "MAE": 0.11343248298284409,
+          "MSE": 0.019979454598228082
+        }
+      },
+      "conditional_CAL_b_variance": 0.014784985959330433,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.074141854904582,
+        "b": 1.0,
+        "id": "9f6839dfc02c2fce",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 0.0
+      },
+      "name": "RE4|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.01476167401320211,
+          "MAE": 0.1126622993986204,
+          "MSE": 0.020337610179342023
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": -0.02095566694316189,
+          "MAE": 0.1143424795627602,
+          "MSE": 0.02089351104276833
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": -0.02095566694316189,
+          "MAE": 0.1143424795627602,
+          "MSE": 0.02089351104276833
+        }
+      },
+      "conditional_CAL_b_variance": 0.014603658442134682,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -2.9338568698359873,
+        "b": 1.0,
+        "id": "a293cf526fee7278",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 0.0
+      },
+      "name": "EXT3-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.09429985869254515,
+          "MAE": 0.27338292890560917,
+          "MSE": 0.10465314556098039
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": -0.10683903815214404,
+          "MAE": 0.2660700564667257,
+          "MSE": 0.10120336906696865
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": -0.10683903815214404,
+          "MAE": 0.2660700564667257,
+          "MSE": 0.10120336906696865
+        }
+      },
+      "conditional_CAL_b_variance": 0.11622105230808347,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -2.9338568698359873,
+        "b": 1.0,
+        "id": "a293cf526fee7278",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 0.0
+      },
+      "name": "EXT5-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.0868248969998411,
+          "MAE": 0.23478934029226597,
+          "MSE": 0.08401440242828437
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": -0.1509566390769916,
+          "MAE": 0.23496657635583754,
+          "MSE": 0.08344196919459226
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": -0.1509566390769916,
+          "MAE": 0.23496657635583754,
+          "MSE": 0.08344196919459226
+        }
+      },
+      "conditional_CAL_b_variance": 0.09457412587820262,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -2.9338568698359873,
+        "b": 1.0,
+        "id": "a293cf526fee7278",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 0.0
+      },
+      "name": "EXT5-C10|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.08953049745034933,
+          "MAE": 0.23294720412970024,
+          "MSE": 0.07992250672144152
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": -0.13400335934013788,
+          "MAE": 0.22778485420611488,
+          "MSE": 0.07591393586935248
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": -0.13400335934013788,
+          "MAE": 0.22778485420611488,
+          "MSE": 0.07591393586935248
+        }
+      },
+      "conditional_CAL_b_variance": 0.09000025040984518,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -2.9338568698359873,
+        "b": 1.0,
+        "id": "a293cf526fee7278",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 0.0
+      },
+      "name": "RE3|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.0883972462204363,
+          "MAE": 0.23603950919062439,
+          "MSE": 0.08231891600011973
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": -0.12715119891187507,
+          "MAE": 0.2300700243063964,
+          "MSE": 0.08025327400524147
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": -0.12715119891187507,
+          "MAE": 0.2300700243063964,
+          "MSE": 0.08025327400524147
+        }
+      },
+      "conditional_CAL_b_variance": 0.08998332922086263,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -2.9338568698359873,
+        "b": 1.0,
+        "id": "a293cf526fee7278",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 0.0
+      },
+      "name": "RE4|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.09003170108894712,
+          "MAE": 0.24554561092881577,
+          "MSE": 0.08734135371221853
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": -0.12489593087675115,
+          "MAE": 0.23834269972457758,
+          "MSE": 0.08513469388091874
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": -0.12489593087675115,
+          "MAE": 0.23834269972457758,
+          "MSE": 0.08513469388091874
+        }
+      },
+      "conditional_CAL_b_variance": 0.08959675802266209,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -2.9338568698359873,
+        "b": 1.0,
+        "id": "a293cf526fee7278",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 0.0
+      },
+      "name": "RE4|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.08955774745327631,
+          "MAE": 0.24278906404173214,
+          "MSE": 0.08568735198558873
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": -0.13000397615942486,
+          "MAE": 0.24003250976886376,
+          "MSE": 0.08427895188586629
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": -0.13000397615942486,
+          "MAE": 0.24003250976886376,
+          "MSE": 0.08427895188586629
+        }
+      },
+      "conditional_CAL_b_variance": 0.08951937287298109,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -5.995125830597835,
+        "b": 0.0,
+        "id": "b79f3174ac9eecd6",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 1.5
+      },
+      "name": "EXT3-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.0004138138304411489,
+          "MAE": 0.010363539197285877,
+          "MSE": 0.00017912098969295352
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.005388676513863703,
+          "MAE": 0.005388676513863703,
+          "MSE": 9.470177521514875e-05
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.005388676513863703,
+          "MAE": 0.005388676513863703,
+          "MSE": 9.470177521514875e-05
+        }
+      },
+      "conditional_CAL_b_variance": 0.0002029997985581647,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -5.995125830597835,
+        "b": 0.0,
+        "id": "b79f3174ac9eecd6",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 1.5
+      },
+      "name": "EXT5-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.012658098617163754,
+          "MAE": 0.07234525660795116,
+          "MSE": 0.009396996026213484
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.0425016776125483,
+          "MAE": 0.0425016776125483,
+          "MSE": 0.005790283067123861
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.0425016776125483,
+          "MAE": 0.0425016776125483,
+          "MSE": 0.005790283067123861
+        }
+      },
+      "conditional_CAL_b_variance": 0.010444091057905325,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -5.995125830597835,
+        "b": 0.0,
+        "id": "b79f3174ac9eecd6",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 1.5
+      },
+      "name": "EXT5-C10|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.0012023462374515501,
+          "MAE": 0.009987824146816251,
+          "MSE": 0.00016596376123137094
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.0055950851921339004,
+          "MAE": 0.0055950851921339004,
+          "MSE": 8.928680527608422e-05
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.0055950851921339004,
+          "MAE": 0.0055950851921339004,
+          "MSE": 8.928680527608422e-05
+        }
+      },
+      "conditional_CAL_b_variance": 0.00014731275640385869,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -5.995125830597835,
+        "b": 0.0,
+        "id": "b79f3174ac9eecd6",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 1.5
+      },
+      "name": "RE3|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.05133050666994968,
+          "MAE": 0.6241560112501686,
+          "MSE": 1.070687177645032
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.28641275229010316,
+          "MAE": 0.28641275229010316,
+          "MSE": 0.158702711293952
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.28641275229010316,
+          "MAE": 0.28641275229010316,
+          "MSE": 0.158702711293952
+        }
+      },
+      "conditional_CAL_b_variance": 0.5182512936905719,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -5.995125830597835,
+        "b": 0.0,
+        "id": "b79f3174ac9eecd6",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 1.5
+      },
+      "name": "RE4|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.5453798699449646,
+          "MAE": 2.5297223756285807,
+          "MSE": 25.59000935814629
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.9921712528417301,
+          "MAE": 0.9921712528417301,
+          "MSE": 1.9424163745515035
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.9921712528417301,
+          "MAE": 0.9921712528417301,
+          "MSE": 1.9424163745515035
+        }
+      },
+      "conditional_CAL_b_variance": 10.993323056161714,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -5.995125830597835,
+        "b": 0.0,
+        "id": "b79f3174ac9eecd6",
+        "lambda3": 0.0,
+        "n": 300,
+        "tau": 1.5
+      },
+      "name": "RE4|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.07408178058565325,
+          "MAE": 0.18709366648928283,
+          "MSE": 0.057579117300070884
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.13058772353746817,
+          "MAE": 0.13058772353746817,
+          "MSE": 0.034255715943608385
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.13058772353746817,
+          "MAE": 0.13058772353746817,
+          "MSE": 0.034255715943608385
+        }
+      },
+      "conditional_CAL_b_variance": 0.07055442075287276,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.559871701550044,
+        "b": 0.0,
+        "id": "c772fd2cf16bf16d",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 1.5
+      },
+      "name": "EXT3-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.012419743665059163,
+          "MAE": 0.057974583876736145,
+          "MSE": 0.005108375883155238
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.03519716377089748,
+          "MAE": 0.03519716377089748,
+          "MSE": 0.003207333213263441
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.03519716377089748,
+          "MAE": 0.03519716377089748,
+          "MSE": 0.003207333213263441
+        }
+      },
+      "conditional_CAL_b_variance": 0.008309621395716246,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.559871701550044,
+        "b": 0.0,
+        "id": "c772fd2cf16bf16d",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 1.5
+      },
+      "name": "EXT5-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.014218515598454554,
+          "MAE": 0.07887642208215648,
+          "MSE": 0.009262334262699066
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.046547468840273935,
+          "MAE": 0.046547468840273935,
+          "MSE": 0.005135734720378036
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.046547468840273935,
+          "MAE": 0.046547468840273935,
+          "MSE": 0.005135734720378036
+        }
+      },
+      "conditional_CAL_b_variance": 0.009231739317104914,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.559871701550044,
+        "b": 0.0,
+        "id": "c772fd2cf16bf16d",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 1.5
+      },
+      "name": "EXT5-C10|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.011188530927486376,
+          "MAE": 0.045002581312570115,
+          "MSE": 0.0031238969128697717
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.02809555612002819,
+          "MAE": 0.02809555612002819,
+          "MSE": 0.0021012266280771765
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.02809555612002819,
+          "MAE": 0.02809555612002819,
+          "MSE": 0.0021012266280771765
+        }
+      },
+      "conditional_CAL_b_variance": 0.0036126875367723087,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.559871701550044,
+        "b": 0.0,
+        "id": "c772fd2cf16bf16d",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 1.5
+      },
+      "name": "RE3|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.07346602567946545,
+          "MAE": 0.4836435286472065,
+          "MSE": 0.5747174177346253
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.27855477716325017,
+          "MAE": 0.27855477716325017,
+          "MSE": 0.2383401158320129
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.27855477716325017,
+          "MAE": 0.27855477716325017,
+          "MSE": 0.2383401158320129
+        }
+      },
+      "conditional_CAL_b_variance": 0.48188607099219416,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.559871701550044,
+        "b": 0.0,
+        "id": "c772fd2cf16bf16d",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 1.5
+      },
+      "name": "RE4|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.19386804554361065,
+          "MAE": 1.56995555749681,
+          "MSE": 6.543417710844204
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.8367346512129664,
+          "MAE": 0.8367346512129664,
+          "MSE": 1.8328648317470555
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.8819118015201911,
+          "MAE": 0.8819118015201911,
+          "MSE": 2.2242648346752087
+        }
+      },
+      "conditional_CAL_b_variance": 4.915517121161269,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.559871701550044,
+        "b": 0.0,
+        "id": "c772fd2cf16bf16d",
+        "lambda3": 0.0,
+        "n": 100,
+        "tau": 1.5
+      },
+      "name": "RE4|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.024872829507331697,
+          "MAE": 0.2142950857488973,
+          "MSE": 0.07529170061105094
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.11958395762811505,
+          "MAE": 0.11958395762811505,
+          "MSE": 0.0397770653004939
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.11958395762811505,
+          "MAE": 0.11958395762811505,
+          "MSE": 0.0397770653004939
+        }
+      },
+      "conditional_CAL_b_variance": 0.08227184093389606,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -5.995125830597835,
+        "b": 1.0,
+        "id": "e216103c6bef788c",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 1.5
+      },
+      "name": "EXT3-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.013627559189845212,
+          "MAE": 0.13152923294595645,
+          "MSE": 0.026698902278858728
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.013627559189845,
+          "MAE": 0.13152923294596125,
+          "MSE": 0.02669890227886023
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.013627559189845,
+          "MAE": 0.13152923294596125,
+          "MSE": 0.02669890227886023
+        }
+      },
+      "conditional_CAL_b_variance": 0.01812533352120272,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -5.995125830597835,
+        "b": 1.0,
+        "id": "e216103c6bef788c",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 1.5
+      },
+      "name": "EXT5-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.008931207987408818,
+          "MAE": 0.14218654613131249,
+          "MSE": 0.02802446598520041
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.008931207987392482,
+          "MAE": 0.14218654613124426,
+          "MSE": 0.02802446598518234
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.008931207987392482,
+          "MAE": 0.14218654613124426,
+          "MSE": 0.02802446598518234
+        }
+      },
+      "conditional_CAL_b_variance": 0.034602427429537404,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -5.995125830597835,
+        "b": 1.0,
+        "id": "e216103c6bef788c",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 1.5
+      },
+      "name": "EXT5-C10|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.020028377456799855,
+          "MAE": 0.1280671921627539,
+          "MSE": 0.026062775989338764
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.020028377456799973,
+          "MAE": 0.1280671921627539,
+          "MSE": 0.02606277598933877
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.020028377456799973,
+          "MAE": 0.1280671921627539,
+          "MSE": 0.02606277598933877
+        }
+      },
+      "conditional_CAL_b_variance": 0.017751497714042695,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -5.995125830597835,
+        "b": 1.0,
+        "id": "e216103c6bef788c",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 1.5
+      },
+      "name": "RE3|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.059830094126024,
+          "MAE": 0.4526419932412926,
+          "MSE": 0.7830503762950755
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.054885680809049556,
+          "MAE": 0.33792621830625497,
+          "MSE": 0.1588275558563698
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": -0.05983009412603635,
+          "MAE": 0.45264199324134086,
+          "MSE": 0.7830503762952602
+        }
+      },
+      "conditional_CAL_b_variance": 0.3633098322196503,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -5.995125830597835,
+        "b": 1.0,
+        "id": "e216103c6bef788c",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 1.5
+      },
+      "name": "RE4|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.5996406789265958,
+          "MAE": 1.809856744363397,
+          "MSE": 23.985072190470234
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.34815615675187866,
+          "MAE": 0.862059908685141,
+          "MSE": 0.9852932355200312
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": -0.5996406789266968,
+          "MAE": 1.8098567443637161,
+          "MSE": 23.98507219047904
+        }
+      },
+      "conditional_CAL_b_variance": 6.844855895787468,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -5.995125830597835,
+        "b": 1.0,
+        "id": "e216103c6bef788c",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 1.5
+      },
+      "name": "RE4|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.0865800826726337,
+          "MAE": 0.19852614029753737,
+          "MSE": 0.1085298488252546
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.08658008267263352,
+          "MAE": 0.1985261402975374,
+          "MSE": 0.10852984882525393
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.08658008267263352,
+          "MAE": 0.1985261402975374,
+          "MSE": 0.10852984882525393
+        }
+      },
+      "conditional_CAL_b_variance": 0.05418976314274795,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.313525728405881,
+        "b": 1.0,
+        "id": "fa355aa7b0d6f638",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 0.5
+      },
+      "name": "EXT3-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.011828964394872984,
+          "MAE": 0.12971248144792766,
+          "MSE": 0.025695990371466068
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.011828964394875453,
+          "MAE": 0.1297124814479287,
+          "MSE": 0.02569599037146667
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.011828964394875453,
+          "MAE": 0.1297124814479287,
+          "MSE": 0.02569599037146667
+        }
+      },
+      "conditional_CAL_b_variance": 0.02079969249757457,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.313525728405881,
+        "b": 1.0,
+        "id": "fa355aa7b0d6f638",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 0.5
+      },
+      "name": "EXT5-C10|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.010896175842449514,
+          "MAE": 0.1509642184856435,
+          "MSE": 0.029963814143203153
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.010896175842449111,
+          "MAE": 0.15096421848564254,
+          "MSE": 0.029963814143202757
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.010896175842449111,
+          "MAE": 0.15096421848564254,
+          "MSE": 0.029963814143202757
+        }
+      },
+      "conditional_CAL_b_variance": 0.021901981311143365,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.313525728405881,
+        "b": 1.0,
+        "id": "fa355aa7b0d6f638",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 0.5
+      },
+      "name": "EXT5-C10|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.00922625375935144,
+          "MAE": 0.13178862752842288,
+          "MSE": 0.023015569762300965
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.009226253759351473,
+          "MAE": 0.1317886275284225,
+          "MSE": 0.02301556976230085
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.009226253759351473,
+          "MAE": 0.1317886275284225,
+          "MSE": 0.02301556976230085
+        }
+      },
+      "conditional_CAL_b_variance": 0.01817763312902969,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.313525728405881,
+        "b": 1.0,
+        "id": "fa355aa7b0d6f638",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 0.5
+      },
+      "name": "RE3|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.005085721474761632,
+          "MAE": 0.1446724791792305,
+          "MSE": 0.026466437570675173
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.005085721474761599,
+          "MAE": 0.1446724791792303,
+          "MSE": 0.02646643757067507
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.005085721474761599,
+          "MAE": 0.1446724791792303,
+          "MSE": 0.02646643757067507
+        }
+      },
+      "conditional_CAL_b_variance": 0.01996558209265171,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.313525728405881,
+        "b": 1.0,
+        "id": "fa355aa7b0d6f638",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 0.5
+      },
+      "name": "RE4|I",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": -0.0010205035166999225,
+          "MAE": 0.14917184475902084,
+          "MSE": 0.028131726340324095
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": -0.0010205035166997302,
+          "MAE": 0.14917184475902034,
+          "MSE": 0.028131726340323883
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": -0.0010205035166997302,
+          "MAE": 0.14917184475902034,
+          "MSE": 0.028131726340323883
+        }
+      },
+      "conditional_CAL_b_variance": 0.020509201537597516,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.313525728405881,
+        "b": 1.0,
+        "id": "fa355aa7b0d6f638",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 0.5
+      },
+      "name": "RE4|RAW-ORACLE",
+      "planned": 30,
+      "defined_graphs": 30,
+      "metrics": {
+        "linear_b_error": {
+          "defined": 30,
+          "bias": 0.0042049545551810525,
+          "MAE": 0.14512768956984423,
+          "MSE": 0.02657635462260745
+        },
+        "translated_box_b_error": {
+          "defined": 30,
+          "bias": 0.004204954555181051,
+          "MAE": 0.1451276895698441,
+          "MSE": 0.026576354622607424
+        },
+        "tangent_cone_b_error": {
+          "defined": 30,
+          "bias": 0.004204954555181051,
+          "MAE": 0.1451276895698441,
+          "MSE": 0.026576354622607424
+        }
+      },
+      "conditional_CAL_b_variance": 0.019949686187585847,
+      "is_finite_sample_MSE_lower_bound": false,
+      "is_deployable_estimator": false
+    }
+  ],
+  "fixed_true_background_prefix10": [
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.559871701550044,
+        "b": 1.0,
+        "id": "40fe20fb469fce6f",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 1.5
+      },
+      "name": "RESTRICTED-EXT5-C10-I",
+      "planned_prefix": 10,
+      "defined": 10,
+      "MAE": 0.8724886787277851,
+      "MSE": 0.9584352005029808,
+      "conditional_KKT_ok": 10,
+      "matched_main_method": "B3",
+      "matched_main_same_first10_MAE": 0.30584735747223785,
+      "matched_main_same_first10_MSE": 0.13901725954796,
+      "restricted_objective_better_than_main_by_over_1e_10": 0,
+      "minimum_restricted_minus_main_objective": 0.00012101073469326419,
+      "unrestricted_RE3_Oracle_weight_main_was_not_scheduled": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.559871701550044,
+        "b": 1.0,
+        "id": "40fe20fb469fce6f",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 1.5
+      },
+      "name": "RESTRICTED-EXT5-C10-ORACLE-W",
+      "planned_prefix": 10,
+      "defined": 10,
+      "MAE": 0.1863524937630207,
+      "MSE": 0.06832622751924751,
+      "conditional_KKT_ok": 0,
+      "matched_main_method": "S2-ORACLE-W",
+      "matched_main_same_first10_MAE": 0.2597470453436622,
+      "matched_main_same_first10_MSE": 0.10950346927882348,
+      "restricted_objective_better_than_main_by_over_1e_10": 0,
+      "minimum_restricted_minus_main_objective": 0.23772162317368295,
+      "unrestricted_RE3_Oracle_weight_main_was_not_scheduled": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.559871701550044,
+        "b": 1.0,
+        "id": "40fe20fb469fce6f",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 1.5
+      },
+      "name": "RESTRICTED-RE3-I",
+      "planned_prefix": 10,
+      "defined": 10,
+      "MAE": 0.8782965762978083,
+      "MSE": 0.9668909261555845,
+      "conditional_KKT_ok": 10,
+      "matched_main_method": "B1",
+      "matched_main_same_first10_MAE": 0.3880064758951961,
+      "matched_main_same_first10_MSE": 0.28987008941855275,
+      "restricted_objective_better_than_main_by_over_1e_10": 0,
+      "minimum_restricted_minus_main_objective": 0.003841979528320845,
+      "unrestricted_RE3_Oracle_weight_main_was_not_scheduled": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -4.559871701550044,
+        "b": 1.0,
+        "id": "40fe20fb469fce6f",
+        "lambda3": 33.333333333333336,
+        "n": 100,
+        "tau": 1.5
+      },
+      "name": "RESTRICTED-RE3-ORACLE-W",
+      "planned_prefix": 10,
+      "defined": 10,
+      "MAE": 0.24867971023357116,
+      "MSE": 0.10999131797268895,
+      "conditional_KKT_ok": 0,
+      "matched_main_method": null,
+      "matched_main_same_first10_MAE": null,
+      "matched_main_same_first10_MSE": null,
+      "restricted_objective_better_than_main_by_over_1e_10": 0,
+      "minimum_restricted_minus_main_objective": null,
+      "unrestricted_RE3_Oracle_weight_main_was_not_scheduled": true,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -5.995125830597835,
+        "b": 1.0,
+        "id": "e216103c6bef788c",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 1.5
+      },
+      "name": "RESTRICTED-EXT5-C10-I",
+      "planned_prefix": 10,
+      "defined": 10,
+      "MAE": 0.7099565412592137,
+      "MSE": 0.6394135789308344,
+      "conditional_KKT_ok": 10,
+      "matched_main_method": "B3",
+      "matched_main_same_first10_MAE": 0.1318776994871643,
+      "matched_main_same_first10_MSE": 0.020201604747805586,
+      "restricted_objective_better_than_main_by_over_1e_10": 0,
+      "minimum_restricted_minus_main_objective": 0.0005105663724514815,
+      "unrestricted_RE3_Oracle_weight_main_was_not_scheduled": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -5.995125830597835,
+        "b": 1.0,
+        "id": "e216103c6bef788c",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 1.5
+      },
+      "name": "RESTRICTED-EXT5-C10-ORACLE-W",
+      "planned_prefix": 10,
+      "defined": 10,
+      "MAE": 0.1295902204807204,
+      "MSE": 0.030432867979573126,
+      "conditional_KKT_ok": 1,
+      "matched_main_method": "S2-ORACLE-W",
+      "matched_main_same_first10_MAE": 0.13646013681393115,
+      "matched_main_same_first10_MSE": 0.02624117328515796,
+      "restricted_objective_better_than_main_by_over_1e_10": 0,
+      "minimum_restricted_minus_main_objective": 0.03125672604472496,
+      "unrestricted_RE3_Oracle_weight_main_was_not_scheduled": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -5.995125830597835,
+        "b": 1.0,
+        "id": "e216103c6bef788c",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 1.5
+      },
+      "name": "RESTRICTED-RE3-I",
+      "planned_prefix": 10,
+      "defined": 10,
+      "MAE": 0.7743301115781214,
+      "MSE": 0.7132866374145121,
+      "conditional_KKT_ok": 10,
+      "matched_main_method": "B1",
+      "matched_main_same_first10_MAE": 0.26853460829965814,
+      "matched_main_same_first10_MSE": 0.10368499496355736,
+      "restricted_objective_better_than_main_by_over_1e_10": 0,
+      "minimum_restricted_minus_main_objective": 0.000696734023046435,
+      "unrestricted_RE3_Oracle_weight_main_was_not_scheduled": false,
+      "is_deployable_estimator": false
+    },
+    {
+      "scenario": {
+        "a_n": 5.0,
+        "alpha": -5.995125830597835,
+        "b": 1.0,
+        "id": "e216103c6bef788c",
+        "lambda3": 100.0,
+        "n": 300,
+        "tau": 1.5
+      },
+      "name": "RESTRICTED-RE3-ORACLE-W",
+      "planned_prefix": 10,
+      "defined": 10,
+      "MAE": 0.31158163051824284,
+      "MSE": 0.1551654242333274,
+      "conditional_KKT_ok": 8,
+      "matched_main_method": null,
+      "matched_main_same_first10_MAE": null,
+      "matched_main_same_first10_MSE": null,
+      "restricted_objective_better_than_main_by_over_1e_10": 0,
+      "minimum_restricted_minus_main_objective": null,
+      "unrestricted_RE3_Oracle_weight_main_was_not_scheduled": true,
+      "is_deployable_estimator": false
+    }
+  ],
+  "prespecified_true_start_prefix5": {
+    "40fe20fb469fce6f": [
+      {
+        "replicate": 0,
+        "objective_true_minus_main": 0.0,
+        "b_true_minus_main": 0.0,
+        "main_KKT": "kkt_not_satisfied",
+        "true_start_KKT": "kkt_not_satisfied"
+      },
+      {
+        "replicate": 1,
+        "objective_true_minus_main": 9.425793479067579e-14,
+        "b_true_minus_main": 1.2624157275098469e-09,
+        "main_KKT": "ok",
+        "true_start_KKT": "ok"
+      },
+      {
+        "replicate": 2,
+        "objective_true_minus_main": 0.0,
+        "b_true_minus_main": 0.0,
+        "main_KKT": "kkt_not_satisfied",
+        "true_start_KKT": "kkt_not_satisfied"
+      },
+      {
+        "replicate": 3,
+        "objective_true_minus_main": 0.0,
+        "b_true_minus_main": 0.0,
+        "main_KKT": "kkt_not_satisfied",
+        "true_start_KKT": "kkt_not_satisfied"
+      },
+      {
+        "replicate": 4,
+        "objective_true_minus_main": 0.0,
+        "b_true_minus_main": 0.0,
+        "main_KKT": "ok",
+        "true_start_KKT": "ok"
+      }
+    ],
+    "e216103c6bef788c": [
+      {
+        "replicate": 0,
+        "objective_true_minus_main": 0.0,
+        "b_true_minus_main": 0.0,
+        "main_KKT": "kkt_not_satisfied",
+        "true_start_KKT": "kkt_not_satisfied"
+      },
+      {
+        "replicate": 1,
+        "objective_true_minus_main": 0.0,
+        "b_true_minus_main": 0.0,
+        "main_KKT": "kkt_not_satisfied",
+        "true_start_KKT": "kkt_not_satisfied"
+      },
+      {
+        "replicate": 2,
+        "objective_true_minus_main": 0.0,
+        "b_true_minus_main": 0.0,
+        "main_KKT": "kkt_not_satisfied",
+        "true_start_KKT": "kkt_not_satisfied"
+      },
+      {
+        "replicate": 3,
+        "objective_true_minus_main": 0.0,
+        "b_true_minus_main": 0.0,
+        "main_KKT": "kkt_not_satisfied",
+        "true_start_KKT": "kkt_not_satisfied"
+      },
+      {
+        "replicate": 4,
+        "objective_true_minus_main": 0.0,
+        "b_true_minus_main": 0.0,
+        "main_KKT": "kkt_not_satisfied",
+        "true_start_KKT": "kkt_not_satisfied"
+      }
+    ]
+  },
+  "qualification": "Local linear and QP risks are Oracle approximations, not lower bounds on nonlinear MSE. Restricted fits know true background. RE3 Oracle-weight restricted has no matched unrestricted main fit; do not invent one.",
+  "no_new_fitting_or_simulation": true,
+  "only_saved_QP_solutions_checked_by_feasibility_KKT_and_linear_algebra": true,
+  "issues": [],
+  "audit_status": "passed"
+}

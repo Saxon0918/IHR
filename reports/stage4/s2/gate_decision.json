@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "status": "reviewed_first_execution_closed",
+  "source_sha256": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
+  "baseline_commit": "1a06e7a6bd2640249bbddd2d089c8e8d0d924397",
+  "software_version": "0.7.1",
+  "closed_runs": [
+    {
+      "run_id": "stage4_s2_runs/s2a_validation/1f819a1a65b3/0dec63d70e04",
+      "experiment": "s2a_validation",
+      "status": "failed",
+      "error": "S2 phase returned failed",
+      "source_sha256": "0dec63d70e04c144d722b6585af86dc1dc2e6b6d6148f136c26507d06dfbd867",
+      "code_commit": "9636a0aeb425f3eaf35483be2d254d8c1b81ee6d",
+      "config_hash": "1f819a1a65b340335e1fc0148f0970d4947f7e92dcf04f2901624051777f3253",
+      "artifact_index_sha256": "002042ea7b0bb1ea7223dc4b1459491adb648f2539a962db6289301b3774993d",
+      "raw_artifacts": 9,
+      "created_at": "2026-12-03T13:00:26.013846+00:00",
+      "wall_seconds": 29.88247937298729,
+      "resources": {
+        "peak_rss_bytes": 136855552,
+        "memory_scope": "sampled_current_process_rss_10ms_children_unavailable",
+        "memory_sampling_warning": "PermissionError"
+      },
+      "scope": "S2-only",
+      "S2e_executed": false,
+      "S3_through_S6_executed": false
+    },
+    {
+      "run_id": "stage4_s2_runs/s2a_validation/1f819a1a65b3/06191bc53d66",
+      "experiment": "s2a_validation",
+      "status": "completed",
+      "error": null,
+      "source_sha256": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
+      "code_commit": "eed14b8dc6e657c41daad75128d163624a3efefb",
+      "config_hash": "1f819a1a65b340335e1fc0148f0970d4947f7e92dcf04f2901624051777f3253",
+      "artifact_index_sha256": "a8b9a9b797580b185b1af58375317afbe1eba4deba41ef234aa2aea1c6883434",
+      "raw_artifacts": 9,
+      "created_at": "2026-12-03T13:22:07.010178+00:00",
+      "wall_seconds": 27.439722018985776,
+      "resources": {
+        "peak_rss_bytes": 136478720,
+        "memory_scope": "sampled_current_process_rss_10ms_children_unavailable",
+        "memory_sampling_warning": "PermissionError"
+      },
+      "scope": "S2-only",
+      "S2e_executed": false,
+      "S3_through_S6_executed": false
+    },
+    {
+      "run_id": "stage4_s2_runs/s2b_geometry/980f2f68d7be/06191bc53d66",
+      "experiment": "s2b_geometry",
+      "status": "completed",
+      "error": null,
+      "source_sha256": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
+      "code_commit": "eed14b8dc6e657c41daad75128d163624a3efefb",
+      "config_hash": "980f2f68d7be075bed6e6a5f6747b3e355f4e86ceb428f4b3adbf8a68b44bf7b",
+      "artifact_index_sha256": "02457aa35d00cfba410ae243b23b72f112889fb03a4c11dc0d7f297129c30625",
+      "raw_artifacts": 332,
+      "created_at": "2026-12-03T13:49:37.877032+00:00",
+      "wall_seconds": 1469.5080158099881,
+      "resources": {
+        "peak_rss_bytes": 174886912,
+        "memory_scope": "sampled_current_process_rss_10ms_children_unavailable",
+        "memory_sampling_warning": "PermissionError"
+      },
+      "scope": "S2-only",
+      "S2e_executed": false,
+      "S3_through_S6_executed": false
+    },
+    {
+      "run_id": "stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66",
+      "experiment": "s2c_oracle",
+      "status": "completed",
+      "error": null,
+      "source_sha256": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
+      "code_commit": "eed14b8dc6e657c41daad75128d163624a3efefb",
+      "config_hash": "dc1e28426d8647c2f26e415f1ddec85436e8ed596a1d635d6f7291901ffe9e57",
+      "artifact_index_sha256": "7143ad1d9eb9c3dc2bb62dbfac98b3718d394898c3348d37bfdaffd43af2d8ff",
+      "raw_artifacts": 740,
+      "created_at": "2026-12-03T14:46:57.465806+00:00",
+      "wall_seconds": 3278.149877446005,
+      "resources": {
+        "peak_rss_bytes": 152141824,
+        "memory_scope": "sampled_current_process_rss_10ms_children_unavailable",
+        "memory_sampling_warning": "PermissionError"
+      },
+      "scope": "S2-only",
+      "S2e_executed": false,
+      "S3_through_S6_executed": false
+    }
+  ],
+  "Gate_A": {
+    "status": "passed_corrected_source",
+    "formal_checks": 321,
+    "regression_tests": 760,
+    "original_failed_A_preserved": true
+  },
+  "Gate_B": {
+    "status": "supported_finite_main_anchors",
+    "point_tasks": 312,
+    "population_inversions": 888,
+    "KKT_not_satisfied": 116,
+    "historical_feasibility_violations": 33,
+    "historical_graphs": 240,
+    "global_identification_certified": false
+  },
+  "Gate_C": {
+    "status": "statistical_screen_supported_numerical_quality_unresolved",
+    "program_statistical_screen_passed": true,
+    "historical_graphs": 360,
+    "main_fits": 2520,
+    "extra_Oracle_fits": 90,
+    "new_independent_performance_graphs": 0,
+    "legal_main_outputs": 2520,
+    "status_counts": {
+      "ok": 1796,
+      "kkt_not_satisfied": 666,
+      "weakly_identified": 58
+    },
+    "primary_comparisons": [
+      {
+        "scenario": {
+          "n": 100,
+          "tau": 1.5,
+          "b": 1.0,
+          "alpha": -4.559871701550044,
+          "a_n": 5.0,
+          "id": "40fe20fb469fce6f",
+          "lambda3": 33.333333333333336
+        },
+        "method": "S2-ORACLE-W",
+        "baseline": "B1",
+        "planned_graph_pairs": 30,
+        "both_complete": true,
+        "mae_difference": -0.18581058848413748,
+        "mae_difference_lower": -0.18581058848413748,
+        "mae_difference_upper": -0.18581058848413748,
+        "mae_ratio": 0.5394238584005511,
+        "mae_ratio_lower": 0.5394238584005511,
+        "mae_ratio_upper": 0.5394238584005511,
+        "mae_difference_interval": {
+          "low": -0.29905676370337436,
+          "high": -0.07455618254566215,
+          "confidence": 0.95
+        },
+        "mae_ratio_interval": {
+          "low": 0.39812131019283375,
+          "high": 0.748458559051517,
+          "confidence": 0.95,
+          "defined_lower": 2000,
+          "undefined_lower": 0,
+          "defined_upper": 2000,
+          "undefined_upper": 0,
+          "lower_uses_best_new_and_worst_baseline_loss": true,
+          "upper_uses_worst_new_and_best_baseline_loss": true
+        },
+        "mse_difference_lower": -0.21862639038090922,
+        "mse_difference_upper": -0.21862639038090922,
+        "mse_difference_interval": {
+          "low": -0.36777448413871305,
+          "high": -0.09363890733773488,
+          "confidence": 0.95
+        },
+        "missing_outputs_use_public_range_loss_sensitivity": false,
+        "shared_whole_graph_resamples": true,
+        "is_independent_new_validation": false
+      },
+      {
+        "scenario": {
+          "n": 300,
+          "tau": 1.5,
+          "b": 1.0,
+          "alpha": -5.995125830597835,
+          "a_n": 5.0,
+          "id": "e216103c6bef788c",
+          "lambda3": 100.0
+        },
+        "method": "S2-ORACLE-W",
+        "baseline": "B1",
+        "planned_graph_pairs": 30,
+        "both_complete": true,
+        "mae_difference": -0.21061332828824897,
+        "mae_difference_lower": -0.21061332828824897,
+        "mae_difference_upper": -0.21061332828824897,
+        "mae_ratio": 0.36824434824559094,
+        "mae_ratio_lower": 0.36824434824559094,
+        "mae_ratio_upper": 0.36824434824559094,
+        "mae_difference_interval": {
+          "low": -0.28439458334648104,
+          "high": -0.14123671626840456,
+          "confidence": 0.95
+        },
+        "mae_ratio_interval": {
+          "low": 0.27315074017157426,
+          "high": 0.4855732329698989,
+          "confidence": 0.95,
+          "defined_lower": 2000,
+          "undefined_lower": 0,
+          "defined_upper": 2000,
+          "undefined_upper": 0,
+          "lower_uses_best_new_and_worst_baseline_loss": true,
+          "upper_uses_worst_new_and_best_baseline_loss": true
+        },
+        "mse_difference_lower": -0.12968059003806096,
+        "mse_difference_upper": -0.12968059003806096,
+        "mse_difference_interval": {
+          "low": -0.1996783965725398,
+          "high": -0.07546429473156585,
+          "confidence": 0.95
+        },
+        "missing_outputs_use_public_range_loss_sensitivity": false,
+        "shared_whole_graph_resamples": true,
+        "is_independent_new_validation": false
+      }
+    ],
+    "Oracle_EXT5_KKT_passed": 20,
+    "Oracle_EXT5_KKT_denominator": 360,
+    "Oracle_EXT5_Q128_audit_complete": 321,
+    "primary_Oracle_EXT5_KKT_not_satisfied": 52,
+    "primary_Oracle_EXT5_denominator": 60,
+    "bootstrap_confidence": 0.95,
+    "bootstrap_draws": 2000,
+    "bootstrap_conditional_on_frozen_CAL_and_numerical_pipeline": true,
+    "global_optimum_certified": false
+  },
+  "Gate_D": {
+    "status": "not_admitted_current_source",
+    "approved_for_S2d": false,
+    "DEV_graphs_generated": 0,
+    "bank_graphs_generated": 0,
+    "admission_sha256": "cb280fbba18d59ae8be58c08ce9ffec34d3e0c96167847fdc5a2dffd4f0e9a66",
+    "reason": "Oracle EXT5 fails independent KKT in52/60 predeclared strong-positive graphs, including29/30 at n300. The failure occurs with unused overall budget; Q128 agreement and successful optimizer messages cannot certify stationarity. The current output is a legal approximate numerical rule, not demonstrated attainment of the intended minimum-distance argmin.",
+    "formal_DEV_quality_gate_executed": false
+  },
+  "Gate_E": {
+    "status": "not_authorized_not_run",
+    "EVAL2_graphs_generated": 0,
+    "requires_separate_human_authorization_after_frozen_D_review": true
+  },
+  "S3_through_S6": {
+    "status": "not_run"
+  },
+  "hypotheses": {
+    "H1": "finite_main_region_supported_global_stability_unproven",
+    "H2": "historical_approximate_nonlinear_risk_signal_supported_stationarity_unresolved",
+    "H3": "not_tested_no_DEV",
+    "H4": "mathematical_and_local_diagnostic_support_no_unbiasedness_guarantee",
+    "H5": "mixed_no_uniform_dominance",
+    "H6": "unresolved_numerical_mechanism_recorded_no_structure_expansion"
+  },
+  "evidence_sha256": {
+    "source_freeze.json": "0d57bf3ec844effbaa452f5b7ffb2eb5bd6d70906fcd5e62331369df776443b5",
+    "source_tests.json": "74b5294d1b80a3a75be49ab948ab1298e652a5ff04b04b579816812579bbdcae",
+    "corrected_A_independent_audit.json": "f403ea31fead6e73db906ef77be000c9ac6330a11d076d8f09d4f88ebed2a7ac",
+    "B_closed_independent_audit.json": "db9c56ba7c1742a866ba8455104e9d9cad2ffa44297c4baa303e4f5390f9b55b",
+    "C_closed_independent_audit.json": "ff74a3957911682e0a3314816aeb6ebc569b03b5c80927d66156f1a6bfec4b44",
+    "C_mechanisms_independent_audit.json": "4aca2332e70e63c45ad6afebee467acee9b46976a157ae3b8bd8651f87be7bc7",
+    "C_independent_expert_review_recommendation.json": "b38f24ceeb961007464ba45813d84bbd7158d93b32750f9f82a5edf0c9f37226",
+    "independent_source_review.md": "6a39e4fe4896f13217d1cbd31f488541c15349452e9754ccf764bc1cb0d03817",
+    "execution_protocol_deviations.json": "c06b3c84bc59355b2f5022a31d48653a9fdcb0298c8704d28512aac5058848ed"
+  },
+  "scientific_novelty_claim_established": false,
+  "hyperedge_recovery_success_claimed": false
+}

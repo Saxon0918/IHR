@@ -1,0 +1,527 @@
+{
+  "schema": "IHR-S2-corrected-A-independent-audit-v1",
+  "audit_scope": "closed output integrity, source binding, independently transformed Gaussian references; no formal run repeated",
+  "run_id": "stage4_s2_runs/s2a_validation/1f819a1a65b3/06191bc53d66",
+  "source_sha256": "06191bc53d66fcce2b90e73225bded773bae87d02393e0dd6ecaebdfd45f18f8",
+  "config_hash": "1f819a1a65b340335e1fc0148f0970d4947f7e92dcf04f2901624051777f3253",
+  "manifest_sha256": "9d44156d7476444c81c0413704aa5f9a0ea1dfcef620a14812b8a05cd282a57f",
+  "summary_sha256": "42026e03da2302cdf950bcbae9b1389688802e200449958c99990e74ed1110d6",
+  "artifact_index_sha256": "a8b9a9b797580b185b1af58375317afbe1eba4deba41ef234aa2aea1c6883434",
+  "closed_artifacts_checked": 9,
+  "status": "passed",
+  "gate_A": true,
+  "comparisons": 321,
+  "failed_comparisons": 0,
+  "sections": {
+    "small_latent": {
+      "status": "passed",
+      "comparisons": 54,
+      "failed_comparisons": 0,
+      "maxerrors": {
+        "max_absolute_error": 1.0436096431476471e-14,
+        "max_scaled_absolute_error": 1.0436096431476471e-14,
+        "max_mixed_error_ratio": 1.0436096431476471e-05
+      }
+    },
+    "heat_right": {
+      "status": "passed",
+      "comparisons": 6,
+      "failed_comparisons": 0,
+      "maxerrors": {
+        "max_absolute_error": 3.3638861030027556e-08,
+        "max_scaled_absolute_error": 1.822896515679684e-08,
+        "max_mixed_error_ratio": 0.016888861303256463
+      }
+    },
+    "geometry_derivatives": {
+      "status": "passed",
+      "comparisons": 22,
+      "failed_comparisons": 0,
+      "maxerrors": {
+        "max_absolute_error": 2.113949570947682e-10,
+        "max_scaled_absolute_error": 2.113949570947682e-10,
+        "max_mixed_error_ratio": 0.0011102230233925614
+      }
+    },
+    "linear_algebra": {
+      "status": "passed",
+      "comparisons": 64,
+      "failed_comparisons": 0,
+      "maxerrors": {
+        "max_absolute_error": 9.103828801926284e-15,
+        "max_scaled_absolute_error": 9.103828801926284e-15,
+        "max_mixed_error_ratio": 9.103828801926284e-05
+      }
+    },
+    "constraints": {
+      "status": "passed",
+      "comparisons": 25,
+      "failed_comparisons": 0,
+      "maxerrors": {
+        "max_absolute_error": 1.0297318553398327e-14,
+        "max_scaled_absolute_error": 1.0297318553398327e-14,
+        "max_mixed_error_ratio": 2.7755575615628914e-06
+      }
+    },
+    "artificial_roots": {
+      "status": "passed",
+      "comparisons": 6,
+      "failed_comparisons": 0,
+      "maxerrors": {
+        "max_absolute_error": 0.0,
+        "max_scaled_absolute_error": 0.0,
+        "max_mixed_error_ratio": 0.0
+      }
+    },
+    "population_numerics": {
+      "status": "passed",
+      "comparisons": 144,
+      "failed_comparisons": 0,
+      "maxerrors": {
+        "max_absolute_error": 0.00944010589591926,
+        "max_scaled_absolute_error": 1.2358180991212109e-05,
+        "max_mixed_error_ratio": 0.7883422127629469
+      }
+    }
+  },
+  "independent_background_checks": [
+    {
+      "public_point": {
+        "n": 100,
+        "a": 2.0,
+        "v": 0.0,
+        "b": 0.0
+      },
+      "reference_mode": "independent closed uniform formulas",
+      "independent_mu": 2.0000000000000018,
+      "independent_J_mu_cvb": [
+        1.959595959595958,
+        1.8804203652688487,
+        1.9595959595959596
+      ],
+      "independent_quad_error_estimates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stored_reference_differences": [
+        3.3306690738754696e-15,
+        -2.220446049250313e-16,
+        -2.220446049250313e-16,
+        -2.220446049250313e-16
+      ],
+      "production_checks": {
+        "64": {
+          "max_mixed_error_ratio": 4.194175870806146e-10,
+          "passed": true
+        },
+        "128": {
+          "max_mixed_error_ratio": 4.194175870806146e-10,
+          "passed": true
+        }
+      }
+    },
+    {
+      "public_point": {
+        "n": 100,
+        "a": 5.0,
+        "v": 0.25,
+        "b": 1.0
+      },
+      "reference_mode": "adaptive quad in eta coordinates; production and saved reference use standard-Z coordinates",
+      "independent_mu": 6.8801285463573425,
+      "independent_J_mu_cvb": [
+        4.526098602919894,
+        3.860438902694302,
+        1.861391217001439
+      ],
+      "independent_quad_error_estimates": [
+        9.360470403040407e-14,
+        8.297639750436687e-14,
+        5.2785111005582735e-14
+      ],
+      "stored_reference_differences": [
+        3.6415315207705135e-14,
+        -1.7763568394002505e-15,
+        -1.3322676295501878e-15,
+        -1.1102230246251565e-15
+      ],
+      "production_checks": {
+        "64": {
+          "max_mixed_error_ratio": 8.318596918997416e-10,
+          "passed": true
+        },
+        "128": {
+          "max_mixed_error_ratio": 3.8393524241526535e-09,
+          "passed": true
+        }
+      }
+    },
+    {
+      "public_point": {
+        "n": 100,
+        "a": 5.0,
+        "v": 2.25,
+        "b": 1.0
+      },
+      "reference_mode": "adaptive quad in eta coordinates; production and saved reference use standard-Z coordinates",
+      "independent_mu": 6.880128546357365,
+      "independent_J_mu_cvb": [
+        3.493572987353294,
+        2.075451763754338,
+        1.8613912170014386
+      ],
+      "independent_quad_error_estimates": [
+        6.222882217197789e-15,
+        5.917723291982388e-15,
+        5.720053946886036e-15
+      ],
+      "stored_reference_differences": [
+        3.730349362740526e-14,
+        -1.3322676295501878e-15,
+        -1.3322676295501878e-15,
+        -1.1102230246251565e-15
+      ],
+      "production_checks": {
+        "64": {
+          "max_mixed_error_ratio": 1.7792043956022905e-07,
+          "passed": true
+        },
+        "128": {
+          "max_mixed_error_ratio": 5.4390826008829175e-09,
+          "passed": true
+        }
+      }
+    },
+    {
+      "public_point": {
+        "n": 100,
+        "a": 9.0,
+        "v": 6.25,
+        "b": 4.0
+      },
+      "reference_mode": "adaptive quad in eta coordinates; production and saved reference use standard-Z coordinates",
+      "independent_mu": 15.989404593771813,
+      "independent_J_mu_cvb": [
+        3.7451328445149885,
+        1.2677808059956612,
+        1.6783656591314962
+      ],
+      "independent_quad_error_estimates": [
+        7.969159947344194e-15,
+        4.5911021967516534e-15,
+        6.166011396823107e-14
+      ],
+      "stored_reference_differences": [
+        1.2079226507921703e-13,
+        -5.773159728050814e-15,
+        -2.220446049250313e-15,
+        -2.4424906541753444e-15
+      ],
+      "production_checks": {
+        "64": {
+          "max_mixed_error_ratio": 0.02061364576368114,
+          "passed": true
+        },
+        "128": {
+          "max_mixed_error_ratio": 2.0593416417387982e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "public_point": {
+        "n": 100,
+        "a": 2.0,
+        "v": 6.25,
+        "b": 2.0
+      },
+      "reference_mode": "adaptive quad in eta coordinates; production and saved reference use standard-Z coordinates",
+      "independent_mu": 5.841848110190266,
+      "independent_J_mu_cvb": [
+        1.1466733977365566,
+        0.5882393303232233,
+        1.8827591019182004
+      ],
+      "independent_quad_error_estimates": [
+        8.303725271010404e-14,
+        9.057543879357497e-14,
+        1.0833299620885568e-14
+      ],
+      "stored_reference_differences": [
+        7.016609515630989e-14,
+        -6.661338147750939e-16,
+        -2.220446049250313e-16,
+        -1.7763568394002505e-15
+      ],
+      "production_checks": {
+        "64": {
+          "max_mixed_error_ratio": 0.020713021317338962,
+          "passed": true
+        },
+        "128": {
+          "max_mixed_error_ratio": 6.654164352242683e-06,
+          "passed": true
+        }
+      }
+    },
+    {
+      "public_point": {
+        "n": 100,
+        "a": 9.0,
+        "v": 0.0,
+        "b": 0.0
+      },
+      "reference_mode": "independent closed uniform formulas",
+      "independent_mu": 8.999999999999993,
+      "independent_J_mu_cvb": [
+        8.181818181818178,
+        6.694214876033056,
+        1.8181818181818181
+      ],
+      "independent_quad_error_estimates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stored_reference_differences": [
+        -3.552713678800501e-15,
+        -1.7763568394002505e-15,
+        -1.7763568394002505e-15,
+        -2.220446049250313e-16
+      ],
+      "production_checks": {
+        "64": {
+          "max_mixed_error_ratio": 2.2204460492503144e-10,
+          "passed": true
+        },
+        "128": {
+          "max_mixed_error_ratio": 2.2204460492503144e-10,
+          "passed": true
+        }
+      }
+    },
+    {
+      "public_point": {
+        "n": 300,
+        "a": 2.0,
+        "v": 0.0,
+        "b": 0.0
+      },
+      "reference_mode": "independent closed uniform formulas",
+      "independent_mu": 1.9999999999999987,
+      "independent_J_mu_cvb": [
+        1.9866220735785953,
+        1.9600451896511226,
+        1.9866220735785953
+      ],
+      "independent_quad_error_estimates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stored_reference_differences": [
+        -1.3322676295501878e-15,
+        -2.220446049250313e-16,
+        -2.220446049250313e-16,
+        -2.220446049250313e-16
+      ],
+      "production_checks": {
+        "64": {
+          "max_mixed_error_ratio": 1.4868983373978524e-10,
+          "passed": true
+        },
+        "128": {
+          "max_mixed_error_ratio": 1.4868983373978524e-10,
+          "passed": true
+        }
+      }
+    },
+    {
+      "public_point": {
+        "n": 300,
+        "a": 5.0,
+        "v": 0.25,
+        "b": 1.0
+      },
+      "reference_mode": "adaptive quad in eta coordinates; production and saved reference use standard-Z coordinates",
+      "independent_mu": 6.960014640514217,
+      "independent_J_mu_cvb": [
+        4.834166384414128,
+        4.580163702472233,
+        1.9534885664899384
+      ],
+      "independent_quad_error_estimates": [
+        7.940851695417725e-14,
+        8.310740025014396e-14,
+        9.542206593604185e-14
+      ],
+      "stored_reference_differences": [
+        -4.3787196091216174e-13,
+        7.993605777301127e-15,
+        7.105427357601002e-15,
+        2.6645352591003757e-15
+      ],
+      "production_checks": {
+        "64": {
+          "max_mixed_error_ratio": 2.9457462539309377e-08,
+          "passed": true
+        },
+        "128": {
+          "max_mixed_error_ratio": 2.9457462539309377e-08,
+          "passed": true
+        }
+      }
+    },
+    {
+      "public_point": {
+        "n": 300,
+        "a": 5.0,
+        "v": 2.25,
+        "b": 1.0
+      },
+      "reference_mode": "adaptive quad in eta coordinates; production and saved reference use standard-Z coordinates",
+      "independent_mu": 6.960014640514615,
+      "independent_J_mu_cvb": [
+        4.0885159850393995,
+        3.0290898245283566,
+        1.9534885664899355
+      ],
+      "independent_quad_error_estimates": [
+        3.786596056933401e-15,
+        3.762893799164165e-15,
+        3.7694299188535084e-15
+      ],
+      "stored_reference_differences": [
+        -4.725109192804666e-13,
+        6.217248937900877e-15,
+        3.9968028886505635e-15,
+        2.6645352591003757e-15
+      ],
+      "production_checks": {
+        "64": {
+          "max_mixed_error_ratio": 1.381539460683168e-07,
+          "passed": true
+        },
+        "128": {
+          "max_mixed_error_ratio": 2.8821232246882865e-08,
+          "passed": true
+        }
+      }
+    },
+    {
+      "public_point": {
+        "n": 300,
+        "a": 9.0,
+        "v": 6.25,
+        "b": 4.0
+      },
+      "reference_mode": "adaptive quad in eta coordinates; production and saved reference use standard-Z coordinates",
+      "independent_mu": 16.656654116747085,
+      "independent_J_mu_cvb": [
+        4.927012403459115,
+        2.3263521531777975,
+        1.8887538346737012
+      ],
+      "independent_quad_error_estimates": [
+        6.073067513995243e-14,
+        2.452544261483536e-14,
+        8.952773158701574e-15
+      ],
+      "stored_reference_differences": [
+        -1.7337242752546445e-12,
+        3.2862601528904634e-14,
+        1.4654943925052066e-14,
+        1.1546319456101628e-14
+      ],
+      "production_checks": {
+        "64": {
+          "max_mixed_error_ratio": 0.04327241616981013,
+          "passed": true
+        },
+        "128": {
+          "max_mixed_error_ratio": 2.2254256361793018e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "public_point": {
+        "n": 300,
+        "a": 2.0,
+        "v": 6.25,
+        "b": 2.0
+      },
+      "reference_mode": "adaptive quad in eta coordinates; production and saved reference use standard-Z coordinates",
+      "independent_mu": 5.946873384095348,
+      "independent_J_mu_cvb": [
+        1.3453217423569093,
+        0.8230392835787006,
+        1.9603095856593773
+      ],
+      "independent_quad_error_estimates": [
+        3.564820826251521e-14,
+        2.917235979318335e-14,
+        8.847652255125161e-14
+      ],
+      "stored_reference_differences": [
+        -8.775202786637237e-13,
+        3.9968028886505635e-15,
+        2.7755575615628914e-15,
+        5.551115123125783e-15
+      ],
+      "production_checks": {
+        "64": {
+          "max_mixed_error_ratio": 0.006007692309444643,
+          "passed": true
+        },
+        "128": {
+          "max_mixed_error_ratio": 4.76273777438784e-06,
+          "passed": true
+        }
+      }
+    },
+    {
+      "public_point": {
+        "n": 300,
+        "a": 9.0,
+        "v": 0.0,
+        "b": 0.0
+      },
+      "reference_mode": "independent closed uniform formulas",
+      "independent_mu": 8.999999999999961,
+      "independent_J_mu_cvb": [
+        8.729096989966528,
+        8.203599512309683,
+        1.9397993311036792
+      ],
+      "independent_quad_error_estimates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stored_reference_differences": [
+        -1.2434497875801753e-14,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "production_checks": {
+        "64": {
+          "max_mixed_error_ratio": 6.661338147750956e-10,
+          "passed": true
+        },
+        "128": {
+          "max_mixed_error_ratio": 6.661338147750956e-10,
+          "passed": true
+        }
+      }
+    }
+  ],
+  "independent_reference_enabled_for_all_12_points": true,
+  "original_failed_run_unchanged": true,
+  "first_failure_report_sha256": "5536560dca03eb42e41ebce0e9fb6758f43527bc5e0020644da6f2415241bd9a",
+  "decision": "No Gate A issue blocks geometry study B. Passing fixed-scale numerical checks does not certify every future simulation-adaptive weight. Keep per-fit Q128 objective and KKT audits.",
+  "new_simulated_graphs": 0,
+  "source_tests_configs_prereg_modified": false
+}

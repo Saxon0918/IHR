@@ -1,0 +1,10 @@
+{
+  "schema": "IHR-S2-helper-fixture-portability-v1",
+  "status": "passed",
+  "only_change": "ROOT resolves __file__.parents[3] instead of controller temporary checkout",
+  "test_logic_unchanged": true,
+  "original_script_sha256": "7254b66f8a2cafe82032046c0ce3c4e01d9a6cab830c9647a1279a0bf7ba3aef",
+  "portable_script_sha256": "4fe190645b6b6ef20858b8d87d065c593d05663bb67855a18428fff9ccc52200",
+  "existing_19_check_result_sha256": "c09e9e4db4a41783b3da82a01b96f3a5c56036ac3fa7beb8f03683e90a7e6e79",
+  "19_checks_rerun": false
+}

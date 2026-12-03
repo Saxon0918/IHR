@@ -1,0 +1,51 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261203 21:52:17.791042 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261203 21:52:17.791357 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261203 21:52:17.791513 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261203 21:52:17.791703 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.sse4_2'. Detail: [errno 1] Operation not permitted
+W20261203 21:52:17.791890 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx1_0'. Detail: [errno 1] Operation not permitted
+W20261203 21:52:17.792042 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx2_0'. Detail: [errno 1] Operation not permitted
+W20261203 21:52:17.792186 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi1'. Detail: [errno 1] Operation not permitted
+W20261203 21:52:17.792327 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi2'. Detail: [errno 1] Operation not permitted
+W20261203 21:52:17.792469 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512f'. Detail: [errno 1] Operation not permitted
+W20261203 21:52:17.792608 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512cd'. Detail: [errno 1] Operation not permitted
+W20261203 21:52:17.792747 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512dq'. Detail: [errno 1] Operation not permitted
+W20261203 21:52:17.792898 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512bw'. Detail: [errno 1] Operation not permitted
+W20261203 21:52:17.793038 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512vl'. Detail: [errno 1] Operation not permitted
+S2c: 10/180 historical graph checkpoints closed
+S2c: 20/180 historical graph checkpoints closed
+S2c: 30/180 historical graph checkpoints closed
+S2c: 40/180 historical graph checkpoints closed
+S2c: 50/180 historical graph checkpoints closed
+S2c: 60/180 historical graph checkpoints closed
+S2c: 70/180 historical graph checkpoints closed
+S2c: 80/180 historical graph checkpoints closed
+S2c: 90/180 historical graph checkpoints closed
+S2c: 100/180 historical graph checkpoints closed
+S2c: 110/180 historical graph checkpoints closed
+S2c: 120/180 historical graph checkpoints closed
+S2c: 130/180 historical graph checkpoints closed
+S2c: 140/180 historical graph checkpoints closed
+S2c: 150/180 historical graph checkpoints closed
+S2c: 160/180 historical graph checkpoints closed
+S2c: 170/180 historical graph checkpoints closed
+S2c: 180/180 historical graph checkpoints closed
+S2c: 10/180 historical graph checkpoints closed
+S2c: 20/180 historical graph checkpoints closed
+S2c: 30/180 historical graph checkpoints closed
+S2c: 40/180 historical graph checkpoints closed
+S2c: 50/180 historical graph checkpoints closed
+S2c: 60/180 historical graph checkpoints closed
+S2c: 70/180 historical graph checkpoints closed
+S2c: 80/180 historical graph checkpoints closed
+S2c: 90/180 historical graph checkpoints closed
+S2c: 100/180 historical graph checkpoints closed
+S2c: 110/180 historical graph checkpoints closed
+S2c: 120/180 historical graph checkpoints closed
+S2c: 130/180 historical graph checkpoints closed
+S2c: 140/180 historical graph checkpoints closed
+S2c: 150/180 historical graph checkpoints closed
+S2c: 160/180 historical graph checkpoints closed
+S2c: 170/180 historical graph checkpoints closed
+S2c: 180/180 historical graph checkpoints closed
+/private/tmp/ihr-stage4-s2-work/stage4_s2_runs/s2c_oracle/dc1e28426d86/06191bc53d66

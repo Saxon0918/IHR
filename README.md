@@ -3,6 +3,11 @@
 当前软件版本：0.7.1。新增S2方差坐标总体矩、有限矩几何、EXT3分支剖面、固定权重求解器、公开模拟bank与graph-only两步估计接口。
 执行范围见[S2契约](STAGE4_S2_CONTRACT.md)和[S2预注册](reports/stage4/s2/preregistration.md)：先S2a–c，S2d按门槛准入，S2e须另行授权；S3–S6不自动运行。
 
+S2首轮a–c已实际完成：760项完整回归通过；修正后321项数学/数值核查通过；
+312个总体点、888次反演、360张历史图的2520次主拟合及90次额外Oracle对照均已归档。
+强异质主场景的Oracle EXT5数值输出改善b误差，但加权拟合KKT质量不足，当前版本未准入S2d，未生成DEV或EVAL2。
+完整结论、失败状态和范围见[S2实测报告](reports/stage4/s2/development_report.md)及[阶段决定](reports/stage4/s2/gate_decision.json)。
+
 0.6.1新增独立 S1 信息验证、事件数量协方差分解、分层边界研究与冻结对比评价。
 本轮范围见[补充契约](STAGE4_S1_CONTRACT.md)、[S1预注册](reports/stage4/s1/preregistration.md)和
 [S1阶段报告](reports/stage4/s1/development_report.md)。S1的局部对比与Oracle机制研究不是新的可部署GMM或结构重建算法。
