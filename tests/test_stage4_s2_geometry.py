@@ -50,6 +50,61 @@ def test_mean_degeneracy_closure_qzero_and_finite_box_are_explicit():
     assert out["theta"] is None
 
 
+@pytest.mark.parametrize("alpha", [-9., -7., -5., -.8])
+def test_strong_variance_background_rule_and_derivatives_match_independent_quad(alpha):
+    v, n, b = 6.25, 300, 1.
+    phi = lambda z: exp(-z * z / 2) / sqrt(2 * np.pi)
+    eta = lambda z: alpha + sqrt(2 * v) * z
+    prime = lambda z: expit(eta(z)) * expit(-eta(z))
+    reference = np.array([
+        _independent_s(alpha, v),
+        -quad(lambda z: prime(z) * phi(z), -12., 12., epsabs=1e-13, epsrel=1e-13)[0],
+        -quad(lambda z: prime(z) * (1 - 2 * expit(eta(z))) * phi(z), -12., 12., epsabs=1e-13, epsrel=1e-13)[0]])
+    out = background_missing_probability(alpha, v, 128)
+    actual = np.array([out["s"], out["s_alpha"], out["s_v"]])
+    # Use the frozen finite-moment and derivative tolerances separately;
+    # derivative validation is not assigned the finite-moment threshold.
+    assert abs(actual[0] - reference[0]) * (n - 1) / 7 < 1e-10
+    assert np.max(np.abs(actual[1:] - reference[1:])) * (n - 1) / 7 < 1e-6
+    assert out["background_requested_Q"] == 128 and out["background_effective_Q"] == 256
+    q = 1 - b / comb(n - 1, 2)
+    mu = (n - 1) * (1 - reference[0] * q ** (n - 2))
+    inverse = solve_alpha_given_projected_mean(n, mu, v, b, quadrature_order=128)
+    assert inverse["status"] == "ok" and inverse["alpha"] == pytest.approx(alpha, abs=2e-10)
+    assert inverse["background_effective_Q"] == 256 and not inverse["absence_Q2_rule_changed"]
+
+
+def test_background_q512_is_stable_and_mean_root_matches_population_convention():
+    from ihr.stage4_s2_population import background_mean
+    n, alpha, v, b = 300, -7., 6.25, 1.
+    c = alpha + log(n - 1)
+    for requested in (32, 64, 128, 256, 512):
+        out = background_missing_probability(alpha, v, requested)
+        assert out["background_effective_Q"] == min(512, 2 * requested)
+        assert 0 < out["background_actual_nodes"] <= out["background_effective_Q"]
+        assert np.isfinite([out["s"], out["s_alpha"], out["s_v"]]).all()
+        assert (n - 1) * (1 - out["s"]) == pytest.approx(background_mean(n, c, v, Q=requested), abs=1e-12)
+    requested = 64
+    a = background_mean(n, c, v, Q=requested)
+    q = 1 - b / comb(n - 1, 2)
+    mu = (n - 1) * (1 - (1 - a / (n - 1)) * q ** (n - 2))
+    inverse = solve_alpha_given_projected_mean(n, mu, v, b, quadrature_order=requested)
+    assert inverse["alpha"] == pytest.approx(alpha, abs=2e-10)
+
+
+def test_background_rule_upgrade_does_not_change_absence_q_squared_rule():
+    from ihr.stage4_s2_geometry import _absence_at_mean_root
+    from ihr.stage4_bounded_moments import population_absence_moments
+    n, v, b, Q, m = 30, 6.25, .3, 16, 3
+    s = background_missing_probability(-6., v, Q)["s"]
+    q = 1 - b / comb(n - 1, 2)
+    mu = (n - 1) * (1 - s * q ** (n - 2))
+    inverse = solve_alpha_given_projected_mean(n, mu, v, b, quadrature_order=Q)
+    actual = _absence_at_mean_root(n, inverse, m, Q)
+    reference = population_absence_moments(n, inverse["alpha"], sqrt(v), b, [m], Q)["values"][0]
+    assert actual == pytest.approx(reference, abs=1e-12)
+
+
 @pytest.mark.parametrize("b", [0., 1e-6, .3, 2.])
 def test_uniform_analytic_inverse_and_jensen_equality(b):
     n, m, alpha = 100, 10, -4.

@@ -12,7 +12,9 @@ import time
 import traceback
 
 import numpy as np
+from scipy.integrate import quad
 from scipy.optimize import root, lsq_linear
+from scipy.special import expit
 
 from .io import content_hash
 
@@ -297,9 +299,56 @@ def _finite_difference_population(population,n,theta,Q):
     return np.column_stack(columns)
 
 
+def _quad_background_reference(n,theta):
+    """Independent adaptive integration of mu and its entire (c,v,b) row.
+
+    For p=E sigma(alpha+sqrt(2v)Z), the true Gaussian heat derivative is
+    p_v=E sigma''(alpha+sqrt(2v)Z), including the right derivative at v=0.
+    Neither production GH nodes nor finite-GH chain derivatives enter here.
+    QUADPACK's returned error bounds are numerical estimates, not proofs.
+    """
+    n=int(n);c,v,b=map(float,theta);K=math.comb(n-1,2)
+    if n<3 or not np.isfinite([c,v,b]).all() or v<0 or not 0<=b<=K:
+        raise ValueError("Independent Gaussian reference requires legal finite coordinates")
+    alpha=c-math.log(n-1);normalizer=math.sqrt(2*math.pi);sigma=math.sqrt(2*v)
+    functions={"pair_probability":lambda eta:expit(eta),
+        "pair_missing_probability":lambda eta:expit(-eta),
+        "pair_c_derivative":lambda eta:expit(eta)*expit(-eta),
+        "pair_v_heat_derivative":lambda eta:expit(eta)*expit(-eta)*(1-2*expit(eta))}
+    integrals={};precision={};evaluations={};messages={}
+    for name,function in functions.items():
+        output=quad(lambda z:function(alpha+sigma*z)*math.exp(-z*z/2)/normalizer,
+            -math.inf,math.inf,epsabs=1e-13,epsrel=1e-13,limit=200,full_output=1)
+        integrals[name]=float(output[0]);precision[name]=float(output[1]);evaluations[name]=int(output[2]["neval"])
+        if len(output)>3:messages[name]=str(output[3])
+    logq=math.log1p(-b/K) if b<K else -math.inf
+    power=lambda exponent:1. if exponent==0 else math.exp(exponent*logq)
+    qN=power(n-2);triple_projection=-math.expm1((n-2)*logq)
+    p=integrals["pair_probability"];s=integrals["pair_missing_probability"]
+    mu=(n-1)*(p+triple_projection*s)
+    c_factor=(n-1)*qN;b_factor=(n-1)*(n-2)*power(n-3)/K
+    row=np.array([c_factor*integrals["pair_c_derivative"],
+        c_factor*integrals["pair_v_heat_derivative"],b_factor*s])
+    errors=np.array([(n-1)*(precision["pair_probability"]+triple_projection*precision["pair_missing_probability"]),
+        c_factor*precision["pair_c_derivative"],c_factor*precision["pair_v_heat_derivative"],
+        b_factor*precision["pair_missing_probability"]])
+    return {"mu":float(mu),"jacobian_mu_cvb":row,"integrals":integrals,
+        "quad_integral_error_estimates":precision,"quad_error_estimates_mu_and_J":errors,
+        "quad_evaluations":evaluations,"quad_messages":messages,"converged":not messages,
+        "reference":"scipy.integrate.quad over the whole standard Gaussian line",
+        "epsabs":1e-13,"epsrel":1e-13,"limit":200,"domain":["-infinity","infinity"],
+        "variance_derivative":"Gaussian heat E sigma''; exact right derivative at v=0",
+        "coordinates":["c","v","b"],"reported_error_bounds_are_estimates":True,
+        "production_GH_nodes_or_derivatives_used":False}
+
+
 def validate_population_numerics(config):
     from .stage4_s2_population import population_selected_moments,population_cache_info
     from .random_effects_generator import calibrate_population_intercept
+    independent=config.get("independent_background_reference",True)
+    if not isinstance(independent,bool):raise ValueError("Boolean independent_background_reference required")
+    if not independent and config.get("technical_mode") is not True:
+        raise ValueError("Only explicitly technical synthetic-population tests may disable the independent Gaussian reference")
     records=[];errors=[];points=config.get("population_points",REPRESENTATIVE_POINTS)
     for p in points:
         n=int(p["n"]);v=float(p["v"]);b=float(p["b"]);a=float(p["a"])
@@ -310,6 +359,18 @@ def validate_population_numerics(config):
         checks={"Q64_Q128_scaled_moments":_error(g64,g128,SCALES,atol=1e-5),
             "Q64_Q128_scaled_J":_error(J64,J128,SCALES,atol=1e-5,rtol=1e-5),
             "Q64_analytic_J_vs_FD":_error(J64,fd,SCALES,atol=1e-6,rtol=1e-6)}
+        independent_reference=None;independent_difference={}
+        if independent:
+            independent_reference=_quad_background_reference(n,theta)
+            reference_mu=independent_reference["mu"];reference_J=independent_reference["jacobian_mu_cvb"]
+            for Q in outputs:
+                independent_difference[Q]={"mu_scaled":float((outputs[Q]["values"][0]-reference_mu)/SCALES[0]),
+                    "J_mu_scaled":(outputs[Q]["jacobian"][0]-reference_J)/SCALES[0]}
+                if Q in (64,128):
+                    checks[f"Q{Q}_mu_vs_independent_quad"]=_error(np.array(outputs[Q]["values"][0]),np.array(reference_mu),SCALES[0],atol=1e-6,rtol=1e-6)
+                    checks[f"Q{Q}_J_mu_vs_independent_quad"]=_error(outputs[Q]["jacobian"][0],reference_J,SCALES[0],atol=1e-6,rtol=1e-6)
+            checks["independent_quad_converged"]=_error(np.array(float(independent_reference["converged"])),np.array(1.))
+            checks["independent_quad_reported_precision"]=_error(independent_reference["quad_error_estimates_mu_and_J"],np.zeros(4),SCALES[0],atol=1e-10)
         # Fixed scale synthetic residuals: an objective comparison rather than
         # an artificial claim that raw moment differences imply fit accuracy.
         target=g128/SCALES+np.linspace(-.03,.03,9)
@@ -333,6 +394,9 @@ def validate_population_numerics(config):
             "values_by_Q":{Q:outputs[Q]["values"] for Q in outputs},"jacobians_by_Q":{Q:outputs[Q]["jacobian"] for Q in outputs},
             "Q32_Q64_difference_scaled":(g32-g64)/SCALES,"Q64_Q128_difference_scaled":(g64-g128)/SCALES,
             "Q64_J_minus_FD_scaled":(J64-fd)/SCALES[:,None],"Q64_FD_jacobian":fd,
+            "independent_background_quad":independent_reference,
+            "independent_background_differences_by_Q":independent_difference,
+            "independent_background_reference_status":"executed" if independent else "disabled_for_explicit_technical_synthetic_population",
             "fixed_objectives":{Q:float(np.sum((target-outputs[Q]["values"]/SCALES)**2)) for Q in outputs},
             "fixed_objective_gradients":{"Q64":gradient64,"Q128":gradient128},
             "candidate_theta":candidate_theta,"candidate_objectives_by_Q":candidate_objectives,
@@ -346,6 +410,10 @@ def validate_population_numerics(config):
         complete=complete and any(float(p["a"])==5. and float(p["v"])==2.25 and float(p["b"])==1. for p in subset)
     result=_section(records,errors,representative_levels_complete=complete,cache=population_cache_info(),
         reference="Q32/64/128 retained, Q64 values-only differences independent of analytic derivatives; no banking or simulations",
+        independent_background_reference_enabled=independent,
+        independent_background_reference_required_for_formal_Gate_A=True,
+        independent_background_tolerance={"moment_scale":float(SCALES[0]),"atol_scaled":1e-6,"rtol":1e-6,
+            "quad_error_estimate_atol_scaled":1e-10,"epsabs":1e-13,"epsrel":1e-13},
         every_fitted_candidate_still_requires_Q128_KKT_and_objective_audit=True,
         fixed_scale_success_does_not_validate_all_future_bank_weights=True)
     if not complete and result["status"]=="passed":result["status"]="incomplete"

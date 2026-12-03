@@ -1,4 +1,5 @@
 """Harness contract tests. Formal Gaussian study audit is not run by pytest."""
+import math
 import numpy as np
 import pytest
 
@@ -90,20 +91,71 @@ def _mock_population_numerics(monkeypatch,drift64):
 
 def test_population_audit_harness_runs_on_synthetic_math_without_gaussian_research(monkeypatch):
     _mock_population_numerics(monkeypatch,0.)
-    out=validation.run_validation({'technical_mode':True,'sections':['population_numerics']})
+    out=validation.run_validation({'technical_mode':True,'sections':['population_numerics'],
+        'independent_background_reference':False})
     assert out['status']=='technical_passed',out['sections']
     section=out['sections']['population_numerics']
     assert section['representative_levels_complete'] and len(section['records'])==12
     assert set(section['records'][0]['values_by_Q'])=={32,64,128}
     assert set(section['records'][0]['candidate_objectives_by_Q'])=={32,64,128}
+    assert not section['independent_background_reference_enabled']
+    assert section['records'][0]['independent_background_quad'] is None
+    assert section['records'][0]['independent_background_reference_status']=='disabled_for_explicit_technical_synthetic_population'
     assert not out['gate_A_mathematical_harness_passed']
 
 
 def test_serious_quadrature_mismatch_is_retained_and_cannot_pass(monkeypatch):
     _mock_population_numerics(monkeypatch,.2)
-    out=validation.run_validation({'technical_mode':True,'sections':['population_numerics']})
+    out=validation.run_validation({'technical_mode':True,'sections':['population_numerics'],
+        'independent_background_reference':False})
     assert out['status']=='failed' and not out['gate_A_mathematical_harness_passed']
     assert out['maxerrors']['max_scaled_absolute_error']>=.199999999
     row=out['sections']['population_numerics']['records'][0]
     assert row['Q64_Q128_difference_scaled'][4]==pytest.approx(.2)
     assert not row['checks']['Q64_Q128_scaled_moments']['passed']
+
+
+def test_independent_gaussian_reference_checks_entire_uniform_row_and_right_heat_derivative():
+    n=7;alpha=-1.1;v=0.;b=.4;c=alpha+math.log(n-1);K=math.comb(n-1,2);q=1-b/K
+    p=1/(1+math.exp(-alpha));d=p*(1-p);e=d*(1-2*p)
+    out=validation._quad_background_reference(n,[c,v,b])
+    assert out['converged'] and out['production_GH_nodes_or_derivatives_used'] is False
+    assert out['mu']==pytest.approx((n-1)*(1-(1-p)*q**(n-2)),abs=1e-13)
+    reference=[(n-1)*q**(n-2)*d,(n-1)*q**(n-2)*e,(n-1)*(n-2)*(1-p)*q**(n-3)/K]
+    assert out['jacobian_mu_cvb']==pytest.approx(reference,abs=1e-13)
+    assert out['jacobian_mu_cvb'][1]>0 # v=0 has a nonzero right derivative
+    assert out['epsabs']==1e-13 and out['epsrel']==1e-13
+    assert max(out['quad_error_estimates_mu_and_J'])<1e-10
+
+
+def test_independent_gaussian_reference_symmetric_and_saturated_small_n_cases():
+    # Symmetry makes E sigma(sqrt(2v)Z)=1/2 and its heat derivative zero.
+    for v in (0.,.4):
+        out=validation._quad_background_reference(3,[math.log(2),v,1.])
+        assert out['mu']==pytest.approx(2.,abs=1e-13)
+        assert out['jacobian_mu_cvb']==pytest.approx([0.,0.,1.],abs=1e-13)
+        assert out['integrals']['pair_probability']==pytest.approx(.5,abs=1e-13)
+        assert out['integrals']['pair_v_heat_derivative']==pytest.approx(0.,abs=1e-14)
+
+
+def test_synthetic_population_cannot_pass_enabled_independent_gaussian_reference(monkeypatch):
+    _mock_population_numerics(monkeypatch,0.)
+    out=validation.run_validation({'technical_mode':True,'sections':['population_numerics'],
+        'population_points':[{'n':7,'a':2.,'v':0.,'b':0.}]})
+    assert out['status']=='failed' and not out['gate_A_mathematical_harness_passed']
+    row=out['sections']['population_numerics']['records'][0]
+    assert row['checks']['Q64_Q128_scaled_moments']['passed']
+    assert row['checks']['Q64_analytic_J_vs_FD']['passed']
+    assert not row['checks']['Q64_mu_vs_independent_quad']['passed']
+    assert not row['checks']['Q64_J_mu_vs_independent_quad']['passed']
+    assert row['checks']['independent_quad_converged']['passed']
+    assert row['checks']['independent_quad_reported_precision']['passed']
+    assert set(row['independent_background_differences_by_Q'])=={32,64,128}
+
+
+def test_formal_harness_cannot_disable_independent_reference(monkeypatch):
+    _mock_population_numerics(monkeypatch,0.)
+    out=validation.run_validation({'sections':['population_numerics'],
+        'independent_background_reference':False})
+    assert out['status']=='failed' and not out['gate_A_mathematical_harness_passed']
+    assert 'Only explicitly technical' in out['sections']['population_numerics']['error']

@@ -11,3 +11,5 @@ All tests/technical kernel calls before source freeze are implementation checks,
 - DEV checkpoint JSON replay explicitly converts adaptive-error arrays before column operations. Calibration partial/failed records, completed/attempted/planned seeds and fixed bank origin are all audited.
 
 Formal source-frozen S2a independently checks numerical/mathematical validity. It is not replaced by these technical notes or by the unit tests.
+
+First full regression:744 pass+1 optional legacy-data skip in the clean clone; restored19 original processed-fixture files without changing source, then745 pass/zero skip. Both attempts retained. First formal S2a had247/249 comparisons pass: two high-v scalar-background Jacobian convergence failures. Their independent diagnosis and corrected-source validation are separate; no tolerance was loosened and no later research was run under the failed hash.

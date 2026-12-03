@@ -1,0 +1,26 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261203 20:59:55.073899 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261203 20:59:55.074493 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261203 20:59:55.074755 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261203 20:59:55.074985 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.sse4_2'. Detail: [errno 1] Operation not permitted
+W20261203 20:59:55.075194 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx1_0'. Detail: [errno 1] Operation not permitted
+W20261203 20:59:55.075402 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx2_0'. Detail: [errno 1] Operation not permitted
+W20261203 20:59:55.075613 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi1'. Detail: [errno 1] Operation not permitted
+W20261203 20:59:55.075838 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi2'. Detail: [errno 1] Operation not permitted
+W20261203 20:59:55.076056 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512f'. Detail: [errno 1] Operation not permitted
+W20261203 20:59:55.076285 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512cd'. Detail: [errno 1] Operation not permitted
+W20261203 20:59:55.076563 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512dq'. Detail: [errno 1] Operation not permitted
+W20261203 20:59:55.076826 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512bw'. Detail: [errno 1] Operation not permitted
+W20261203 20:59:55.077041 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512vl'. Detail: [errno 1] Operation not permitted
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/private/tmp/ihr-stage4-s2-work/src/ihr/__main__.py", line 4, in <module>
+    main()
+  File "/private/tmp/ihr-stage4-s2-work/src/ihr/cli.py", line 79, in main
+    print(run_s2(args.config, args.root))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/ihr-stage4-s2-work/src/ihr/stage4_s2_experiments.py", line 159, in run_s2
+    if status != "completed": raise RuntimeError(f"{error}; complete failed/partial evidence preserved at {directory}")
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: S2 phase returned failed; complete failed/partial evidence preserved at /private/tmp/ihr-stage4-s2-work/stage4_s2_runs/s2a_validation/1f819a1a65b3/0dec63d70e04

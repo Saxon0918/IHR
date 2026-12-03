@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "experiments": [
+    {
+      "run_id": "stage4_s2_runs/s2a_validation/1f819a1a65b3/0dec63d70e04",
+      "experiment": "s2a_validation",
+      "status": "failed",
+      "error": "S2 phase returned failed",
+      "source_sha256": "0dec63d70e04c144d722b6585af86dc1dc2e6b6d6148f136c26507d06dfbd867",
+      "code_commit": "9636a0aeb425f3eaf35483be2d254d8c1b81ee6d",
+      "config_hash": "1f819a1a65b340335e1fc0148f0970d4947f7e92dcf04f2901624051777f3253",
+      "artifact_index_sha256": "002042ea7b0bb1ea7223dc4b1459491adb648f2539a962db6289301b3774993d",
+      "raw_artifacts": 9,
+      "created_at": "2026-12-03T13:00:26.013846+00:00",
+      "wall_seconds": 29.88247937298729,
+      "resources": {
+        "peak_rss_bytes": 136855552,
+        "memory_scope": "sampled_current_process_rss_10ms_children_unavailable",
+        "memory_sampling_warning": "PermissionError"
+      },
+      "scope": "S2-only",
+      "S2e_executed": false,
+      "S3_through_S6_executed": false
+    }
+  ]
+}

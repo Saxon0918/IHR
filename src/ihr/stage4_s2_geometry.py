@@ -12,7 +12,7 @@ import time
 import numpy as np
 from numpy.polynomial.hermite import hermgauss
 from scipy.optimize import brentq, least_squares, minimize_scalar
-from scipy.special import expit
+from scipy.special import expit, logsumexp, roots_hermitenorm
 
 
 def _n(n):
@@ -62,17 +62,49 @@ def _normal_rule(Q):
     return sqrt(2.) * nodes, weights / sqrt(np.pi)
 
 
+@lru_cache(maxsize=12)
+def _background_normal_rule(requested_Q):
+    """Dense stable 1D rule only; the A_m Q**2 rule is unchanged."""
+    if isinstance(requested_Q, (bool, np.bool_)) or int(requested_Q) != requested_Q or not 2 <= requested_Q <= 512:
+        raise ValueError("background quadrature_order must be an integer in [2,512]")
+    effective_Q = min(512, 2 * int(requested_Q))
+    nodes, weights = roots_hermitenorm(effective_Q)
+    weights = weights / sqrt(2 * np.pi)
+    keep = weights > 0
+    nodes, weights = nodes[keep], weights[keep]
+    weights = weights / weights.sum()
+    nodes.setflags(write=False)
+    weights.setflags(write=False)
+    return nodes, weights, effective_Q
+
+
 def background_missing_probability(alpha, v, quadrature_order=64):
-    """s and heat derivatives, using the exact N(0,2v) pair reduction."""
+    """s and matching derivatives using N(0,2v), at min(512,2*requested Q).
+
+    The inexpensive background reduction shares the population convention.
+    For positive v its derivative differentiates that same finite rule;
+    the heat form is used at/near zero to avoid odd cancellation.
+    """
     if not isfinite(alpha) or not isfinite(v) or v < 0:
         raise ValueError("finite alpha and nonnegative finite v are required")
-    z, weights = _normal_rule(quadrature_order)
-    eta = alpha + sqrt(2 * v) * z
-    p, missing = expit(eta), expit(-eta)
-    prime = p * missing
-    return {"s": float(weights @ missing), "s_alpha": -float(weights @ prime),
-            "s_v": -float(weights @ (prime * (missing - p))),
-            "v_derivative_method": "Gaussian_heat_pair_identity", "Q": quadrature_order}
+    z, weights, effective_Q = _background_normal_rule(quadrature_order)
+    if v == 0:
+        lp, ld = float(-np.logaddexp(0., -alpha)), float(-np.logaddexp(0., alpha))
+        p, missing = exp(lp), exp(ld)
+        prime = exp(lp + ld)
+        s, dc, dv = missing, -prime, -prime * (1 - 2 * p)
+    else:
+        eta = alpha + sqrt(2.) * sqrt(v) * z
+        lp, ld = -np.logaddexp(0., -eta), -np.logaddexp(0., eta)
+        p, prime = np.exp(lp), np.exp(lp + ld)
+        s = exp(min(0., float(logsumexp(np.log(weights) + ld))))
+        dc = -float(weights @ prime)
+        dv = (-float(weights @ (prime * (1 - 2 * p))) if v < 1e-8 else
+              -float(weights @ (prime * z)) / (sqrt(2.) * sqrt(v)))
+    return {"s": s, "s_alpha": dc, "s_v": dv,
+            "v_derivative_method": "Gaussian_heat_pair_identity" if v < 1e-8 else "chain_derivative_of_effective_1d_rule",
+            "Q": quadrature_order, "background_requested_Q": quadrature_order,
+            "background_effective_Q": effective_Q, "background_actual_nodes": 1 if v == 0 else len(z)}
 
 
 def solve_alpha_given_projected_mean(n, mu, v, b, public_bounds=None, *,
@@ -91,7 +123,9 @@ def solve_alpha_given_projected_mean(n, mu, v, b, public_bounds=None, *,
     q, u = 1 - b / K, 1 - mu / (n - 1)
     out = {"status": None, "n": n, "mu": float(mu), "v": float(v), "b": float(b),
            "u": u, "q": q, "alpha": None, "c": None, "theta": None,
-           "finite_root": False, "closure": False, "Q": quadrature_order}
+           "finite_root": False, "closure": False, "Q": quadrature_order,
+           "background_requested_Q": quadrature_order, "background_effective_Q": min(512, 2 * quadrature_order),
+           "absence_Q2_rule_changed": False}
     if not 0 <= u <= 1:
         return {**out, "status": "invalid_projected_mean"}
     if q == 0:
@@ -401,7 +435,9 @@ def profile_ext3_exact_roots(observed_moments, public_config, *, population_call
     diagnostics = {"scope": "finite_box_exact_moment_roots", "global_certified": False,
                    "all_roots_found_claim": False, "branch_matching": "nearest_v_continuation",
                    "grid_resolution_is_finite": True, "fallback_2d": [], "warnings": [],
-                   "Q": Q, "root_scaled_tolerance": tolerance, "budget_exhausted": False}
+                   "Q": Q, "background_requested_Q": Q, "background_effective_Q": min(512, 2 * Q),
+                   "absence_requested_Q": Q,
+                   "root_scaled_tolerance": tolerance, "budget_exhausted": False}
     result = {"status": None, "roots": [], "branches": [], "uniform_inverse": None,
               "feasibility": None, "diagnostics": diagnostics, "cost": stats,
               "global_certified": False}

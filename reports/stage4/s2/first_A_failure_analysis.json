@@ -1,0 +1,486 @@
+{
+  "schema": "IHR-S2-first-A-failure-analysis-v1",
+  "analysis_role": "post-run independent numerical audit; not a replacement formal Gate A",
+  "original_run_id": "stage4_s2_runs/s2a_validation/1f819a1a65b3/0dec63d70e04",
+  "original_source_sha256": "0dec63d70e04c144d722b6585af86dc1dc2e6b6d6148f136c26507d06dfbd867",
+  "original_code_commit": "9636a0aeb425f3eaf35483be2d254d8c1b81ee6d",
+  "original_config_hash": "1f819a1a65b340335e1fc0148f0970d4947f7e92dcf04f2901624051777f3253",
+  "original_manifest_sha256": "f27736f13f655ec86bcccce6ecfab61f32d7bcc651c31cf6b4d07a7348e4eeb8",
+  "original_summary_sha256": "4a9e706102677a8f6f2f23d1378c6042d1f0e74c2dd3b480dd26b78889ffdf39",
+  "original_artifact_index_sha256": "002042ea7b0bb1ea7223dc4b1459491adb648f2539a962db6289301b3774993d",
+  "original_status": "failed",
+  "original_gate_A": false,
+  "original_counts": {
+    "comparisons": 249,
+    "passed": 247,
+    "failed": 2
+  },
+  "original_sections": {
+    "small_latent": {
+      "status": "passed",
+      "comparisons": 54,
+      "failed_comparisons": 0,
+      "maxerrors": {
+        "max_absolute_error": 1.0436096431476471e-14,
+        "max_scaled_absolute_error": 1.0436096431476471e-14,
+        "max_mixed_error_ratio": 1.0436096431476471e-05
+      }
+    },
+    "heat_right": {
+      "status": "passed",
+      "comparisons": 6,
+      "failed_comparisons": 0,
+      "maxerrors": {
+        "max_absolute_error": 3.3638861030027556e-08,
+        "max_scaled_absolute_error": 1.822896515679684e-08,
+        "max_mixed_error_ratio": 0.016888861303256463
+      }
+    },
+    "geometry_derivatives": {
+      "status": "passed",
+      "comparisons": 22,
+      "failed_comparisons": 0,
+      "maxerrors": {
+        "max_absolute_error": 2.7335189667354598e-11,
+        "max_scaled_absolute_error": 2.7335189667354598e-11,
+        "max_mixed_error_ratio": 0.0011102230233925614
+      }
+    },
+    "linear_algebra": {
+      "status": "passed",
+      "comparisons": 64,
+      "failed_comparisons": 0,
+      "maxerrors": {
+        "max_absolute_error": 9.103828801926284e-15,
+        "max_scaled_absolute_error": 9.103828801926284e-15,
+        "max_mixed_error_ratio": 9.103828801926284e-05
+      }
+    },
+    "constraints": {
+      "status": "passed",
+      "comparisons": 25,
+      "failed_comparisons": 0,
+      "maxerrors": {
+        "max_absolute_error": 1.0297318553398327e-14,
+        "max_scaled_absolute_error": 1.0297318553398327e-14,
+        "max_mixed_error_ratio": 2.7755575615628914e-06
+      }
+    },
+    "artificial_roots": {
+      "status": "passed",
+      "comparisons": 6,
+      "failed_comparisons": 0,
+      "maxerrors": {
+        "max_absolute_error": 0.0,
+        "max_scaled_absolute_error": 0.0,
+        "max_mixed_error_ratio": 0.0
+      }
+    },
+    "population_numerics": {
+      "status": "failed",
+      "comparisons": 72,
+      "failed_comparisons": 2,
+      "maxerrors": {
+        "max_absolute_error": 0.00944010589591926,
+        "max_scaled_absolute_error": 2.114083132452395e-05,
+        "max_mixed_error_ratio": 1.2407618033743653
+      }
+    }
+  },
+  "original_failed_sections": [
+    "population_numerics"
+  ],
+  "original_wall_seconds": 29.80267395498231,
+  "failures": [
+    {
+      "public_point": {
+        "n": 100,
+        "a": 9.0,
+        "v": 6.25,
+        "b": 4.0
+      },
+      "theta": [
+        -0.69683716360547,
+        6.25,
+        4.0
+      ],
+      "failed_checks": {
+        "Q64_Q128_scaled_J": {
+          "max_absolute_error": 0.001152177410403965,
+          "max_scaled_absolute_error": 1.7651012935398264e-05,
+          "max_mixed_error_ratio": 1.149888930017478,
+          "atol_scaled": 1e-05,
+          "rtol": 1e-05,
+          "finite": true,
+          "passed": false
+        }
+      },
+      "largest_mixed_error_coordinate": {
+        "moment_index": 0,
+        "moment_name": "mu",
+        "parameter_index": 0,
+        "parameter_name": "c",
+        "mixed_error_ratio": 1.149888930017478
+      },
+      "original_saved_mu_by_Q": {
+        "32": 15.989317937775699,
+        "64": 15.989376856623705,
+        "128": 15.989404701583522
+      },
+      "original_saved_J_mu_by_Q": {
+        "32": [
+          3.7530583716248618,
+          1.2708145323857132,
+          1.6783674112023894
+        ],
+        "64": [
+          3.745256180109174,
+          1.2678022524329045,
+          1.6783662199403502
+        ],
+        "128": [
+          3.7451326230186264,
+          1.2677808747069346,
+          1.6783656569516845
+        ]
+      },
+      "original_saved_Q64_analytic_J_vs_FD_check": {
+        "max_absolute_error": 1.6309307738993084e-05,
+        "max_scaled_absolute_error": 1.6861070406548607e-08,
+        "max_mixed_error_ratio": 0.0036426293598164745,
+        "atol_scaled": 1e-06,
+        "rtol": 1e-06,
+        "finite": true,
+        "passed": true
+      },
+      "independent_adaptive_Gaussian_reference": {
+        "mu": 15.989404593771692,
+        "jacobian_mu_cvb": [
+          3.7451328445149943,
+          1.2677808059956635,
+          1.6783656591314986
+        ],
+        "integrals": {
+          "pair_probability": 0.09090909090894213,
+          "pair_missing_probability": 0.9090909090910579,
+          "pair_c_derivative": 0.0410148391976413,
+          "pair_v_heat_derivative": 0.01388410720114311
+        },
+        "quad_integral_error_estimates": {
+          "pair_probability": 1.9785283026389815e-14,
+          "pair_missing_probability": 2.862569351125612e-14,
+          "pair_c_derivative": 1.2343308735179752e-15,
+          "pair_v_heat_derivative": 1.5542612942112332e-14
+        },
+        "quad_error_estimates_mu_and_J": [
+          2.1788272287132408e-12,
+          1.1270879481290027e-13,
+          1.419221709942392e-12,
+          5.284881905391855e-14
+        ],
+        "quad_evaluations": {
+          "pair_probability": 690,
+          "pair_missing_probability": 690,
+          "pair_c_derivative": 570,
+          "pair_v_heat_derivative": 570
+        },
+        "quad_messages": {},
+        "converged": true,
+        "reference": "scipy.integrate.quad over the whole standard Gaussian line",
+        "epsabs": 1e-13,
+        "epsrel": 1e-13,
+        "limit": 200,
+        "domain": [
+          "-infinity",
+          "infinity"
+        ],
+        "variance_derivative": "Gaussian heat E sigma''; exact right derivative at v=0",
+        "coordinates": [
+          "c",
+          "v",
+          "b"
+        ],
+        "reported_error_bounds_are_estimates": true,
+        "production_GH_nodes_or_derivatives_used": false
+      },
+      "literal_original_GH_order_diagnostics": {
+        "32": {
+          "rule": "literal original one-dimensional GH with exactly Q nodes",
+          "mu": 15.989317937775695,
+          "J_mu_cvb": [
+            3.7530583716248618,
+            1.2708145323857132,
+            1.6783674112023894
+          ],
+          "mu_minus_independent_quad": -8.665599599666507e-05,
+          "J_mu_minus_independent_quad": [
+            0.007925527109867492,
+            0.003033726390049729,
+            1.7520708908147498e-06
+          ]
+        },
+        "64": {
+          "rule": "literal original one-dimensional GH with exactly Q nodes",
+          "mu": 15.989376856623716,
+          "J_mu_cvb": [
+            3.745256180109174,
+            1.2678022524329045,
+            1.6783662199403497
+          ],
+          "mu_minus_independent_quad": -2.7737147975770426e-05,
+          "J_mu_minus_independent_quad": [
+            0.00012333559417987416,
+            2.1446437241001703e-05,
+            5.608088511355191e-07
+          ]
+        },
+        "128": {
+          "rule": "literal original one-dimensional GH with exactly Q nodes",
+          "mu": 15.989404701583524,
+          "J_mu_cvb": [
+            3.7451326230186264,
+            1.2677808747069346,
+            1.6783656569516845
+          ],
+          "mu_minus_independent_quad": 1.0781183235053504e-07,
+          "J_mu_minus_independent_quad": [
+            -2.214963679136872e-07,
+            6.871127111729436e-08,
+            -2.1798141069950816e-09
+          ]
+        },
+        "256": {
+          "rule": "literal original one-dimensional GH with exactly Q nodes",
+          "mu": 15.989404593785249,
+          "J_mu_cvb": [
+            3.7451328447362675,
+            1.2677808061159503,
+            1.6783656591312246
+          ],
+          "mu_minus_independent_quad": 1.3557155398302712e-11,
+          "J_mu_minus_independent_quad": [
+            2.2127322196752175e-10,
+            1.2028689155840766e-10,
+            -2.7400304247748863e-13
+          ]
+        },
+        "512": {
+          "rule": "literal original one-dimensional GH with exactly Q nodes",
+          "mu": 15.989404593771622,
+          "J_mu_cvb": [
+            3.7451328445149645,
+            1.267780805995652,
+            1.6783656591315
+          ],
+          "mu_minus_independent_quad": -6.927791673660977e-14,
+          "J_mu_minus_independent_quad": [
+            -2.9753977059954195e-14,
+            -1.1546319456101628e-14,
+            1.3322676295501878e-15
+          ]
+        }
+      }
+    },
+    {
+      "public_point": {
+        "n": 300,
+        "a": 9.0,
+        "v": 6.25,
+        "b": 4.0
+      },
+      "theta": [
+        -1.7726991019806109,
+        6.25,
+        4.0
+      ],
+      "failed_checks": {
+        "Q64_Q128_scaled_J": {
+          "max_absolute_error": 0.00944010589591926,
+          "max_scaled_absolute_error": 2.114083132452395e-05,
+          "max_mixed_error_ratio": 1.2407618033743653,
+          "atol_scaled": 1e-05,
+          "rtol": 1e-05,
+          "finite": true,
+          "passed": false
+        }
+      },
+      "largest_mixed_error_coordinate": {
+        "moment_index": 0,
+        "moment_name": "mu",
+        "parameter_index": 0,
+        "parameter_name": "c",
+        "mixed_error_ratio": 1.2407618033743653
+      },
+      "original_saved_mu_by_Q": {
+        "32": 16.65613974150084,
+        "64": 16.656680925306862,
+        "128": 16.65665423065933
+      },
+      "original_saved_J_mu_by_Q": {
+        "32": [
+          4.935615512111405,
+          2.330738068012756,
+          1.8887572756197442
+        ],
+        "64": [
+          4.926864827535125,
+          2.326295899266302,
+          1.8887536553361295
+        ],
+        "128": [
+          4.927012813354397,
+          2.3263525567515893,
+          1.888753833911678
+        ]
+      },
+      "original_saved_Q64_analytic_J_vs_FD_check": {
+        "max_absolute_error": 0.0001400044493493624,
+        "max_scaled_absolute_error": 1.400044493493624e-07,
+        "max_mixed_error_ratio": 0.0037564427071531447,
+        "atol_scaled": 1e-06,
+        "rtol": 1e-06,
+        "finite": true,
+        "passed": true
+      },
+      "independent_adaptive_Gaussian_reference": {
+        "mu": 16.65665411674882,
+        "jacobian_mu_cvb": [
+          4.9270124034590825,
+          2.326352153177783,
+          1.8887538346736896
+        ],
+        "integrals": {
+          "pair_probability": 0.03010033444814325,
+          "pair_missing_probability": 0.9698996655518567,
+          "pair_c_derivative": 0.016925164881558097,
+          "pair_v_heat_derivative": 0.007991433863137557
+        },
+        "quad_integral_error_estimates": {
+          "pair_probability": 8.328447659914137e-14,
+          "pair_missing_probability": 9.621465641672141e-14,
+          "pair_c_derivative": 6.197768616547162e-14,
+          "pair_v_heat_derivative": 1.0176323686030223e-14
+        },
+        "quad_error_estimates_mu_and_J": [
+          2.5661603403827403e-11,
+          1.804205930115948e-11,
+          2.96238609039002e-12,
+          1.8736556750485642e-13
+        ],
+        "quad_evaluations": {
+          "pair_probability": 690,
+          "pair_missing_probability": 630,
+          "pair_c_derivative": 630,
+          "pair_v_heat_derivative": 690
+        },
+        "quad_messages": {},
+        "converged": true,
+        "reference": "scipy.integrate.quad over the whole standard Gaussian line",
+        "epsabs": 1e-13,
+        "epsrel": 1e-13,
+        "limit": 200,
+        "domain": [
+          "-infinity",
+          "infinity"
+        ],
+        "variance_derivative": "Gaussian heat E sigma''; exact right derivative at v=0",
+        "coordinates": [
+          "c",
+          "v",
+          "b"
+        ],
+        "reported_error_bounds_are_estimates": true,
+        "production_GH_nodes_or_derivatives_used": false
+      },
+      "literal_original_GH_order_diagnostics": {
+        "32": {
+          "rule": "literal original one-dimensional GH with exactly Q nodes",
+          "mu": 16.656139741500855,
+          "J_mu_cvb": [
+            4.935615512111405,
+            2.3307380680127565,
+            1.8887572756197442
+          ],
+          "mu_minus_independent_quad": -0.0005143752479632724,
+          "J_mu_minus_independent_quad": [
+            0.00860310865232261,
+            0.0043859148349736365,
+            3.440946054533711e-06
+          ]
+        },
+        "64": {
+          "rule": "literal original one-dimensional GH with exactly Q nodes",
+          "mu": 16.656680925306933,
+          "J_mu_cvb": [
+            4.926864827535125,
+            2.326295899266302,
+            1.888753655336129
+          ],
+          "mu_minus_independent_quad": 2.68085581147659e-05,
+          "J_mu_minus_independent_quad": [
+            -0.0001475759239575325,
+            -5.625391148100789e-05,
+            -1.793375605796399e-07
+          ]
+        },
+        "128": {
+          "rule": "literal original one-dimensional GH with exactly Q nodes",
+          "mu": 16.656654230659345,
+          "J_mu_cvb": [
+            4.927012813354397,
+            2.326352556751589,
+            1.888753833911678
+          ],
+          "mu_minus_independent_quad": 1.1391052723297435e-07,
+          "J_mu_minus_independent_quad": [
+            4.098953141351558e-07,
+            4.035738059293692e-07,
+            -7.620115649586978e-10
+          ]
+        },
+        "256": {
+          "rule": "literal original one-dimensional GH with exactly Q nodes",
+          "mu": 16.656654116753813,
+          "J_mu_cvb": [
+            4.927012403724542,
+            2.3263521533430134,
+            1.8887538346736563
+          ],
+          "mu_minus_independent_quad": 4.995115432393504e-12,
+          "J_mu_minus_independent_quad": [
+            2.6545965425839313e-10,
+            1.652304959520734e-10,
+            -3.3306690738754696e-14
+          ]
+        },
+        "512": {
+          "rule": "literal original one-dimensional GH with exactly Q nodes",
+          "mu": 16.65665411674874,
+          "J_mu_cvb": [
+            4.927012403459026,
+            2.326352153177751,
+            1.8887538346736903
+          ],
+          "mu_minus_independent_quad": -7.815970093361102e-14,
+          "J_mu_minus_independent_quad": [
+            -5.684341886080802e-14,
+            -3.197442310920451e-14,
+            6.661338147750939e-16
+          ]
+        }
+      }
+    }
+  ],
+  "diagnosis": "The original requested-Q one-dimensional Gaussian convolution of the logistic slope is insufficiently converged at Q64 for v=6.25. Independent adaptive integration agrees with Q256/Q512; Q64 analytic-versus-same-rule finite differences pass. This is an integration accuracy failure, not evidence of an incorrect analytic derivative or an unstable Q128 reference.",
+  "disposition": {
+    "keep_original_A_failed": true,
+    "original_artifacts_or_freeze_modified": false,
+    "B_C_D_admission_from_original_A": false,
+    "proposed_next_version": "0.7.1",
+    "proposed_correction": "Use effective min(512,2*requested_Q) for the one-dimensional background convolution in population and geometry, with values/Jacobian/mean roots sharing that rule; preserve A/C requested orders. Add independent whole-Gaussian adaptive references for mu and all three derivatives.",
+    "existing_thresholds_relaxed": false,
+    "new_version_formal_A_executed_by_this_analysis": false
+  },
+  "new_simulated_graphs": 0,
+  "independent_reference_is_numerical_not_symbolic_proof": true
+}

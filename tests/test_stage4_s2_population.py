@@ -4,6 +4,7 @@ import math
 import numpy as np
 import pytest
 from scipy.special import expit
+from scipy.integrate import quad
 from threadpoolctl import threadpool_limits
 
 import ihr.stage4_s2_population as population
@@ -171,6 +172,47 @@ def test_background_one_dimensional_mean_and_log_scale_inverse():
     assert population.alpha_for_background_a(n,n-1,1.)==math.inf
     assert population.background_mean(n,-math.inf,1.)==0
     assert population.background_mean(n,math.inf,1.)==n-1
+
+
+@pytest.mark.parametrize("n",[100,300])
+@pytest.mark.parametrize("Q",[64,128])
+def test_dense_high_variance_background_matches_independent_adaptive_integral(n,Q):
+    # Regression for the two archived failed-A stress points. Quad has neither
+    # the GH nodes nor the production derivative rule; v uses the heat identity.
+    v=6.25;b=4.;alpha=population.alpha_for_background_a(n,9.,v,Q=128)
+    c=alpha+math.log(n-1);root2v=math.sqrt(2*v);normalizer=math.sqrt(2*math.pi)
+    def integrand(z,kind):
+        eta=alpha+root2v*z;p=expit(eta);missing=expit(-eta)
+        value=p if kind==0 else p*missing if kind==1 else p*missing*(1-2*p)
+        return math.exp(-z*z/2)/normalizer*value
+    reference=[];errors=[]
+    for kind in range(3):
+        value,error=quad(lambda z:integrand(z,kind),-np.inf,np.inf,epsabs=2e-14,epsrel=2e-14,limit=300)
+        reference.append(value);errors.append(error)
+    assert max(errors)<=1e-13
+    K=math.comb(n-1,2);logq=math.log1p(-b/K);survival=math.exp((n-2)*logq)
+    expected=np.array([(n-1)*(-math.expm1((n-2)*logq)+survival*reference[0]),
+        (n-1)*survival*reference[1],(n-1)*survival*reference[2]])
+    result=population.population_selected_moments(n,[c,v,b],"RE3",Q)
+    actual=np.array([result["values"][0],*result["jacobian"][0,:2]])
+    tolerance=1e-6 if Q==64 else 2e-9
+    assert actual/7==pytest.approx(expected/7,rel=0,abs=tolerance)
+    assert result["background_requested_Q"]==Q
+    assert result["background_effective_Q"]==2*Q
+    assert result["Q"]==Q and result["A_C_requested_Q"]==Q
+    assert population.background_mean(n,c,v,Q=128)==pytest.approx(9.,abs=2e-11)
+    assert (n-1)*reference[0]==pytest.approx(9.,abs=2e-9)
+
+
+def test_background_order_cap_and_requested_component_orders_are_explicit(monkeypatch):
+    population.clear_population_cache();orders=[];original=population.population_weighted_triangle_moments
+    def counted(*args,**kwargs):orders.append(args[5]);return original(*args,**kwargs)
+    monkeypatch.setattr(population,"population_weighted_triangle_moments",counted)
+    result=population.population_selected_moments(20,[.2,.4,.3],"EXT3-C10",Q=32)
+    assert result["background_effective_Q"]==64 and orders==[32]
+    cap=population.population_selected_moments(10,[0.,0.,0.],"RE3",Q=512)
+    assert cap["background_requested_Q"]==512 and cap["background_effective_Q"]==512
+    assert cap["background_actual_nodes"]==1 and not cap["background_rule_used"]
 
 
 @pytest.mark.parametrize("bad",["n","v","b","theta","Q","set","boolean","nan","truth"])

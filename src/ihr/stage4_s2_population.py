@@ -79,7 +79,11 @@ def _background(n,c,v,Q):
         lp=float(-np.logaddexp(0.,-alpha));ld=float(-np.logaddexp(0.,alpha))
         p,missing=math.exp(lp),math.exp(ld);d=math.exp(lp+ld)
         return lp,ld,d,d*(1-2*p)
-    z,w=gaussian_quadrature(Q);keep=w>0;z=z[keep];w=w[keep];w=w/w.sum()
+    # A one-dimensional convolution needs a denser rule than the independently
+    # integrated pair-node rule at the same nominal Q. Its O(Q) cost is tiny
+    # compared with the C_m O(Q^4) integral, which keeps the requested Q.
+    effective_Q=min(512,2*Q)
+    z,w=gaussian_quadrature(effective_Q);keep=w>0;z=z[keep];w=w[keep];w=w/w.sum()
     eta=alpha+math.sqrt(2.)*math.sqrt(v)*z
     lp=-np.logaddexp(0.,-eta);ld=-np.logaddexp(0.,eta);logw=np.log(w)
     p=np.exp(lp);d=np.exp(lp+ld)
@@ -93,8 +97,9 @@ def _background(n,c,v,Q):
 def background_mean(n,c,v,Q=128):
     """Population ordinary-dyad mean degree a, using a 1-D N(0,2v) convolution.
 
-    This is the background degree before triple projection. Infinite c denotes
-    the exact zero/full-background closure; public finite-box checks are external.
+    This is the background degree before triple projection. The scalar Gaussian
+    rule uses min(512,2*Q) nodes. Infinite c denotes the exact zero/full-background
+    closure; public finite-box checks are external.
     """
     n=_n(n);Q=_Q(Q);c,v=_cv(c,v,endpoints=True)
     return (n-1)*math.exp(_background(n,c,v,Q)[0])
@@ -227,7 +232,10 @@ def _population(n,c,v,b,name,Q):
         "coordinates":list(COORDINATES),"status":status,"n":n,"theta":np.array([c,v,b]),"Q":Q,
         "moment_set":name,"moment_names":[MOMENT_NAMES[i] for i in indices],"marks":marks,
         "variance_derivative":"exact right Gaussian heat derivative at v=0" if v==0 else "analytic tau derivative / (2 sqrt(v))",
-        "mean_quadrature":"one-dimensional Gaussian convolution; other selected moments retain their finite GH rules",
+        "mean_quadrature":"one-dimensional Gaussian convolution at min(512,2*Q); other selected moments retain requested Q",
+        "background_requested_Q":Q,"background_effective_Q":min(512,2*Q),
+        "background_rule_used":v>0,"background_actual_nodes":min(512,2*Q) if v>0 else 1,
+        "A_C_requested_Q":Q,
         "background_a":(n-1)*math.exp(lp),"alpha":alpha,"numerical_diagnostics":diagnostics,
         "background_probability_underflow":background_underflow,
         "log_background_pair_probability":lp,"log_background_pair_missing_probability":ld,
