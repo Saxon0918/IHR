@@ -1,0 +1,37 @@
+reports/stage4/s2/delivery_index.json
+  s_9d4e23182119fc::t_91de242e749e2a 3,17-29
+reports/stage4/s2/installation_cli.log
+  s_9d4e23182119fc::t_ecf07eef15b86a 1-7
+reports/stage4/s2/installation_main_cli.log
+  s_9d4e23182119fc::t_6fb268648a44db 1-29
+reports/stage4/s2/installation_manifest.json
+  s_9d4e23182119fc::t_b15a04c54caff3 1-201
+reports/stage4/s2/installation_preflight.json
+  s_9d4e23182119fc::t_6748acbb4fd8da 1-181
+reports/stage4/s2/installation_pytest.log
+  s_9d4e23182119fc::t_e779b40570754d 1-19
+reports/stage4/s2/installation_raw_verify.log
+  s_9d4e23182119fc::t_3db81915388365 1
+reports/stage4/s2/installation_restore.log
+  s_9d4e23182119fc::t_7cb375f0f6e8fe 1-5
+reports/stage4/s2/installation_tests.xml
+  s_9d4e23182119fc::t_edda629c77d575 1
+reports/stage4/s2/remote_payload_verification.json
+  s_9d4e23182119fc::t_84e472dda9f493 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "fd0092c729a4bcbf7139e2ba618902ae90bda382",
+  "prompts": {},
+  "sessions": {
+    "s_9d4e23182119fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a232e4-eb58-7793-a848-4b2f15df63ef",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "saxon.zhu <saxon.zhu@htx-inc.com>"
+    }
+  }
+}
