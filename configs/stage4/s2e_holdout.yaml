@@ -1,0 +1,11 @@
+scope: S2-only
+seed: 20261203082
+native_threads: 1
+workers: 4
+phase_wall_budget_seconds: 14400.0
+public_solver_config:
+  seed: 20261203082
+bootstrap_draws: 2000
+experiment: s2e_holdout
+status: not_authorized_requires_separate_review
+generate_EVAL2: false

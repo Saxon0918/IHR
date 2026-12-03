@@ -1,6 +1,9 @@
 # IHR — 可辨识性感知的混合阶数超图重建
 
-当前软件版本：0.6.1。新增独立 S1 信息验证、事件数量协方差分解、分层边界研究与冻结对比评价。
+当前软件版本：0.7.0。新增S2方差坐标总体矩、有限矩几何、EXT3分支剖面、固定权重求解器、公开模拟bank与graph-only两步估计接口。
+执行范围见[S2契约](STAGE4_S2_CONTRACT.md)和[S2预注册](reports/stage4/s2/preregistration.md)：先S2a–c，S2d按门槛准入，S2e须另行授权；S3–S6不自动运行。
+
+0.6.1新增独立 S1 信息验证、事件数量协方差分解、分层边界研究与冻结对比评价。
 本轮范围见[补充契约](STAGE4_S1_CONTRACT.md)、[S1预注册](reports/stage4/s1/preregistration.md)和
 [S1阶段报告](reports/stage4/s1/development_report.md)。S1的局部对比与Oracle机制研究不是新的可部署GMM或结构重建算法。
 
@@ -101,6 +104,19 @@ S1e由保存的独立证据门槛控制；S2–S6不会自动运行。首次克�
 本批研究使用0.6.0冻结源码 `50226171b08d`。0.6.1修复并发登记和主对比/场景元数据，数值算法未变；
 研究验证保存在`reports/stage4/s1/study_source_*`，发布验证使用该目录的`source_*`。
 旧研究在原冻结提交复现；当前发布源码另建run id，不能续写旧源码的研究结果。
+
+S2先恢复S1原始归档（用于明确标注的历史/Oracle诊断），再冻结当前源码；不是独立S2留出验证：
+
+```bash
+python results/restore_results.py --manifest results/stage4/s1/archive_manifest.json
+python scripts/verify_stage4_s2_source.py
+PYTHONPATH=src python -m ihr stage4-s2 configs/stage4/s2a_validation.yaml
+PYTHONPATH=src python -m ihr stage4-s2 configs/stage4/s2b_geometry.yaml
+PYTHONPATH=src python -m ihr stage4-s2 configs/stage4/s2c_oracle.yaml
+```
+
+S2d另需同源A–C结果与具体专家审核，S2e入口明确拒绝自动运行。
+新graph-only接口位于`ihr.stage4_s2_estimators`；它们拒绝目标真值/场景对象，仅接受Graph和严格公开配置。
 
 `python scripts/run_initial.py` 按 E0 → E1 smoke → E3 Oracle 顺序运行，仅在预注册式
 Oracle smoke 条件得到支持后继续估计背景实验。修改源码、配置或测试后需重新通过 E0；

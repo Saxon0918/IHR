@@ -21,5 +21,7 @@ reports/revision/.manifest.lock
 stage3_runs/
 stage4_runs/
 stage4_s1_runs/
+stage4_s2_runs/
+reports/stage4/s2/.manifest.lock
 reports/stage4/s1/.manifest.lock
 reports/stage3/.manifest.lock

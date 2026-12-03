@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-03 Asia/Shanghai",
+  "host_logical": 12,
+  "host_physical": 6,
+  "process_affinity": null,
+  "available_RAM_probe_bytes": 5927645184,
+  "disk_free_probe_bytes": 61105127424,
+  "native_threads": 1,
+  "max_numeric_workers": 4,
+  "phase_dispatch_wall_seconds": 14400,
+  "closeout_grace_seconds": 900,
+  "technical_C10_jacobian_seconds": {
+    "Q32": 0.00994,
+    "Q64": 0.03768,
+    "Q128": 0.31772
+  },
+  "probe_scope": "single real kernel operation; no graph simulation, stress test or performance data",
+  "memory_scope": "10ms process-tree sampling with explicit current-process fallback if denied",
+  "unknown_scope_is_not_unlimited": true
+}
