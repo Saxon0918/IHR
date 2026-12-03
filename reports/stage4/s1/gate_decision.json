@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03 Asia/Shanghai",
+  "scope": "S1-only",
+  "study_source_sha256": "50226171b08d7f69e84725069aabb64b6c122ab86a0f893ff1a0d86027a17f6e",
+  "release_source_sha256": "93ba6852df9b80d0800b29c034538cfc0b92596b951c0657cad37a363261a18a",
+  "gate_A": "passed",
+  "gate_B": "supported; no severe persistent floor or forced-insertion contradiction",
+  "gate_C": "supported for prespecified independent fixed Oracle linear contrasts, not nonlinear estimators",
+  "gate_D": "completed with covariance-derivative and rare-tail uncertainty explicitly retained",
+  "gate_E": "completed O0-O3 mechanism diagnosis; O4 not scheduled",
+  "S2_recommendation": "Separate limited estimator development: at most EXT3-C10 and EXT5-C10, with pilot/boundary/curvature tests; CF not assumed superior",
+  "S2_executed": false,
+  "S3_through_S6_executed": false,
+  "new_independent_generation_units": 19300,
+  "conditional_stratum_units": 5300,
+  "new_nonlinear_Stage4_estimators_fitted": 0,
+  "old_RE3_Oracle_diagnostic_fits": 960,
+  "actual_COND_power_or_structure_experiments": false,
+  "automatic_expansion": false,
+  "previous_gates_replaced": false
+}

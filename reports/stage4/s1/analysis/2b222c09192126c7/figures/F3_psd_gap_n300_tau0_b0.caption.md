@@ -1,0 +1,3 @@
+All RAW/CF bound-gap diagnostics, n=300, tau=0, b=0. Relative negativity is max(0,-lambda_min(H_s))/||Sigma_s||2; the matrix is never PSD-projected or clipped. The dotted line is the declared 1e-10 relative roundoff tolerance. CF PSD is a construction property, not independent validation. Null uses the observed-U right-score upper bound, whereas interior b uses complete-latent information. Axes are symlog (y linear within ±1e-12); zero values, failures and extra batches remain visible.
+
+Alt text: Ten panels show whether covariance estimates violate the relevant rank-one information bound over calibration size, preserving raw negative-eigenvalue evidence.

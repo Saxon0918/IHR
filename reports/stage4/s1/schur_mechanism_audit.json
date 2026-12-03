@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "created_at_UTC": "2026-12-02T23:59:51.925465+00:00",
+  "status": "completed",
+  "script_sha256": "13de621bd55c812673c4cfe07352465d551d778deaff53ef2f034376fcfe4764",
+  "study_source_sha256": "50226171b08d7f69e84725069aabb64b6c122ab86a0f893ff1a0d86027a17f6e",
+  "study_run": "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d",
+  "rows": 2208,
+  "calibration_covariance_groups": 552,
+  "transitions": [
+    "RE3->NEST-A",
+    "RE3->NEST-C",
+    "NEST-A->NEST-AC",
+    "NEST-C->NEST-AC"
+  ],
+  "status_counts": {
+    "ok": 2208
+  },
+  "method_counts": {
+    "CF-COV": 276,
+    "CF-SHRINK-lambda0.05": 276,
+    "CF-SHRINK-lambda0.2": 276,
+    "CF-SHRINK-lambda0.5": 276,
+    "RAW": 276,
+    "RAW-SHRINK-lambda0.05": 276,
+    "RAW-SHRINK-lambda0.2": 276,
+    "RAW-SHRINK-lambda0.5": 276
+  },
+  "all_rows_share_saved_parent_matrix": true,
+  "maximum_identity_relative_errors": {
+    "information_matrix_identity_relative_error": 2.19387002633989e-12,
+    "augmented_variance_identity_relative_error": 4.833523605946992e-12,
+    "variance_reduction_identity_error_relative_to_base_variance": 3.365910301205849e-13,
+    "saved_base_variance_relative_error": 7.635583581029285e-15,
+    "saved_augmented_variance_relative_error": 7.635583581029285e-15
+  },
+  "retained_numerical_or_rank_flags": [],
+  "input_sha256": {
+    "reports/stage4/s1/results_manifest.json": "7c13de676c7e2262ba75ecf92ac107376606b4bd9b2592839d3d053da8fc381f",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/run_manifest.json": "892a3cff81fe994e410b58e91e15d8f060f5060ba96de954e4c94b931cbf3d11",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/artifact_index.json": "52134cdc8a753d56e5a4fc12003101dc68b08c23c64517af0459475b8e2ba491",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/core_plan.json": "354c763c6c7c3eda249e68e2d56e1ed7c3b0f8d418afc6a9aee84bc0c3edbbb6",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/397f67e4b4534d80/batch0/calibration_result.json.gz": "e4617839cbce7f18aa6dd95c74aa108662375841e7d19b35073f4f1ccecfdfe5",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/40fe20fb469fce6f/batch0/calibration_result.json.gz": "b4e19235e2dde511c7cb0d33cc745d5a801b9f4accb987bea70bb873229d2380",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/597ec2866849f7d1/batch0/calibration_result.json.gz": "bb9a1b16d7b42c49a9082031b9b678439436ca84c76bbfc4359fa83313133ad2",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/7b6f6638abd9f7cc/batch0/calibration_result.json.gz": "a6cd80200a7e572735bfb7a646d84fc32f4d2b4917981b70f0b0989b26911e07",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/8545f2a89fa2ee28/batch0/calibration_result.json.gz": "091d994861760e839a053b48aa49ba1d3e28f8376e8e1ddcbfffd1519e2cc9d8",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/8ce075afcbced1a2/batch0/calibration_result.json.gz": "71621c6763d5feceffcb0a9704be2c116cc847efb4451b3fdf78e97557c291ab",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/9f6839dfc02c2fce/batch0/calibration_result.json.gz": "f57145a1977bda148c638bbc6f8b56043f3dfea31e4fc49f1695685460da8fce",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/9f6839dfc02c2fce/batch1/calibration_result.json.gz": "ef03c0612a7bb14ee323de9086915598211088c547b90f20b7ad4a5434013c24",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/9f6839dfc02c2fce/batch2/calibration_result.json.gz": "35c4f8d228ab6719aedf2901df83f30f05f1e1e1e1b109400055d7bfbeba976d",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/9f6839dfc02c2fce/batch3/calibration_result.json.gz": "23e28672a2694d55d9c294e38586af386aef782be9de7bb1ad2c427a52d7be4f",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/a293cf526fee7278/batch0/calibration_result.json.gz": "e748f01d437c517441f4e0d10fb228ac199cfe7ec9a701df6cd224b5f9ed7974",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/b79f3174ac9eecd6/batch0/calibration_result.json.gz": "49c10529b0f7cc5f7746654fb4ae105b20042bcaddb229443bde6e22e2dfb819",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/b79f3174ac9eecd6/batch1/calibration_result.json.gz": "3a04c2f13d5bc0dac0789b4a1275903a66854affe5bb60ab89d9e42fab8975f7",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/b79f3174ac9eecd6/batch2/calibration_result.json.gz": "9bbea82e958b84275d767e6eb77cc7dd2fd9ce72ee94149a87e5c5e1914edb3f",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/b79f3174ac9eecd6/batch3/calibration_result.json.gz": "af6e82e682e3eaab45e081c7b66c38dc70beb0b52fe0be67430fb341214f2253",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/c772fd2cf16bf16d/batch0/calibration_result.json.gz": "37fb0ffe7618cc24d841b55f51c7df9204d1deda6ae7a8bd9de4273ee5a5086d",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/e216103c6bef788c/batch0/calibration_result.json.gz": "ae6c8dd69ef851507535d9fdb316de9cc4f2a9f4777028815eeb818879aad620",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/e216103c6bef788c/batch1/calibration_result.json.gz": "cdfddc026fa6d51514a73813838ad5b97bd12569d829f8ed89cbfeb53cc92eae",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/e216103c6bef788c/batch2/calibration_result.json.gz": "c093191013bef7c015ae6eb864a27aad92b035322bf594eaf7d692ac5b52b838",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/e216103c6bef788c/batch3/calibration_result.json.gz": "2f6649bd9bcbbf92095b4d1dbe364acc76203219ee588df1f05ed9fe27885465",
+    "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d/calibrations/fa355aa7b0d6f638/batch0/calibration_result.json.gz": "7aa2685b169ec6cbe601d5959ce3220f4bb0652c65f0415bb0d8a6baa1dbd22b"
+  },
+  "output_sha256": {
+    "reports/stage4/s1/schur_mechanism.csv": "0962150c971bd75bac40444dc32b9510d6cb536310ac161d6d16889e8a8d7576"
+  },
+  "rcond": 1e-10,
+  "identity_relative_tolerance": 1e-07,
+  "all_saved_calibration_prefixes_methods_batches_included": true,
+  "calibration_only_mechanism_diagnostics": true,
+  "working_covariances_are_not_population_truth": true,
+  "evaluation_arrays_read": false,
+  "simulation_runs": 0,
+  "weights_computed_or_modified": 0,
+  "main_endpoints_or_weights_changed": false,
+  "regularization_recomputed": false,
+  "pseudoinverse_or_psd_projection_used": false,
+  "inverse_method": "all singular values of full-rank whitened three-column J are inverted; rank failures remain undefined",
+  "uncertainty_note": "algebraic calibration identities only; no new population or EVAL confidence claim"
+}

@@ -1,0 +1,3 @@
+Predeclared strong-heterogeneity positive comparisons from primary_comparisons.csv. Segments are the saved two-sided 97.5% paired whole-graph bootstrap intervals, conditional on RAW R=500 batch-0 calibration weights; they account for the two primary n scenarios as prespecified. No interval is recomputed or clipped. The ratio measures fixed local contrasts, not nonlinear GMM MAE or reconstruction. Missing or infinite endpoints remain explicitly undefined in the table.
+
+Alt text: A forest plot shows the two prespecified variance ratios with paired confidence intervals, the no-improvement line and the 20 percent reduction screen.

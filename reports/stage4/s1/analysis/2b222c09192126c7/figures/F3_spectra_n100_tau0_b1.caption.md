@@ -1,0 +1,3 @@
+Full saved eigenvalue spectra at R=500, batch 0, n=100, tau=0, b=1. Fixed moment scales are (7,70,5,1000,1,1,5,5,5), restricted to each statistic set. Left: Sigma_s; right: Sigma_s minus the applicable analytic rank-one bound term. A shared symmetric-log color normalization includes every finite value and its sign. Gray cells are absent dimensions or unavailable eigenvalues; three- and four-dimensional sets are not filled with invented zero eigenvalues. CF construction PSD does not independently validate covariance accuracy; rank failures and small eigenvalues remain in the full source table.
+
+Alt text: Two signed-spectrum heatmaps retain all eigenvalues for RAW and CF across ten moment sets, with gray cells marking inapplicable dimensions.

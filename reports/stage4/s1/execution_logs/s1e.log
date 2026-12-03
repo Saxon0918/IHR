@@ -1,0 +1,39 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261203 07:25:27.498776 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261203 07:25:27.499131 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261203 07:25:27.499336 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261203 07:25:27.499511 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.sse4_2'. Detail: [errno 1] Operation not permitted
+W20261203 07:25:27.499691 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx1_0'. Detail: [errno 1] Operation not permitted
+W20261203 07:25:27.499938 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx2_0'. Detail: [errno 1] Operation not permitted
+W20261203 07:25:27.500247 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi1'. Detail: [errno 1] Operation not permitted
+W20261203 07:25:27.500589 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi2'. Detail: [errno 1] Operation not permitted
+W20261203 07:25:27.500785 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512f'. Detail: [errno 1] Operation not permitted
+W20261203 07:25:27.501003 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512cd'. Detail: [errno 1] Operation not permitted
+W20261203 07:25:27.501276 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512dq'. Detail: [errno 1] Operation not permitted
+W20261203 07:25:27.501487 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512bw'. Detail: [errno 1] Operation not permitted
+W20261203 07:25:27.501672 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512vl'. Detail: [errno 1] Operation not permitted
+S1e c772fd2cf16bf16d: 10/30 original EVAL graphs
+S1e c772fd2cf16bf16d: 20/30 original EVAL graphs
+S1e c772fd2cf16bf16d: 30/30 original EVAL graphs
+S1e 40fe20fb469fce6f: 10/30 original EVAL graphs
+S1e 40fe20fb469fce6f: 20/30 original EVAL graphs
+S1e 40fe20fb469fce6f: 30/30 original EVAL graphs
+S1e b79f3174ac9eecd6: 10/30 original EVAL graphs
+S1e b79f3174ac9eecd6: 20/30 original EVAL graphs
+S1e b79f3174ac9eecd6: 30/30 original EVAL graphs
+S1e e216103c6bef788c: 10/30 original EVAL graphs
+S1e e216103c6bef788c: 20/30 original EVAL graphs
+S1e e216103c6bef788c: 30/30 original EVAL graphs
+S1e 8ce075afcbced1a2: 10/30 original EVAL graphs
+S1e 8ce075afcbced1a2: 20/30 original EVAL graphs
+S1e 8ce075afcbced1a2: 30/30 original EVAL graphs
+S1e 7b6f6638abd9f7cc: 10/30 original EVAL graphs
+S1e 7b6f6638abd9f7cc: 20/30 original EVAL graphs
+S1e 7b6f6638abd9f7cc: 30/30 original EVAL graphs
+S1e 397f67e4b4534d80: 10/30 original EVAL graphs
+S1e 397f67e4b4534d80: 20/30 original EVAL graphs
+S1e 397f67e4b4534d80: 30/30 original EVAL graphs
+S1e fa355aa7b0d6f638: 10/30 original EVAL graphs
+S1e fa355aa7b0d6f638: 20/30 original EVAL graphs
+S1e fa355aa7b0d6f638: 30/30 original EVAL graphs
+/private/tmp/ihr-stage4-s1-work/stage4_s1_runs/s1e_error_sources/f85218b03a4c/50226171b08d

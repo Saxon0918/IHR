@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-03 Asia/Shanghai",
+  "cpu_logical": null,
+  "cpu_physical": 6,
+  "ram_total_bytes": 17179869184,
+  "ram_available_probe_bytes": 6172733440,
+  "disk_free_probe_bytes": 64665391104,
+  "native_threads": 1,
+  "study_processes": 1,
+  "phase_wall_budget_seconds": 7200,
+  "P2_minimum_disk_bytes": 2000000000,
+  "rss": "10ms sampled process tree with explicit current-process fallback on permission error",
+  "initial_study_processes": 1,
+  "maximum_actual_concurrent_study_processes": 2,
+  "concurrent_phases": [
+    "S1d boundary",
+    "S1e predeclared old RE3 diagnostics"
+  ]
+}

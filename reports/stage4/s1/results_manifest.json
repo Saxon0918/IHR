@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "experiments": [
+    {
+      "run_id": "stage4_s1_runs/s1a_validation/297eb453a531/50226171b08d",
+      "experiment": "s1a_validation",
+      "source_sha256": "50226171b08d7f69e84725069aabb64b6c122ab86a0f893ff1a0d86027a17f6e",
+      "code_commit": "ca739199919c0fa97dfda663d0303d89eaba2a1d",
+      "config_hash": "297eb453a531ecf96b0e8efbf7ff3b6291cb8421890b587420b746a438f4a697",
+      "status": "completed",
+      "error": null,
+      "created_at": "2026-12-02T23:11:42.778069+00:00",
+      "wall_seconds": 0.46564708900405094,
+      "resources": {
+        "peak_rss_bytes": 119336960,
+        "memory_scope": "sampled_current_process_rss_10ms_children_unavailable",
+        "memory_sampling_warning": "PermissionError"
+      },
+      "artifact_index_sha256": "498638e7ab16e63400c0505719a648bf481933ad3b54d9dc04089f9127b65578",
+      "raw_artifacts": 7,
+      "scope": "S1-only"
+    },
+    {
+      "run_id": "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d",
+      "experiment": "s1b_covariance",
+      "source_sha256": "50226171b08d7f69e84725069aabb64b6c122ab86a0f893ff1a0d86027a17f6e",
+      "code_commit": "ca739199919c0fa97dfda663d0303d89eaba2a1d",
+      "config_hash": "f5e9629f8ff97655837e0adbc45864d5953a85a2649d2afcc379d0f1a396c706",
+      "status": "completed",
+      "error": null,
+      "created_at": "2026-12-02T23:20:37.233337+00:00",
+      "wall_seconds": 503.7493071950157,
+      "resources": {
+        "peak_rss_bytes": 230227968,
+        "memory_scope": "sampled_current_process_rss_10ms_children_unavailable",
+        "memory_sampling_warning": "PermissionError"
+      },
+      "artifact_index_sha256": "52134cdc8a753d56e5a4fc12003101dc68b08c23c64517af0459475b8e2ba491",
+      "raw_artifacts": 11352,
+      "scope": "S1-only"
+    },
+    {
+      "run_id": "stage4_s1_runs/s1c_holdout/d380c8de15bd/50226171b08d",
+      "experiment": "s1c_holdout",
+      "source_sha256": "50226171b08d7f69e84725069aabb64b6c122ab86a0f893ff1a0d86027a17f6e",
+      "code_commit": "ca739199919c0fa97dfda663d0303d89eaba2a1d",
+      "config_hash": "d380c8de15bd125f5fa9410151e56b376e5d92094b29943bbfef50f438b00ed0",
+      "status": "completed",
+      "error": null,
+      "created_at": "2026-12-02T23:22:21.478935+00:00",
+      "wall_seconds": 45.02590974699706,
+      "resources": {
+        "peak_rss_bytes": 214773760,
+        "memory_scope": "sampled_current_process_rss_10ms_children_unavailable",
+        "memory_sampling_warning": "PermissionError"
+      },
+      "artifact_index_sha256": "0d06960059bbb1c28f1c7e052e709385f7d432df2fce4138b490802b27b77b1b",
+      "raw_artifacts": 23,
+      "scope": "S1-only"
+    },
+    {
+      "run_id": "stage4_s1_runs/s1d_boundary/c1adcead894a/50226171b08d",
+      "experiment": "s1d_boundary",
+      "source_sha256": "50226171b08d7f69e84725069aabb64b6c122ab86a0f893ff1a0d86027a17f6e",
+      "code_commit": "ca739199919c0fa97dfda663d0303d89eaba2a1d",
+      "config_hash": "c1adcead894adb5390ed7105dec6051a536971a63f0f46ccd2d2090a911936f8",
+      "status": "completed",
+      "error": null,
+      "created_at": "2026-12-02T23:29:04.151477+00:00",
+      "wall_seconds": 287.1188385080022,
+      "resources": {
+        "peak_rss_bytes": 195784704,
+        "memory_scope": "sampled_current_process_rss_10ms_children_unavailable",
+        "memory_sampling_warning": "PermissionError"
+      },
+      "artifact_index_sha256": "e6e6e61da96270abd048e229ace8a2f6131fa79493b51cdaffa5c1003c39a88d",
+      "raw_artifacts": 8304,
+      "scope": "S1-only"
+    },
+    {
+      "run_id": "stage4_s1_runs/s1e_error_sources/f85218b03a4c/50226171b08d",
+      "experiment": "s1e_error_sources",
+      "source_sha256": "50226171b08d7f69e84725069aabb64b6c122ab86a0f893ff1a0d86027a17f6e",
+      "code_commit": "ca739199919c0fa97dfda663d0303d89eaba2a1d",
+      "config_hash": "f85218b03a4c01f5834494f310817a3dfb565a69b9611e16a9739518aba5c878",
+      "status": "completed",
+      "error": null,
+      "created_at": "2026-12-02T23:27:29.927738+00:00",
+      "wall_seconds": 121.66394769999897,
+      "resources": {
+        "peak_rss_bytes": 152825856,
+        "memory_scope": "sampled_current_process_rss_10ms_children_unavailable",
+        "memory_sampling_warning": "PermissionError"
+      },
+      "artifact_index_sha256": "ed55634dfbc0d1baf21ed3fbcb5d566b295bccf2cdcd61839a0cfe06d5e8a4d4",
+      "raw_artifacts": 969,
+      "scope": "S1-only"
+    }
+  ]
+}

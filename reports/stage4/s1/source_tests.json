@@ -1,15 +1,15 @@
 {
   "status": "passed",
-  "source_sha256": "50226171b08d7f69e84725069aabb64b6c122ab86a0f893ff1a0d86027a17f6e",
-  "tested_code_commit": "cf1470d1041962283b7467f61cebfc21fdcd9294",
+  "source_sha256": "93ba6852df9b80d0800b29c034538cfc0b92596b951c0657cad37a363261a18a",
+  "tested_code_commit": "938cd7228889c099ae1da1294ab644d676cbc0b4",
   "counts": {
-    "tests": 567,
+    "tests": 569,
     "failures": 0,
     "errors": 0,
     "skipped": 0
   },
-  "pytest_log_sha256": "9f603039cfadc83aa30ea89b67fe643425b3d1ba352d7f34fc018f7753ede048",
-  "junit_sha256": "3676c11dfaeda4aef2cc665baacbdbde96ce40e0fe3f6ac6fe3170f145491a25",
+  "pytest_log_sha256": "e2fa9c5161065f88f092998d55ed3cd5e24f35b5ccc836c0695e4ff07c268219",
+  "junit_sha256": "b59092a04305060cca518f8a557b11934df8822ec7e61ee2ca64decc7799a7a9",
   "environment": {
     "python": "3.11.7 (main, Dec 15 2023, 12:09:04) [Clang 14.0.6 ]",
     "platform": "Darwin",
@@ -27,6 +27,6 @@
       "threadpoolctl": "2.2.0",
       "numba": "0.59.0"
     },
-    "recorded_at": "2026-12-02T23:09:43.104442+00:00"
+    "recorded_at": "2026-12-02T23:39:31.022494+00:00"
   }
 }

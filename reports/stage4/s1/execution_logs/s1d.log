@@ -1,0 +1,96 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261203 07:24:16.243681 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261203 07:24:16.244220 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261203 07:24:16.244498 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261203 07:24:16.244745 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.sse4_2'. Detail: [errno 1] Operation not permitted
+W20261203 07:24:16.245157 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx1_0'. Detail: [errno 1] Operation not permitted
+W20261203 07:24:16.245427 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx2_0'. Detail: [errno 1] Operation not permitted
+W20261203 07:24:16.245646 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi1'. Detail: [errno 1] Operation not permitted
+W20261203 07:24:16.245843 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi2'. Detail: [errno 1] Operation not permitted
+W20261203 07:24:16.246040 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512f'. Detail: [errno 1] Operation not permitted
+W20261203 07:24:16.246236 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512cd'. Detail: [errno 1] Operation not permitted
+W20261203 07:24:16.246429 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512dq'. Detail: [errno 1] Operation not permitted
+W20261203 07:24:16.246621 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512bw'. Detail: [errno 1] Operation not permitted
+W20261203 07:24:16.246842 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512vl'. Detail: [errno 1] Operation not permitted
+STRAT n100 tau1.5 b0 batch0: 100/100
+STRAT n100 tau1.5 b0 batch1: 100/100
+STRAT n100 tau1.5 b0 batch2: 100/100
+STRAT n100 tau1.5 b0 batch3: 100/100
+STRAT n100 tau1.5 b0 batch4: 100/100
+STRAT n100 tau1.5 b0 batch5: 100/100
+STRAT n100 tau1.5 b0 batch6: 100/100
+STRAT n100 tau1.5 b0 batch7: 100/100
+STRAT n100 tau1.5 b0 batch8: 100/100
+STRAT n100 tau1.5 b0 batch9: 100/100
+STRAT n100 tau1.5 b0 batch10: 100/100
+STRAT n100 tau1.5 b0 batch11: 100/100
+STRAT n100 tau1.5 b0 batch12: 100/100
+STRAT n100 tau1.5 b0 batch13: 100/100
+STRAT n100 tau1.5 b0 batch14: 100/100
+STRAT n100 tau1.5 b0 batch15: 100/100
+STRAT n100 tau1.5 b0 batch16: 100/100
+STRAT n100 tau1.5 b0 batch17: 100/100
+STRAT n100 tau1.5 b0 batch18: 100/100
+STRAT n100 tau1.5 b0 batch19: 100/100
+BOUNDARY n100 tau1.5 b0 batch99: 100/100
+BOUNDARY n100 tau1.5 b0.003 batch0: 100/100
+TAIL n100 tau1.5 b0.003 batch0: 100/100
+BOUNDARY n100 tau1.5 b0.0075 batch0: 100/100
+TAIL n100 tau1.5 b0.0075 batch0: 100/100
+BOUNDARY n100 tau1.5 b0.015 batch0: 100/100
+TAIL n100 tau1.5 b0.015 batch0: 100/100
+BOUNDARY n100 tau1.5 b0.03 batch0: 100/300
+BOUNDARY n100 tau1.5 b0.03 batch0: 200/300
+BOUNDARY n100 tau1.5 b0.03 batch0: 300/300
+TAIL n100 tau1.5 b0.03 batch0: 100/100
+BOUNDARY n100 tau1.5 b0.06 batch0: 100/100
+TAIL n100 tau1.5 b0.06 batch0: 100/100
+BOUNDARY n100 tau1.5 b0.1 batch0: 100/100
+TAIL n100 tau1.5 b0.1 batch0: 100/100
+BOUNDARY n100 tau1.5 b0.15 batch0: 100/300
+BOUNDARY n100 tau1.5 b0.15 batch0: 200/300
+BOUNDARY n100 tau1.5 b0.15 batch0: 300/300
+TAIL n100 tau1.5 b0.15 batch0: 100/100
+BOUNDARY n100 tau1.5 b0.25 batch0: 100/100
+BOUNDARY n100 tau1.5 b0.5 batch0: 100/100
+STRAT n300 tau1.5 b0 batch0: 100/100
+STRAT n300 tau1.5 b0 batch1: 100/100
+STRAT n300 tau1.5 b0 batch2: 100/100
+STRAT n300 tau1.5 b0 batch3: 100/100
+STRAT n300 tau1.5 b0 batch4: 100/100
+STRAT n300 tau1.5 b0 batch5: 100/100
+STRAT n300 tau1.5 b0 batch6: 100/100
+STRAT n300 tau1.5 b0 batch7: 100/100
+STRAT n300 tau1.5 b0 batch8: 100/100
+STRAT n300 tau1.5 b0 batch9: 100/100
+STRAT n300 tau1.5 b0 batch10: 100/100
+STRAT n300 tau1.5 b0 batch11: 100/100
+STRAT n300 tau1.5 b0 batch12: 100/100
+STRAT n300 tau1.5 b0 batch13: 100/100
+STRAT n300 tau1.5 b0 batch14: 100/100
+STRAT n300 tau1.5 b0 batch15: 100/100
+STRAT n300 tau1.5 b0 batch16: 100/100
+STRAT n300 tau1.5 b0 batch17: 100/100
+STRAT n300 tau1.5 b0 batch18: 100/100
+STRAT n300 tau1.5 b0 batch19: 100/100
+BOUNDARY n300 tau1.5 b0 batch99: 100/100
+BOUNDARY n300 tau1.5 b0.001 batch0: 100/100
+TAIL n300 tau1.5 b0.001 batch0: 100/100
+BOUNDARY n300 tau1.5 b0.0025 batch0: 100/100
+TAIL n300 tau1.5 b0.0025 batch0: 100/100
+BOUNDARY n300 tau1.5 b0.005 batch0: 100/100
+TAIL n300 tau1.5 b0.005 batch0: 100/100
+BOUNDARY n300 tau1.5 b0.01 batch0: 100/300
+BOUNDARY n300 tau1.5 b0.01 batch0: 200/300
+BOUNDARY n300 tau1.5 b0.01 batch0: 300/300
+TAIL n300 tau1.5 b0.01 batch0: 100/100
+BOUNDARY n300 tau1.5 b0.02 batch0: 100/100
+TAIL n300 tau1.5 b0.02 batch0: 100/100
+BOUNDARY n300 tau1.5 b0.05 batch0: 100/300
+BOUNDARY n300 tau1.5 b0.05 batch0: 200/300
+BOUNDARY n300 tau1.5 b0.05 batch0: 300/300
+TAIL n300 tau1.5 b0.05 batch0: 100/100
+BOUNDARY n300 tau1.5 b0.1 batch0: 100/100
+BOUNDARY n300 tau1.5 b0.25 batch0: 100/100
+BOUNDARY n300 tau1.5 b0.5 batch0: 100/100
+/private/tmp/ihr-stage4-s1-work/stage4_s1_runs/s1d_boundary/c1adcead894a/50226171b08d

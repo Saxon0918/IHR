@@ -1,0 +1,3 @@
+Left: the exact mixture ceiling 1-.95*(1-b/K_n)^M3 for any level-.05 test under the same background; it is not a measured test power. Middle/right: saved descriptive KS distance and histogram overlap for anchor-0 frozen outputs versus their null outputs. Histogram bins have 101 fixed interior edges from -2 to 3 and two unbounded terminal bins; all outputs are retained. These empirical overlap quantities depend on finite samples and bins, are not exact total variation, and are not COND-T/EXT power. No hypothesis test is run by this analysis script.
+
+Alt text: Three panels separate a theoretical rare-event power ceiling from descriptive null-to-positive KS distance and fixed-bin overlap of frozen contrast outputs.

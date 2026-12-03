@@ -1,0 +1,3 @@
+Saved direct-graph mean true and false weighted triangle mass versus exact finite-model means, n=300, tau=1.5. Vertical segments are ±1 whole-graph SEM, not confidence intervals. Each original direct graph remains present, including N3=0 graphs. Shared core-evaluation records and multiple m values are not new independent networks. At b=0 true mass is genuinely zero, but true-retention and false/true ratios are undefined and remain NA in the table. Masses use the 3/n normalization and are not discrete prediction precision.
+
+Alt text: Four panels compare observed and finite-model true/false weighted mass at all fixed marking counts, retaining null zeros and graph-level standard errors.

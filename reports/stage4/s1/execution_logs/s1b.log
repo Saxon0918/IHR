@@ -1,0 +1,117 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261203 07:12:12.892264 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261203 07:12:12.892700 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261203 07:12:12.892900 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261203 07:12:12.893088 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.sse4_2'. Detail: [errno 1] Operation not permitted
+W20261203 07:12:12.893388 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx1_0'. Detail: [errno 1] Operation not permitted
+W20261203 07:12:12.893596 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx2_0'. Detail: [errno 1] Operation not permitted
+W20261203 07:12:12.893777 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi1'. Detail: [errno 1] Operation not permitted
+W20261203 07:12:12.893951 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi2'. Detail: [errno 1] Operation not permitted
+W20261203 07:12:12.894125 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512f'. Detail: [errno 1] Operation not permitted
+W20261203 07:12:12.894299 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512cd'. Detail: [errno 1] Operation not permitted
+W20261203 07:12:12.894472 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512dq'. Detail: [errno 1] Operation not permitted
+W20261203 07:12:12.894644 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512bw'. Detail: [errno 1] Operation not permitted
+W20261203 07:12:12.894816 1147583744 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512vl'. Detail: [errno 1] Operation not permitted
+CAL n100 tau1.5 b0 batch0: 100/500
+CAL n100 tau1.5 b0 batch0: 200/500
+CAL n100 tau1.5 b0 batch0: 300/500
+CAL n100 tau1.5 b0 batch0: 400/500
+CAL n100 tau1.5 b0 batch0: 500/500
+CAL n100 tau1.5 b1 batch0: 100/500
+CAL n100 tau1.5 b1 batch0: 200/500
+CAL n100 tau1.5 b1 batch0: 300/500
+CAL n100 tau1.5 b1 batch0: 400/500
+CAL n100 tau1.5 b1 batch0: 500/500
+CAL n300 tau0.0 b1 batch0: 100/500
+CAL n300 tau0.0 b1 batch0: 200/500
+CAL n300 tau0.0 b1 batch0: 300/500
+CAL n300 tau0.0 b1 batch0: 400/500
+CAL n300 tau0.0 b1 batch0: 500/500
+CAL n300 tau0.0 b1 batch1: 100/200
+CAL n300 tau0.0 b1 batch1: 200/200
+CAL n300 tau0.0 b1 batch2: 100/200
+CAL n300 tau0.0 b1 batch2: 200/200
+CAL n300 tau0.0 b1 batch3: 100/200
+CAL n300 tau0.0 b1 batch3: 200/200
+CAL n300 tau1.5 b0 batch0: 100/500
+CAL n300 tau1.5 b0 batch0: 200/500
+CAL n300 tau1.5 b0 batch0: 300/500
+CAL n300 tau1.5 b0 batch0: 400/500
+CAL n300 tau1.5 b0 batch0: 500/500
+CAL n300 tau1.5 b0 batch1: 100/200
+CAL n300 tau1.5 b0 batch1: 200/200
+CAL n300 tau1.5 b0 batch2: 100/200
+CAL n300 tau1.5 b0 batch2: 200/200
+CAL n300 tau1.5 b0 batch3: 100/200
+CAL n300 tau1.5 b0 batch3: 200/200
+CAL n300 tau1.5 b1 batch0: 100/500
+CAL n300 tau1.5 b1 batch0: 200/500
+CAL n300 tau1.5 b1 batch0: 300/500
+CAL n300 tau1.5 b1 batch0: 400/500
+CAL n300 tau1.5 b1 batch0: 500/500
+CAL n300 tau1.5 b1 batch1: 100/200
+CAL n300 tau1.5 b1 batch1: 200/200
+CAL n300 tau1.5 b1 batch2: 100/200
+CAL n300 tau1.5 b1 batch2: 200/200
+CAL n300 tau1.5 b1 batch3: 100/200
+CAL n300 tau1.5 b1 batch3: 200/200
+CAL n100 tau0.0 b0 batch0: 100/500
+CAL n100 tau0.0 b0 batch0: 200/500
+CAL n100 tau0.0 b0 batch0: 300/500
+CAL n100 tau0.0 b0 batch0: 400/500
+CAL n100 tau0.0 b0 batch0: 500/500
+CAL n100 tau0.0 b1 batch0: 100/500
+CAL n100 tau0.0 b1 batch0: 200/500
+CAL n100 tau0.0 b1 batch0: 300/500
+CAL n100 tau0.0 b1 batch0: 400/500
+CAL n100 tau0.0 b1 batch0: 500/500
+CAL n100 tau0.5 b0 batch0: 100/500
+CAL n100 tau0.5 b0 batch0: 200/500
+CAL n100 tau0.5 b0 batch0: 300/500
+CAL n100 tau0.5 b0 batch0: 400/500
+CAL n100 tau0.5 b0 batch0: 500/500
+CAL n100 tau0.5 b1 batch0: 100/500
+CAL n100 tau0.5 b1 batch0: 200/500
+CAL n100 tau0.5 b1 batch0: 300/500
+CAL n100 tau0.5 b1 batch0: 400/500
+CAL n100 tau0.5 b1 batch0: 500/500
+CAL n300 tau0.0 b0 batch0: 100/500
+CAL n300 tau0.0 b0 batch0: 200/500
+CAL n300 tau0.0 b0 batch0: 300/500
+CAL n300 tau0.0 b0 batch0: 400/500
+CAL n300 tau0.0 b0 batch0: 500/500
+CAL n300 tau0.5 b0 batch0: 100/500
+CAL n300 tau0.5 b0 batch0: 200/500
+CAL n300 tau0.5 b0 batch0: 300/500
+CAL n300 tau0.5 b0 batch0: 400/500
+CAL n300 tau0.5 b0 batch0: 500/500
+CAL n300 tau0.5 b1 batch0: 100/500
+CAL n300 tau0.5 b1 batch0: 200/500
+CAL n300 tau0.5 b1 batch0: 300/500
+CAL n300 tau0.5 b1 batch0: 400/500
+CAL n300 tau0.5 b1 batch0: 500/500
+EVAL n100 tau1.5 b0 batch0: 100/200
+EVAL n100 tau1.5 b0 batch0: 200/200
+EVAL n100 tau1.5 b1 batch0: 100/200
+EVAL n100 tau1.5 b1 batch0: 200/200
+EVAL n300 tau0.0 b1 batch0: 100/200
+EVAL n300 tau0.0 b1 batch0: 200/200
+EVAL n300 tau1.5 b0 batch0: 100/200
+EVAL n300 tau1.5 b0 batch0: 200/200
+EVAL n300 tau1.5 b1 batch0: 100/200
+EVAL n300 tau1.5 b1 batch0: 200/200
+EVAL n100 tau0.0 b0 batch0: 100/200
+EVAL n100 tau0.0 b0 batch0: 200/200
+EVAL n100 tau0.0 b1 batch0: 100/200
+EVAL n100 tau0.0 b1 batch0: 200/200
+EVAL n100 tau0.5 b0 batch0: 100/200
+EVAL n100 tau0.5 b0 batch0: 200/200
+EVAL n100 tau0.5 b1 batch0: 100/200
+EVAL n100 tau0.5 b1 batch0: 200/200
+EVAL n300 tau0.0 b0 batch0: 100/200
+EVAL n300 tau0.0 b0 batch0: 200/200
+EVAL n300 tau0.5 b0 batch0: 100/200
+EVAL n300 tau0.5 b0 batch0: 200/200
+EVAL n300 tau0.5 b1 batch0: 100/200
+EVAL n300 tau0.5 b1 batch0: 200/200
+/private/tmp/ihr-stage4-s1-work/stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "purpose": "S1 source-frozen independent information and boundary diagnostics; previous stages untouched",
+  "file_index": {
+    "path": "results/stage4/s1/file_index.jsonl.gz",
+    "sha256": "b7a5b9f5a01ebde7cc4be3cf0247aacd3217da7d0c65eee42f105390a61081c2",
+    "file_count": 20665
+  },
+  "archives": [
+    {
+      "path": "results/stage4/s1/archives/stage4_s1_runs__s1a_validation__297eb453a531__50226171b08d__part000.tar.gz",
+      "root": "stage4_s1_runs/s1a_validation/297eb453a531/50226171b08d",
+      "run_id": "stage4_s1_runs/s1a_validation/297eb453a531/50226171b08d",
+      "status": "completed",
+      "source_sha256": "50226171b08d7f69e84725069aabb64b6c122ab86a0f893ff1a0d86027a17f6e",
+      "file_count": 9,
+      "uncompressed_bytes": 69058,
+      "compressed_bytes": 13825,
+      "sha256": "8d65fcf8645e95d57cd73a3ac6fe2fc845cc4e8f52fbe4ceef45bff617c5bf9f"
+    },
+    {
+      "path": "results/stage4/s1/archives/stage4_s1_runs__s1b_covariance__f5e9629f8ff9__50226171b08d__part000.tar.gz",
+      "root": "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d",
+      "run_id": "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d",
+      "status": "completed",
+      "source_sha256": "50226171b08d7f69e84725069aabb64b6c122ab86a0f893ff1a0d86027a17f6e",
+      "file_count": 4963,
+      "uncompressed_bytes": 50326788,
+      "compressed_bytes": 48962447,
+      "sha256": "bf37ced14aca8e9dcf2749e80d1372262ee17b6645fa309de59b71e91a49f231"
+    },
+    {
+      "path": "results/stage4/s1/archives/stage4_s1_runs__s1b_covariance__f5e9629f8ff9__50226171b08d__part001.tar.gz",
+      "root": "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d",
+      "run_id": "stage4_s1_runs/s1b_covariance/f5e9629f8ff9/50226171b08d",
+      "status": "completed",
+      "source_sha256": "50226171b08d7f69e84725069aabb64b6c122ab86a0f893ff1a0d86027a17f6e",
+      "file_count": 6391,
+      "uncompressed_bytes": 34840094,
+      "compressed_bytes": 34520474,
+      "sha256": "9f416283559451a8f5a9eeb5c03a3432f5e7af1f352c85ab9d2b78a8c3d89f2a"
+    },
+    {
+      "path": "results/stage4/s1/archives/stage4_s1_runs__s1c_holdout__d380c8de15bd__50226171b08d__part000.tar.gz",
+      "root": "stage4_s1_runs/s1c_holdout/d380c8de15bd/50226171b08d",
+      "run_id": "stage4_s1_runs/s1c_holdout/d380c8de15bd/50226171b08d",
+      "status": "completed",
+      "source_sha256": "50226171b08d7f69e84725069aabb64b6c122ab86a0f893ff1a0d86027a17f6e",
+      "file_count": 25,
+      "uncompressed_bytes": 18976707,
+      "compressed_bytes": 16049941,
+      "sha256": "8ede0a6278ff72e1c2eb7fd351be2d54f9797839703ae6af8f6c4ddcb1ec1b09"
+    },
+    {
+      "path": "results/stage4/s1/archives/stage4_s1_runs__s1d_boundary__c1adcead894a__50226171b08d__part000.tar.gz",
+      "root": "stage4_s1_runs/s1d_boundary/c1adcead894a/50226171b08d",
+      "run_id": "stage4_s1_runs/s1d_boundary/c1adcead894a/50226171b08d",
+      "status": "completed",
+      "source_sha256": "50226171b08d7f69e84725069aabb64b6c122ab86a0f893ff1a0d86027a17f6e",
+      "file_count": 8306,
+      "uncompressed_bytes": 45700910,
+      "compressed_bytes": 44414832,
+      "sha256": "ac93c4379dd0ce1b29704e7d0d02e20416e42d61e2c2591b0687e5bf9e8ba9e1"
+    },
+    {
+      "path": "results/stage4/s1/archives/stage4_s1_runs__s1e_error_sources__f85218b03a4c__50226171b08d__part000.tar.gz",
+      "root": "stage4_s1_runs/s1e_error_sources/f85218b03a4c/50226171b08d",
+      "run_id": "stage4_s1_runs/s1e_error_sources/f85218b03a4c/50226171b08d",
+      "status": "completed",
+      "source_sha256": "50226171b08d7f69e84725069aabb64b6c122ab86a0f893ff1a0d86027a17f6e",
+      "file_count": 971,
+      "uncompressed_bytes": 4678320,
+      "compressed_bytes": 4157803,
+      "sha256": "9d3d743ac608f2219a537d0aa457f141bd804c13e9428e456ab37b553acaace9"
+    }
+  ],
+  "total_files": 20665,
+  "total_uncompressed_bytes": 154591877,
+  "total_compressed_bytes": 148119322,
+  "study_source_sha256": [
+    "50226171b08d7f69e84725069aabb64b6c122ab86a0f893ff1a0d86027a17f6e"
+  ]
+}

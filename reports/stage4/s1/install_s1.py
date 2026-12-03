@@ -40,6 +40,23 @@ def main():
         if sha(report/n)!=t[key]:raise ValueError("Test evidence changed")
     gate=json.loads((report/"gate_decision.json").read_text())
     if gate["gate_A"]!="passed" or gate["S2_executed"]:raise ValueError("S1-only delivery gate required")
+    study=json.loads((report/"study_source_freeze.json").read_text())
+    registry=json.loads((report/"results_manifest.json").read_text())
+    expected={"s1a_validation","s1b_covariance","s1c_holdout","s1d_boundary","s1e_error_sources"}
+    if len(registry["experiments"])!=5 or {x["experiment"] for x in registry["experiments"]}!=expected or any(x["status"]!="completed" or x["source_sha256"]!=study["source_sha256"] for x in registry["experiments"]):raise ValueError("Five closed frozen study phases required")
+    if not json.loads((report/"release_compatibility.json").read_text())["numerical_modules_unchanged"]:raise ValueError("Release numerical compatibility not verified")
+    analyses=list((report/"analysis").glob("*/output_manifest.json"))
+    if len(analyses)!=1:raise ValueError("One reviewed final analysis required")
+    analysis=analyses[0].parent;outputs=json.loads(analyses[0].read_text())["files"]
+    for name,row in outputs.items():
+        q=safe(analysis,name)
+        if sha(q)!=row["sha256"] or q.stat().st_size!=row["bytes"]:raise ValueError("Analysis output changed")
+    visual=json.loads((analysis/"visual_review.json").read_text())
+    if visual["status"]!="reviewed" or visual["figures_reviewed"]!=64:raise ValueError("Final figure review required")
+    schur=json.loads((report/"schur_mechanism_audit.json").read_text())
+    if sha(report/"export_schur_mechanism.py")!=schur["script_sha256"]:raise ValueError("Schur analysis script changed")
+    for name,h in {**schur["input_sha256"],**schur["output_sha256"]}.items():
+        if sha(safe(src,name))!=h:raise ValueError("Schur evidence changed")
     for n in changed-old:
         q=safe(dst,n)
         if q.exists() and (not q.is_file() or sha(q)!=sha(src/n)):raise ValueError("New path conflicts")
@@ -50,7 +67,7 @@ def main():
     for row in entries:
         q=safe(dst,row["path"])
         if q.exists() and (not q.is_file() or sha(q)!=row["sha256"]):raise ValueError("Target raw result conflict")
-    plan={"status":"preflight_passed","source_commit":a.source_commit,"base":BASE,"source_sha256":f["source_sha256"],"preserved_files":len(preserved),"raw_files":len(entries),"apply":a.apply};print(json.dumps(plan),flush=True)
+    plan={"status":"preflight_passed","source_commit":a.source_commit,"base":BASE,"source_sha256":f["source_sha256"],"preserved_files":len(preserved),"raw_files":len(entries),"analysis_files":len(outputs),"reviewed_figures":64,"apply":a.apply};print(json.dumps(plan),flush=True)
     if not a.apply:return
     subprocess.run(["git","-C",str(dst),"fetch","--no-tags",str(src),"main"],check=True)
     if git(dst,"rev-parse","FETCH_HEAD")!=a.source_commit:raise ValueError("Fetched commit changed")
