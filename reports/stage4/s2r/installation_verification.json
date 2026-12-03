@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "target": "/Users/saxon.zhu/PycharmProjects/IHR",
+  "installed_delivery_commit": "1e4e98d5d47559799c1bc8033775e664a2b6aaf8",
+  "numerical_source_sha256": "71c4872a74fe499c9a5f5fff97d1768d485a1d7f6256b5271c23b9cdfb93c65b",
+  "verified_deliverable_files": 238,
+  "verified_restored_raw_files": 564,
+  "archive_restore": {
+    "status": "passed",
+    "verified_files": 564,
+    "restored_files": 564,
+    "verify_only": false
+  },
+  "old_protected_artifacts_unchanged": true,
+  "installed_import_and_algebra_smoke": "passed",
+  "R2_gate": "failed_preserved",
+  "new_optimization_calls": 0,
+  "new_simulated_graphs": 0,
+  "installer_sha256": "1f5d6b63c59b2bfc13e292792ea42687738092ccacaa21a70de0fa6c96e03742",
+  "remote_push": "performed_and_verified_separately"
+}
