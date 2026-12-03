@@ -1,0 +1,19 @@
+reports/stage4/s2r/installation_verification.json
+  s_9d4e23182119fc::t_f3373f69f37b4f 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "4a3b8b71f28349115850a898308450ad3850c34d",
+  "prompts": {},
+  "sessions": {
+    "s_9d4e23182119fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a232e4-eb58-7793-a848-4b2f15df63ef",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "saxon.zhu <saxon.zhu@htx-inc.com>"
+    }
+  }
+}
